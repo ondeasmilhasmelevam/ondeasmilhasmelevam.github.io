@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-11-28T21:59:06.648593Z",
+ "atualizado": "2026-11-28T22:05:22.603284Z",
  "dias": 30,
- "passagens": 4774,
+ "passagens": 4775,
  "promocoes": 296,
  "destinos": 188,
- "executiva": 930,
+ "executiva": 931,
  "destaques": [
   {
    "id": "seats-iberia-REC-MAD-eco",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1226,
+  "passagens": 1227,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -1032,15 +1032,15 @@
     "regiao": "europa"
    },
    {
-    "id": "2361370250-7082",
+    "id": "2361370250-7146",
     "origem": "São Paulo",
     "origem_iata": "GRU",
     "destino": "Roma",
     "destino_iata": "FCO",
     "cabine": "Executiva",
     "programa": "LATAM Pass",
-    "data": "2026-11-26T15:24:11Z",
-    "milhas": 209360,
+    "data": "2026-11-28T22:03:40Z",
+    "milhas": 197280,
     "nivel": "muito bom",
     "regiao": "europa"
    },
