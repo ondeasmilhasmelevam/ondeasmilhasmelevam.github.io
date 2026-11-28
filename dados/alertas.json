@@ -9947,48 +9947,6 @@
   "link_nome": "Smiles"
  },
  {
-  "id": "2008590742-16485",
-  "data": "2026-11-25T20:59:30Z",
-  "origem": "São Luís",
-  "origem_iata": "SLZ",
-  "destino": "Lisboa",
-  "destino_iata": "LIS",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "142.000 milhas + Taxas",
-  "volta": "142.000 milhas + Taxas",
-  "link_nome": "Smiles"
- },
- {
-  "id": "2008590742-16484",
-  "data": "2026-11-25T20:59:23Z",
-  "origem": "São Luís",
-  "origem_iata": "SLZ",
-  "destino": "Joanesburgo",
-  "destino_iata": "JNB",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "89.000 milhas + Taxas",
-  "volta": "89.000 milhas + Taxas",
-  "link_nome": "LATAM Pass"
- },
- {
-  "id": "2361370250-7053",
-  "data": "2026-11-25T20:58:54Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Seul",
-  "destino_iata": "ICN",
-  "companhia": "Air France",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "120.000 milhas + Taxas",
-  "volta": "120.000 milhas + Taxas",
-  "link_nome": "Flying Blue"
- },
- {
   "id": "1290836068-8025",
   "data": "2026-11-25T18:26:30Z",
   "tipo": "promocao",
