@@ -1,5 +1,19 @@
 [
  {
+  "id": "2361370250-7145",
+  "data": "2026-11-28T21:03:23Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Cidade do Cabo",
+  "destino_iata": "CPT",
+  "companhia": "South African Airways",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "162.400 milhas + R$ 108,61",
+  "volta": "162.400 milhas + R$ 229,89",
+  "link_nome": "Smiles"
+ },
+ {
   "id": "3761373661-10659",
   "data": "2026-11-28T20:16:24Z",
   "origem": "Belo Horizonte",
@@ -9916,34 +9930,6 @@
   "programa": "Smiles",
   "ida": "7.900 milhas + R$ 48,63 de taxas",
   "volta": "8.900 milhas + R$ 62,14 de taxas",
-  "link_nome": "Smiles"
- },
- {
-  "id": "2008590742-16487",
-  "data": "2026-11-25T21:07:30Z",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Assunção",
-  "destino_iata": "ASU",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "40.400 milhas + Taxas",
-  "volta": "40.400 milhas + Taxas",
-  "link_nome": "LATAM Pass"
- },
- {
-  "id": "2008590742-16486",
-  "data": "2026-11-25T21:07:27Z",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "45.000 milhas + Taxas",
-  "volta": "45.000 milhas + Taxas",
   "link_nome": "Smiles"
  },
  {
