@@ -1,5 +1,19 @@
 [
  {
+  "id": "3761373661-10662",
+  "data": "2026-11-28T22:06:56Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "11.400 milhas + R$ 35,90 de taxas",
+  "volta": "11.300 milhas + R$ 35,15 de taxas",
+  "link_nome": "Smiles"
+ },
+ {
   "id": "2361370250-7146",
   "data": "2026-11-28T22:03:40Z",
   "origem": "São Paulo",
@@ -9831,20 +9845,6 @@
   "programa": "Smiles",
   "ida": "12.300 milhas + R$ 35,90 de taxas",
   "volta": "12.300 milhas + R$ 62,69 de taxas",
-  "link_nome": "Smiles"
- },
- {
-  "id": "2361370250-7055",
-  "data": "2026-11-25T22:09:39Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Joanesburgo",
-  "destino_iata": "JNB",
-  "companhia": "South African Airways",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "220.300 milhas + R$ 108,61",
-  "volta": "223.100 milhas + R$ 239,00",
   "link_nome": "Smiles"
  },
  {
