@@ -9989,48 +9989,6 @@
   "link_nome": "Flying Blue"
  },
  {
-  "id": "2008590742-16483",
-  "data": "2026-11-25T20:46:44Z",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "Joanesburgo",
-  "destino_iata": "JNB",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "71.000 milhas + Taxas",
-  "volta": "71.000 milhas + Taxas",
-  "link_nome": "LATAM Pass"
- },
- {
-  "id": "2008590742-16482",
-  "data": "2026-11-25T20:46:37Z",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Santiago",
-  "destino_iata": "SCL",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "32.500 milhas + Taxas",
-  "volta": "32.500 milhas + Taxas",
-  "link_nome": "LATAM Pass"
- },
- {
-  "id": "2008590742-16481",
-  "data": "2026-11-25T20:46:35Z",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "34.500 milhas + Taxas",
-  "volta": "34.500 milhas + Taxas",
-  "link_nome": "Smiles"
- },
- {
   "id": "1290836068-8025",
   "data": "2026-11-25T18:26:30Z",
   "tipo": "promocao",
