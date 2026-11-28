@@ -10073,20 +10073,6 @@
   "link_nome": "LATAM Pass"
  },
  {
-  "id": "2008590742-16478",
-  "data": "2026-11-25T20:25:03Z",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "San José",
-  "destino_iata": "SJO",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "47.600 milhas + Taxas",
-  "volta": "47.600 milhas + Taxas",
-  "link_nome": "LATAM Pass"
- },
- {
   "id": "1290836068-8025",
   "data": "2026-11-25T18:26:30Z",
   "tipo": "promocao",
