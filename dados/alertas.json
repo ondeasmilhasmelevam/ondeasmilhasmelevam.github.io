@@ -1,5 +1,19 @@
 [
  {
+  "id": "3761373661-10661",
+  "data": "2026-11-28T21:36:56Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "7.400 milhas + R$ 48,63 de taxas",
+  "volta": "7.200 milhas + R$ 62,14 de taxas",
+  "link_nome": "Smiles"
+ },
+ {
   "id": "1290836068-8116",
   "data": "2026-11-28T21:20:23Z",
   "tipo": "promocao",
@@ -9475,7 +9489,7 @@
   "origem_iata": "GIG",
   "destino": "Paris",
   "destino_iata": "CDG",
-  "companhia": "American / Air France / Aerolíneas Argentinas",
+  "companhia": "American / Air France / Avianca",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "136.000 milhas + taxas",
@@ -9902,25 +9916,6 @@
   "ida": "A partir de 420.000 milhas",
   "volta": "A partir de 420.000 milhas",
   "link_nome": "Azul Fidelidade"
- },
- {
-  "id": "1290836068-8027",
-  "data": "2026-11-25T21:36:02Z",
-  "tipo": "promocao",
-  "titulo": "RESGATE FAVORITO AZUL FIDELIDADE: VALOR DO MILHEIRO ATRATIVO EM GIFT CARD OUTBACK",
-  "ultimo_dia": false,
-  "selo": "Milheiro Normal",
-  "resumo": "Oportunidade de resgate no Shopping Azul Fidelidade com destaque para o Vale Presente Outback, oferecendo um excelente valor equivalente por milheiro.",
-  "detalhes": [
-   "Vale Presente Outback Bônus 25% Virtual (R$ 250 em valor equivalente) por 13.000 pontos Azul",
-   "Diversas outras opções de resgate disponíveis no catálogo, como malas de viagem, eletrônicos e pacotes turísticos"
-  ],
-  "parceiros": "Azul Fidelidade e Outback",
-  "validade": "Até durar o estoque",
-  "links": [
-   "https://shopping.azulfidelidade.com.br/categoria/74654/meu-resgate-favorito?sta_nav=hm-categoria-menu-meu-resgate-favorito"
-  ],
-  "ate": ""
  },
  {
   "id": "1290836068-8025",
