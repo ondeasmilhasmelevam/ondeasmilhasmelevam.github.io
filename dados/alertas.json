@@ -1,5 +1,19 @@
 [
  {
+  "id": "3761373661-10670",
+  "data": "2026-11-29T03:27:03Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "11.100 milhas + R$ 35,90 de taxas",
+  "volta": "11.100 milhas + R$ 34,54 de taxas",
+  "link_nome": "Smiles"
+ },
+ {
   "id": "3761373661-10669",
   "data": "2026-11-29T01:57:03Z",
   "origem": "São Paulo",
