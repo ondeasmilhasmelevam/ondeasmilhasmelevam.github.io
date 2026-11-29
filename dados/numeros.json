@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-11-29T15:13:30.359631Z",
+ "atualizado": "2026-11-29T15:19:48.489874Z",
  "dias": 30,
- "passagens": 4836,
+ "passagens": 4837,
  "promocoes": 294,
  "destinos": 188,
  "executiva": 938,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1141,
+  "passagens": 1140,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -564,19 +564,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "2008590742-16307",
-    "origem": "Fortaleza",
-    "origem_iata": "FOR",
-    "destino": "Juazeiro do Norte",
-    "destino_iata": "JDO",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-11-22T15:13:35Z",
-    "milhas": 3330,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-10178",
     "origem": "Curitiba",
     "origem_iata": "CWB",
@@ -937,6 +924,19 @@
     "programa": "LATAM Pass",
     "data": "2026-11-24T12:26:05Z",
     "milhas": 8200,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-10628",
+    "origem": "Brasília",
+    "origem_iata": "BSB",
+    "destino": "Goiânia",
+    "destino_iata": "GYN",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-11-28T11:13:58Z",
+    "milhas": 8400,
     "nivel": "",
     "regiao": "brasil"
    },
