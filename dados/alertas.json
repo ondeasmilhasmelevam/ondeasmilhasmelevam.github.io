@@ -9681,20 +9681,6 @@
   "link_nome": "LATAM Pass"
  },
  {
-  "id": "2361370250-7072",
-  "data": "2026-11-26T11:22:45Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Fort Lauderdale",
-  "destino_iata": "FLL",
-  "companhia": "Avianca",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "50.000 milhas + CAD 122,70 de taxas",
-  "volta": "",
-  "link_nome": "Aeroplan"
- },
- {
   "id": "seats-azul-REC-OPO-eco",
   "data": "2026-11-26T05:23:27.636161Z",
   "fonte": "seats.aero",
