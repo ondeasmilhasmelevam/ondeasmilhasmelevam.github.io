@@ -1,5 +1,19 @@
 [
  {
+  "id": "3761373661-10675",
+  "data": "2026-11-29T12:08:04Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Uberlândia",
+  "destino_iata": "UDI",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "8.100 milhas + R$ 35,90 de taxas",
+  "volta": "7.700 milhas + R$ 42,88 de taxas",
+  "link_nome": "Smiles"
+ },
+ {
   "id": "3761373661-10674",
   "data": "2026-11-29T11:48:30Z",
   "origem": "Campinas",
@@ -9595,48 +9609,6 @@
   "ida": "85.000 milhas",
   "volta": "85.000 milhas",
   "link_nome": "AAdvantage"
- },
- {
-  "id": "3761373661-10421",
-  "data": "2026-11-26T12:08:12Z",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Pato Branco",
-  "destino_iata": "PTO",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "12.000 milhas + Taxas",
-  "volta": "12.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
- },
- {
-  "id": "2008590742-16540",
-  "data": "2026-11-26T12:08:07Z",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Lisboa",
-  "destino_iata": "LIS",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "76.300 milhas + Taxas",
-  "volta": "76.300 milhas + Taxas",
-  "link_nome": "LATAM Pass"
- },
- {
-  "id": "3761373661-10420",
-  "data": "2026-11-26T12:06:16Z",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "A partir de 11.128 milhas",
-  "volta": "A partir de 11.128 milhas",
-  "link_nome": "LATAM Pass"
  },
  {
   "id": "seats-azul-REC-OPO-eco",
