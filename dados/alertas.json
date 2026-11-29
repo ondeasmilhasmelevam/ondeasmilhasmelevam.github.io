@@ -9639,48 +9639,6 @@
   "link_nome": "LATAM Pass"
  },
  {
-  "id": "2008590742-16539",
-  "data": "2026-11-26T11:51:35Z",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "23.000 milhas + R$ 108,17 de taxas",
-  "volta": "",
-  "link_nome": "Smiles"
- },
- {
-  "id": "2008590742-16538",
-  "data": "2026-11-26T11:50:54Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Nova York",
-  "destino_iata": "JFK",
-  "companhia": "American Airlines",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "66.800 milhas",
-  "volta": "66.800 milhas",
-  "link_nome": "Smiles"
- },
- {
-  "id": "3761373661-10419",
-  "data": "2026-11-26T11:50:12Z",
-  "origem": "São Luís",
-  "origem_iata": "SLZ",
-  "destino": "Florianópolis",
-  "destino_iata": "FLN",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "A partir de 16.900 milhas",
-  "volta": "A partir de 16.900 milhas",
-  "link_nome": "Smiles"
- },
- {
   "id": "seats-azul-REC-OPO-eco",
   "data": "2026-11-26T05:23:27.636161Z",
   "fonte": "seats.aero",
