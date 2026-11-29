@@ -1532,7 +1532,19 @@
   const buscaDe = p => (BUSCA.find(([re]) => re.test(`${p.link_nome || ''} ${p.programa || ''}`)) || [])[1];
   const MES3 = ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'];
   // "Nov/26" -> "2026-11"
-  const isoMes = m => { const x = /^([A-Za-z]{3})\/(\d{2})$/.exec(String(m || '').trim()); const i = x ? MES3.indexOf(x[1]) : -1; return i < 0 ? '' : `20${x[2]}-${String(i + 1).padStart(2, '0')}`; };
+  // Mês das datas -> "2027-03". Aceita "Mar/27" (Telegram) e "março 2027" / "dezembro" (robô e seats.py:
+  // o ano só vem quando não é o corrente; sem ano e já passado, é o do ano que vem).
+  const MES_NOME = ['janeiro', 'fevereiro', 'marco', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+  const isoMes = m => {
+    const s = String(m || '').trim(), mm = i => String(i + 1).padStart(2, '0');
+    const x = /^([A-Za-z]{3})\/(\d{2})$/.exec(s);
+    if (x) { const i = MES3.indexOf(x[1]); return i < 0 ? '' : `20${x[2]}-${mm(i)}`; }
+    const y = /^([a-zà-ú]+)(?:\s+(?:de\s+)?(\d{4}))?$/i.exec(s);
+    const i = y ? MES_NOME.indexOf(y[1].toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')) : -1;
+    if (i < 0) return '';
+    const hoje = new Date(), ano = y[2] ? +y[2] : hoje.getFullYear() + (i < hoje.getMonth() ? 1 : 0);
+    return `${ano}-${mm(i)}`;
+  };
   // "16, 17, 20 a 22" ou "9 (1), 10" -> [16, 17, 20, 21, 22] / [9, 10]
   function diasDaLista(txt) {
     const out = [];
@@ -1579,7 +1591,8 @@
       return { mes, dias };
     }).filter(g => g.dias.length).sort((a, b) => a.mes.localeCompare(b.mes));
   }
-  function datasAbas(completo) {
+  // consulta = programa sem busca preenchida (Aeroplan, Avios...): mesmo calendário, dias só para ver.
+  function datasAbas(completo, consulta = false) {
     const ida = gruposDatas(completo.datas_ida), volta = gruposDatas(completo.datas_volta);
     if (!ida.length) return '';
     const nomeMes = m => `${MES3[+m.slice(5, 7) - 1]}/${m.slice(2, 4)}`;
@@ -1587,7 +1600,9 @@
           <div class="pass-meses">${gs.map((g, i) => `<button type="button" class="pass-mes${i ? '' : ' on'}" data-mes="${g.mes}" aria-pressed="${!i}">${nomeMes(g.mes)} <small>· ${g.dias.length}</small></button>`).join('')}</div>
           ${gs.map((g, i) => `<div class="pass-grade" data-grade="${g.mes}"${i ? ' hidden' : ''}>${g.dias.map(n => {
             const dt = `${g.mes}-${String(n).padStart(2, '0')}`, sem = SEM3[new Date(`${dt}T12:00:00Z`).getUTCDay()];
-            return `<button type="button" class="pass-dia" aria-pressed="false" aria-label="${k === 'ida' ? 'Ida' : 'Volta'} ${sem} ${dt.slice(8, 10)}/${dt.slice(5, 7)}/${dt.slice(0, 4)}" data-k="${k}" data-dt="${dt}">${n}<small>${sem}</small></button>`;
+            const rot = `${k === 'ida' ? 'Ida' : 'Volta'} ${sem} ${dt.slice(8, 10)}/${dt.slice(5, 7)}/${dt.slice(0, 4)}`;
+            return consulta ? `<span class="pass-dia pass-dia-ver" aria-label="${rot}">${n}<small>${sem}</small></span>`
+              : `<button type="button" class="pass-dia" aria-pressed="false" aria-label="${rot}" data-k="${k}" data-dt="${dt}">${n}<small>${sem}</small></button>`;
           }).join('')}</div>`).join('')}
         </div>`;
     return `<div class="pass-datas-abas">
@@ -1616,7 +1631,7 @@
     const prog = `${p.programa} ${p.link_nome}`;
     const link = /\btap\b/i.test(prog) ? 'https://www.flytap.com/pt_br/passagens-milhas' : /aeroplan/i.test(prog) ? 'https://www.aircanada.com/aeroplan' : completo.link;
     return `<div class="pass-cal${compacto ? ' pass-cal-compacto' : ''}"${busca || compacto ? ` data-o="${esc(p.origem_iata)}" data-d="${esc(p.destino_iata)}" data-exe="${ehExecutiva(p.cabine) ? 1 : ''}" data-nome="${esc(nome)}" data-prog="${esc(`${p.link_nome || ''} ${p.programa || ''}`)}"${temVolta ? ' data-tem-volta="1"' : ''}` : ''}>
-        ${(!compacto && busca && datasAbas(completo)) || `${datas('Datas de ida', completo.datas_ida, 'ida', busca)}${datas('Datas de volta', completo.datas_volta, 'volta', busca)}`}
+        ${(!compacto && datasAbas(completo, !busca)) || `${datas('Datas de ida', completo.datas_ida, 'ida', busca)}${datas('Datas de volta', completo.datas_volta, 'volta', busca)}`}
         ${!busca && !compacto && (completo.datas_ida || []).length ? `<p class="pass-dica">Datas para consulta: entre na sua conta${nome ? ` na ${esc(nome)}` : ' no programa'} e pesquise essas datas.</p>` : ''}
         ${busca && (completo.datas_ida || []).length ? `<p class="pass-dica">${/\btap\b/i.test(`${p.programa} ${p.link_nome}`) ? 'Escolha as datas. Na TAP, entre na conta e selecione Pagar com milhas.' : 'Toque numa data de ida para abrir a busca já preenchida'}</p>` : ''}
         ${httpOk(link) ? `<a class="cta cta-a pass-link" href="${esc(link)}" data-orig="${esc(link)}" target="_blank" rel="noopener">Pesquisar${nome ? ` na ${esc(nome)}` : ' no programa'} ↗</a>` : '<p class="pass-dica">Este alerta não trouxe um link de pesquisa válido.</p>'}${compacto ? '<button type="button" class="pass-copiar-datas" data-pass-copiar>Copiar rota e datas</button><p class="pass-copia-status" role="status"></p>' : ''}

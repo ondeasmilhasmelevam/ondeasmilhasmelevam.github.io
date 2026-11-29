@@ -2487,6 +2487,9 @@ details.menu-grupo[open]>summary::after{transform:rotate(45deg)}
 .pass-grade .pass-dia.on small{color:inherit;opacity:.75}
 .pass-grade .pass-dia:disabled{text-decoration:none}
 .pass-grade .pass-dia:disabled small{text-decoration:none}
+/* Programas sem busca preenchida: dias só para consulta, sem cara de botão. */
+.pass-grade .pass-dia-ver{cursor:default;background:transparent}
+.pass-grade .pass-dia-ver:hover{border-color:var(--line)}
 .pass-mes:focus-visible,.pass-aba:focus-visible{outline:2px solid var(--ouro-lt);outline-offset:1px}
 
 /* Gestão de milhas */
