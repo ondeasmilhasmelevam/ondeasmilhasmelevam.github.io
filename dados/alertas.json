@@ -1,5 +1,19 @@
 [
  {
+  "id": "2008590742-16772",
+  "data": "2026-11-29T14:22:19Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Lisboa",
+  "destino_iata": "LIS",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "52.350 milhas + Taxas",
+  "volta": "52.350 milhas + Taxas",
+  "link_nome": "LATAM Pass"
+ },
+ {
   "id": "2361370250-7151",
   "data": "2026-11-29T14:02:14Z",
   "origem": "Belém",
@@ -9012,34 +9026,6 @@
   "programa": "LATAM Pass",
   "ida": "34.300 milhas + Taxas",
   "volta": "34.300 milhas + Taxas",
-  "link_nome": "LATAM Pass"
- },
- {
-  "id": "2008590742-16559",
-  "data": "2026-11-26T14:21:46Z",
-  "origem": "São Luís",
-  "origem_iata": "SLZ",
-  "destino": "Barcelona",
-  "destino_iata": "BCN",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "99.000 milhas + Taxas",
-  "volta": "99.000 milhas + Taxas",
-  "link_nome": "LATAM Pass"
- },
- {
-  "id": "2008590742-16558",
-  "data": "2026-11-26T14:21:41Z",
-  "origem": "São Luís",
-  "origem_iata": "SLZ",
-  "destino": "Boston",
-  "destino_iata": "BOS",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "86.000 milhas + Taxas",
-  "volta": "86.000 milhas + Taxas",
   "link_nome": "LATAM Pass"
  },
  {
