@@ -1,5 +1,33 @@
 [
  {
+  "id": "3761373661-10664",
+  "data": "2026-11-29T00:04:05Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "6.300 milhas + R$ 35,15 de taxas",
+  "volta": "6.600 milhas + R$ 62,14 de taxas",
+  "link_nome": "Smiles"
+ },
+ {
+  "id": "3761373661-10663",
+  "data": "2026-11-29T00:00:55Z",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "8.100 milhas + R$ 62,14 de taxas",
+  "volta": "8.100 milhas + R$ 35,90 de taxas",
+  "link_nome": "Smiles"
+ },
+ {
   "id": "seats-smiles-BSB-AEP-eco",
   "data": "2026-11-29T00:00:23.391473Z",
   "fonte": "seats.aero",
