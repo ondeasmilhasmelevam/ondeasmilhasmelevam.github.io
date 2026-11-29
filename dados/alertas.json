@@ -1,5 +1,19 @@
 [
  {
+  "id": "3761373661-10680",
+  "data": "2026-11-29T15:23:23Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Navegantes",
+  "destino_iata": "NVT",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "18.200 milhas + Taxas",
+  "volta": "18.200 milhas + Taxas",
+  "link_nome": "Smiles"
+ },
+ {
   "id": "2008590742-16781",
   "data": "2026-11-29T15:16:21Z",
   "origem": "Marabá",
@@ -8985,34 +8999,6 @@
    "https://www.flytap.com/pt-br/miles-and-go/club"
   ],
   "ate": ""
- },
- {
-  "id": "2361370250-7082",
-  "data": "2026-11-26T15:24:11Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Roma",
-  "destino_iata": "FCO",
-  "companhia": "LATAM",
-  "cabine": "Executiva",
-  "programa": "LATAM Pass",
-  "ida": "209.360 milhas + R$ 68,61",
-  "volta": "209.360 milhas + R$ 265,52",
-  "link_nome": "LATAM Pass"
- },
- {
-  "id": "2361370250-7081",
-  "data": "2026-11-26T15:24:01Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Orlando",
-  "destino_iata": "MCO",
-  "companhia": "American Airlines",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "176.400 milhas + R$ 409,90",
-  "volta": "171.300 milhas + R$ 263,53",
-  "link_nome": "Smiles"
  },
  {
   "id": "1290836068-8031",

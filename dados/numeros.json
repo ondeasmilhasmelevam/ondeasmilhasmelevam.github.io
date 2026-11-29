@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-11-29T15:19:48.489874Z",
+ "atualizado": "2026-11-29T15:26:07.627056Z",
  "dias": 30,
- "passagens": 4837,
+ "passagens": 4838,
  "promocoes": 294,
  "destinos": 188,
  "executiva": 938,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1140,
+  "passagens": 1136,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -200,14 +200,14 @@
     "regiao": "caribe"
    },
    {
-    "id": "2008590742-16310",
+    "id": "2008590742-16694",
     "origem": "Manaus",
     "origem_iata": "MAO",
     "destino": "Cancún",
     "destino_iata": "CUN",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-11-22T15:24:42Z",
+    "data": "2026-11-27T21:19:12Z",
     "milhas": 40400,
     "nivel": "espetacular",
     "regiao": "caribe"
