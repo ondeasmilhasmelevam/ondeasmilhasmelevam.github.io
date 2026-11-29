@@ -1,5 +1,19 @@
 [
  {
+  "id": "3761373661-10695",
+  "data": "2026-11-29T18:11:05Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "7.700 milhas + R$ 56,99 de taxas",
+  "volta": "7.700 milhas + R$ 35,90 de taxas",
+  "link_nome": "Smiles"
+ },
+ {
   "id": "2008590742-16795",
   "data": "2026-11-29T17:05:14Z",
   "origem": "Salvador",
@@ -8576,34 +8590,6 @@
   "programa": "Smiles",
   "ida": "38.000 milhas + Taxas",
   "volta": "38.000 milhas + Taxas",
-  "link_nome": "Smiles"
- },
- {
-  "id": "2361370250-7088",
-  "data": "2026-11-26T18:12:28Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Cidade do Panamá",
-  "destino_iata": "PTY",
-  "companhia": "Copa Airlines",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "63.200 milhas + Taxas",
-  "volta": "63.200 milhas + Taxas",
-  "link_nome": "Smiles"
- },
- {
-  "id": "2361370250-7087",
-  "data": "2026-11-26T18:12:26Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Bogotá",
-  "destino_iata": "BOG",
-  "companhia": "GOL",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "70.200 milhas + Taxas",
-  "volta": "70.200 milhas + Taxas",
   "link_nome": "Smiles"
  },
  {
