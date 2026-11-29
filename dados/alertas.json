@@ -6720,21 +6720,6 @@
   "link_nome": "Smiles"
  },
  {
-  "id": "seats-smiles-GRU-MAD-eco",
-  "data": "2026-11-27T02:04:52.375507Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "Air France / AM / Royal Air Maroc",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "135.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles"
- },
- {
   "id": "seats-smiles-GRU-CDG-eco",
   "data": "2026-11-27T02:04:52.375507Z",
   "fonte": "seats.aero",
@@ -10120,7 +10105,7 @@
   "companhia": "Azul",
   "cabine": "Econômica",
   "programa": "Azul Fidelidade",
-  "ida": "65.000 pontos + taxas",
+  "ida": "123.000 pontos + taxas",
   "volta": "",
   "link_nome": "Azul Fidelidade"
  },
@@ -10233,6 +10218,21 @@
   "fonte": "seats.aero",
   "origem": "Rio de Janeiro",
   "origem_iata": "GIG",
+  "destino": "Lima",
+  "destino_iata": "LIM",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "Qatar Privilege Club",
+  "ida": "13.000 Avios + taxas",
+  "volta": "",
+  "link_nome": "Qatar Privilege Club"
+ },
+ {
+  "id": "seats-qatar-POA-LIM-eco",
+  "data": "2026-11-23T00:19:39.674453Z",
+  "fonte": "seats.aero",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
   "destino": "Lima",
   "destino_iata": "LIM",
   "companhia": "LATAM",
@@ -10358,7 +10358,7 @@
   "companhia": "American / Avianca",
   "cabine": "Executiva",
   "programa": "Smiles",
-  "ida": "253.000 milhas + taxas",
+  "ida": "248.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles"
  },
