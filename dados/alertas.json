@@ -1,5 +1,19 @@
 [
  {
+  "id": "3761373661-10696",
+  "data": "2026-11-29T18:44:14Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "7.700 milhas + R$ 56,99 de taxas",
+  "volta": "7.700 milhas + R$ 62,14 de taxas",
+  "link_nome": "Smiles"
+ },
+ {
   "id": "3996014557-2660",
   "data": "2026-11-29T18:23:10Z",
   "origem": "Campinas",
