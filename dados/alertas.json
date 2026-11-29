@@ -9792,20 +9792,6 @@
   "link_nome": "Flying Blue"
  },
  {
-  "id": "2361370250-7070",
-  "data": "2026-11-26T09:34:49Z",
-  "origem": "Cidade do Panamá",
-  "origem_iata": "PTY",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "Air France",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "A partir de 63.750 milhas",
-  "volta": "A partir de 63.750 milhas",
-  "link_nome": "Flying Blue"
- },
- {
   "id": "seats-azul-REC-OPO-eco",
   "data": "2026-11-26T05:23:27.636161Z",
   "fonte": "seats.aero",
@@ -9943,7 +9929,7 @@
   "origem_iata": "CNF",
   "destino": "Cidade do Panamá",
   "destino_iata": "PTY",
-  "companhia": "American / Avianca / Copa",
+  "companhia": "Avianca / Copa / GOL",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "66.000 milhas + taxas",
