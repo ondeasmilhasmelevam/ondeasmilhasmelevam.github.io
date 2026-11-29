@@ -1,5 +1,20 @@
 [
  {
+  "id": "seats-azul-GRU-PDP-eco",
+  "data": "2026-11-29T11:11:09.766461Z",
+  "fonte": "seats.aero",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Punta del Este",
+  "destino_iata": "PDP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "30.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade"
+ },
+ {
   "id": "3761373661-10672",
   "data": "2026-11-29T10:47:57Z",
   "origem": "São Paulo",
@@ -9750,48 +9765,6 @@
   "link_nome": "LATAM Pass"
  },
  {
-  "id": "3761373661-10413",
-  "data": "2026-11-26T11:04:17Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "SDU",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "13.000 milhas + Taxas",
-  "volta": "13.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
- },
- {
-  "id": "3761373661-10412",
-  "data": "2026-11-26T11:04:08Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Aracaju",
-  "destino_iata": "AJU",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "19.000 milhas + Taxas",
-  "volta": "19.000 milhas + Taxas",
-  "link_nome": "LATAM Pass"
- },
- {
-  "id": "2008590742-16535",
-  "data": "2026-11-26T11:03:58Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Cusco",
-  "destino_iata": "CUZ",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "35.700 milhas + Taxas",
-  "volta": "35.700 milhas + Taxas",
-  "link_nome": "LATAM Pass"
- },
- {
   "id": "seats-azul-REC-OPO-eco",
   "data": "2026-11-26T05:23:27.636161Z",
   "fonte": "seats.aero",
@@ -9899,7 +9872,7 @@
   "origem_iata": "GRU",
   "destino": "Dallas",
   "destino_iata": "DFW",
-  "companhia": "American / Air Canada / GOL",
+  "companhia": "American / Air Canada / AM",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "100.000 milhas + taxas",
