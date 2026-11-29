@@ -8072,48 +8072,6 @@
   "ate": ""
  },
  {
-  "id": "2361370250-7093",
-  "data": "2026-11-26T19:47:49Z",
-  "origem": "Joanesburgo",
-  "origem_iata": "JNB",
-  "destino": "Abu Dhabi",
-  "destino_iata": "AUH",
-  "companhia": "Etihad Airways",
-  "cabine": "Executiva",
-  "programa": "AAdvantage",
-  "ida": "55.000 milhas + R$ 202,21",
-  "volta": "",
-  "link_nome": "AAdvantage"
- },
- {
-  "id": "2008590742-16617",
-  "data": "2026-11-26T19:43:52Z",
-  "origem": "Uberlândia",
-  "origem_iata": "UDI",
-  "destino": "Joanesburgo",
-  "destino_iata": "JNB",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "69.000 milhas + Taxas",
-  "volta": "69.000 milhas + Taxas",
-  "link_nome": "LATAM Pass"
- },
- {
-  "id": "3761373661-10480",
-  "data": "2026-11-26T19:42:31Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "12.500 milhas + R$ 35,90 de taxas",
-  "volta": "12.500 milhas + R$ 34,54 de taxas",
-  "link_nome": "Smiles"
- },
- {
   "id": "1290836068-8037",
   "data": "2026-11-26T15:32:09Z",
   "tipo": "promocao",
