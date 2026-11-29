@@ -1,5 +1,19 @@
 [
  {
+  "id": "3761373661-10665",
+  "data": "2026-11-29T00:41:24Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "7.900 milhas + R$ 35,15 de taxas",
+  "volta": "10.100 milhas + R$ 34,54 de taxas",
+  "link_nome": "Smiles"
+ },
+ {
   "id": "robo-EZE-MAD-smiles-economy",
   "data": "2026-11-29T00:16:37.938791Z",
   "fonte": "robo-alertas",
