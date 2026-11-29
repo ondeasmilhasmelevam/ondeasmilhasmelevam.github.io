@@ -9806,20 +9806,6 @@
   "link_nome": "Flying Blue"
  },
  {
-  "id": "2008590742-16499",
-  "data": "2026-11-26T06:41:29Z",
-  "origem": "Belém",
-  "origem_iata": "BEL",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "43.000 milhas + R$ 342,36 de taxas",
-  "volta": "",
-  "link_nome": "Smiles"
- },
- {
   "id": "seats-azul-REC-OPO-eco",
   "data": "2026-11-26T05:23:27.636161Z",
   "fonte": "seats.aero",
