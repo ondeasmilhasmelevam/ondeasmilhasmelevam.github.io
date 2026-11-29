@@ -1,5 +1,33 @@
 [
  {
+  "id": "3761373661-10681",
+  "data": "2026-11-29T15:29:19Z",
+  "origem": "Natal",
+  "origem_iata": "NAT",
+  "destino": "Belém",
+  "destino_iata": "BEL",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "28.700 milhas + Taxas",
+  "volta": "28.600 milhas + Taxas",
+  "link_nome": "Smiles"
+ },
+ {
+  "id": "2008590742-16782",
+  "data": "2026-11-29T15:26:12Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Lisboa",
+  "destino_iata": "LIS",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "67.120 milhas + Taxas",
+  "volta": "67.120 milhas + Taxas",
+  "link_nome": "LATAM Pass"
+ },
+ {
   "id": "3761373661-10680",
   "data": "2026-11-29T15:23:23Z",
   "origem": "Uberlândia",
@@ -8960,45 +8988,6 @@
    "https://www.livelo.com.br/adesao-promo-CDC16237"
   ],
   "ate": "2026-11-30T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8036",
-  "data": "2026-11-26T15:32:06Z",
-  "tipo": "promocao",
-  "titulo": "MASTERCARD SURPREENDA: RESGATE PONTOS COM CÓDIGOS PROMOCIONAIS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Utilize códigos promocionais no Mastercard Surpreenda para resgatar pontos bônus de forma gratuita ou através de parcerias com cartões.",
-  "detalhes": [
-   "Ganhe 15 pontos com o cupom NOV26.",
-   "Ganhe 30 pontos com o cupom INTERDEBITO30 (cartão Inter).",
-   "Ganhe 200 pontos com o cupom 200BBMASTERCARD (cartões BB)."
-  ],
-  "parceiros": "Mastercard Surpreenda, Banco Inter, Banco do Brasil",
-  "validade": "Até durar o estoque",
-  "links": [
-   "https://surpreenda.naotempreco.com.br/codigo-promocional"
-  ],
-  "ate": ""
- },
- {
-  "id": "1290836068-8035",
-  "data": "2026-11-26T15:32:01Z",
-  "tipo": "promocao",
-  "titulo": "TAP MILES GO: ADESÃO AOS PLANOS CLUB COM ATÉ 158.000 MILHAS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Adeira aos planos Club do TAP Miles Go e acumule até 158.000 milhas ao longo de 12 meses, com milheiro atrativo no plano Club Platinum+.",
-  "detalhes": [
-   "Até 158.000 milhas em 12 meses nos planos Club.",
-   "Milheiro a R$ 48,03 no Club Platinum+."
-  ],
-  "parceiros": "TAP Miles Go",
-  "validade": "Até durar o estoque",
-  "links": [
-   "https://www.flytap.com/pt-br/miles-and-go/club"
-  ],
-  "ate": ""
  },
  {
   "id": "1290836068-8031",
