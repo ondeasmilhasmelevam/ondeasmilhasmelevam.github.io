@@ -1,5 +1,33 @@
 [
  {
+  "id": "2008590742-16787",
+  "data": "2026-11-29T16:20:12Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "53.000 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Smiles"
+ },
+ {
+  "id": "3761373661-10689",
+  "data": "2026-11-29T16:17:15Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "11.000 milhas + Taxas",
+  "volta": "11.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade"
+ },
+ {
   "id": "2008590742-16786",
   "data": "2026-11-29T16:08:14Z",
   "origem": "Curitiba",
@@ -9011,20 +9039,6 @@
   "ida": "29.600 milhas + Taxas",
   "volta": "29.600 milhas + Taxas",
   "link_nome": "LATAM Pass"
- },
- {
-  "id": "2008590742-16566",
-  "data": "2026-11-26T16:19:48Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Porto",
-  "destino_iata": "OPO",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "A partir de 70.000 milhas",
-  "volta": "A partir de 70.000 milhas",
-  "link_nome": "Azul Fidelidade"
  },
  {
   "id": "1290836068-8037",
