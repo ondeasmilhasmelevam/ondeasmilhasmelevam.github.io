@@ -9421,76 +9421,6 @@
   "link_nome": "Smiles"
  },
  {
-  "id": "2008590742-16546",
-  "data": "2026-11-26T13:04:39Z",
-  "origem": "Maceió",
-  "origem_iata": "MCZ",
-  "destino": "Montevidéu",
-  "destino_iata": "MVD",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "28.500 milhas + Taxas",
-  "volta": "28.500 milhas + Taxas",
-  "link_nome": "LATAM Pass"
- },
- {
-  "id": "3761373661-10428",
-  "data": "2026-11-26T13:04:37Z",
-  "origem": "Maceió",
-  "origem_iata": "MCZ",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "SDU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "22.800 milhas + Taxas",
-  "volta": "22.800 milhas + Taxas",
-  "link_nome": "Smiles"
- },
- {
-  "id": "3761373661-10427",
-  "data": "2026-11-26T13:04:32Z",
-  "origem": "Maceió",
-  "origem_iata": "MCZ",
-  "destino": "Florianópolis",
-  "destino_iata": "FLN",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "16.900 milhas + Taxas",
-  "volta": "16.900 milhas + Taxas",
-  "link_nome": "LATAM Pass"
- },
- {
-  "id": "2008590742-16545",
-  "data": "2026-11-26T13:04:29Z",
-  "origem": "Vitória",
-  "origem_iata": "VIX",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "SDU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "8.600 milhas + Taxas",
-  "volta": "",
-  "link_nome": "Smiles"
- },
- {
-  "id": "2008590742-16544",
-  "data": "2026-11-26T13:03:53Z",
-  "origem": "Vitória",
-  "origem_iata": "VIX",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "8.600 milhas + Taxas",
-  "volta": "",
-  "link_nome": "Smiles"
- },
- {
   "id": "1290836068-8031",
   "data": "2026-11-26T13:03:15Z",
   "tipo": "promocao",
@@ -9514,20 +9444,6 @@
    "https://www.smiles.com.br/portal/campanhas/comprademilhas-375-20261119"
   ],
   "ate": "2026-11-30T23:59:59-03:00"
- },
- {
-  "id": "2008590742-16543",
-  "data": "2026-11-26T13:02:15Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Boston",
-  "destino_iata": "BOS",
-  "companhia": "Copa Airlines",
-  "cabine": "Econômica",
-  "programa": "Azul pelo Mundo",
-  "ida": "101.500 milhas",
-  "volta": "95.500 milhas",
-  "link_nome": "Azul pelo Mundo"
  },
  {
   "id": "1290836068-8025",
