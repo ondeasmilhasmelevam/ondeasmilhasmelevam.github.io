@@ -7982,20 +7982,6 @@
   "link_nome": "LATAM Pass"
  },
  {
-  "id": "2008590742-16620",
-  "data": "2026-11-26T21:21:53Z",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Lisboa",
-  "destino_iata": "LIS",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "A partir de 80.000 milhas",
-  "volta": "A partir de 80.000 milhas",
-  "link_nome": "Azul Fidelidade"
- },
- {
   "id": "1290836068-8037",
   "data": "2026-11-26T15:32:09Z",
   "tipo": "promocao",
