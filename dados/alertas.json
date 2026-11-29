@@ -1,5 +1,19 @@
 [
  {
+  "id": "2008590742-16793",
+  "data": "2026-11-29T16:52:13Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Orlando",
+  "destino_iata": "MCO",
+  "companhia": "Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "45.100 milhas + Taxas",
+  "volta": "45.100 milhas + Taxas",
+  "link_nome": "Smiles"
+ },
+ {
   "id": "2008590742-16792",
   "data": "2026-11-29T16:49:11Z",
   "origem": "Salvador",
@@ -8870,48 +8884,6 @@
   "programa": "Smiles",
   "ida": "89.000 milhas + Taxas",
   "volta": "",
-  "link_nome": "Smiles"
- },
- {
-  "id": "2008590742-16582",
-  "data": "2026-11-26T16:56:41Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Assunção",
-  "destino_iata": "ASU",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "53.300 milhas + Taxas",
-  "volta": "53.300 milhas + Taxas",
-  "link_nome": "LATAM Pass"
- },
- {
-  "id": "3761373661-10457",
-  "data": "2026-11-26T16:56:39Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Porto Velho",
-  "destino_iata": "PVH",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "12.900 milhas + Taxas",
-  "volta": "12.900 milhas + Taxas",
-  "link_nome": "Smiles"
- },
- {
-  "id": "2008590742-16581",
-  "data": "2026-11-26T16:56:08Z",
-  "origem": "Goiânia",
-  "origem_iata": "GYN",
-  "destino": "Santa Cruz de La Sierra",
-  "destino_iata": "VVI",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "38.000 milhas + Taxas",
-  "volta": "38.000 milhas + Taxas",
   "link_nome": "Smiles"
  },
  {
