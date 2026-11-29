@@ -8010,20 +8010,6 @@
   "link_nome": "Smiles"
  },
  {
-  "id": "2008590742-16619",
-  "data": "2026-11-26T20:54:55Z",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "LATAM + parceira",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "11.220 milhas LATAM Pass + Taxas",
-  "volta": "11.840 milhas LATAM Pass + Taxas",
-  "link_nome": "LATAM Pass"
- },
- {
   "id": "1290836068-8037",
   "data": "2026-11-26T15:32:09Z",
   "tipo": "promocao",
