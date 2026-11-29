@@ -9141,20 +9141,6 @@
   "link_nome": "LATAM Pass"
  },
  {
-  "id": "2008590742-16556",
-  "data": "2026-11-26T14:08:41Z",
-  "origem": "São Luís",
-  "origem_iata": "SLZ",
-  "destino": "Mendoza",
-  "destino_iata": "MDZ",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "61.000 milhas + Taxas",
-  "volta": "61.000 milhas + Taxas",
-  "link_nome": "Smiles"
- },
- {
   "id": "1290836068-8031",
   "data": "2026-11-26T13:03:15Z",
   "tipo": "promocao",
