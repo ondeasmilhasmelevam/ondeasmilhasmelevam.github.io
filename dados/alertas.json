@@ -1,5 +1,19 @@
 [
  {
+  "id": "2008590742-16786",
+  "data": "2026-11-29T16:08:14Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "47.960 milhas + Taxas",
+  "volta": "48.130 milhas + Taxas",
+  "link_nome": "LATAM Pass"
+ },
+ {
   "id": "3761373661-10688",
   "data": "2026-11-29T16:04:13Z",
   "origem": "Manaus",
@@ -9011,20 +9025,6 @@
   "ida": "A partir de 70.000 milhas",
   "volta": "A partir de 70.000 milhas",
   "link_nome": "Azul Fidelidade"
- },
- {
-  "id": "2008590742-16565",
-  "data": "2026-11-26T16:08:28Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "35.000 milhas + R$ 63,59 de taxas",
-  "volta": "",
-  "link_nome": "Smiles"
  },
  {
   "id": "1290836068-8037",
