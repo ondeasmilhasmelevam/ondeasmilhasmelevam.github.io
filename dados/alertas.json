@@ -1,5 +1,19 @@
 [
  {
+  "id": "2008590742-16791",
+  "data": "2026-11-29T16:42:12Z",
+  "origem": "Foz do Iguaçu",
+  "origem_iata": "IGU",
+  "destino": "Campo Grande",
+  "destino_iata": "CGR",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "16.200 milhas + Taxas",
+  "volta": "16.200 milhas + Taxas",
+  "link_nome": "Smiles"
+ },
+ {
   "id": "3761373661-10692",
   "data": "2026-11-29T16:36:04Z",
   "origem": "Rio de Janeiro",
@@ -8955,48 +8969,6 @@
   "ida": "41.500 milhas + Taxas",
   "volta": "41.500 milhas + Taxas",
   "link_nome": "Smiles"
- },
- {
-  "id": "2008590742-16576",
-  "data": "2026-11-26T16:45:30Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Cartagena",
-  "destino_iata": "CTG",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "53.000 milhas + Taxas",
-  "volta": "53.000 milhas + Taxas",
-  "link_nome": "LATAM Pass"
- },
- {
-  "id": "2008590742-16575",
-  "data": "2026-11-26T16:45:20Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Cidade do México",
-  "destino_iata": "MEX",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "66.000 milhas + Taxas",
-  "volta": "66.000 milhas + Taxas",
-  "link_nome": "LATAM Pass"
- },
- {
-  "id": "2361370250-7085",
-  "data": "2026-11-26T16:40:20Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Milão",
-  "destino_iata": "MXP",
-  "companhia": "Air France",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "85.000 milhas Flying Blue + Taxas",
-  "volta": "85.000 milhas Flying Blue + Taxas",
-  "link_nome": "Flying Blue"
  },
  {
   "id": "1290836068-8037",
