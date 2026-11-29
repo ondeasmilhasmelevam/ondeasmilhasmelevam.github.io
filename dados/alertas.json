@@ -8607,34 +8607,6 @@
   "link_nome": "Smiles"
  },
  {
-  "id": "2008590742-16598",
-  "data": "2026-11-26T18:01:04Z",
-  "origem": "Vitória",
-  "origem_iata": "VIX",
-  "destino": "Chicago",
-  "destino_iata": "ORD",
-  "companhia": "Azul + parceira",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "94.000 milhas + Taxas",
-  "volta": "94.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
- },
- {
-  "id": "2008590742-16597",
-  "data": "2026-11-26T18:01:02Z",
-  "origem": "Vitória",
-  "origem_iata": "VIX",
-  "destino": "Washington",
-  "destino_iata": "IAD",
-  "companhia": "Azul + parceira",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "82.500 milhas + Taxas",
-  "volta": "82.500 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
- },
- {
   "id": "1290836068-8037",
   "data": "2026-11-26T15:32:09Z",
   "tipo": "promocao",
