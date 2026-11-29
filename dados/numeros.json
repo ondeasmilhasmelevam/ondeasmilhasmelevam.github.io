@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-11-29T15:55:12.493815Z",
+ "atualizado": "2026-11-29T16:01:25.305788Z",
  "dias": 30,
- "passagens": 4845,
+ "passagens": 4848,
  "promocoes": 294,
  "destinos": 188,
  "executiva": 938,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1137,
+  "passagens": 1140,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -369,15 +369,15 @@
     "regiao": "europa"
    },
    {
-    "id": "2008590742-16335",
-    "origem": "Recife",
-    "origem_iata": "REC",
+    "id": "2008590742-16785",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
     "destino": "Roma",
     "destino_iata": "FCO",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-11-23T16:10:08Z",
-    "milhas": 64600,
+    "data": "2026-11-29T15:56:26Z",
+    "milhas": 59000,
     "nivel": "muito bom",
     "regiao": "europa"
    },
