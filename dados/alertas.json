@@ -8024,20 +8024,6 @@
   "link_nome": "SUMA"
  },
  {
-  "id": "3761373661-10481",
-  "data": "2026-11-26T20:25:36Z",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "8.200 milhas + R$ 62,14 de taxas",
-  "volta": "8.100 milhas + R$ 35,90 de taxas",
-  "link_nome": "Smiles"
- },
- {
   "id": "1290836068-8037",
   "data": "2026-11-26T15:32:09Z",
   "tipo": "promocao",
