@@ -1,5 +1,44 @@
 [
  {
+  "id": "3761373661-10698",
+  "data": "2026-11-29T19:41:40Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Vitória",
+  "destino_iata": "VIX",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "9.100 milhas + R$ 35,75 de taxas",
+  "volta": "9.500 milhas + R$ 54,09 de taxas",
+  "link_nome": "Smiles"
+ },
+ {
+  "id": "1290836068-8126",
+  "data": "2026-11-29T19:36:32Z",
+  "tipo": "promocao",
+  "titulo": "ORANGE FRIDAY DA SMILES: VOOS NACIONAIS A PARTIR DE 3.400 MILHAS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "A promoção Orange Friday da Smiles oferece passagens nacionais a partir de 3.400 milhas Smiles, mais taxas. Os valores são por trecho e por passageiro, com datas de reserva específicas. As tarifas são as menores disponíveis em cada mês.",
+  "detalhes": [
+   "valor por trecho",
+   "taxas adicionais",
+   "datas de reserva",
+   "valores menores disponíveis em cada mês",
+   "valores por trecho e por passageiro",
+   "Florianópolis (FLN) x Porto Alegre (POA) a partir de 3.400 milhas o trecho",
+   "Florianópolis (FLN) x Porto Alegre (POA) a partir de 3.800 milhas o trecho",
+   "Rio de Janeiro (GIG) x São José dos Campos (SJK) a partir de 5.400 milhas o trecho"
+  ],
+  "parceiros": "Smiles",
+  "validade": "",
+  "links": [
+   "https://link.dia23.com.br/r/Hq9FbYy"
+  ],
+  "ate": ""
+ },
+ {
   "id": "2361370250-7152",
   "data": "2026-11-29T18:49:59Z",
   "origem": "Belo Horizonte",
@@ -8073,62 +8112,6 @@
   "ida": "12.500 milhas + R$ 35,90 de taxas",
   "volta": "12.500 milhas + R$ 34,54 de taxas",
   "link_nome": "Smiles"
- },
- {
-  "id": "2008590742-16616",
-  "data": "2026-11-26T19:41:50Z",
-  "origem": "Uberlândia",
-  "origem_iata": "UDI",
-  "destino": "Cancún",
-  "destino_iata": "CUN",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "54.000 milhas + Taxas",
-  "volta": "54.000 milhas + Taxas",
-  "link_nome": "LATAM Pass"
- },
- {
-  "id": "3761373661-10479",
-  "data": "2026-11-26T19:41:09Z",
-  "origem": "São Luís",
-  "origem_iata": "SLZ",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "GOL Linhas Aéreas",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "10.100 milhas + R$ 49,73 de taxas",
-  "volta": "10.100 milhas + R$ 34,55 de taxas",
-  "link_nome": "Smiles"
- },
- {
-  "id": "2008590742-16615",
-  "data": "2026-11-26T19:39:51Z",
-  "origem": "Uberlândia",
-  "origem_iata": "UDI",
-  "destino": "San José",
-  "destino_iata": "SJO",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "36.000 milhas + Taxas",
-  "volta": "36.000 milhas + Taxas",
-  "link_nome": "LATAM Pass"
- },
- {
-  "id": "2008590742-16614",
-  "data": "2026-11-26T19:36:51Z",
-  "origem": "Uberlândia",
-  "origem_iata": "UDI",
-  "destino": "Lima",
-  "destino_iata": "LIM",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "51.000 milhas + Taxas",
-  "volta": "51.000 milhas + Taxas",
-  "link_nome": "LATAM Pass"
  },
  {
   "id": "1290836068-8037",
