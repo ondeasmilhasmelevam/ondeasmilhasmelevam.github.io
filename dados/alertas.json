@@ -1,5 +1,19 @@
 [
  {
+  "id": "2361370250-7152",
+  "data": "2026-11-29T18:49:59Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Fort Lauderdale",
+  "destino_iata": "FLL",
+  "companhia": "Copa",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "50.000 milhas + CAD 118,10 de taxas",
+  "volta": "",
+  "link_nome": "Aeroplan"
+ },
+ {
   "id": "3761373661-10696",
   "data": "2026-11-29T18:44:14Z",
   "origem": "Florianópolis",
@@ -8423,34 +8437,6 @@
   "ida": "65.000 milhas + Taxas",
   "volta": "65.000 milhas + Taxas",
   "link_nome": "LATAM Pass"
- },
- {
-  "id": "2361370250-7089",
-  "data": "2026-11-26T18:50:28Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Lisboa",
-  "destino_iata": "LIS",
-  "companhia": "LATAM",
-  "cabine": "Executiva",
-  "programa": "LATAM Pass",
-  "ida": "201.390 milhas LATAM Pass + R$ 68,61",
-  "volta": "201.190 milhas LATAM Pass + R$ 312,46",
-  "link_nome": "LATAM Pass"
- },
- {
-  "id": "2008590742-16606",
-  "data": "2026-11-26T18:49:21Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Washington",
-  "destino_iata": "IAD",
-  "companhia": "American Airlines",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "66.800 milhas + Taxas",
-  "volta": "75.700 milhas + Taxas",
-  "link_nome": "Smiles"
  },
  {
   "id": "1290836068-8037",
