@@ -1,5 +1,33 @@
 [
  {
+  "id": "3761373661-10694",
+  "data": "2026-11-29T17:02:19Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Joinville",
+  "destino_iata": "JOI",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "6.640 milhas + Taxas",
+  "volta": "6.640 milhas + Taxas",
+  "link_nome": "LATAM Pass"
+ },
+ {
+  "id": "2008590742-16794",
+  "data": "2026-11-29T16:58:24Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Londrina",
+  "destino_iata": "LDB",
+  "companhia": "LATAM + parceira",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "3.520 milhas LATAM Pass + Taxas",
+  "volta": "3.520 milhas LATAM Pass + Taxas",
+  "link_nome": "LATAM Pass"
+ },
+ {
   "id": "2008590742-16793",
   "data": "2026-11-29T16:52:13Z",
   "origem": "Manaus",
@@ -8871,20 +8899,6 @@
   "ida": "25.000 milhas + Taxas",
   "volta": "25.000 milhas + Taxas",
   "link_nome": "Azul Fidelidade"
- },
- {
-  "id": "2008590742-16583",
-  "data": "2026-11-26T16:58:16Z",
-  "origem": "Goiânia",
-  "origem_iata": "GYN",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "89.000 milhas + Taxas",
-  "volta": "",
-  "link_nome": "Smiles"
  },
  {
   "id": "1290836068-8037",
