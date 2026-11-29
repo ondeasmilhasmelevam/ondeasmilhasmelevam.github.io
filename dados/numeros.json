@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T11:30:05.597895Z",
+ "atualizado": "2026-11-29T11:36:21.776520Z",
  "dias": 30,
  "passagens": 4802,
  "promocoes": 297,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1165,
+  "passagens": 1162,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -954,19 +954,6 @@
     "regiao": "america-do-norte"
    },
    {
-    "id": "2361370250-6961",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Dallas",
-    "destino_iata": "DFW",
-    "cabine": "Executiva",
-    "programa": "GOL Smiles",
-    "data": "2026-11-22T11:34:38Z",
-    "milhas": 201000,
-    "nivel": "espetacular",
-    "regiao": "america-do-norte"
-   },
-   {
     "id": "2361370250-7097",
     "origem": "Rio de Janeiro",
     "origem_iata": "GIG",
@@ -1043,6 +1030,19 @@
     "milhas": 197280,
     "nivel": "muito bom",
     "regiao": "europa"
+   },
+   {
+    "id": "robo-GIG-DFW-smiles-business",
+    "origem": "Rio de Janeiro",
+    "origem_iata": "GIG",
+    "destino": "Dallas",
+    "destino_iata": "DFW",
+    "cabine": "Executiva",
+    "programa": "Smiles",
+    "data": "2026-11-28T00:16:39.430575Z",
+    "milhas": 254000,
+    "nivel": "muito bom",
+    "regiao": "america-do-norte"
    },
    {
     "id": "2361370250-7011",
