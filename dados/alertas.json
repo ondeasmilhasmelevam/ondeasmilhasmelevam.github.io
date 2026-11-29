@@ -7884,34 +7884,6 @@
   "link_nome": "Smiles"
  },
  {
-  "id": "3761373661-10487",
-  "data": "2026-11-26T21:45:56Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "23.900 milhas + Taxas",
-  "volta": "24.000 milhas + Taxas",
-  "link_nome": "Smiles"
- },
- {
-  "id": "2008590742-16623",
-  "data": "2026-11-26T21:42:04Z",
-  "origem": "Belém",
-  "origem_iata": "BEL",
-  "destino": "Palmas",
-  "destino_iata": "PMW",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "12.100 milhas + Taxas",
-  "volta": "12.100 milhas + Taxas",
-  "link_nome": "LATAM Pass"
- },
- {
   "id": "1290836068-8037",
   "data": "2026-11-26T15:32:09Z",
   "tipo": "promocao",
