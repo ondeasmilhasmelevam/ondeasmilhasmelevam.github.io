@@ -1,5 +1,19 @@
 [
  {
+  "id": "3761373661-10677",
+  "data": "2026-11-29T14:49:37Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "10.620 milhas + Taxas",
+  "volta": "9.500 milhas + Taxas",
+  "link_nome": "LATAM Pass"
+ },
+ {
   "id": "2008590742-16776",
   "data": "2026-11-29T14:44:17Z",
   "origem": "Palmas",
@@ -8999,20 +9013,6 @@
   "ida": "A partir de 10.800 milhas",
   "volta": "A partir de 10.800 milhas",
   "link_nome": "LATAM Pass"
- },
- {
-  "id": "2008590742-16563",
-  "data": "2026-11-26T14:47:26Z",
-  "origem": "Maceió",
-  "origem_iata": "MCZ",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "28.700 milhas + Taxas",
-  "volta": "22.800 milhas + Taxas",
-  "link_nome": "Smiles"
  },
  {
   "id": "1290836068-8031",
