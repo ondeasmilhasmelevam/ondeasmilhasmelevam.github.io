@@ -3647,21 +3647,6 @@
   "link_nome": "Smiles"
  },
  {
-  "id": "seats-smiles-GIG-MVD-eco",
-  "data": "2026-11-28T06:33:26.710498Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Montevidéu",
-  "destino_iata": "MVD",
-  "companhia": "Avianca / GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "30.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles"
- },
- {
   "id": "seats-smiles-GRU-AEP-eco",
   "data": "2026-11-28T06:33:26.710498Z",
   "fonte": "seats.aero",
