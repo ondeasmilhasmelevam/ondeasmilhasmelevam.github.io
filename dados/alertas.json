@@ -1,5 +1,19 @@
 [
  {
+  "id": "2361370250-7157",
+  "data": "2026-11-30T08:44:33Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Bogotá",
+  "destino_iata": "BOG",
+  "companhia": "Avianca",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "20.000 milhas + CAD 84,60 de taxas",
+  "volta": "",
+  "link_nome": "Aeroplan"
+ },
+ {
   "id": "seats-smiles-GRU-MIA-exe",
   "data": "2026-11-30T04:27:19.741560Z",
   "fonte": "seats.aero",
