@@ -1,5 +1,113 @@
 [
  {
+  "id": "2361370250-7191",
+  "data": "2026-11-30T10:34:03Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Londres",
+  "destino_iata": "LHR",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "135.000 milhas",
+  "volta": "135.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2008590742-16843",
+  "data": "2026-11-30T10:33:31Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Londres",
+  "destino_iata": "LHR",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Econômica",
+  "programa": "TAP Miles&Go",
+  "ida": "38.000 milhas",
+  "volta": "38.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2361370250-7190",
+  "data": "2026-11-30T10:30:04Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Roma",
+  "destino_iata": "FCO",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "135.000 milhas",
+  "volta": "135.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2008590742-16842",
+  "data": "2026-11-30T10:29:31Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Roma",
+  "destino_iata": "FCO",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Econômica",
+  "programa": "TAP Miles&Go",
+  "ida": "38.000 milhas",
+  "volta": "38.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
   "id": "2361370250-7189",
   "data": "2026-11-30T10:27:13Z",
   "origem": "Rio de Janeiro",
@@ -11,7 +119,19 @@
   "programa": "TAP Miles&Go",
   "ida": "135.000 milhas",
   "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09"
+  ]
  },
  {
   "id": "2008590742-16841",
@@ -25,7 +145,20 @@
   "programa": "TAP Miles&Go",
   "ida": "44.900 milhas",
   "volta": "44.900 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2361370250-7188",
@@ -39,7 +172,19 @@
   "programa": "TAP Miles&Go",
   "ida": "135.000 milhas",
   "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "2008590742-16840",
@@ -53,7 +198,19 @@
   "programa": "TAP Miles&Go",
   "ida": "38.000 milhas",
   "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "2361370250-7187",
@@ -67,7 +224,20 @@
   "programa": "TAP Miles&Go",
   "ida": "135.000 milhas",
   "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2361370250-7186",
@@ -81,7 +251,16 @@
   "programa": "TAP Miles&Go",
   "ida": "135.000 milhas",
   "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-08",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "2008590742-16839",
@@ -95,7 +274,17 @@
   "programa": "TAP Miles&Go",
   "ida": "38.000 milhas",
   "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-08",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "2361370250-7185",
@@ -109,7 +298,19 @@
   "programa": "TAP Miles&Go",
   "ida": "135.000 milhas",
   "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16838",
@@ -123,7 +324,19 @@
   "programa": "TAP Miles&Go",
   "ida": "38.000 milhas",
   "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2361370250-7184",
@@ -137,7 +350,16 @@
   "programa": "TAP Miles&Go",
   "ida": "135.000 milhas",
   "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16837",
@@ -151,7 +373,20 @@
   "programa": "TAP Miles&Go",
   "ida": "38.000 milhas",
   "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2361370250-7183",
@@ -165,7 +400,20 @@
   "programa": "TAP Miles&Go",
   "ida": "135.000 milhas",
   "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16836",
@@ -179,7 +427,20 @@
   "programa": "TAP Miles&Go",
   "ida": "38.000 milhas",
   "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2361370250-7182",
@@ -193,7 +454,21 @@
   "programa": "TAP Miles&Go",
   "ida": "135.000 milhas",
   "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16835",
@@ -207,7 +482,18 @@
   "programa": "TAP Miles&Go",
   "ida": "38.000 milhas",
   "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2361370250-7181",
@@ -221,7 +507,18 @@
   "programa": "TAP Miles&Go",
   "ida": "135.000 milhas",
   "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09"
+  ]
  },
  {
   "id": "2008590742-16834",
@@ -235,7 +532,20 @@
   "programa": "TAP Miles&Go",
   "ida": "38.000 milhas",
   "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16833",
@@ -249,7 +559,19 @@
   "programa": "TAP Miles&Go",
   "ida": "38.000 milhas",
   "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2361370250-7180",
@@ -263,7 +585,19 @@
   "programa": "TAP Miles&Go",
   "ida": "135.000 milhas",
   "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16832",
@@ -277,7 +611,18 @@
   "programa": "TAP Miles&Go",
   "ida": "38.000 milhas",
   "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2361370250-7179",
@@ -291,7 +636,20 @@
   "programa": "TAP Miles&Go",
   "ida": "135.000 milhas",
   "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "2008590742-16830",
@@ -305,7 +663,22 @@
   "programa": "TAP Miles&Go",
   "ida": "44.900 milhas",
   "volta": "44.900 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "2361370250-7178",
@@ -319,7 +692,19 @@
   "programa": "TAP Miles&Go",
   "ida": "135.000 milhas",
   "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-11"
+  ]
  },
  {
   "id": "2008590742-16829",
@@ -333,7 +718,21 @@
   "programa": "TAP Miles&Go",
   "ida": "38.000 milhas",
   "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "2361370250-7177",
@@ -347,7 +746,16 @@
   "programa": "TAP Miles&Go",
   "ida": "135.000 milhas",
   "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-05",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16828",
@@ -361,7 +769,16 @@
   "programa": "TAP Miles&Go",
   "ida": "44.900 milhas",
   "volta": "44.900 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-01",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2361370250-7176",
@@ -375,7 +792,20 @@
   "programa": "TAP Miles&Go",
   "ida": "135.000 milhas",
   "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16827",
@@ -389,7 +819,20 @@
   "programa": "TAP Miles&Go",
   "ida": "38.000 milhas",
   "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2361370250-7172",
@@ -403,7 +846,18 @@
   "programa": "TAP Miles&Go",
   "ida": "135.000 milhas",
   "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "2008590742-16821",
@@ -417,7 +871,20 @@
   "programa": "TAP Miles&Go",
   "ida": "38.000 milhas",
   "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2361370250-7171",
@@ -431,7 +898,13 @@
   "programa": "Flying Blue",
   "ida": "A partir de 85.000 milhas",
   "volta": "A partir de 85.000 milhas",
-  "link_nome": "Flying Blue"
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-05",
+   "2027-08"
+  ]
  },
  {
   "id": "2008590742-16820",
@@ -445,7 +918,15 @@
   "programa": "Flying Blue",
   "ida": "A partir de 30.000 milhas",
   "volta": "A partir de 30.000 milhas",
-  "link_nome": "Flying Blue"
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "2361370250-7170",
@@ -459,7 +940,14 @@
   "programa": "Flying Blue",
   "ida": "A partir de 85.000 milhas",
   "volta": "A partir de 85.000 milhas",
-  "link_nome": "Flying Blue"
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-08"
+  ]
  },
  {
   "id": "2008590742-16819",
@@ -473,7 +961,15 @@
   "programa": "Flying Blue",
   "ida": "A partir de 30.000 milhas",
   "volta": "A partir de 30.000 milhas",
-  "link_nome": "Flying Blue"
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-11"
+  ]
  },
  {
   "id": "2361370250-7169",
@@ -487,7 +983,21 @@
   "programa": "TAP Miles&Go",
   "ida": "135.000 milhas",
   "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16818",
@@ -501,7 +1011,20 @@
   "programa": "TAP Miles&Go",
   "ida": "44.900 milhas",
   "volta": "44.900 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2361370250-7168",
@@ -515,7 +1038,13 @@
   "programa": "TAP Miles&Go",
   "ida": "149.000 milhas",
   "volta": "149.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-09"
+  ]
  },
  {
   "id": "2008590742-16817",
@@ -529,7 +1058,19 @@
   "programa": "TAP Miles&Go",
   "ida": "38.000 milhas",
   "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2361370250-7167",
@@ -543,7 +1084,21 @@
   "programa": "TAP Miles&Go",
   "ida": "135.000 milhas",
   "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16815",
@@ -557,7 +1112,20 @@
   "programa": "TAP Miles&Go",
   "ida": "38.000 milhas",
   "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2361370250-7162",
@@ -571,7 +1139,19 @@
   "programa": "TAP Miles&Go",
   "ida": "135.000 milhas",
   "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16806",
@@ -585,7 +1165,20 @@
   "programa": "TAP Miles&Go",
   "ida": "38.000 milhas",
   "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2361370250-7161",
@@ -599,7 +1192,21 @@
   "programa": "TAP Miles&Go",
   "ida": "135.000 milhas",
   "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16805",
@@ -613,7 +1220,18 @@
   "programa": "TAP Miles&Go",
   "ida": "38.000 milhas",
   "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2361370250-7160",
@@ -627,7 +1245,18 @@
   "programa": "TAP Miles&Go",
   "ida": "135.000 milhas",
   "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-08",
+   "2027-09"
+  ]
  },
  {
   "id": "2008590742-16804",
@@ -641,7 +1270,20 @@
   "programa": "TAP Miles&Go",
   "ida": "38.000 milhas",
   "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2361370250-7159",
@@ -655,7 +1297,17 @@
   "programa": "TAP Miles&Go",
   "ida": "135.000 milhas",
   "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16803",
@@ -669,7 +1321,21 @@
   "programa": "TAP Miles&Go",
   "ida": "38.000 milhas",
   "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2361370250-7158",
@@ -683,7 +1349,21 @@
   "programa": "TAP Miles&Go",
   "ida": "135.000 milhas",
   "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16802",
@@ -697,7 +1377,19 @@
   "programa": "TAP Miles&Go",
   "ida": "38.000 milhas",
   "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2361370250-7157",
@@ -711,7 +1403,16 @@
   "programa": "Aeroplan",
   "ida": "20.000 milhas + CAD 84,60 de taxas",
   "volta": "",
-  "link_nome": "Aeroplan"
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09"
+  ]
  },
  {
   "id": "seats-smiles-GRU-MIA-exe",
@@ -726,7 +1427,10 @@
   "programa": "Smiles",
   "ida": "190.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "3761373661-10717",
@@ -740,7 +1444,10 @@
   "programa": "Smiles",
   "ida": "7.500 milhas + R$ 62,14 de taxas",
   "volta": "7.500 milhas + R$ 37,13 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
  },
  {
   "id": "3761373661-10716",
@@ -754,7 +1461,11 @@
   "programa": "Smiles",
   "ida": "9.400 milhas + R$ 35,90 de taxas",
   "volta": "9.500 milhas + R$ 35,75 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10715",
@@ -768,7 +1479,10 @@
   "programa": "Smiles",
   "ida": "10.000 milhas + R$ 34,54 de taxas",
   "volta": "10.800 milhas + R$ 35,75 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
  },
  {
   "id": "3761373661-10714",
@@ -782,7 +1496,10 @@
   "programa": "Smiles",
   "ida": "7.300 milhas + R$ 34,54 de taxas",
   "volta": "8.100 milhas + R$ 35,15 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10713",
@@ -796,7 +1513,13 @@
   "programa": "Smiles",
   "ida": "8.100 milhas + R$ 35,90 de taxas",
   "volta": "8.100 milhas + R$ 62,14 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "2008590742-16801",
@@ -810,7 +1533,10 @@
   "programa": "Smiles",
   "ida": "34.000 milhas + R$ 135,32 de taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "seats-smiles-BSB-PTY-eco",
@@ -825,7 +1551,10 @@
   "programa": "Smiles",
   "ida": "87.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "seats-smiles-MAO-MIA-exe",
@@ -840,7 +1569,10 @@
   "programa": "Smiles",
   "ida": "142.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "seats-smiles-CNF-AEP-eco",
@@ -855,7 +1587,10 @@
   "programa": "Smiles",
   "ida": "38.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "robo-GIG-EZE-smiles-economy",
@@ -870,7 +1605,11 @@
   "programa": "Smiles",
   "ida": "42.000 milhas + taxas",
   "volta": "38.000 milhas + taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
  },
  {
   "id": "robo-GIG-MVD-smiles-economy",
@@ -885,7 +1624,13 @@
   "programa": "Smiles",
   "ida": "30.000 milhas + taxas",
   "volta": "23.000 milhas + taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02"
+  ]
  },
  {
   "id": "robo-GRU-MVD-smiles-economy",
@@ -900,7 +1645,19 @@
   "programa": "Smiles",
   "ida": "42.000 milhas + taxas",
   "volta": "30.000 milhas + taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09"
+  ]
  },
  {
   "id": "robo-GRU-MAD-latam-economy",
@@ -915,7 +1672,13 @@
   "programa": "LATAM Pass",
   "ida": "60.626 milhas + taxas",
   "volta": "75.340 milhas + taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "robo-GIG-AEP-smiles-economy",
@@ -930,7 +1693,14 @@
   "programa": "Smiles",
   "ida": "40.000 milhas + taxas",
   "volta": "26.000 milhas + taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "robo-CNF-EZE-smiles-economy",
@@ -945,7 +1715,19 @@
   "programa": "Smiles",
   "ida": "49.000 milhas + taxas",
   "volta": "38.000 milhas + taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09"
+  ]
  },
  {
   "id": "robo-CNF-MVD-azul-economy",
@@ -960,7 +1742,10 @@
   "programa": "TudoAzul / Azul Fidelidade",
   "ida": "52.000 milhas + taxas",
   "volta": "18.000 milhas + taxas",
-  "link_nome": "TudoAzul / Azul Fidelidade"
+  "link_nome": "TudoAzul / Azul Fidelidade",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "robo-REC-MAD-iberia-economy",
@@ -975,7 +1760,15 @@
   "programa": "Avios",
   "ida": "16.000 Avios + taxas",
   "volta": "16.000 Avios + taxas",
-  "link_nome": "Avios"
+  "link_nome": "Avios",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-05",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "robo-FOR-LIS-latam-economy",
@@ -990,7 +1783,14 @@
   "programa": "LATAM Pass",
   "ida": "61.204 milhas + taxas",
   "volta": "60.581 milhas + taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "robo-EZE-LHR-british-economy",
@@ -1005,7 +1805,14 @@
   "programa": "Executive Club",
   "ida": "30.500 Avios + taxas",
   "volta": "",
-  "link_nome": "Executive Club"
+  "link_nome": "Executive Club",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "robo-GIG-JFK-smiles-economy",
@@ -1020,7 +1827,10 @@
   "programa": "Smiles",
   "ida": "79.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11"
+  ]
  },
  {
   "id": "robo-GIG-FLN-american-economy",
@@ -1035,7 +1845,20 @@
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
   "volta": "7.500 milhas + taxas",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "robo-GIG-FLN-smiles-economy",
@@ -1050,7 +1873,11 @@
   "programa": "Smiles",
   "ida": "12.400 milhas + taxas",
   "volta": "7.700 milhas + taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2026-12"
+  ]
  },
  {
   "id": "robo-GIG-MAO-american-economy",
@@ -1065,7 +1892,18 @@
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
   "volta": "7.500 milhas + taxas",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "robo-GIG-MCZ-american-economy",
@@ -1080,7 +1918,19 @@
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
   "volta": "7.500 milhas + taxas",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "robo-GIG-GYN-american-economy",
@@ -1095,7 +1945,20 @@
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
   "volta": "7.500 milhas + taxas",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "robo-GIG-BSB-american-economy",
@@ -1110,7 +1973,19 @@
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
   "volta": "7.500 milhas + taxas",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09"
+  ]
  },
  {
   "id": "3761373661-10712",
@@ -1124,7 +1999,11 @@
   "programa": "Smiles",
   "ida": "11.200 milhas + R$ 62,62 de taxas",
   "volta": "11.200 milhas + R$ 34,54 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10711",
@@ -1138,7 +2017,11 @@
   "programa": "Smiles",
   "ida": "6.900 milhas + R$ 48,63 de taxas",
   "volta": "7.300 milhas + R$ 62,14 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
  },
  {
   "id": "3761373661-10710",
@@ -1152,7 +2035,11 @@
   "programa": "Azul Fidelidade",
   "ida": "14.000 milhas + R$ 35,15 de taxas",
   "volta": "15.000 milhas + R$ 55,62 de taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10709",
@@ -1166,7 +2053,10 @@
   "programa": "Smiles",
   "ida": "11.200 milhas + R$ 55,62 de taxas",
   "volta": "11.200 milhas + R$ 49,73 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16800",
@@ -1180,7 +2070,10 @@
   "programa": "Smiles",
   "ida": "25.000 milhas + R$ 63,59 de taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
  },
  {
   "id": "2361370250-7154",
@@ -1194,7 +2087,10 @@
   "programa": "Aeroplan",
   "ida": "50.000 milhas + CAD 123,00 de taxas",
   "volta": "",
-  "link_nome": "Aeroplan"
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10706",
@@ -1208,7 +2104,10 @@
   "programa": "Smiles",
   "ida": "8.400 milhas + R$ 34,54 de taxas",
   "volta": "8.400 milhas + R$ 50,42 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
  },
  {
   "id": "3761373661-10705",
@@ -1222,7 +2121,10 @@
   "programa": "Smiles",
   "ida": "10.400 milhas + R$ 54,45 de taxas",
   "volta": "10.400 milhas + R$ 55,17 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10704",
@@ -1236,7 +2138,10 @@
   "programa": "Smiles",
   "ida": "9.800 milhas + R$ 62,69 de taxas",
   "volta": "11.200 milhas + R$ 35,75 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05"
+  ]
  },
  {
   "id": "2008590742-16798",
@@ -1250,7 +2155,10 @@
   "programa": "Smiles",
   "ida": "35.000 milhas + R$ 68,61 de taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10703",
@@ -1264,7 +2172,11 @@
   "programa": "Smiles",
   "ida": "10.700 milhas + R$ 34,54 de taxas",
   "volta": "10.700 milhas + R$ 62,14 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10702",
@@ -1278,7 +2190,11 @@
   "programa": "Smiles",
   "ida": "8.500 milhas + R$ 33,44 de taxas",
   "volta": "8.600 milhas + R$ 34,54 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10701",
@@ -1292,7 +2208,10 @@
   "programa": "Smiles",
   "ida": "10.300 milhas + R$ 62,14 de taxas",
   "volta": "10.300 milhas + R$ 62,69 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
  },
  {
   "id": "3761373661-10700",
@@ -1306,7 +2225,12 @@
   "programa": "Smiles",
   "ida": "7.200 milhas + R$ 35,75 de taxas",
   "volta": "7.200 milhas + R$ 35,15 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16797",
@@ -1320,7 +2244,10 @@
   "programa": "Smiles",
   "ida": "22.000 milhas + R$ 108,17 de taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "2008590742-16796",
@@ -1334,7 +2261,10 @@
   "programa": "Smiles",
   "ida": "22.000 milhas + R$ 108,17 de taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "3761373661-10699",
@@ -1348,7 +2278,11 @@
   "programa": "Smiles",
   "ida": "6.800 milhas + R$ 56,99 de taxas",
   "volta": "6.800 milhas + R$ 35,75 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10698",
@@ -1362,7 +2296,11 @@
   "programa": "Smiles",
   "ida": "9.100 milhas + R$ 35,75 de taxas",
   "volta": "9.500 milhas + R$ 54,09 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "1290836068-8126",
@@ -1401,7 +2339,11 @@
   "programa": "Aeroplan",
   "ida": "50.000 milhas + CAD 118,10 de taxas",
   "volta": "",
-  "link_nome": "Aeroplan"
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-11",
+   "2026-12"
+  ]
  },
  {
   "id": "3761373661-10696",
@@ -1415,7 +2357,11 @@
   "programa": "Smiles",
   "ida": "7.700 milhas + R$ 56,99 de taxas",
   "volta": "7.700 milhas + R$ 62,14 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "3996014557-2660",
@@ -1429,7 +2375,11 @@
   "programa": "Azul Fidelidade",
   "ida": "56.070 pontos + R$ 59,17",
   "volta": "58.590 pontos + R$ 154,16",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
  },
  {
   "id": "3761373661-10695",
@@ -1443,7 +2393,11 @@
   "programa": "Smiles",
   "ida": "7.700 milhas + R$ 56,99 de taxas",
   "volta": "7.700 milhas + R$ 35,90 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
  },
  {
   "id": "2008590742-16795",
@@ -1457,7 +2411,10 @@
   "programa": "Smiles",
   "ida": "56.000 milhas + Taxas",
   "volta": "44.000 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10694",
@@ -1471,7 +2428,14 @@
   "programa": "LATAM Pass",
   "ida": "6.640 milhas + Taxas",
   "volta": "6.640 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16794",
@@ -1485,7 +2449,10 @@
   "programa": "LATAM Pass",
   "ida": "3.520 milhas LATAM Pass + Taxas",
   "volta": "3.520 milhas LATAM Pass + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16793",
@@ -1499,7 +2466,10 @@
   "programa": "Smiles",
   "ida": "45.100 milhas + Taxas",
   "volta": "45.100 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-09"
+  ]
  },
  {
   "id": "2008590742-16792",
@@ -1513,7 +2483,11 @@
   "programa": "LATAM Pass",
   "ida": "68.700 milhas + Taxas",
   "volta": "69.350 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10693",
@@ -1527,7 +2501,18 @@
   "programa": "Smiles",
   "ida": "24.700 milhas + Taxas",
   "volta": "24.200 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16791",
@@ -1541,7 +2526,16 @@
   "programa": "Smiles",
   "ida": "16.200 milhas + Taxas",
   "volta": "16.200 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09"
+  ]
  },
  {
   "id": "3761373661-10692",
@@ -1555,7 +2549,12 @@
   "programa": "Smiles",
   "ida": "9.100 milhas + R$ 62,62 de taxas",
   "volta": "9.100 milhas + R$ 62,14 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16790",
@@ -1569,7 +2568,13 @@
   "programa": "Azul Fidelidade",
   "ida": "13.000 milhas + Taxas",
   "volta": "13.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-11"
+  ]
  },
  {
   "id": "2008590742-16789",
@@ -1583,7 +2588,10 @@
   "programa": "LATAM Pass",
   "ida": "27.030 milhas + Taxas",
   "volta": "22.590 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "3761373661-10691",
@@ -1597,7 +2605,10 @@
   "programa": "Smiles",
   "ida": "12.400 milhas + R$ 34,55 de taxas",
   "volta": "12.400 milhas + R$ 62,69 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10690",
@@ -1611,7 +2622,10 @@
   "programa": "LATAM Pass",
   "ida": "12.010 milhas + Taxas",
   "volta": "10.180 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16788",
@@ -1625,7 +2639,17 @@
   "programa": "LATAM Pass",
   "ida": "25.980 milhas + Taxas",
   "volta": "25.980 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09"
+  ]
  },
  {
   "id": "2008590742-16787",
@@ -1639,7 +2663,11 @@
   "programa": "Smiles",
   "ida": "53.000 milhas + Taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
  },
  {
   "id": "3761373661-10689",
@@ -1653,7 +2681,11 @@
   "programa": "Azul Fidelidade",
   "ida": "11.000 milhas + Taxas",
   "volta": "11.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16786",
@@ -1667,7 +2699,11 @@
   "programa": "LATAM Pass",
   "ida": "47.960 milhas + Taxas",
   "volta": "48.130 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10688",
@@ -1681,7 +2717,10 @@
   "programa": "Smiles",
   "ida": "25.900 milhas + Taxas",
   "volta": "25.900 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
  },
  {
   "id": "3761373661-10687",
@@ -1695,7 +2734,11 @@
   "programa": "LATAM Pass",
   "ida": "7.910 milhas + Taxas",
   "volta": "7.150 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "2008590742-16785",
@@ -1709,7 +2752,13 @@
   "programa": "LATAM Pass",
   "ida": "59.000 milhas + Taxas",
   "volta": "59.000 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16784",
@@ -1723,7 +2772,11 @@
   "programa": "Azul pelo Mundo",
   "ida": "35.000 milhas + Taxas",
   "volta": "35.000 milhas + Taxas",
-  "link_nome": "Azul pelo Mundo"
+  "link_nome": "Azul pelo Mundo",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
  },
  {
   "id": "3761373661-10686",
@@ -1737,7 +2790,10 @@
   "programa": "Azul Fidelidade",
   "ida": "24.000 milhas + Taxas",
   "volta": "24.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-07"
+  ]
  },
  {
   "id": "3761373661-10685",
@@ -1751,7 +2807,11 @@
   "programa": "Azul Fidelidade",
   "ida": "19.000 milhas + Taxas",
   "volta": "21.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-04",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10684",
@@ -1765,7 +2825,18 @@
   "programa": "Smiles",
   "ida": "19.900 milhas + Taxas R$ 0,00",
   "volta": "16.200 milhas + Taxas R$ 0,00",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "3761373661-10683",
@@ -1779,7 +2850,14 @@
   "programa": "Smiles",
   "ida": "10.600 milhas + Taxas",
   "volta": "10.600 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16783",
@@ -1793,7 +2871,16 @@
   "programa": "LATAM Pass",
   "ida": "16.420 milhas + Taxas",
   "volta": "16.420 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "3761373661-10681",
@@ -1807,7 +2894,15 @@
   "programa": "Smiles",
   "ida": "28.700 milhas + Taxas",
   "volta": "28.600 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16782",
@@ -1821,7 +2916,11 @@
   "programa": "LATAM Pass",
   "ida": "67.120 milhas + Taxas",
   "volta": "67.120 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
  },
  {
   "id": "3761373661-10680",
@@ -1835,7 +2934,17 @@
   "programa": "Smiles",
   "ida": "18.200 milhas + Taxas",
   "volta": "18.200 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16781",
@@ -1849,7 +2958,13 @@
   "programa": "Azul Fidelidade",
   "ida": "20.000 milhas + Taxas",
   "volta": "20.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16780",
@@ -1863,7 +2978,11 @@
   "programa": "Smiles",
   "ida": "23.300 milhas + Taxas",
   "volta": "23.300 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10679",
@@ -1877,7 +2996,11 @@
   "programa": "Smiles",
   "ida": "20.300 milhas + Taxas",
   "volta": "20.300 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16779",
@@ -1891,7 +3014,10 @@
   "programa": "Smiles",
   "ida": "32.000 milhas + R$ 100,62 de taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-09"
+  ]
  },
  {
   "id": "2008590742-16778",
@@ -1905,7 +3031,11 @@
   "programa": "LATAM Pass",
   "ida": "96.230 milhas + Taxas",
   "volta": "96.230 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-06",
+   "2027-07"
+  ]
  },
  {
   "id": "2008590742-16777",
@@ -1919,7 +3049,10 @@
   "programa": "LATAM Pass",
   "ida": "70.760 milhas + Taxas",
   "volta": "68.330 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10678",
@@ -1933,7 +3066,10 @@
   "programa": "Smiles",
   "ida": "19.100 milhas + Taxas",
   "volta": "19.100 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10677",
@@ -1947,7 +3083,17 @@
   "programa": "LATAM Pass",
   "ida": "10.620 milhas + Taxas",
   "volta": "9.500 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16776",
@@ -1961,7 +3107,18 @@
   "programa": "Smiles",
   "ida": "20.000 milhas + Taxas",
   "volta": "21.400 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "3761373661-10676",
@@ -1975,7 +3132,12 @@
   "programa": "Smiles",
   "ida": "18.600 milhas + Taxas",
   "volta": "23.600 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16775",
@@ -1989,7 +3151,18 @@
   "programa": "Smiles",
   "ida": "20.900 milhas + Taxas",
   "volta": "20.400 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16774",
@@ -2003,7 +3176,12 @@
   "programa": "LATAM Pass",
   "ida": "73.920 milhas + Taxas",
   "volta": "50.720 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16773",
@@ -2017,7 +3195,12 @@
   "programa": "Smiles",
   "ida": "36.000 milhas + Taxas",
   "volta": "36.000 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16772",
@@ -2031,7 +3214,11 @@
   "programa": "LATAM Pass",
   "ida": "52.350 milhas + Taxas",
   "volta": "52.350 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "2361370250-7151",
@@ -2045,7 +3232,21 @@
   "programa": "Aeroplan",
   "ida": "50.000 milhas + CAD 122,70 de taxas",
   "volta": "",
-  "link_nome": "Aeroplan"
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "2361370250-7150",
@@ -2059,7 +3260,19 @@
   "programa": "Azul Fidelidade",
   "ida": "310.000 milhas + R$ 301,30 de taxas",
   "volta": "",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "robo-GIG-VIX-american-economy",
@@ -2074,7 +3287,19 @@
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
   "volta": "7.500 milhas + taxas",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09"
+  ]
  },
  {
   "id": "robo-GIG-VIX-smiles-economy",
@@ -2089,7 +3314,10 @@
   "programa": "Smiles",
   "ida": "11.200 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11"
+  ]
  },
  {
   "id": "robo-SDU-CGH-american-economy",
@@ -2104,7 +3332,20 @@
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
   "volta": "7.500 milhas + taxas",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "robo-SDU-BSB-american-economy",
@@ -2119,7 +3360,19 @@
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
   "volta": "7.500 milhas + taxas",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09"
+  ]
  },
  {
   "id": "robo-GIG-NAT-american-economy",
@@ -2134,7 +3387,10 @@
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
   "volta": "",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-11"
+  ]
  },
  {
   "id": "robo-GIG-IGU-american-economy",
@@ -2149,7 +3405,20 @@
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
   "volta": "7.500 milhas + taxas",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "robo-GIG-GRU-american-economy",
@@ -2164,7 +3433,20 @@
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
   "volta": "7.500 milhas + taxas",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "robo-SDU-CNF-american-economy",
@@ -2179,7 +3461,20 @@
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
   "volta": "7.500 milhas + taxas",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "robo-GIG-CGH-american-economy",
@@ -2194,7 +3489,11 @@
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
   "volta": "",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-11",
+   "2026-12"
+  ]
  },
  {
   "id": "robo-SDU-SSA-american-economy",
@@ -2209,7 +3508,10 @@
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
   "volta": "",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-11"
+  ]
  },
  {
   "id": "robo-GIG-FOR-american-economy",
@@ -2224,7 +3526,10 @@
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
   "volta": "",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-11"
+  ]
  },
  {
   "id": "robo-GIG-NVT-american-economy",
@@ -2239,7 +3544,20 @@
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
   "volta": "7.500 milhas + taxas",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "robo-GIG-SSA-american-economy",
@@ -2254,7 +3572,10 @@
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
   "volta": "",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "robo-GIG-CWB-american-economy",
@@ -2269,7 +3590,10 @@
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
   "volta": "",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "robo-GIG-POA-american-economy",
@@ -2284,7 +3608,10 @@
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
   "volta": "",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "robo-GIG-AJU-american-economy",
@@ -2299,7 +3626,10 @@
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
   "volta": "",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "robo-GIG-CNF-american-economy",
@@ -2314,7 +3644,10 @@
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
   "volta": "",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "3761373661-10675",
@@ -2328,7 +3661,11 @@
   "programa": "Smiles",
   "ida": "8.100 milhas + R$ 35,90 de taxas",
   "volta": "7.700 milhas + R$ 42,88 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
  },
  {
   "id": "3761373661-10674",
@@ -2342,7 +3679,14 @@
   "programa": "Azul Fidelidade",
   "ida": "8.000 milhas + R$ 33,44 de taxas",
   "volta": "8.000 milhas + R$ 35,15 de taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10673",
@@ -2356,7 +3700,11 @@
   "programa": "Smiles",
   "ida": "7.600 milhas + R$ 48,63 de taxas",
   "volta": "7.600 milhas + R$ 35,75 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10672",
@@ -2370,7 +3718,10 @@
   "programa": "Smiles",
   "ida": "14.900 milhas + R$ 35,75 de taxas",
   "volta": "14.900 milhas + R$ 60,54 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04"
+  ]
  },
  {
   "id": "2361370250-7148",
@@ -2384,7 +3735,21 @@
   "programa": "Aeroplan",
   "ida": "50.000 milhas + CAD 122,70 de taxas",
   "volta": "",
-  "link_nome": "Aeroplan"
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "2008590742-16771",
@@ -2398,7 +3763,10 @@
   "programa": "Smiles",
   "ida": "34.000 milhas + R$ 63,59 de taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "2361370250-7147",
@@ -2412,7 +3780,10 @@
   "programa": "Smiles",
   "ida": "372.000 milhas + R$ 63,59 de taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
  },
  {
   "id": "3761373661-10671",
@@ -2426,7 +3797,10 @@
   "programa": "Smiles",
   "ida": "12.100 milhas + R$ 35,15 de taxas",
   "volta": "12.100 milhas + R$ 38,84 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10670",
@@ -2440,7 +3814,10 @@
   "programa": "Smiles",
   "ida": "11.100 milhas + R$ 35,90 de taxas",
   "volta": "11.100 milhas + R$ 34,54 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10669",
@@ -2454,7 +3831,11 @@
   "programa": "Smiles",
   "ida": "7.500 milhas + R$ 62,14 de taxas",
   "volta": "7.300 milhas + R$ 37,13 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
  },
  {
   "id": "3761373661-10668",
@@ -2468,7 +3849,11 @@
   "programa": "Smiles",
   "ida": "10.700 milhas + R$ 35,75 de taxas",
   "volta": "11.000 milhas + R$ 34,54 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10667",
@@ -2482,7 +3867,11 @@
   "programa": "Smiles",
   "ida": "9.900 milhas + R$ 35,90 de taxas",
   "volta": "9.500 milhas + R$ 35,75 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10666",
@@ -2496,7 +3885,12 @@
   "programa": "Smiles",
   "ida": "8.800 milhas + R$ 34,54 de taxas",
   "volta": "8.800 milhas + R$ 55,62 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10665",
@@ -2510,7 +3904,11 @@
   "programa": "Smiles",
   "ida": "7.900 milhas + R$ 35,15 de taxas",
   "volta": "10.100 milhas + R$ 34,54 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "robo-EZE-MAD-smiles-economy",
@@ -2525,7 +3923,19 @@
   "programa": "Smiles",
   "ida": "90.000 milhas + taxas",
   "volta": "126.000 milhas + taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "robo-EZE-BCN-smiles-economy",
@@ -2540,7 +3950,20 @@
   "programa": "Smiles",
   "ida": "54.000 milhas + taxas",
   "volta": "131.000 milhas + taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "robo-GRU-MDZ-smiles-economy",
@@ -2555,7 +3978,11 @@
   "programa": "Smiles",
   "ida": "47.000 milhas + taxas",
   "volta": "31.000 milhas + taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2026-12"
+  ]
  },
  {
   "id": "robo-EZE-MAD-iberia-business",
@@ -2570,7 +3997,18 @@
   "programa": "Avios",
   "ida": "60.500 Avios + taxas",
   "volta": "60.500 Avios + taxas",
-  "link_nome": "Avios"
+  "link_nome": "Avios",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "robo-BOG-AMS-smiles-business",
@@ -2585,7 +4023,20 @@
   "programa": "Smiles",
   "ida": "342.000 milhas + taxas",
   "volta": "546.000 milhas + taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09"
+  ]
  },
  {
   "id": "robo-BOG-BCN-smiles-business",
@@ -2600,7 +4051,18 @@
   "programa": "Smiles",
   "ida": "370.000 milhas + taxas",
   "volta": "493.000 milhas + taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "robo-BOG-CDG-virginatlantic-economy",
@@ -2615,7 +4077,15 @@
   "programa": "Flying Club",
   "ida": "17.000 milhas + taxas",
   "volta": "17.000 milhas + taxas",
-  "link_nome": "Flying Club"
+  "link_nome": "Flying Club",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "robo-BOG-MAD-virginatlantic-economy",
@@ -2630,7 +4100,15 @@
   "programa": "Flying Club",
   "ida": "17.000 milhas + taxas",
   "volta": "17.000 milhas + taxas",
-  "link_nome": "Flying Club"
+  "link_nome": "Flying Club",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "robo-GRU-CDG-virginatlantic-economy",
@@ -2645,7 +4123,15 @@
   "programa": "Flying Club",
   "ida": "17.000 milhas + taxas",
   "volta": "17.000 milhas + taxas",
-  "link_nome": "Flying Club"
+  "link_nome": "Flying Club",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "robo-REC-MAD-azul-economy",
@@ -2660,7 +4146,11 @@
   "programa": "TudoAzul / Azul Fidelidade",
   "ida": "65.000 milhas + taxas",
   "volta": "142.000 milhas + taxas",
-  "link_nome": "TudoAzul / Azul Fidelidade"
+  "link_nome": "TudoAzul / Azul Fidelidade",
+  "meses": [
+   "2026-11",
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10664",
@@ -2674,7 +4164,11 @@
   "programa": "Smiles",
   "ida": "6.300 milhas + R$ 35,15 de taxas",
   "volta": "6.600 milhas + R$ 62,14 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10663",
@@ -2688,7 +4182,12 @@
   "programa": "Smiles",
   "ida": "8.100 milhas + R$ 62,14 de taxas",
   "volta": "8.100 milhas + R$ 35,90 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "seats-smiles-BSB-AEP-eco",
@@ -2703,7 +4202,10 @@
   "programa": "Smiles",
   "ida": "37.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11"
+  ]
  },
  {
   "id": "1290836068-8117",
@@ -2738,7 +4240,11 @@
   "programa": "Smiles",
   "ida": "11.400 milhas + R$ 35,90 de taxas",
   "volta": "11.300 milhas + R$ 35,15 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
  },
  {
   "id": "2361370250-7146",
@@ -2752,7 +4258,13 @@
   "programa": "LATAM Pass",
   "ida": "197.280 milhas + R$ 68,61",
   "volta": "197.280 milhas + R$ 261,09",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10661",
@@ -2766,7 +4278,11 @@
   "programa": "Smiles",
   "ida": "7.400 milhas + R$ 48,63 de taxas",
   "volta": "7.200 milhas + R$ 62,14 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
  },
  {
   "id": "1290836068-8116",
@@ -2854,7 +4370,11 @@
   "programa": "Smiles",
   "ida": "10.700 milhas + R$ 34,54 de taxas",
   "volta": "10.500 milhas + R$ 62,14 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
  },
  {
   "id": "2361370250-7145",
@@ -2868,7 +4388,17 @@
   "programa": "Smiles",
   "ida": "162.400 milhas + R$ 108,61",
   "volta": "162.400 milhas + R$ 229,89",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "3761373661-10659",
@@ -2882,7 +4412,11 @@
   "programa": "Smiles",
   "ida": "7.200 milhas + R$ 35,15 de taxas",
   "volta": "7.200 milhas + R$ 35,75 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10658",
@@ -2896,7 +4430,11 @@
   "programa": "Smiles",
   "ida": "10.300 milhas + R$ 62,14 de taxas",
   "volta": "10.300 milhas + R$ 62,69 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "2361370250-7144",
@@ -2910,7 +4448,10 @@
   "programa": "Aeroplan",
   "ida": "50.000 milhas + CAD 124,80 de taxas",
   "volta": "",
-  "link_nome": "Aeroplan"
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "2008590742-16768",
@@ -2924,7 +4465,10 @@
   "programa": "Smiles",
   "ida": "31.000 milhas + R$ 108,17 de taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
  },
  {
   "id": "1290836068-8112",
@@ -3035,7 +4579,18 @@
   "programa": "AAdvantage",
   "ida": "90.000 milhas + R$ 230,25",
   "volta": "90.000 milhas + R$ 384,32",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "3761373661-10657",
@@ -3049,7 +4604,11 @@
   "programa": "Smiles",
   "ida": "4.400 milhas + Taxas",
   "volta": "4.400 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
  },
  {
   "id": "3761373661-10656",
@@ -3063,7 +4622,11 @@
   "programa": "Smiles",
   "ida": "11.600 milhas + Taxas",
   "volta": "11.600 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "2008590742-16767",
@@ -3077,7 +4640,10 @@
   "programa": "LATAM Pass",
   "ida": "14.435 milhas + Taxas",
   "volta": "17.322 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "2008590742-16766",
@@ -3091,7 +4657,11 @@
   "programa": "LATAM Pass",
   "ida": "71.789 milhas + Taxas",
   "volta": "71.790 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16765",
@@ -3105,7 +4675,11 @@
   "programa": "LATAM Pass",
   "ida": "79.103 milhas + Taxas",
   "volta": "69.480 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10655",
@@ -3119,7 +4693,11 @@
   "programa": "Smiles",
   "ida": "8.500 milhas + R$ 33,44 de taxas",
   "volta": "8.600 milhas + R$ 34,54 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10654",
@@ -3133,7 +4711,10 @@
   "programa": "Smiles",
   "ida": "11.000 milhas + R$ 55,17 de taxas",
   "volta": "11.000 milhas + R$ 54,45 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
  },
  {
   "id": "2008590742-16764",
@@ -3147,7 +4728,10 @@
   "programa": "Smiles",
   "ida": "31.000 milhas + R$ 63,59 de taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10653",
@@ -3161,7 +4745,14 @@
   "programa": "Azul Fidelidade",
   "ida": "5.000 milhas + R$ 62,69 de taxas",
   "volta": "5.000 milhas + R$ 48,63 de taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2361370250-7142",
@@ -3175,7 +4766,21 @@
   "programa": "Privilege Club Qatar",
   "ida": "45.000 AVIOS + Taxas",
   "volta": "45.000 AVIOS + Taxas",
-  "link_nome": "Privilege Club"
+  "link_nome": "Privilege Club",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "2008590742-16763",
@@ -3189,7 +4794,12 @@
   "programa": "LATAM Pass",
   "ida": "9.440 milhas + Taxas",
   "volta": "9.440 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10652",
@@ -3203,7 +4813,16 @@
   "programa": "Smiles",
   "ida": "16.200 milhas + Taxas",
   "volta": "16.200 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09"
+  ]
  },
  {
   "id": "2008590742-16762",
@@ -3217,7 +4836,10 @@
   "programa": "LATAM Pass",
   "ida": "27.610 milhas + Taxas",
   "volta": "27.610 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16761",
@@ -3231,7 +4853,14 @@
   "programa": "Azul Fidelidade",
   "ida": "11.000 milhas + Taxas",
   "volta": "10.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16760",
@@ -3245,7 +4874,12 @@
   "programa": "LATAM Pass",
   "ida": "44.310 milhas + Taxas",
   "volta": "44.310 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16759",
@@ -3259,7 +4893,10 @@
   "programa": "Smiles",
   "ida": "40.000 milhas + Taxas",
   "volta": "40.000 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
  },
  {
   "id": "3761373661-10651",
@@ -3273,7 +4910,15 @@
   "programa": "Smiles",
   "ida": "25.200 milhas + Taxas",
   "volta": "25.200 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-08",
+   "2027-09"
+  ]
  },
  {
   "id": "1290836068-8106",
@@ -3383,7 +5028,13 @@
   "programa": "Smiles",
   "ida": "36.500 milhas + Taxas",
   "volta": "36.500 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16757",
@@ -3397,7 +5048,16 @@
   "programa": "LATAM Pass",
   "ida": "10.240 milhas + Taxas",
   "volta": "10.240 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16756",
@@ -3411,7 +5071,10 @@
   "programa": "Smiles",
   "ida": "50.000 milhas + Taxas",
   "volta": "48.500 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
  },
  {
   "id": "3761373661-10650",
@@ -3425,7 +5088,10 @@
   "programa": "Smiles",
   "ida": "9.100 milhas + R$ 62,62 de taxas",
   "volta": "9.100 milhas + R$ 62,14 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10649",
@@ -3439,7 +5105,17 @@
   "programa": "Smiles",
   "ida": "17.100 milhas + Taxas",
   "volta": "17.100 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "3761373661-10648",
@@ -3453,7 +5129,12 @@
   "programa": "Azul Fidelidade",
   "ida": "9.000 milhas + R$ 48,63 de taxas",
   "volta": "9.000 milhas + R$ 33,44 de taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02"
+  ]
  },
  {
   "id": "3761373661-10647",
@@ -3467,7 +5148,11 @@
   "programa": "Azul Fidelidade",
   "ida": "10.000 milhas + Taxas",
   "volta": "10.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16755",
@@ -3481,7 +5166,10 @@
   "programa": "Smiles",
   "ida": "57.500 milhas + Taxas",
   "volta": "57.500 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10646",
@@ -3495,7 +5183,14 @@
   "programa": "LATAM Pass",
   "ida": "9.030 milhas + Taxas",
   "volta": "9.030 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10645",
@@ -3509,7 +5204,12 @@
   "programa": "Azul Fidelidade",
   "ida": "14.000 milhas + Taxas",
   "volta": "8.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10644",
@@ -3523,7 +5223,13 @@
   "programa": "Smiles",
   "ida": "15.300 milhas + Taxas",
   "volta": "15.300 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16754",
@@ -3537,7 +5243,12 @@
   "programa": "LATAM Pass",
   "ida": "47.960 milhas LATAM Pass + Taxas",
   "volta": "50.910 milhas LATAM Pass + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16753",
@@ -3551,7 +5262,14 @@
   "programa": "Smiles",
   "ida": "19.600 milhas + Taxas",
   "volta": "19.600 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10643",
@@ -3565,7 +5283,17 @@
   "programa": "LATAM Pass",
   "ida": "6.490 milhas + Taxas",
   "volta": "6.490 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16752",
@@ -3579,7 +5307,10 @@
   "programa": "Smiles",
   "ida": "35.000 milhas + R$ 68,61 de taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10642",
@@ -3593,7 +5324,11 @@
   "programa": "Smiles",
   "ida": "29.000 milhas + Taxas",
   "volta": "29.000 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10641",
@@ -3607,7 +5342,11 @@
   "programa": "Smiles",
   "ida": "8.400 milhas + R$ 35,90 de taxas",
   "volta": "4.800 milhas + R$ 33,44 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
  },
  {
   "id": "2361370250-7141",
@@ -3621,7 +5360,13 @@
   "programa": "LATAM Pass",
   "ida": "101.927 pontos LATAM Pass + R$155",
   "volta": "101.927 pontos LATAM Pass + R$293",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "2361370250-7140",
@@ -3635,7 +5380,14 @@
   "programa": "Smiles",
   "ida": "176.400 milhas + R$ 392,31",
   "volta": "196.000 milhas + R$ 250,62",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-06",
+   "2027-07"
+  ]
  },
  {
   "id": "2008590742-16751",
@@ -3649,7 +5401,11 @@
   "programa": "LATAM Pass",
   "ida": "12.280 milhas + Taxas",
   "volta": "12.280 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16750",
@@ -3663,7 +5419,10 @@
   "programa": "Smiles",
   "ida": "178.400 milhas + Taxas",
   "volta": "156.300 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-09"
+  ]
  },
  {
   "id": "2008590742-16749",
@@ -3677,7 +5436,10 @@
   "programa": "Smiles",
   "ida": "34.000 milhas + Taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10640",
@@ -3691,7 +5453,11 @@
   "programa": "Smiles",
   "ida": "8.800 milhas + R$ 56,99 de taxas",
   "volta": "7.700 milhas + R$ 35,90 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
  },
  {
   "id": "3761373661-10639",
@@ -3705,7 +5471,14 @@
   "programa": "Smiles",
   "ida": "6.800 milhas + R$ 35,75 de taxas",
   "volta": "6.800 milhas + R$ 56,99 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2361370250-7139",
@@ -3719,7 +5492,14 @@
   "programa": "Smiles",
   "ida": "63.200 milhas",
   "volta": "63.200 milhas + R$ 439,80",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "3761373661-10638",
@@ -3733,7 +5513,12 @@
   "programa": "Smiles",
   "ida": "19.300 milhas",
   "volta": "19.200 milhas + R$ 110,95",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10637",
@@ -3747,7 +5532,11 @@
   "programa": "Azul Fidelidade",
   "ida": "19.000 milhas + R$ 60,54",
   "volta": "19.000 milhas + R$ 48,63",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10636",
@@ -3761,7 +5550,11 @@
   "programa": "Azul Fidelidade",
   "ida": "12.000 milhas + R$ 59,96",
   "volta": "12.000 milhas + R$ 33,44",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10635",
@@ -3775,7 +5568,10 @@
   "programa": "LATAM Pass",
   "ida": "9.755 milhas + R$ 62,14",
   "volta": "8.237 milhas + R$ 38,84",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "3761373661-10634",
@@ -3789,7 +5585,11 @@
   "programa": "LATAM Pass",
   "ida": "24.756 milhas + R$ 35,75",
   "volta": "11.870 milhas + R$ 59,96",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16748",
@@ -3803,7 +5603,11 @@
   "programa": "LATAM Pass",
   "ida": "75.639 milhas + R$ 103,16",
   "volta": "75.639 milhas + R$ 801,93",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16747",
@@ -3817,7 +5621,11 @@
   "programa": "LATAM Pass",
   "ida": "76.601 milhas + R$ 119,03",
   "volta": "76.409 milhas + R$ 801,93",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16746",
@@ -3831,7 +5639,11 @@
   "programa": "LATAM Pass",
   "ida": "75.639 milhas + R$ 131,30",
   "volta": "68.133 milhas + R$ 801,93",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16745",
@@ -3845,7 +5657,11 @@
   "programa": "LATAM Pass",
   "ida": "67.748 milhas + R$ 117,24",
   "volta": "61.011 milhas + R$ 801,93",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16744",
@@ -3859,7 +5675,11 @@
   "programa": "LATAM Pass",
   "ida": "71.789 milhas + R$ 123,06",
   "volta": "71.790 milhas + R$ 801,93",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16743",
@@ -3873,7 +5693,11 @@
   "programa": "LATAM Pass",
   "ida": "99.697 milhas + R$ 123,78",
   "volta": "92.191 milhas + R$ 801,93",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16742",
@@ -3887,7 +5711,11 @@
   "programa": "LATAM Pass",
   "ida": "101.236 milhas + R$ 128,57",
   "volta": "93.731 milhas + R$ 801,93",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16741",
@@ -3901,7 +5729,11 @@
   "programa": "LATAM Pass",
   "ida": "69.672 milhas + R$ 68,61",
   "volta": "52.354 milhas + R$ 250,06",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
  },
  {
   "id": "2008590742-16740",
@@ -3915,7 +5747,11 @@
   "programa": "LATAM Pass",
   "ida": "67.209 milhas + R$ 174,43",
   "volta": "67.209 milhas + R$ 285,81",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
  },
  {
   "id": "2008590742-16739",
@@ -3929,7 +5765,12 @@
   "programa": "LATAM Pass",
   "ida": "78.814 milhas + R$ 70,43",
   "volta": "50.882 milhas + R$ 281,21",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16738",
@@ -3943,7 +5784,10 @@
   "programa": "LATAM Pass",
   "ida": "80.066 milhas + R$ 104,98",
   "volta": "63.898 milhas + R$ 316,96",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02"
+  ]
  },
  {
   "id": "2008590742-16737",
@@ -3957,7 +5801,10 @@
   "programa": "LATAM Pass",
   "ida": "57.740 milhas + R$ 111,74",
   "volta": "57.740 milhas + R$ 250,06",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
  },
  {
   "id": "2008590742-16736",
@@ -3971,7 +5818,12 @@
   "programa": "LATAM Pass",
   "ida": "61.493 milhas + R$ 117,24",
   "volta": "61.493 milhas + R$ 285,81",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16735",
@@ -3985,7 +5837,11 @@
   "programa": "LATAM Pass",
   "ida": "96.233 milhas + R$ 250,92",
   "volta": "96.233 milhas + R$ 198,36",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-06",
+   "2027-07"
+  ]
  },
  {
   "id": "3761373661-10633",
@@ -3999,7 +5855,11 @@
   "programa": "LATAM Pass",
   "ida": "9.903 milhas + R$ 62,14",
   "volta": "13.528 milhas + R$ 55,62",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
  },
  {
   "id": "3761373661-10632",
@@ -4013,7 +5873,11 @@
   "programa": "LATAM Pass",
   "ida": "9.973 milhas + R$ 35,91",
   "volta": "8.647 milhas + R$ 55,62",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "1290836068-8099",
@@ -4189,7 +6053,11 @@
   "programa": "Smiles",
   "ida": "11.200 milhas + R$ 62,69 de taxas",
   "volta": "11.200 milhas + R$ 35,75 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10630",
@@ -4203,7 +6071,11 @@
   "programa": "Smiles",
   "ida": "10.000 milhas + R$ 60,54 de taxas",
   "volta": "9.100 milhas + R$ 55,62 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
  },
  {
   "id": "2008590742-16734",
@@ -4217,7 +6089,10 @@
   "programa": "Smiles",
   "ida": "37.500 milhas + Taxas",
   "volta": "37.500 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "2008590742-16733",
@@ -4231,7 +6106,11 @@
   "programa": "Smiles",
   "ida": "78.400 milhas + Taxas",
   "volta": "85.800 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "3761373661-10629",
@@ -4245,7 +6124,10 @@
   "programa": "Smiles",
   "ida": "10.300 milhas + R$ 60,54 de taxas",
   "volta": "10.300 milhas + R$ 34,54 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05"
+  ]
  },
  {
   "id": "2361370250-7138",
@@ -4259,7 +6141,11 @@
   "programa": "Smiles",
   "ida": "166.500 milhas + R$ 341,35",
   "volta": "166.500 milhas + R$ 225,68",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
  },
  {
   "id": "2361370250-7137",
@@ -4273,7 +6159,10 @@
   "programa": "Aeroplan",
   "ida": "50.000 milhas + CAD 118,10 de taxas",
   "volta": "",
-  "link_nome": "Aeroplan"
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-11"
+  ]
  },
  {
   "id": "3761373661-10628",
@@ -4287,7 +6176,10 @@
   "programa": "Smiles",
   "ida": "8.400 milhas + R$ 34,54 de taxas",
   "volta": "9.000 milhas + R$ 50,42 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
  },
  {
   "id": "2361370250-7136",
@@ -4301,7 +6193,20 @@
   "programa": "Flying Blue",
   "ida": "85.000 milhas + Taxas",
   "volta": "85.000 milhas + Taxas",
-  "link_nome": "Flying Blue"
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09"
+  ]
  },
  {
   "id": "3761373661-10627",
@@ -4315,7 +6220,11 @@
   "programa": "Smiles",
   "ida": "9.700 milhas + R$ 35,90 de taxas",
   "volta": "9.700 milhas + R$ 51,44 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10626",
@@ -4329,7 +6238,10 @@
   "programa": "Smiles",
   "ida": "14.900 milhas + R$ 35,75 de taxas",
   "volta": "14.900 milhas + R$ 60,54 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16700",
@@ -4343,7 +6255,10 @@
   "programa": "LATAM Pass",
   "ida": "41.573 milhas + R$ 171,65 de taxas",
   "volta": "",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02"
+  ]
  },
  {
   "id": "seats-smiles-BSB-MIA-eco",
@@ -4358,7 +6273,10 @@
   "programa": "Smiles",
   "ida": "84.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "seats-smiles-GRU-AEP-eco",
@@ -4373,7 +6291,10 @@
   "programa": "Smiles",
   "ida": "37.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "3761373661-10625",
@@ -4387,7 +6308,11 @@
   "programa": "Smiles",
   "ida": "16.900 milhas + R$ 54,09 de taxas",
   "volta": "16.900 milhas + R$ 35,90 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2361370250-7121",
@@ -4401,7 +6326,10 @@
   "programa": "Azul Fidelidade",
   "ida": "280.000 milhas + R$ 331,38 de taxas",
   "volta": "",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02"
+  ]
  },
  {
   "id": "3761373661-10624",
@@ -4415,7 +6343,12 @@
   "programa": "Smiles",
   "ida": "16.200 milhas + R$ 62,14 de taxas",
   "volta": "16.200 milhas + R$ 59,96 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10623",
@@ -4429,7 +6362,10 @@
   "programa": "Smiles",
   "ida": "7.700 milhas + R$ 62,14 de taxas",
   "volta": "7.700 milhas + R$ 56,99 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10622",
@@ -4443,7 +6379,11 @@
   "programa": "Smiles",
   "ida": "10.300 milhas + R$ 34,54 de taxas",
   "volta": "9.300 milhas + R$ 59,96 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10621",
@@ -4457,7 +6397,10 @@
   "programa": "Smiles",
   "ida": "13.400 milhas + R$ 49,73 de taxas",
   "volta": "13.400 milhas + R$ 62,62 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16699",
@@ -4471,7 +6414,10 @@
   "programa": "Azul Fidelidade",
   "ida": "77.000 milhas + R$ 298,31 de taxas",
   "volta": "",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-01"
+  ]
  },
  {
   "id": "3761373661-10620",
@@ -4485,7 +6431,11 @@
   "programa": "Smiles",
   "ida": "17.300 milhas + R$ 60,54 de taxas",
   "volta": "16.000 milhas + R$ 35,90 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10619",
@@ -4499,7 +6449,13 @@
   "programa": "Smiles",
   "ida": "11.600 milhas + R$ 62,62 de taxas",
   "volta": "12.700 milhas + R$ 38,84 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-04",
+   "2027-10"
+  ]
  },
  {
   "id": "2361370250-7120",
@@ -4513,7 +6469,10 @@
   "programa": "Aeroplan",
   "ida": "80.000 milhas + $ 57,20 CAD",
   "volta": "",
-  "link_nome": "Aeroplan"
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "seats-azul-VCP-MAD-eco",
@@ -4528,7 +6487,10 @@
   "programa": "Azul Fidelidade",
   "ida": "63.000 pontos + taxas",
   "volta": "",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "seats-smiles-FLN-PTY-eco",
@@ -4543,7 +6505,10 @@
   "programa": "Smiles",
   "ida": "97.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "seats-smiles-BEL-MIA-exe",
@@ -4558,7 +6523,10 @@
   "programa": "Smiles",
   "ida": "251.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "3761373661-10618",
@@ -4572,7 +6540,11 @@
   "programa": "Smiles",
   "ida": "13.600 milhas + R$ 38,84 de taxas",
   "volta": "13.600 milhas + R$ 62,14 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "robo-GRU-AEP-smiles-economy",
@@ -4587,7 +6559,14 @@
   "programa": "Smiles",
   "ida": "39.000 milhas + taxas",
   "volta": "32.000 milhas + taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-06"
+  ]
  },
  {
   "id": "robo-SCL-LHR-british-business",
@@ -4602,7 +6581,17 @@
   "programa": "Executive Club",
   "ida": "77.000 Avios + taxas",
   "volta": "77.000 Avios + taxas",
-  "link_nome": "Executive Club"
+  "link_nome": "Executive Club",
+  "meses": [
+   "2026-12",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "robo-LIM-MAD-smiles-economy",
@@ -4617,7 +6606,19 @@
   "programa": "Smiles",
   "ida": "108.000 milhas + taxas",
   "volta": "99.000 milhas + taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "robo-LIM-LHR-virginatlantic-economy",
@@ -4632,7 +6633,16 @@
   "programa": "Flying Club",
   "ida": "17.000 milhas + taxas",
   "volta": "17.000 milhas + taxas",
-  "link_nome": "Flying Club"
+  "link_nome": "Flying Club",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "robo-GRU-MXP-virginatlantic-economy",
@@ -4647,7 +6657,12 @@
   "programa": "Flying Club",
   "ida": "17.000 milhas + taxas",
   "volta": "27.000 milhas + taxas",
-  "link_nome": "Flying Club"
+  "link_nome": "Flying Club",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-08"
+  ]
  },
  {
   "id": "robo-LIM-CDG-virginatlantic-economy",
@@ -4662,7 +6677,16 @@
   "programa": "Flying Club",
   "ida": "17.000 milhas + taxas",
   "volta": "17.000 milhas + taxas",
-  "link_nome": "Flying Club"
+  "link_nome": "Flying Club",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "robo-LIM-AMS-virginatlantic-economy",
@@ -4677,7 +6701,16 @@
   "programa": "Flying Club",
   "ida": "17.000 milhas + taxas",
   "volta": "17.000 milhas + taxas",
-  "link_nome": "Flying Club"
+  "link_nome": "Flying Club",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "robo-FOR-CDG-virginatlantic-economy",
@@ -4692,7 +6725,16 @@
   "programa": "Flying Club",
   "ida": "17.000 milhas + taxas",
   "volta": "17.000 milhas + taxas",
-  "link_nome": "Flying Club"
+  "link_nome": "Flying Club",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "robo-GRU-BRU-virginatlantic-economy",
@@ -4707,7 +6749,10 @@
   "programa": "Flying Club",
   "ida": "17.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Flying Club"
+  "link_nome": "Flying Club",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "robo-BOG-MAD-smiles-economy",
@@ -4722,7 +6767,16 @@
   "programa": "Smiles",
   "ida": "54.000 milhas + taxas",
   "volta": "133.000 milhas + taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-08",
+   "2027-09"
+  ]
  },
  {
   "id": "robo-LIM-MAD-iberia-premium",
@@ -4737,7 +6791,19 @@
   "programa": "Avios",
   "ida": "36.750 Avios + taxas",
   "volta": "50.500 Avios + taxas",
-  "link_nome": "Avios"
+  "link_nome": "Avios",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "robo-EZE-MAD-iberia-premium",
@@ -4752,7 +6818,19 @@
   "programa": "Avios",
   "ida": "44.000 Avios + taxas",
   "volta": "44.000 Avios + taxas",
-  "link_nome": "Avios"
+  "link_nome": "Avios",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "robo-EZE-LHR-british-premium",
@@ -4767,7 +6845,16 @@
   "programa": "Executive Club",
   "ida": "60.500 Avios + taxas",
   "volta": "60.500 Avios + taxas",
-  "link_nome": "Executive Club"
+  "link_nome": "Executive Club",
+  "meses": [
+   "2026-12",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "robo-SCL-LHR-british-premium",
@@ -4782,7 +6869,17 @@
   "programa": "Executive Club",
   "ida": "60.500 Avios + taxas",
   "volta": "60.500 Avios + taxas",
-  "link_nome": "Executive Club"
+  "link_nome": "Executive Club",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-11"
+  ]
  },
  {
   "id": "robo-GIG-MCO-smiles-business",
@@ -4797,7 +6894,11 @@
   "programa": "Smiles",
   "ida": "207.000 milhas + taxas",
   "volta": "192.000 milhas + taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
  },
  {
   "id": "robo-GIG-JFK-smiles-business",
@@ -4812,7 +6913,11 @@
   "programa": "Smiles",
   "ida": "223.000 milhas + taxas",
   "volta": "234.000 milhas + taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
  },
  {
   "id": "robo-GIG-YYZ-smiles-business",
@@ -4827,7 +6932,13 @@
   "programa": "Smiles",
   "ida": "247.000 milhas + taxas",
   "volta": "229.000 milhas + taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-06"
+  ]
  },
  {
   "id": "robo-GIG-DFW-smiles-business",
@@ -4842,7 +6953,11 @@
   "programa": "Smiles",
   "ida": "254.000 milhas + taxas",
   "volta": "225.000 milhas + taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2026-12"
+  ]
  },
  {
   "id": "robo-GRU-PUJ-american-business",
@@ -4857,7 +6972,11 @@
   "programa": "AAdvantage",
   "ida": "99.000 milhas + taxas",
   "volta": "71.500 milhas + taxas",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-06"
+  ]
  },
  {
   "id": "robo-GRU-AUA-american-business",
@@ -4872,7 +6991,11 @@
   "programa": "AAdvantage",
   "ida": "99.000 milhas + taxas",
   "volta": "71.500 milhas + taxas",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-03"
+  ]
  },
  {
   "id": "robo-GRU-PTY-smiles-economy",
@@ -4887,7 +7010,18 @@
   "programa": "Smiles",
   "ida": "67.000 milhas + taxas",
   "volta": "54.000 milhas + taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "3761373661-10617",
@@ -4901,7 +7035,11 @@
   "programa": "Smiles",
   "ida": "7.500 milhas + R$ 62,14 de taxas",
   "volta": "7.300 milhas + R$ 37,13 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
  },
  {
   "id": "3761373661-10616",
@@ -4915,7 +7053,11 @@
   "programa": "Smiles",
   "ida": "10.800 milhas + R$ 35,90 de taxas",
   "volta": "10.000 milhas + R$ 35,75 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16698",
@@ -4929,7 +7071,15 @@
   "programa": "SMILES",
   "ida": "50.000 milhas + Taxas",
   "volta": "50.000 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09"
+  ]
  },
  {
   "id": "3761373661-10615",
@@ -4943,7 +7093,13 @@
   "programa": "Smiles",
   "ida": "12.800 milhas + R$ 59,96 de taxas",
   "volta": "15.800 milhas + R$ 35,91 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10614",
@@ -4957,7 +7113,11 @@
   "programa": "Smiles",
   "ida": "10.800 milhas + R$ 35,75 de taxas",
   "volta": "10.800 milhas + R$ 34,54 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "2008590742-16697",
@@ -4971,7 +7131,10 @@
   "programa": "Smiles",
   "ida": "59.000 milhas + Taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
  },
  {
   "id": "2008590742-16696",
@@ -4985,7 +7148,13 @@
   "programa": "LATAM Pass",
   "ida": "48.000 milhas LATAM Pass + Taxas",
   "volta": "48.000 milhas LATAM Pass + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "2008590742-16695",
@@ -4999,7 +7168,14 @@
   "programa": "LATAM Pass",
   "ida": "43.000 milhas LATAM Pass + Taxas",
   "volta": "43.000 milhas LATAM Pass + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10613",
@@ -5013,7 +7189,10 @@
   "programa": "LATAM Pass",
   "ida": "3.800 milhas + Taxas",
   "volta": "3.800 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10612",
@@ -5027,7 +7206,11 @@
   "programa": "LATAM Pass",
   "ida": "3.800 milhas + Taxas",
   "volta": "3.800 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10611",
@@ -5041,7 +7224,11 @@
   "programa": "Smiles",
   "ida": "6.700 milhas + R$ 35,15 de taxas",
   "volta": "7.400 milhas + R$ 62,14 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "1290836068-8085",
@@ -5168,7 +7355,11 @@
   "programa": "LATAM Pass",
   "ida": "3.750 milhas + Taxas",
   "volta": "3.750 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-02"
+  ]
  },
  {
   "id": "3761373661-10609",
@@ -5182,7 +7373,10 @@
   "programa": "Smiles",
   "ida": "7.800 milhas + R$ 62,14 de taxas",
   "volta": "7.400 milhas + R$ 48,63 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
  },
  {
   "id": "3761373661-10608",
@@ -5196,7 +7390,13 @@
   "programa": "LATAM Pass",
   "ida": "7.340 milhas + Taxas",
   "volta": "7.340 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10607",
@@ -5210,7 +7410,15 @@
   "programa": "Smiles",
   "ida": "21.100 milhas + Taxas",
   "volta": "21.900 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-05",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16694",
@@ -5224,7 +7432,10 @@
   "programa": "Smiles",
   "ida": "40.400 milhas + Taxas",
   "volta": "42.100 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16693",
@@ -5238,7 +7449,10 @@
   "programa": "LATAM Pass",
   "ida": "70.710 milhas + Taxas",
   "volta": "69.320 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02"
+  ]
  },
  {
   "id": "2008590742-16692",
@@ -5252,7 +7466,10 @@
   "programa": "LATAM Pass",
   "ida": "71.430 milhas + Taxas",
   "volta": "69.080 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
  },
  {
   "id": "2361370250-7116",
@@ -5266,7 +7483,19 @@
   "programa": "TAP Miles & Go",
   "ida": "135.000 milhas + R$ 354,16",
   "volta": "135.000 milhas + R$ 594,56",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2361370250-7115",
@@ -5280,7 +7509,18 @@
   "programa": "Smiles",
   "ida": "55.400 milhas + R$587",
   "volta": "55.400 ~ 60.600 milhas + R$240",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09"
+  ]
  },
  {
   "id": "2008590742-16691",
@@ -5294,7 +7534,10 @@
   "programa": "Smiles",
   "ida": "74.600 milhas + Taxas",
   "volta": "79.100 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03"
+  ]
  },
  {
   "id": "2008590742-16690",
@@ -5308,7 +7551,10 @@
   "programa": "Smiles",
   "ida": "92.300 milhas + Taxas",
   "volta": "92.300 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-09"
+  ]
  },
  {
   "id": "2008590742-16689",
@@ -5322,7 +7568,14 @@
   "programa": "Azul Fidelidade",
   "ida": "A partir de 24.250 milhas",
   "volta": "A partir de 24.250 milhas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10606",
@@ -5336,7 +7589,10 @@
   "programa": "Smiles",
   "ida": "8.200 milhas + R$ 62,14 de taxas",
   "volta": "8.200 milhas + R$ 35,90 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
  },
  {
   "id": "3761373661-10605",
@@ -5350,7 +7606,10 @@
   "programa": "Smiles",
   "ida": "10.700 milhas + R$ 34,54 de taxas",
   "volta": "10.700 milhas + R$ 35,90 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10604",
@@ -5364,7 +7623,10 @@
   "programa": "Smiles",
   "ida": "10.600 milhas + R$ 62,14 de taxas",
   "volta": "10.700 milhas + R$ 34,54 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10603",
@@ -5378,7 +7640,13 @@
   "programa": "Azul Fidelidade",
   "ida": "A partir de 9.750 milhas",
   "volta": "A partir de 9.750 milhas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10602",
@@ -5392,7 +7660,10 @@
   "programa": "Smiles",
   "ida": "15.000 milhas + R$ 34,55 de taxas",
   "volta": "15.000 milhas + R$ 38,84 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03"
+  ]
  },
  {
   "id": "2008590742-16688",
@@ -5406,7 +7677,10 @@
   "programa": "Azul Fidelidade",
   "ida": "80.000 milhas + R$ 298,31 de taxas",
   "volta": "",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-01"
+  ]
  },
  {
   "id": "3761373661-10601",
@@ -5420,7 +7694,10 @@
   "programa": "Smiles",
   "ida": "8.600 milhas + R$ 35,75 de taxas",
   "volta": "8.800 milhas + R$ 48,63 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16687",
@@ -5434,7 +7711,10 @@
   "programa": "Smiles",
   "ida": "6.600 milhas + Taxas",
   "volta": "3.500 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10600",
@@ -5448,7 +7728,19 @@
   "programa": "Smiles",
   "ida": "15.800 milhas + Taxas",
   "volta": "15.800 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16686",
@@ -5462,7 +7754,16 @@
   "programa": "LATAM Pass",
   "ida": "31.900 milhas + Taxas",
   "volta": "31.900 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10599",
@@ -5476,7 +7777,11 @@
   "programa": "Smiles",
   "ida": "8.400 milhas + R$ 35,15 de taxas",
   "volta": "8.600 milhas + R$ 34,54 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10598",
@@ -5490,7 +7795,11 @@
   "programa": "Smiles",
   "ida": "3.800 milhas + R$ 62,69 de taxas",
   "volta": "7.700 milhas + R$ 56,99 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-06",
+   "2027-07"
+  ]
  },
  {
   "id": "2361370250-7114",
@@ -5504,7 +7813,16 @@
   "programa": "Aeroplan",
   "ida": "20.000 milhas + Taxas",
   "volta": "20.000 milhas + Taxas",
-  "link_nome": "Aeroplan"
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-05",
+   "2027-07",
+   "2027-09"
+  ]
  },
  {
   "id": "2361370250-7113",
@@ -5518,7 +7836,16 @@
   "programa": "Smiles",
   "ida": "288.300 milhas + Taxas",
   "volta": "288.300 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2361370250-7112",
@@ -5532,7 +7859,10 @@
   "programa": "Smiles",
   "ida": "70.900 milhas + Taxas",
   "volta": "70.900 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "2361370250-7111",
@@ -5546,7 +7876,10 @@
   "programa": "AAdvantage",
   "ida": "62.500 milhas + R$ 914,03",
   "volta": "62.500 milhas + R$ 216,27",
-  "link_nome": "AAdvantage"
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "3761373661-10597",
@@ -5560,7 +7893,10 @@
   "programa": "Smiles",
   "ida": "10.600 milhas + R$ 62,14 de taxas",
   "volta": "8.400 milhas + R$ 62,69 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05"
+  ]
  },
  {
   "id": "2008590742-16685",
@@ -5574,7 +7910,10 @@
   "programa": "Smiles",
   "ida": "20.900 Milhas Smiles + Taxas",
   "volta": "20.800 Milhas Smiles + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
  },
  {
   "id": "2008590742-16684",
@@ -5588,7 +7927,14 @@
   "programa": "Azul Fidelidade",
   "ida": "8.000 Milhas TudoAzul + Taxas",
   "volta": "8.000 Milhas TudoAzul + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16683",
@@ -5602,7 +7948,10 @@
   "programa": "Azul Fidelidade",
   "ida": "6.000 Milhas TudoAzul + Taxas",
   "volta": "",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "2008590742-16682",
@@ -5616,7 +7965,18 @@
   "programa": "LATAM Pass",
   "ida": "33.500 Milhas LATAM Pass + Taxas",
   "volta": "33.500 Milhas LATAM Pass + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07"
+  ]
  },
  {
   "id": "2008590742-16681",
@@ -5630,7 +7990,15 @@
   "programa": "LATAM Pass",
   "ida": "25.900 Milhas LATAM Pass + Taxas",
   "volta": "25.900 Milhas LATAM Pass + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16680",
@@ -5644,7 +8012,10 @@
   "programa": "LATAM Pass",
   "ida": "52.200 Milhas LATAM Pass + Taxas",
   "volta": "52.200 Milhas LATAM Pass + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16679",
@@ -5658,7 +8029,10 @@
   "programa": "LATAM Pass",
   "ida": "45.800 Milhas LATAM Pass + Taxas",
   "volta": "45.800 Milhas LATAM Pass + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10596",
@@ -5672,7 +8046,17 @@
   "programa": "Smiles",
   "ida": "10.000 Milhas Smiles + Taxas",
   "volta": "10.000 Milhas Smiles + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09"
+  ]
  },
  {
   "id": "3761373661-10595",
@@ -5686,7 +8070,10 @@
   "programa": "Smiles",
   "ida": "13.400 Milhas Smiles + Taxas",
   "volta": "27.900 Milhas Smiles + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
  },
  {
   "id": "3761373661-10594",
@@ -5700,7 +8087,14 @@
   "programa": "Azul Fidelidade",
   "ida": "35.000 Milhas TudoAzul + Taxas",
   "volta": "",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16678",
@@ -5714,7 +8108,14 @@
   "programa": "TAP Miles&Go",
   "ida": "A partir de 38.000 milhas",
   "volta": "A partir de 38.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-05",
+   "2027-06",
+   "2027-07"
+  ]
  },
  {
   "id": "3761373661-10593",
@@ -5728,7 +8129,12 @@
   "programa": "Azul Fidelidade",
   "ida": "A partir de 9.000 milhas",
   "volta": "A partir de 9.000 milhas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02"
+  ]
  },
  {
   "id": "2008590742-16677",
@@ -5742,7 +8148,14 @@
   "programa": "Iberia Plus",
   "ida": "A partir de 26.500 AVIOS",
   "volta": "A partir de 26.500 AVIOS",
-  "link_nome": "Iberia Plus"
+  "link_nome": "Iberia Plus",
+  "meses": [
+   "2027-02",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "3761373661-10592",
@@ -5756,7 +8169,11 @@
   "programa": "LATAM Pass",
   "ida": "A partir de 8.100 milhas",
   "volta": "A partir de 8.100 milhas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10591",
@@ -5770,7 +8187,12 @@
   "programa": "Azul Fidelidade",
   "ida": "6.000 milhas + R$ 35,75 de taxas",
   "volta": "7.000 milhas + R$ 35,15 de taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "1290836068-8079",
@@ -5809,7 +8231,10 @@
   "programa": "LatamPass",
   "ida": "52.000 pontos milhas o trecho + taxas",
   "volta": "",
-  "link_nome": "LatamPass"
+  "link_nome": "LatamPass",
+  "meses": [
+   "2027-02"
+  ]
  },
  {
   "id": "3996014557-2579",
@@ -5823,7 +8248,10 @@
   "programa": "TudoAzul",
   "ida": "48.500 pontos milhas + taxas, ida e volta",
   "volta": "",
-  "link_nome": "TudoAzul"
+  "link_nome": "TudoAzul",
+  "meses": [
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10590",
@@ -5837,7 +8265,14 @@
   "programa": "LATAM Pass",
   "ida": "14.800 milhas + Taxas",
   "volta": "14.800 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10589",
@@ -5851,7 +8286,14 @@
   "programa": "Smiles",
   "ida": "15.200 milhas + Taxas",
   "volta": "15.200 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10588",
@@ -5865,7 +8307,14 @@
   "programa": "Smiles",
   "ida": "26.300 milhas + Taxas",
   "volta": "26.300 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "2008590742-16675",
@@ -5879,7 +8328,19 @@
   "programa": "LATAM Pass",
   "ida": "43.600 milhas + Taxas",
   "volta": "43.600 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "3761373661-10587",
@@ -5893,7 +8354,14 @@
   "programa": "LATAM Pass",
   "ida": "10.000 milhas + Taxas",
   "volta": "10.000 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10586",
@@ -5907,7 +8375,14 @@
   "programa": "Smiles",
   "ida": "14.200 Smiles + Taxas",
   "volta": "14.200 Smiles + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10585",
@@ -5921,7 +8396,18 @@
   "programa": "Smiles",
   "ida": "21.200 Smiles + Taxas",
   "volta": "21.200 Smiles + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "3761373661-10584",
@@ -5935,7 +8421,17 @@
   "programa": "LATAM Pass",
   "ida": "11.200 milhas + Taxas",
   "volta": "11.200 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16674",
@@ -5949,7 +8445,21 @@
   "programa": "LATAM Pass",
   "ida": "37.100 milhas + Taxas",
   "volta": "37.100 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "3761373661-10583",
@@ -5963,7 +8473,11 @@
   "programa": "Smiles",
   "ida": "15.200 milhas + Taxas",
   "volta": "15.200 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "2008590742-16673",
@@ -5977,7 +8491,14 @@
   "programa": "LATAM Pass",
   "ida": "49.400 milhas + Taxas",
   "volta": "49.400 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16672",
@@ -5991,7 +8512,20 @@
   "programa": "LATAM Pass",
   "ida": "38.400 milhas + Taxas",
   "volta": "38.400 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "3761373661-10582",
@@ -6005,7 +8539,10 @@
   "programa": "Smiles",
   "ida": "23.000 milhas + Taxas",
   "volta": "23.000 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
  },
  {
   "id": "1290836068-8078",
@@ -6065,7 +8602,18 @@
   "programa": "Privilege Club Qatar",
   "ida": "70.000 AVIOS + Taxas",
   "volta": "70.000 AVIOS + Taxas",
-  "link_nome": "Privilege Club"
+  "link_nome": "Privilege Club",
+  "meses": [
+   "2026-11",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "2361370250-7109",
@@ -6079,7 +8627,13 @@
   "programa": "Iberia Plus",
   "ida": "A partir de 68.500 AVIOS",
   "volta": "A partir de 68.500 AVIOS",
-  "link_nome": "Iberia Plus"
+  "link_nome": "Iberia Plus",
+  "meses": [
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16671",
@@ -6093,7 +8647,13 @@
   "programa": "Azul pelo Mundo",
   "ida": "A partir de 86.500 milhas",
   "volta": "A partir de 86.500 milhas",
-  "link_nome": "Azul pelo Mundo"
+  "link_nome": "Azul pelo Mundo",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10581",
@@ -6107,7 +8667,12 @@
   "programa": "LATAM Pass",
   "ida": "A partir de 9.823 milhas",
   "volta": "A partir de 9.823 milhas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10580",
@@ -6121,7 +8686,11 @@
   "programa": "Smiles",
   "ida": "A partir de 16.800 milhas",
   "volta": "A partir de 16.800 milhas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10579",
@@ -6135,7 +8704,11 @@
   "programa": "Smiles",
   "ida": "10.100 milhas + R$ 54,09 de taxas",
   "volta": "10.100 milhas + R$ 62,14 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10578",
@@ -6149,7 +8722,10 @@
   "programa": "Smiles",
   "ida": "15.000 milhas + R$ 38,39 de taxas",
   "volta": "15.000 milhas + R$ 35,75 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
  },
  {
   "id": "3761373661-10577",
@@ -6163,7 +8739,11 @@
   "programa": "Smiles",
   "ida": "6.900 milhas + R$ 50,57 de taxas",
   "volta": "7.000 milhas + R$ 62,14 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-02"
+  ]
  },
  {
   "id": "3761373661-10576",
@@ -6177,7 +8757,11 @@
   "programa": "Smiles",
   "ida": "12.800 milhas + Taxas",
   "volta": "12.800 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10575",
@@ -6191,7 +8775,17 @@
   "programa": "Smiles",
   "ida": "25.800 milhas + Taxas",
   "volta": "25.800 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "3761373661-10574",
@@ -6205,7 +8799,16 @@
   "programa": "Smiles",
   "ida": "20.700 milhas + Taxas",
   "volta": "20.700 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10573",
@@ -6219,7 +8822,16 @@
   "programa": "LATAM Pass",
   "ida": "10.300 milhas + Taxas",
   "volta": "10.300 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09"
+  ]
  },
  {
   "id": "2008590742-16670",
@@ -6233,7 +8845,20 @@
   "programa": "LATAM Pass",
   "ida": "42.200 milhas + Taxas",
   "volta": "42.200 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16669",
@@ -6247,7 +8872,10 @@
   "programa": "Smiles",
   "ida": "34.000 milhas + R$ 129,15 de taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05"
+  ]
  },
  {
   "id": "2008590742-16668",
@@ -6261,7 +8889,10 @@
   "programa": "Smiles",
   "ida": "83.400 milhas + Taxas",
   "volta": "83.400 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-09"
+  ]
  },
  {
   "id": "3761373661-10572",
@@ -6275,7 +8906,17 @@
   "programa": "Smiles",
   "ida": "21.400 milhas + Taxas",
   "volta": "21.400 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "3761373661-10571",
@@ -6289,7 +8930,15 @@
   "programa": "LATAM Pass",
   "ida": "10.700 milhas + Taxas",
   "volta": "10.700 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2361370250-7108",
@@ -6303,7 +8952,10 @@
   "programa": "Azul Fidelidade",
   "ida": "300.000 milhas + R$ 309,68 de taxas",
   "volta": "",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-11"
+  ]
  },
  {
   "id": "3761373661-10570",
@@ -6317,7 +8969,12 @@
   "programa": "LATAM Pass",
   "ida": "A partir de 2.831 milhas",
   "volta": "A partir de 2.831 milhas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16667",
@@ -6331,7 +8988,16 @@
   "programa": "LATAM Pass",
   "ida": "20.900 milhas + Taxas",
   "volta": "20.900 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16666",
@@ -6345,7 +9011,14 @@
   "programa": "LATAM Pass",
   "ida": "33.300 milhas + Taxas",
   "volta": "33.300 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10569",
@@ -6359,7 +9032,16 @@
   "programa": "Smiles",
   "ida": "20.000 milhas + Taxas",
   "volta": "20.000 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09"
+  ]
  },
  {
   "id": "3761373661-10568",
@@ -6373,7 +9055,14 @@
   "programa": "Smiles",
   "ida": "19.500 milhas + Taxas",
   "volta": "19.500 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10567",
@@ -6387,7 +9076,13 @@
   "programa": "LATAM Pass",
   "ida": "14.600 milhas + Taxas",
   "volta": "14.600 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16665",
@@ -6401,7 +9096,18 @@
   "programa": "LATAM Pass",
   "ida": "49.000 milhas + Taxas",
   "volta": "49.000 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07"
+  ]
  },
  {
   "id": "2008590742-16664",
@@ -6415,7 +9121,16 @@
   "programa": "LATAM Pass",
   "ida": "27.300 milhas + Taxas",
   "volta": "27.300 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16663",
@@ -6429,7 +9144,16 @@
   "programa": "LATAM Pass",
   "ida": "25.900 milhas + Taxas",
   "volta": "25.900 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16662",
@@ -6443,7 +9167,12 @@
   "programa": "LATAM Pass",
   "ida": "35.900 milhas + Taxas",
   "volta": "35.900 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10566",
@@ -6457,7 +9186,11 @@
   "programa": "Smiles",
   "ida": "7.900 milhas + Taxas",
   "volta": "7.900 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2361370250-7107",
@@ -6471,7 +9204,10 @@
   "programa": "Aeroplan",
   "ida": "50.000 milhas + CAD 122,50 de taxas",
   "volta": "",
-  "link_nome": "Aeroplan"
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2027-05"
+  ]
  },
  {
   "id": "2361370250-7106",
@@ -6485,7 +9221,21 @@
   "programa": "Aeroplan",
   "ida": "50.000 milhas + CAD 122,70 de taxas",
   "volta": "",
-  "link_nome": "Aeroplan"
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "2008590742-16661",
@@ -6499,7 +9249,14 @@
   "programa": "LATAM Pass",
   "ida": "29.900 milhas + Taxas",
   "volta": "29.900 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10565",
@@ -6513,7 +9270,10 @@
   "programa": "Azul Fidelidade",
   "ida": "9.000 milhas + Taxas",
   "volta": "9.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10564",
@@ -6527,7 +9287,14 @@
   "programa": "LATAM Pass",
   "ida": "9.100 milhas + Taxas",
   "volta": "9.100 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10563",
@@ -6541,7 +9308,15 @@
   "programa": "Smiles",
   "ida": "19.800 milhas + Taxas",
   "volta": "19.800 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16660",
@@ -6555,7 +9330,16 @@
   "programa": "Smiles",
   "ida": "57.800 milhas + Taxas",
   "volta": "57.800 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16659",
@@ -6569,7 +9353,10 @@
   "programa": "Smiles",
   "ida": "30.000 milhas + R$ 63,59 de taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16658",
@@ -6583,7 +9370,16 @@
   "programa": "LATAM Pass",
   "ida": "26.500 milhas + Taxas",
   "volta": "26.500 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10562",
@@ -6597,7 +9393,11 @@
   "programa": "Smiles",
   "ida": "10.300 milhas + Taxas",
   "volta": "10.300 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
  },
  {
   "id": "3761373661-10561",
@@ -6611,7 +9411,10 @@
   "programa": "Azul Fidelidade",
   "ida": "11.000 milhas + Taxas",
   "volta": "11.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10560",
@@ -6625,7 +9428,10 @@
   "programa": "Azul Fidelidade",
   "ida": "6.000 milhas + Taxas",
   "volta": "6.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-05"
+  ]
  },
  {
   "id": "2008590742-16657",
@@ -6639,7 +9445,14 @@
   "programa": "Smiles",
   "ida": "52.500 milhas + Taxas",
   "volta": "52.500 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16656",
@@ -6653,7 +9466,12 @@
   "programa": "Azul Fidelidade",
   "ida": "15.000 milhas + Taxas",
   "volta": "15.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02"
+  ]
  },
  {
   "id": "2361370250-7105",
@@ -6667,7 +9485,14 @@
   "programa": "Azul Fidelidade",
   "ida": "400.000 milhas + Taxas",
   "volta": "400.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07"
+  ]
  },
  {
   "id": "3761373661-10559",
@@ -6681,7 +9506,11 @@
   "programa": "Smiles",
   "ida": "13.300 milhas + R$ 55,62 de taxas",
   "volta": "12.200 milhas + R$ 59,96 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
  },
  {
   "id": "3761373661-10558",
@@ -6695,7 +9524,11 @@
   "programa": "Smiles",
   "ida": "15.700 milhas + R$ 35,75 de taxas",
   "volta": "15.700 milhas + R$ 49,73 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "1290836068-8072",
@@ -6734,7 +9567,11 @@
   "programa": "Azul Fidelidade",
   "ida": "8.000 milhas + R$ 33,44 de taxas",
   "volta": "9.000 milhas + R$ 35,15 de taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "2361370250-7104",
@@ -6748,7 +9585,11 @@
   "programa": "Aeroplan",
   "ida": "80.000 milhas + Taxas",
   "volta": "80.000 milhas + Taxas",
-  "link_nome": "Aeroplan"
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12",
+   "2027-08"
+  ]
  },
  {
   "id": "2008590742-16655",
@@ -6762,7 +9603,13 @@
   "programa": "Smiles",
   "ida": "17.000 milhas",
   "volta": "17.000 milhas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10556",
@@ -6776,7 +9623,14 @@
   "programa": "Smiles",
   "ida": "29.300 milhas",
   "volta": "29.300 milhas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10555",
@@ -6790,7 +9644,18 @@
   "programa": "Smiles",
   "ida": "10.400 milhas + Taxas",
   "volta": "10.400 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "3761373661-10554",
@@ -6804,7 +9669,18 @@
   "programa": "Smiles",
   "ida": "15.200 milhas + Taxas",
   "volta": "15.200 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "3761373661-10553",
@@ -6818,7 +9694,10 @@
   "programa": "Azul Fidelidade",
   "ida": "19.000 milhas + Taxas",
   "volta": "19.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "3761373661-10552",
@@ -6832,7 +9711,10 @@
   "programa": "Azul Fidelidade",
   "ida": "15.000 milhas + Taxas",
   "volta": "15.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10551",
@@ -6846,7 +9728,17 @@
   "programa": "Smiles",
   "ida": "17.000 milhas + Taxas",
   "volta": "17.000 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16654",
@@ -6860,7 +9752,16 @@
   "programa": "Smiles",
   "ida": "88.300 milhas + Taxas",
   "volta": "88.300 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2361370250-7103",
@@ -6874,7 +9775,16 @@
   "programa": "Azul Fidelidade",
   "ida": "330.000 milhas + R$ 100,62",
   "volta": "330.000 milhas + R$ 186,17",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16653",
@@ -6888,7 +9798,11 @@
   "programa": "Smiles",
   "ida": "30.100 milhas + Taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10550",
@@ -6902,7 +9816,10 @@
   "programa": "LATAM Pass",
   "ida": "30.633 milhas + Taxas",
   "volta": "30.010 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10549",
@@ -6916,7 +9833,11 @@
   "programa": "LATAM Pass",
   "ida": "28.445 milhas + Taxas",
   "volta": "28.445 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10548",
@@ -6930,7 +9851,10 @@
   "programa": "LATAM Pass",
   "ida": "37.367 milhas + Taxas",
   "volta": "40.863 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10547",
@@ -6944,7 +9868,11 @@
   "programa": "Smiles",
   "ida": "11.600 milhas + Taxas",
   "volta": "10.400 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10546",
@@ -6958,7 +9886,10 @@
   "programa": "Azul Fidelidade",
   "ida": "19.000 milhas + Taxas",
   "volta": "19.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10545",
@@ -6972,7 +9903,11 @@
   "programa": "Azul Fidelidade",
   "ida": "27.000 milhas + Taxas",
   "volta": "27.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10544",
@@ -6986,7 +9921,11 @@
   "programa": "Smiles",
   "ida": "13.800 milhas + Taxas",
   "volta": "13.800 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10543",
@@ -7000,7 +9939,16 @@
   "programa": "Smiles",
   "ida": "10.100 milhas + Taxas",
   "volta": "10.100 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10542",
@@ -7014,7 +9962,14 @@
   "programa": "Azul Fidelidade",
   "ida": "5.000 milhas + R$ 48,63 de taxas",
   "volta": "5.000 milhas + R$ 62,69 de taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "robo-GRU-MAD-iberia-premium",
@@ -7029,7 +9984,15 @@
   "programa": "Avios",
   "ida": "36.750 Avios + taxas",
   "volta": "36.750 Avios + taxas",
-  "link_nome": "Avios"
+  "link_nome": "Avios",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-10"
+  ]
  },
  {
   "id": "robo-GRU-MAD-british-premium",
@@ -7044,7 +10007,16 @@
   "programa": "Executive Club",
   "ida": "36.750 Avios + taxas",
   "volta": "36.750 Avios + taxas",
-  "link_nome": "Executive Club"
+  "link_nome": "Executive Club",
+  "meses": [
+   "2026-12",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "robo-GRU-LHR-british-premium",
@@ -7059,7 +10031,20 @@
   "programa": "Executive Club",
   "ida": "55.000 Avios + taxas",
   "volta": "55.000 Avios + taxas",
-  "link_nome": "Executive Club"
+  "link_nome": "Executive Club",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "robo-GIG-LHR-british-premium",
@@ -7074,7 +10059,20 @@
   "programa": "Executive Club",
   "ida": "55.000 Avios + taxas",
   "volta": "55.000 Avios + taxas",
-  "link_nome": "Executive Club"
+  "link_nome": "Executive Club",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "robo-REC-MAD-british-economy",
@@ -7089,7 +10087,17 @@
   "programa": "Executive Club",
   "ida": "16.000 Avios + taxas",
   "volta": "16.000 Avios + taxas",
-  "link_nome": "Executive Club"
+  "link_nome": "Executive Club",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "3761373661-10541",
@@ -7103,7 +10111,11 @@
   "programa": "Smiles",
   "ida": "8.600 milhas + R$ 35,90 de taxas",
   "volta": "10.500 milhas + R$ 56,99 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10540",
@@ -7117,7 +10129,10 @@
   "programa": "Smiles",
   "ida": "5.900 milhas + R$ 33,44 de taxas",
   "volta": "5.900 milhas + R$ 35,90 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10539",
@@ -7131,7 +10146,11 @@
   "programa": "Smiles",
   "ida": "8.500 milhas + Taxas",
   "volta": "8.500 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
  },
  {
   "id": "2008590742-16652",
@@ -7145,7 +10164,19 @@
   "programa": "Smiles",
   "ida": "31.000 milhas + Taxas",
   "volta": "31.000 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "3761373661-10538",
@@ -7159,7 +10190,11 @@
   "programa": "Smiles",
   "ida": "10.000 milhas + R$ 35,90 de taxas",
   "volta": "8.100 milhas + R$ 35,15 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10537",
@@ -7173,7 +10208,11 @@
   "programa": "Smiles",
   "ida": "21.700 milhas + Taxas",
   "volta": "21.200 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
  },
  {
   "id": "3761373661-10536",
@@ -7187,7 +10226,10 @@
   "programa": "Azul Fidelidade",
   "ida": "14.000 milhas + Taxas",
   "volta": "14.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "3761373661-10535",
@@ -7201,7 +10243,10 @@
   "programa": "Azul Fidelidade",
   "ida": "20.000 milhas + Taxas",
   "volta": "20.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10534",
@@ -7215,7 +10260,11 @@
   "programa": "Smiles",
   "ida": "10.000 milhas + Taxas",
   "volta": "10.000 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10533",
@@ -7229,7 +10278,10 @@
   "programa": "Smiles",
   "ida": "9.500 milhas + R$ 62,14 de taxas",
   "volta": "9.500 milhas + R$ 42,88 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
  },
  {
   "id": "1290836068-8066",
@@ -7263,7 +10315,10 @@
   "programa": "Azul Fidelidade",
   "ida": "16.000 milhas + Taxas",
   "volta": "16.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02"
+  ]
  },
  {
   "id": "2008590742-16651",
@@ -7277,7 +10332,15 @@
   "programa": "Smiles",
   "ida": "51.500 milhas + Taxas",
   "volta": "51.500 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10531",
@@ -7291,7 +10354,11 @@
   "programa": "Smiles",
   "ida": "11.000 milhas + Taxas",
   "volta": "11.000 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10530",
@@ -7305,7 +10372,10 @@
   "programa": "Azul Fidelidade",
   "ida": "21.000 milhas + Taxas",
   "volta": "21.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-05"
+  ]
  },
  {
   "id": "2361370250-7102",
@@ -7319,7 +10389,17 @@
   "programa": "Flying Blue",
   "ida": "85.000 milhas + US$ 64,95",
   "volta": "85.000 milhas + US$ 64,95",
-  "link_nome": "Flying Blue"
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08"
+  ]
  },
  {
   "id": "2008590742-16650",
@@ -7333,7 +10413,17 @@
   "programa": "Smiles",
   "ida": "36.500 milhas",
   "volta": "36.500 milhas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "3761373661-10529",
@@ -7347,7 +10437,10 @@
   "programa": "Azul Fidelidade",
   "ida": "27.000 milhas + Taxas",
   "volta": "27.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-07"
+  ]
  },
  {
   "id": "3761373661-10528",
@@ -7361,7 +10454,14 @@
   "programa": "Smiles",
   "ida": "23.200 milhas + Taxas",
   "volta": "23.200 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10527",
@@ -7375,7 +10475,14 @@
   "programa": "Smiles",
   "ida": "21.900 milhas + Taxas",
   "volta": "21.900 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10526",
@@ -7389,7 +10496,10 @@
   "programa": "LATAM Pass",
   "ida": "13.300 milhas + Taxas",
   "volta": "13.300 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
  },
  {
   "id": "2008590742-16649",
@@ -7403,7 +10513,10 @@
   "programa": "LATAM Pass",
   "ida": "43.400 milhas + Taxas",
   "volta": "43.400 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
  },
  {
   "id": "2008590742-16648",
@@ -7417,7 +10530,11 @@
   "programa": "LATAM Pass",
   "ida": "26.930 milhas + Taxas",
   "volta": "26.930 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
  },
  {
   "id": "2361370250-7101",
@@ -7431,7 +10548,10 @@
   "programa": "Azul pelo Mundo",
   "ida": "139.000 milhas + R$ 63,59",
   "volta": "",
-  "link_nome": "Azul pelo Mundo"
+  "link_nome": "Azul pelo Mundo",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "3761373661-10525",
@@ -7445,7 +10565,12 @@
   "programa": "Azul Fidelidade",
   "ida": "A partir de 7.600 milhas",
   "volta": "A partir de 7.600 milhas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10524",
@@ -7459,7 +10584,10 @@
   "programa": "Smiles",
   "ida": "11.200 milhas + R$ 62,62 de taxas",
   "volta": "11.200 milhas + R$ 34,54 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
  },
  {
   "id": "3761373661-10523",
@@ -7473,7 +10601,13 @@
   "programa": "Azul Fidelidade",
   "ida": "15.000 milhas + Taxas",
   "volta": "15.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16646",
@@ -7487,7 +10621,11 @@
   "programa": "LATAM Pass",
   "ida": "69.200 milhas + Taxas",
   "volta": "69.200 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "2008590742-16645",
@@ -7501,7 +10639,10 @@
   "programa": "Smiles",
   "ida": "10.200 milhas + Taxas",
   "volta": "10.200 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10522",
@@ -7515,7 +10656,10 @@
   "programa": "Smiles",
   "ida": "6.600 milhas + Taxas",
   "volta": "6.600 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
  },
  {
   "id": "3761373661-10521",
@@ -7529,7 +10673,11 @@
   "programa": "Smiles",
   "ida": "10.000 milhas + R$ 60,54 de taxas",
   "volta": "9.100 milhas + R$ 55,62 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
  },
  {
   "id": "2361370250-7100",
@@ -7543,7 +10691,16 @@
   "programa": "Iberia Plus",
   "ida": "A partir de 40.500 AVIOS",
   "volta": "A partir de 40.500 AVIOS",
-  "link_nome": "Iberia Plus"
+  "link_nome": "Iberia Plus",
+  "meses": [
+   "2026-11",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-06",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "2008590742-16644",
@@ -7557,7 +10714,11 @@
   "programa": "LATAM Pass",
   "ida": "23.140 milhas + Taxas",
   "volta": "23.140 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
  },
  {
   "id": "3761373661-10520",
@@ -7571,7 +10732,10 @@
   "programa": "Azul Fidelidade",
   "ida": "27.000 milhas + Taxas",
   "volta": "27.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10519",
@@ -7585,7 +10749,10 @@
   "programa": "LATAM Pass",
   "ida": "17.800 milhas + Taxas",
   "volta": "17.800 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
  },
  {
   "id": "2008590742-16643",
@@ -7599,7 +10766,10 @@
   "programa": "LATAM Pass",
   "ida": "70.200 milhas + Taxas",
   "volta": "70.200 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10518",
@@ -7613,7 +10783,11 @@
   "programa": "Smiles",
   "ida": "9.900 milhas + R$ 62,62 de taxas",
   "volta": "9.900 milhas + R$ 62,14 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16642",
@@ -7627,7 +10801,12 @@
   "programa": "Smiles",
   "ida": "37.500 milhas + Taxas",
   "volta": "37.500 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16641",
@@ -7641,7 +10820,11 @@
   "programa": "Smiles",
   "ida": "43.500 milhas + Taxas",
   "volta": "41.000 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
  },
  {
   "id": "2008590742-16640",
@@ -7655,7 +10838,10 @@
   "programa": "LATAM Pass",
   "ida": "42.800 milhas + Taxas",
   "volta": "42.800 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10517",
@@ -7669,7 +10855,14 @@
   "programa": "LATAM Pass",
   "ida": "A partir de 10.918 milhas",
   "volta": "A partir de 10.918 milhas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16639",
@@ -7683,7 +10876,17 @@
   "programa": "TAP Miles&Go",
   "ida": "A partir de 38.000 milhas",
   "volta": "A partir de 38.000 milhas",
-  "link_nome": "TAP Miles&Go"
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09"
+  ]
  },
  {
   "id": "3761373661-10516",
@@ -7697,7 +10900,13 @@
   "programa": "LATAM Pass",
   "ida": "A partir de 2.535 milhas",
   "volta": "A partir de 2.535 milhas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "2008590742-16638",
@@ -7711,7 +10920,10 @@
   "programa": "Smiles",
   "ida": "27.500 milhas + Taxas",
   "volta": "27.500 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-12"
+  ]
  },
  {
   "id": "3761373661-10515",
@@ -7725,7 +10937,10 @@
   "programa": "LATAM Pass",
   "ida": "21.500 milhas + Taxas",
   "volta": "21.500 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10514",
@@ -7739,7 +10954,10 @@
   "programa": "Azul Fidelidade",
   "ida": "14.000 milhas + Taxas",
   "volta": "14.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "3761373661-10513",
@@ -7753,7 +10971,11 @@
   "programa": "LATAM Pass",
   "ida": "24.600 milhas + Taxas",
   "volta": "24.600 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "3761373661-10512",
@@ -7767,7 +10989,10 @@
   "programa": "Smiles",
   "ida": "14.900 milhas + R$ 35,75 de taxas",
   "volta": "14.900 milhas + R$ 55,62 de taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
  },
  {
   "id": "2361370250-7099",
@@ -7781,7 +11006,10 @@
   "programa": "Aeroplan",
   "ida": "80.000 milhas + Taxas",
   "volta": "",
-  "link_nome": "Aeroplan"
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "2008590742-16637",
@@ -7795,7 +11023,10 @@
   "programa": "LATAM Pass",
   "ida": "69.600 milhas + Taxas",
   "volta": "69.600 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04"
+  ]
  },
  {
   "id": "3761373661-10511",
@@ -7809,7 +11040,15 @@
   "programa": "Smiles",
   "ida": "11.400 milhas + Taxas",
   "volta": "11.400 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16636",
@@ -7823,7 +11062,15 @@
   "programa": "LATAM Pass",
   "ida": "A partir de 28.324 milhas",
   "volta": "A partir de 28.324 milhas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16635",
@@ -7837,7 +11084,10 @@
   "programa": "Smiles",
   "ida": "22.000 milhas + R$ 108,17 de taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "2008590742-16634",
@@ -7851,7 +11101,10 @@
   "programa": "Smiles",
   "ida": "22.000 milhas + R$ 108,17 de taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "2361370250-7098",
@@ -7865,7 +11118,12 @@
   "programa": "LATAM Pass",
   "ida": "157.900 milhas + R$ 111,74",
   "volta": "150.950 milhas + R$ 255,75",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "2008590742-16633",
@@ -7879,7 +11137,14 @@
   "programa": "Azul pelo Mundo",
   "ida": "A partir de 16.000 milhas",
   "volta": "A partir de 16.000 milhas",
-  "link_nome": "Azul pelo Mundo"
+  "link_nome": "Azul pelo Mundo",
+  "meses": [
+   "2026-12",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
  },
  {
   "id": "3761373661-10510",
@@ -7893,7 +11158,13 @@
   "programa": "LATAM Pass",
   "ida": "11.774 milhas",
   "volta": "11.774 milhas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10509",
@@ -7907,7 +11178,11 @@
   "programa": "LATAM Pass",
   "ida": "12.896 milhas",
   "volta": "12.896 milhas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "2008590742-16632",
@@ -7921,7 +11196,10 @@
   "programa": "Azul Fidelidade",
   "ida": "A partir de 67.900 milhas",
   "volta": "A partir de 67.900 milhas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "3761373661-10508",
@@ -7935,7 +11213,12 @@
   "programa": "LATAM Pass",
   "ida": "A partir de 9.008 milhas",
   "volta": "A partir de 9.008 milhas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10507",
@@ -7949,7 +11232,10 @@
   "programa": "LATAM Pass",
   "ida": "8.000 milhas + Taxas",
   "volta": "8.000 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02"
+  ]
  },
  {
   "id": "2008590742-16631",
@@ -7963,7 +11249,10 @@
   "programa": "LATAM Pass",
   "ida": "74.700 milhas + Taxas",
   "volta": "74.700 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
  },
  {
   "id": "robo-FOR-MAD-iberia-business",
@@ -7978,7 +11267,14 @@
   "programa": "Avios",
   "ida": "40.500 Avios + taxas",
   "volta": "40.500 Avios + taxas",
-  "link_nome": "Avios"
+  "link_nome": "Avios",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-03",
+   "2027-10",
+   "2027-11"
+  ]
  },
  {
   "id": "3761373661-10506",
@@ -7992,7 +11288,12 @@
   "programa": "LATAM Pass",
   "ida": "A partir de 6.815 milhas",
   "volta": "A partir de 6.815 milhas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "1290836068-8057",
@@ -8045,7 +11346,10 @@
   "programa": "LATAM Pass",
   "ida": "46.600 milhas + Taxas",
   "volta": "46.600 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "3761373661-10505",
@@ -8059,7 +11363,14 @@
   "programa": "Smiles",
   "ida": "22.000 milhas + Taxas",
   "volta": "22.000 milhas + Taxas",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10504",
@@ -8073,7 +11384,11 @@
   "programa": "Azul Fidelidade",
   "ida": "15.000 milhas + Taxas",
   "volta": "15.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "2361370250-7097",
@@ -8087,7 +11402,11 @@
   "programa": "Smiles",
   "ida": "208.900 milhas + R$ 402,80",
   "volta": "221.700 milhas + R$ 258,28",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-06"
+  ]
  },
  {
   "id": "3761373661-10503",
@@ -8101,7 +11420,13 @@
   "programa": "Azul Fidelidade",
   "ida": "12.000 milhas + Taxas",
   "volta": "12.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10502",
@@ -8115,7 +11440,13 @@
   "programa": "Azul Fidelidade",
   "ida": "12.000 milhas + Taxas",
   "volta": "12.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "3761373661-10501",
@@ -8129,7 +11460,10 @@
   "programa": "LATAM Pass",
   "ida": "8.900 milhas + Taxas",
   "volta": "8.900 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04"
+  ]
  },
  {
   "id": "2008590742-16629",
@@ -8143,7 +11477,11 @@
   "programa": "LATAM Pass",
   "ida": "37.800 milhas + Taxas",
   "volta": "37.800 milhas + Taxas",
-  "link_nome": "LATAM Pass"
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "seats-smiles-GRU-CDG-eco",
@@ -8158,7 +11496,11 @@
   "programa": "Smiles",
   "ida": "140.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2026-12"
+  ]
  },
  {
   "id": "1290836068-8037",
@@ -8217,7 +11559,10 @@
   "programa": "Azul Fidelidade",
   "ida": "85.000 pontos + taxas",
   "volta": "",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "seats-smiles-GIG-CDG-eco",
@@ -8232,7 +11577,11 @@
   "programa": "Smiles",
   "ida": "136.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2026-12"
+  ]
  },
  {
   "id": "seats-smiles-GRU-LHR-eco",
@@ -8247,7 +11596,11 @@
   "programa": "Smiles",
   "ida": "139.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2026-12"
+  ]
  },
  {
   "id": "1290836068-8025",
@@ -8287,7 +11640,11 @@
   "programa": "Smiles",
   "ida": "91.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2026-12"
+  ]
  },
  {
   "id": "seats-qatar-GIG-MAD-eco",
@@ -8302,7 +11659,10 @@
   "programa": "Qatar Privilege Club",
   "ida": "25.750 Avios + taxas",
   "volta": "",
-  "link_nome": "Qatar Privilege Club"
+  "link_nome": "Qatar Privilege Club",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "seats-smiles-GIG-MIA-eco",
@@ -8317,7 +11677,11 @@
   "programa": "Smiles",
   "ida": "81.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2026-12"
+  ]
  },
  {
   "id": "seats-smiles-GRU-DFW-eco",
@@ -8332,7 +11696,10 @@
   "programa": "Smiles",
   "ida": "100.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "1290836068-7989",
@@ -8372,7 +11739,11 @@
   "programa": "Smiles",
   "ida": "67.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2026-12"
+  ]
  },
  {
   "id": "seats-smiles-SSA-PTY-eco",
@@ -8387,7 +11758,10 @@
   "programa": "Smiles",
   "ida": "68.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "seats-smiles-GIG-JFK-exe",
@@ -8402,7 +11776,10 @@
   "programa": "Smiles",
   "ida": "223.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "seats-smiles-SSA-CDG-eco",
@@ -8417,7 +11794,11 @@
   "programa": "Smiles",
   "ida": "118.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2026-12"
+  ]
  },
  {
   "id": "seats-qatar-GIG-LHR-eco",
@@ -8432,7 +11813,10 @@
   "programa": "Qatar Privilege Club",
   "ida": "38.500 Avios + taxas",
   "volta": "",
-  "link_nome": "Qatar Privilege Club"
+  "link_nome": "Qatar Privilege Club",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "seats-qatar-GRU-LHR-eco",
@@ -8447,7 +11831,11 @@
   "programa": "Qatar Privilege Club",
   "ida": "38.500 Avios + taxas",
   "volta": "",
-  "link_nome": "Qatar Privilege Club"
+  "link_nome": "Qatar Privilege Club",
+  "meses": [
+   "2026-12",
+   "2027-02"
+  ]
  },
  {
   "id": "seats-smiles-GRU-JFK-eco",
@@ -8462,7 +11850,11 @@
   "programa": "Smiles",
   "ida": "78.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2026-12"
+  ]
  },
  {
   "id": "seats-smiles-GIG-JFK-eco",
@@ -8477,7 +11869,11 @@
   "programa": "Smiles",
   "ida": "79.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2026-12"
+  ]
  },
  {
   "id": "seats-smiles-GRU-MIA-eco",
@@ -8492,7 +11888,10 @@
   "programa": "Smiles",
   "ida": "80.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "seats-azul-REC-MAD-eco",
@@ -8507,7 +11906,10 @@
   "programa": "Azul Fidelidade",
   "ida": "123.000 pontos + taxas",
   "volta": "",
-  "link_nome": "Azul Fidelidade"
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "1290836068-7972",
@@ -8565,7 +11967,10 @@
   "programa": "Smiles",
   "ida": "105.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "seats-qatar-BSB-LIM-eco",
@@ -8580,7 +11985,12 @@
   "programa": "Qatar Privilege Club",
   "ida": "11.000 Avios + taxas",
   "volta": "",
-  "link_nome": "Qatar Privilege Club"
+  "link_nome": "Qatar Privilege Club",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01"
+  ]
  },
  {
   "id": "seats-qatar-GRU-BOG-eco",
@@ -8595,7 +12005,14 @@
   "programa": "Qatar Privilege Club",
   "ida": "13.000 Avios + taxas",
   "volta": "",
-  "link_nome": "Qatar Privilege Club"
+  "link_nome": "Qatar Privilege Club",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "seats-qatar-GIG-LIM-eco",
@@ -8610,7 +12027,13 @@
   "programa": "Qatar Privilege Club",
   "ida": "13.000 Avios + taxas",
   "volta": "",
-  "link_nome": "Qatar Privilege Club"
+  "link_nome": "Qatar Privilege Club",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02"
+  ]
  },
  {
   "id": "seats-qatar-GRU-LIM-eco",
@@ -8625,7 +12048,14 @@
   "programa": "Qatar Privilege Club",
   "ida": "13.000 Avios + taxas",
   "volta": "",
-  "link_nome": "Qatar Privilege Club"
+  "link_nome": "Qatar Privilege Club",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "seats-qatar-POA-LIM-eco",
@@ -8640,7 +12070,13 @@
   "programa": "Qatar Privilege Club",
   "ida": "13.000 Avios + taxas",
   "volta": "",
-  "link_nome": "Qatar Privilege Club"
+  "link_nome": "Qatar Privilege Club",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
  },
  {
   "id": "seats-iberia-GIG-MAD-eco",
@@ -8655,7 +12091,12 @@
   "programa": "Iberia Plus",
   "ida": "39.000 Avios + taxas",
   "volta": "",
-  "link_nome": "Iberia Plus"
+  "link_nome": "Iberia Plus",
+  "meses": [
+   "2026-12",
+   "2027-04",
+   "2027-05"
+  ]
  },
  {
   "id": "seats-iberia-FOR-MAD-eco",
@@ -8670,7 +12111,12 @@
   "programa": "Iberia Plus",
   "ida": "16.000 Avios + taxas",
   "volta": "",
-  "link_nome": "Iberia Plus"
+  "link_nome": "Iberia Plus",
+  "meses": [
+   "2026-12",
+   "2027-04",
+   "2027-06"
+  ]
  },
  {
   "id": "seats-smiles-GRU-DFW-exe",
@@ -8685,7 +12131,10 @@
   "programa": "Smiles",
   "ida": "250.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "seats-smiles-GIG-PTY-eco",
@@ -8700,7 +12149,11 @@
   "programa": "Smiles",
   "ida": "70.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2026-12"
+  ]
  },
  {
   "id": "seats-smiles-GIG-DFW-exe",
@@ -8715,7 +12168,11 @@
   "programa": "Smiles",
   "ida": "254.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2026-12"
+  ]
  },
  {
   "id": "seats-iberia-REC-MAD-eco",
@@ -8730,7 +12187,11 @@
   "programa": "Iberia Plus",
   "ida": "25.000 Avios + taxas",
   "volta": "",
-  "link_nome": "Iberia Plus"
+  "link_nome": "Iberia Plus",
+  "meses": [
+   "2026-12",
+   "2027-04"
+  ]
  },
  {
   "id": "seats-smiles-GIG-MIA-exe",
@@ -8745,7 +12206,11 @@
   "programa": "Smiles",
   "ida": "281.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-11",
+   "2026-12"
+  ]
  },
  {
   "id": "seats-smiles-GRU-JFK-exe",
@@ -8760,7 +12225,10 @@
   "programa": "Smiles",
   "ida": "248.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles"
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "1290836068-7870",
