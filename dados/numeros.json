@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T15:13:11.281738Z",
+ "atualizado": "2026-11-30T15:19:24.062255Z",
  "dias": 30,
  "passagens": 5099,
  "promocoes": 296,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1295,
+  "passagens": 1291,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -590,19 +590,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-10215",
-    "origem": "Porto Alegre",
-    "origem_iata": "POA",
-    "destino": "Pelotas",
-    "destino_iata": "PET",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-11-23T15:19:08Z",
-    "milhas": 4000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-10469",
     "origem": "Vitória",
     "origem_iata": "VIX",
@@ -937,6 +924,19 @@
     "programa": "Azul Fidelidade",
     "data": "2026-11-27T19:01:25Z",
     "milhas": 8000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-10231",
+    "origem": "Brasília",
+    "origem_iata": "BSB",
+    "destino": "Recife",
+    "destino_iata": "REC",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-11-23T16:14:42Z",
+    "milhas": 8260,
     "nivel": "",
     "regiao": "brasil"
    },
