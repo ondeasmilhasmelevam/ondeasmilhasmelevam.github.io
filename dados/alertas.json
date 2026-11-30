@@ -1,5 +1,50 @@
 [
  {
+  "id": "1290836068-8138",
+  "data": "2026-11-30T12:53:42Z",
+  "tipo": "promocao",
+  "titulo": "TRANSFIRA PONTOS UAU CAIXA PARA O AZUL FIDELIDADE COM ATÉ 120% DE BÔNUS E PONTOS EXTRAS",
+  "ultimo_dia": true,
+  "selo": "",
+  "resumo": "Transfira pontos Uau CAIXA para o Azul Fidelidade com até 120% de bônus e receba 2.000 pontos extras na primeira transferência.",
+  "detalhes": [
+   "60% de bônus para demais clientes Azul Fidelidade.",
+   "90% de bônus para assinantes do Clube Azul.",
+   "+ 2.000 pontos Azul extras na primeira transferência.",
+   "95% de bônus para Clube Azul ativo de 6 a 11 meses.",
+   "100% de bônus para Clube Azul ativo de 12 a 35 meses.",
+   "110% de bônus para Clube Azul ativo de 36 a 59 meses.",
+   "120% de bônus para Clube Azul ativo há 60 meses ou mais."
+  ],
+  "parceiros": "Uau CAIXA, Azul Fidelidade",
+  "validade": "30/11/2026",
+  "links": [
+   "https://www.voeazul.com.br/br/pt/ofertas/caixa"
+  ],
+  "ate": "2026-11-30T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8137",
+  "data": "2026-11-30T12:53:38Z",
+  "tipo": "promocao",
+  "titulo": "GENEBRA A PARTIR DE 61.189 MIL LATAM Pass + TAXAS",
+  "ultimo_dia": true,
+  "selo": "",
+  "resumo": "Disponibilidade de bilhetes de ida e volta de São Paulo (GRU) para Genebra (GVA) a partir de 61.189 milhas LATAM Pass + taxas por trecho. Voos operados pela LATAM Airlines na classe econômica. Volta disponível apenas para assinantes.",
+  "detalhes": [
+   "valor: 61.189 milhas LATAM Pass por trecho",
+   "taxas adicionais aplicáveis ao valor das milhas para o trecho",
+   "volta disponível apenas para assinantes",
+   "São Paulo (GRU) x Genebra (GVA) economica a partir de 61.189 milhas o trecho"
+  ],
+  "parceiros": "LATAM Pass",
+  "validade": "",
+  "links": [
+   "https://link.dia23.com.br/r/KYY3S7d"
+  ],
+  "ate": ""
+ },
+ {
   "id": "3761373661-10748",
   "data": "2026-11-30T12:51:26Z",
   "origem": "Goiânia",
@@ -12880,24 +12925,6 @@
   "volta": "70.200 milhas + Taxas",
   "link_nome": "LATAM Pass",
   "meses": [
-   "2027-04"
-  ]
- },
- {
-  "id": "3761373661-10518",
-  "data": "2026-11-27T12:52:48Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "SDU",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "9.900 milhas + R$ 62,62 de taxas",
-  "volta": "9.900 milhas + R$ 62,14 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
    "2027-04"
   ]
  },
