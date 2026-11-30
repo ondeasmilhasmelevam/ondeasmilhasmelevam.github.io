@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-11-30T11:54:52.612568Z",
+ "atualizado": "2026-11-30T12:02:21.757054Z",
  "dias": 30,
- "passagens": 5018,
+ "passagens": 5025,
  "promocoes": 294,
  "destinos": 188,
- "executiva": 993,
+ "executiva": 995,
  "destaques": [
   {
    "id": "seats-iberia-REC-MAD-eco",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1266,
+  "passagens": 1270,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -145,18 +145,18 @@
     "foto": "img/rotas/MAO-PTY.jpg"
    },
    {
-    "id": "2361370250-7138",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
+    "id": "2361370250-7218",
+    "origem": "Manaus",
+    "origem_iata": "MAO",
     "destino": "Miami",
     "destino_iata": "MIA",
     "cabine": "Executiva",
-    "programa": "Smiles",
-    "data": "2026-11-28T12:03:25Z",
-    "milhas": 166500,
+    "programa": "GOL Smiles",
+    "data": "2026-11-30T12:01:27Z",
+    "milhas": 124800,
     "nivel": "espetacular",
     "grupo": "Executiva",
-    "foto": "img/rotas/GRU-MIA.jpg"
+    "foto": "img/rotas/MAO-MIA.jpg"
    }
   ],
   "candidatas": [
@@ -941,15 +941,15 @@
     "regiao": "brasil"
    },
    {
-    "id": "2361370250-7138",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
+    "id": "2361370250-7218",
+    "origem": "Manaus",
+    "origem_iata": "MAO",
     "destino": "Miami",
     "destino_iata": "MIA",
     "cabine": "Executiva",
-    "programa": "Smiles",
-    "data": "2026-11-28T12:03:25Z",
-    "milhas": 166500,
+    "programa": "GOL Smiles",
+    "data": "2026-11-30T12:01:27Z",
+    "milhas": 124800,
     "nivel": "espetacular",
     "regiao": "america-do-norte"
    },
