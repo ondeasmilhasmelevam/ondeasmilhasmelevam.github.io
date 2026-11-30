@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-11-30T17:58:25.960210Z",
+ "atualizado": "2026-11-30T18:05:17.268370Z",
  "dias": 30,
- "passagens": 5134,
+ "passagens": 5140,
  "promocoes": 296,
  "destinos": 189,
  "executiva": 1009,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1253,
+  "passagens": 1259,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -317,6 +317,19 @@
     "regiao": "america-do-sul"
    },
    {
+    "id": "2008590742-16917",
+    "origem": "Manaus",
+    "origem_iata": "MAO",
+    "destino": "Bogotá",
+    "destino_iata": "BOG",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-11-30T18:00:40Z",
+    "milhas": 18400,
+    "nivel": "muito bom",
+    "regiao": "america-do-sul"
+   },
+   {
     "id": "2008590742-16635",
     "origem": "Florianópolis",
     "origem_iata": "FLN",
@@ -352,19 +365,6 @@
     "programa": "LATAM Pass",
     "data": "2026-11-30T14:56:04Z",
     "milhas": 27330,
-    "nivel": "muito bom",
-    "regiao": "america-do-sul"
-   },
-   {
-    "id": "2008590742-16603",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Bogotá",
-    "destino_iata": "BOG",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-11-26T18:36:55Z",
-    "milhas": 43700,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
    },
