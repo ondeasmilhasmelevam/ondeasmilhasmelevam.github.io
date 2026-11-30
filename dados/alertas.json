@@ -1,5 +1,25 @@
 [
  {
+  "id": "seats-qatar-GRU-LHR-eco",
+  "data": "2026-11-30T15:56:30.417272Z",
+  "fonte": "seats.aero",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Londres",
+  "destino_iata": "LHR",
+  "companhia": "British Airways / LATAM / Qatar Airways",
+  "cabine": "Econômica",
+  "programa": "Qatar Privilege Club",
+  "ida": "31.000 Avios + taxas",
+  "volta": "",
+  "link_nome": "Qatar Privilege Club",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-02"
+  ]
+ },
+ {
   "id": "3761373661-10785",
   "data": "2026-11-30T15:42:33Z",
   "origem": "Manaus",
@@ -9991,24 +10011,6 @@
   ]
  },
  {
-  "id": "seats-azul-VCP-MAD-eco",
-  "data": "2026-11-28T00:50:48.716838Z",
-  "fonte": "seats.aero",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "63.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-smiles-FLN-PTY-eco",
   "data": "2026-11-28T00:50:48.716838Z",
   "fonte": "seats.aero",
@@ -10022,6 +10024,24 @@
   "ida": "97.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "seats-azul-VCP-MAD-eco",
+  "data": "2026-11-28T00:50:48.716838Z",
+  "fonte": "seats.aero",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "125.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
   "meses": [
    "2026-12"
   ]
@@ -12998,14 +13018,13 @@
   "origem_iata": "GRU",
   "destino": "Paris",
   "destino_iata": "CDG",
-  "companhia": "Air France / Aerolíneas Argentinas / Royal Air Maroc",
+  "companhia": "American / Air France / Aerolíneas Argentinas",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "140.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "meses": [
-   "2026-11",
    "2026-12"
   ]
  },
@@ -13105,7 +13124,6 @@
   "volta": "",
   "link_nome": "Smiles",
   "meses": [
-   "2026-11",
    "2026-12"
   ]
  },
@@ -13234,6 +13252,24 @@
   "ate": "2026-11-30T23:59:59-03:00"
  },
  {
+  "id": "seats-iberia-GRU-MAD-eco",
+  "data": "2026-11-24T10:53:09.251786Z",
+  "fonte": "seats.aero",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "Iberia / LATAM",
+  "cabine": "Econômica",
+  "programa": "Iberia Plus",
+  "ida": "39.000 Avios + taxas",
+  "volta": "",
+  "link_nome": "Iberia Plus",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "seats-smiles-GRU-PTY-eco",
   "data": "2026-11-24T05:14:21.927392Z",
   "fonte": "seats.aero",
@@ -13277,13 +13313,14 @@
   "origem_iata": "GIG",
   "destino": "Nova York",
   "destino_iata": "JFK",
-  "companhia": "American / Avianca",
+  "companhia": "American",
   "cabine": "Executiva",
   "programa": "Smiles",
   "ida": "223.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "meses": [
+   "2026-11",
    "2026-12"
   ]
  },
@@ -13302,7 +13339,6 @@
   "volta": "",
   "link_nome": "Smiles",
   "meses": [
-   "2026-11",
    "2026-12"
   ]
  },
@@ -13322,25 +13358,6 @@
   "link_nome": "Qatar Privilege Club",
   "meses": [
    "2026-12"
-  ]
- },
- {
-  "id": "seats-qatar-GRU-LHR-eco",
-  "data": "2026-11-24T00:18:59.188401Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Londres",
-  "destino_iata": "LHR",
-  "companhia": "British Airways / Qatar Airways",
-  "cabine": "Econômica",
-  "programa": "Qatar Privilege Club",
-  "ida": "38.500 Avios + taxas",
-  "volta": "",
-  "link_nome": "Qatar Privilege Club",
-  "meses": [
-   "2026-12",
-   "2027-02"
   ]
  },
  {
@@ -13389,30 +13406,12 @@
   "origem_iata": "GRU",
   "destino": "Miami",
   "destino_iata": "MIA",
-  "companhia": "American / Avianca / Copa",
+  "companhia": "American / Avianca / GOL",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "80.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "seats-azul-REC-MAD-eco",
-  "data": "2026-11-23T17:36:47.175604Z",
-  "fonte": "seats.aero",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "123.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
   "meses": [
    "2026-12"
   ]
@@ -13573,7 +13572,7 @@
   "origem_iata": "GIG",
   "destino": "Madrid",
   "destino_iata": "MAD",
-  "companhia": "Iberia / LATAM",
+  "companhia": "British Airways / Iberia / LATAM",
   "cabine": "Econômica",
   "programa": "Iberia Plus",
   "ida": "39.000 Avios + taxas",
@@ -13581,6 +13580,7 @@
   "link_nome": "Iberia Plus",
   "meses": [
    "2026-12",
+   "2027-03",
    "2027-04",
    "2027-05"
   ]
