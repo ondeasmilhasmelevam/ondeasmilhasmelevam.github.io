@@ -1,5 +1,179 @@
 [
  {
+  "id": "3761373661-10771",
+  "data": "2026-11-30T14:11:36Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "Fortaleza",
+  "destino_iata": "FOR",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "24.400 milhas + Taxas",
+  "volta": "24.400 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-16881",
+  "data": "2026-11-30T14:11:17Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Barcelona",
+  "destino_iata": "BCN",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "73.710 milhas + Taxas",
+  "volta": "66.400 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3761373661-10770",
+  "data": "2026-11-30T14:11:13Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "18.900 milhas + Taxas",
+  "volta": "18.900 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-10769",
+  "data": "2026-11-30T14:11:07Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 milhas + Taxas",
+  "volta": "18.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2008590742-16880",
+  "data": "2026-11-30T14:11:02Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "Joanesburgo",
+  "destino_iata": "JNB",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "75.000 milhas + Taxas",
+  "volta": "75.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07"
+  ]
+ },
+ {
+  "id": "3761373661-10768",
+  "data": "2026-11-30T14:10:58Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "Palmas",
+  "destino_iata": "PMW",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "12.500 milhas + Taxas",
+  "volta": "12.500 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "3761373661-10767",
+  "data": "2026-11-30T14:10:55Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "8.100 milhas + Taxas",
+  "volta": "8.100 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-10766",
+  "data": "2026-11-30T14:10:50Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "Goiânia",
+  "destino_iata": "GYN",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "10.800 milhas + Taxas",
+  "volta": "10.800 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-10765",
+  "data": "2026-11-30T14:10:46Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "9.100 milhas + Taxas",
+  "volta": "9.100 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-05"
+  ]
+ },
+ {
   "id": "3761373661-10764",
   "data": "2026-11-30T14:05:04Z",
   "origem": "Rio de Janeiro",
@@ -12825,23 +12999,6 @@
   "meses": [
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "3761373661-10533",
-  "data": "2026-11-27T14:14:20Z",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Uberlândia",
-  "destino_iata": "UDI",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "9.500 milhas + R$ 62,14 de taxas",
-  "volta": "9.500 milhas + R$ 42,88 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01"
   ]
  },
  {
