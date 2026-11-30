@@ -1,5 +1,66 @@
 [
  {
+  "id": "2008590742-16899",
+  "data": "2026-11-30T16:04:03Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Roma",
+  "destino_iata": "FCO",
+  "companhia": "Latam",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "A partir de 59.553 milhas",
+  "volta": "A partir de 59.553 milhas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2008590742-16898",
+  "data": "2026-11-30T16:03:53Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Genebra",
+  "destino_iata": "GVA",
+  "companhia": "Latam",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "A partir de 61.189 milhas",
+  "volta": "A partir de 61.189 milhas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-16897",
+  "data": "2026-11-30T16:03:42Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Frankfurt",
+  "destino_iata": "FRA",
+  "companhia": "Latam",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "A partir de 54.808 milhas",
+  "volta": "A partir de 54.808 milhas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07"
+  ]
+ },
+ {
   "id": "seats-qatar-GRU-LHR-eco",
   "data": "2026-11-30T15:56:30.417272Z",
   "fonte": "seats.aero",
@@ -12933,61 +12994,6 @@
   "meses": [
    "2026-12",
    "2027-01"
-  ]
- },
- {
-  "id": "3761373661-10561",
-  "data": "2026-11-27T16:04:21Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Ilhéus",
-  "destino_iata": "IOS",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "11.000 milhas + Taxas",
-  "volta": "11.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-10560",
-  "data": "2026-11-27T16:04:16Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Porto Seguro",
-  "destino_iata": "BPS",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "6.000 milhas + Taxas",
-  "volta": "6.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-05"
-  ]
- },
- {
-  "id": "2008590742-16657",
-  "data": "2026-11-27T16:04:13Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Mendoza",
-  "destino_iata": "MDZ",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "52.500 milhas + Taxas",
-  "volta": "52.500 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
   ]
  },
  {
