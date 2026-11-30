@@ -1,5 +1,103 @@
 [
  {
+  "id": "2361370250-7203",
+  "data": "2026-11-30T11:15:31Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Londres",
+  "destino_iata": "LHR",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "135.000 milhas",
+  "volta": "135.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2008590742-16856",
+  "data": "2026-11-30T11:15:02Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Londres",
+  "destino_iata": "LHR",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Econômica",
+  "programa": "TAP Miles&Go",
+  "ida": "38.000 milhas",
+  "volta": "38.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2361370250-7202",
+  "data": "2026-11-30T11:12:19Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "135.000 milhas",
+  "volta": "135.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2008590742-16855",
+  "data": "2026-11-30T11:11:40Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Econômica",
+  "programa": "TAP Miles&Go",
+  "ida": "38.000 milhas",
+  "volta": "38.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-11",
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "2361370250-7201",
   "data": "2026-11-30T11:06:58Z",
   "origem": "São Paulo",
@@ -11801,62 +11899,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "1290836068-8057",
-  "data": "2026-11-27T11:13:36Z",
-  "tipo": "promocao",
-  "titulo": "ASSINATURA DO CLUBE LIVELO ESPECIAL COM ATÉ 45.000 PONTOS BÔNUS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Assine o Clube Livelo Especial/Essencial e receba até 45.000 pontos bônus divididos ao longo de 12 meses.",
-  "detalhes": [
-   "Cupom: CLUBEMDBF26",
-   "Plano Especial Mensal e Anual: Bonificação total de 45.000 pontos Livelo, dividida em 12 parcelas mensais de 3.750 pontos."
-  ],
-  "parceiros": "Livelo",
-  "validade": "Até durar o estoque",
-  "links": [
-   "https://www.livelo.com.br/clube"
-  ],
-  "ate": ""
- },
- {
-  "id": "1290836068-8056",
-  "data": "2026-11-27T11:13:33Z",
-  "tipo": "promocao",
-  "titulo": "ASSINATURA DO CLUBE LIVELO PREMIUM COM ATÉ 112.000 PONTOS BÔNUS",
-  "ultimo_dia": false,
-  "selo": "Milheiro Normal",
-  "resumo": "Assine o Clube Livelo Premium utilizando o cupom de desconto e acumule até 112.000 pontos bônus adicionais ao longo de 12 meses.",
-  "detalhes": [
-   "Cupom: CLUBEPPBF26",
-   "Plano PREMIUM Mensal: 106.000 pontos bônus no total (12 bonificações de 8.833 pontos).",
-   "Plano PREMIUM Anual: 112.000 pontos bônus no total (12 bonificações de 9.333 pontos)."
-  ],
-  "parceiros": "Livelo",
-  "validade": "Até durar o estoque",
-  "links": [
-   "https://www.livelo.com.br/clube"
-  ],
-  "ate": ""
- },
- {
-  "id": "2008590742-16630",
-  "data": "2026-11-27T11:13:28Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Antofagasta",
-  "destino_iata": "ANF",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "46.600 milhas + Taxas",
-  "volta": "46.600 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2026-12"
   ]
  },
  {
