@@ -13002,24 +13002,6 @@
   ]
  },
  {
-  "id": "seats-smiles-GIG-CDG-eco",
-  "data": "2026-11-26T05:23:27.636161Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "American / Air France / KLM",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "136.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-11"
-  ]
- },
- {
   "id": "seats-smiles-GRU-LHR-eco",
   "data": "2026-11-26T05:23:27.636161Z",
   "fonte": "seats.aero",
@@ -13172,11 +13154,13 @@
   "companhia": "Iberia / LATAM",
   "cabine": "Econômica",
   "programa": "Iberia Plus",
-  "ida": "39.000 Avios + taxas",
+  "ida": "31.250 Avios + taxas",
   "volta": "",
   "link_nome": "Iberia Plus",
   "meses": [
-   "2026-12"
+   "2026-12",
+   "2027-04",
+   "2027-06"
   ]
  },
  {
@@ -13483,7 +13467,7 @@
   "companhia": "British Airways / Iberia / LATAM",
   "cabine": "Econômica",
   "programa": "Iberia Plus",
-  "ida": "39.000 Avios + taxas",
+  "ida": "31.250 Avios + taxas",
   "volta": "",
   "link_nome": "Iberia Plus",
   "meses": [
