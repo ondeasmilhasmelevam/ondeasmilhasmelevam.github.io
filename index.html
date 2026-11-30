@@ -49,7 +49,7 @@
 .sem-entrada #entrada{display:none}
 @media (prefers-reduced-motion:reduce){#entrada{display:none}}
 </style>
-<link rel="stylesheet" href="estilo.css?v=179">
+<link rel="stylesheet" href="estilo.css?v=180">
 </head>
 <body>
 <div id="entrada" aria-hidden="true"><div><img src="img/logo-entrada.webp" alt="" width="148" height="148" fetchpriority="high"></div></div>
@@ -390,6 +390,7 @@
         <input type="search" id="passagens-destino" placeholder="Indo para… ex.: Lisboa" autocomplete="off" aria-label="Indo para" list="passagens-cidades">
         <datalist id="passagens-cidades"></datalist>
         <select id="passagens-programa" aria-label="Programa"><option value="">Todos os programas</option></select>
+        <select id="passagens-mes" aria-label="Mês da viagem"><option value="">Qualquer mês</option></select>
         <select id="passagens-ordem" aria-label="Ordem"><option value="">Mais recentes</option><option value="milhas">Menos milhas</option></select>
         <div class="atalhos" id="passagens-escopo" role="group" aria-label="Nacional ou internacional">
           <button type="button" data-escopo="" aria-pressed="true">Todas</button>
@@ -1860,7 +1861,7 @@
 <script src="planilha.js?v=3"></script>
 <script src="navegacao.js?v=1"></script>
 <script src="programas-base.js?v=3"></script>
-<script src="app.js?v=159"></script>
+<script src="app.js?v=160"></script>
 <script src="interface.js?v=4"></script>
 <script src="funil.js?v=9"></script>
 <script src="conta.js?v=7" defer></script>

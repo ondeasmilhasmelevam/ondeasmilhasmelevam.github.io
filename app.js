@@ -1497,7 +1497,7 @@
   let cidadeSalva = '';
   try { cidadeSalva = localStorage.getItem(CIDADE_CHAVE) || ''; } catch (e) { /* sem armazenamento */ }
   const iatasDaCidade = nome => (CIDADES.find(([n]) => n === nome) || [, []])[1];
-  const filtroPassagem = { tipo: 'passagem', busca: '', destino: '', programa: '', ordem: '', cabine: '', escopo: '', todas: false, cidade: cidadeSalva };
+  const filtroPassagem = { tipo: 'passagem', busca: '', destino: '', programa: '', ordem: '', cabine: '', escopo: '', mes: '', todas: false, cidade: cidadeSalva };
   let passagens = [];
   function haQuanto(ms) {
     const min = Math.max(1, Math.round(ms / 60e3));
@@ -1556,6 +1556,13 @@
     });
     return [...new Set(out)];
   }
+  const mesAtual = () => hojeIso().slice(0, 7);
+  const mesesDe = p => {
+    if (Array.isArray(p.meses)) return p.meses;
+    const c = (httpOk(p.link) ? p : (assinatura().alertas || {})[p.id]) || {};
+    return [...new Set([...(c.datas_ida || []), ...(c.datas_volta || [])].map(d => isoMes(d.mes)).filter(Boolean))];
+  };
+  const nomeMesLongo = m => new Date(`${m}-15T12:00:00Z`).toLocaleDateString('pt-BR', { month: 'long', year: 'numeric', timeZone: 'UTC' });
   const hojeIso = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
   function datasHtml(rotulo, lista, k, busca) {
     if (!lista || !lista.length) return '';
@@ -1595,10 +1602,12 @@
   function datasAbas(completo, consulta = false) {
     const ida = gruposDatas(completo.datas_ida), volta = gruposDatas(completo.datas_volta);
     if (!ida.length) return '';
+    const alvo = filtroPassagem.mes, comeca = gs => Math.max(0, gs.findIndex(g => g.mes === alvo));
+    const abaInicial = alvo && !ida.some(g => g.mes === alvo) && volta.some(g => g.mes === alvo) ? 'volta' : 'ida';
     const nomeMes = m => `${MES3[+m.slice(5, 7) - 1]}/${m.slice(2, 4)}`;
-    const painel = (k, gs) => `<div class="pass-painel" data-painel="${k}"${k === 'volta' ? ' hidden' : ''}>
-          <div class="pass-meses">${gs.map((g, i) => `<button type="button" class="pass-mes${i ? '' : ' on'}" data-mes="${g.mes}" aria-pressed="${!i}">${nomeMes(g.mes)} <small>· ${g.dias.length}</small></button>`).join('')}</div>
-          ${gs.map((g, i) => `<div class="pass-grade" data-grade="${g.mes}"${i ? ' hidden' : ''}>${g.dias.map(n => {
+    const painel = (k, gs, ini = comeca(gs)) => `<div class="pass-painel" data-painel="${k}"${k !== abaInicial ? ' hidden' : ''}>
+          <div class="pass-meses">${gs.map((g, i) => `<button type="button" class="pass-mes${i !== ini ? '' : ' on'}" data-mes="${g.mes}" aria-pressed="${i === ini}">${nomeMes(g.mes)} <small>· ${g.dias.length}</small></button>`).join('')}</div>
+          ${gs.map((g, i) => `<div class="pass-grade" data-grade="${g.mes}"${i !== ini ? ' hidden' : ''}>${g.dias.map(n => {
             const dt = `${g.mes}-${String(n).padStart(2, '0')}`, sem = SEM3[new Date(`${dt}T12:00:00Z`).getUTCDay()];
             const rot = `${k === 'ida' ? 'Ida' : 'Volta'} ${sem} ${dt.slice(8, 10)}/${dt.slice(5, 7)}/${dt.slice(0, 4)}`;
             return consulta ? `<span class="pass-dia pass-dia-ver" aria-label="${rot}">${n}<small>${sem}</small></span>`
@@ -1606,7 +1615,7 @@
           }).join('')}</div>`).join('')}
         </div>`;
     return `<div class="pass-datas-abas">
-        <div class="pass-abas"><button type="button" class="pass-aba on" data-aba="ida" aria-pressed="true">Ida<span></span></button>${volta.length ? '<button type="button" class="pass-aba" data-aba="volta" aria-pressed="false">Volta<span></span></button>' : ''}</div>
+        <div class="pass-abas"><button type="button" class="pass-aba${abaInicial === 'ida' ? ' on' : ''}" data-aba="ida" aria-pressed="${abaInicial === 'ida'}">Ida<span></span></button>${volta.length ? `<button type="button" class="pass-aba${abaInicial === 'volta' ? ' on' : ''}" data-aba="volta" aria-pressed="${abaInicial === 'volta'}">Volta<span></span></button>` : ''}</div>
         ${painel('ida', ida)}${volta.length ? painel('volta', volta) : ''}
       </div>`;
   }
@@ -1921,13 +1930,14 @@
         (!busca || norm([p.origem, p.origem_iata].join(' ')).includes(busca)) &&
         (!f.cidade || iatasDaCidade(f.cidade).includes(p.origem_iata)) &&
         (!destino || norm([p.destino, p.destino_iata].join(' ')).includes(destino)) &&
-        (!f.programa || programaPassagem(p) === f.programa));
+        (!f.programa || programaPassagem(p) === f.programa) &&
+        (!f.mes || mesesDe(p).includes(f.mes)));
     if (!promo && f.ordem === 'milhas') lista.sort((a, b) => milhasDe(a) - milhasDe(b));
     const mostrar = f.todas ? lista : lista.slice(0, POR_VEZ);
     $('#lista-passagens').innerHTML = mostrar.map(p => promo ? promocaoHtml(p, agora) : passagemHtml(p, agora)).join('');
     if (promo) $('#pass-credito').hidden = true;
     else { buscarFotos(); preencherFiltros(doTipo); }
-    ['#passagens-escopo', '#passagens-cabine', '#passagens-destino', '#passagens-programa', '#passagens-ordem', '#passagens-cidade'].forEach(id => { $(id).hidden = promo; });
+    ['#passagens-escopo', '#passagens-cabine', '#passagens-destino', '#passagens-programa', '#passagens-mes', '#passagens-ordem', '#passagens-cidade'].forEach(id => { $(id).hidden = promo; });
     const campo = $('#passagens-busca');
     campo.placeholder = promo ? 'Buscar programa ou loja, ex.: Livelo' : 'Saindo de… ex.: GRU';
     campo.setAttribute('aria-label', campo.placeholder.replace(/, ex\..*/, ''));
@@ -1943,7 +1953,7 @@
     const btn = $('#mais-passagens');
     btn.hidden = lista.length <= POR_VEZ;
     btn.textContent = f.todas ? 'Mostrar menos' : `Ver todas as ${lista.length} ${promo ? 'promoções' : 'passagens'}`;
-    if (!promo) window.oammlNavegacao?.salvar('passagens', { origem: f.busca, destino: f.destino, cidade: f.cidade, programa: f.programa, ordem: f.ordem, cabine: f.cabine, escopo: f.escopo });
+    if (!promo) window.oammlNavegacao?.salvar('passagens', { origem: f.busca, destino: f.destino, cidade: f.cidade, programa: f.programa, ordem: f.ordem, cabine: f.cabine, escopo: f.escopo, mes: f.mes });
   }
   // Opções dos filtros a partir das passagens no ar (cidades para sugerir e programas).
   function preencherFiltros(lista) {
@@ -1965,6 +1975,15 @@
     const htmlProgramas = `<option value="">Todos os programas</option>${programas.map(x => `<option value="${esc(x)}"${x === filtroPassagem.programa ? ' selected' : ''}>${esc(x)}${lista.some(p => programaPassagem(p) === x) ? '' : ' · sem alerta agora'}</option>`).join('')}`;
     const sel = $('#passagens-programa');
     if (sel.innerHTML !== htmlProgramas) sel.innerHTML = htmlProgramas;
+    // Meses com passagem agora (ida ou volta), com quantas; o ano só no nome, nunca dois "maio".
+    const desde = mesAtual(), porMes = new Map();
+    lista.forEach(p => mesesDe(p).filter(m => m >= desde).forEach(m => porMes.set(m, (porMes.get(m) || 0) + 1)));
+    if (filtroPassagem.mes && !porMes.has(filtroPassagem.mes)) porMes.set(filtroPassagem.mes, 0);
+    const htmlMeses = `<option value="">Qualquer mês</option>${[...porMes].sort((a, b) => a[0].localeCompare(b[0]))
+      .map(([m, k]) => `<option value="${m}"${m === filtroPassagem.mes ? ' selected' : ''}>${esc(nomeMesLongo(m))} · ${k}</option>`).join('')}`;
+    const selM = $('#passagens-mes');
+    if (selM.innerHTML !== htmlMeses) selM.innerHTML = htmlMeses;
+    selM.classList.toggle('ativo', !!filtroPassagem.mes);
   }
   // Página de Promoções: as promoções de pontos dos alertas, por programa e por tipo, com a cor do programa.
   const PROGRAMAS_PROMO = [
@@ -2590,6 +2609,7 @@
   $('#passagens-destino').addEventListener('input', e => { filtroPassagem.destino = e.target.value; mostrarPassagens(); });
   $('#passagens-programa').addEventListener('change', e => { filtroPassagem.programa = e.target.value; mostrarPassagens(); });
   $('#passagens-ordem').addEventListener('change', e => { filtroPassagem.ordem = e.target.value; mostrarPassagens(); });
+  $('#passagens-mes').addEventListener('change', e => { filtroPassagem.mes = e.target.value; mostrarPassagens(); });
   $('#passagens-tipo').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.tipo === 'promocao') { location.hash = 'promocoes'; return; } // as promoções têm página própria
@@ -3413,7 +3433,7 @@
     const c = window.oammlNavegacao?.contexto(pagina);
     if (!c) return;
     if (pagina === 'passagens') {
-      Object.assign(filtroPassagem, { tipo: 'passagem', busca: c.origem, destino: c.destino, cidade: c.cidade, programa: programaPassagem({ programa: c.programa }), ordem: c.ordem === 'milhas' ? 'milhas' : '', cabine: ['eco','exe'].includes(c.cabine) ? c.cabine : '', escopo: ['nac','int'].includes(c.escopo) ? c.escopo : '', todas: false });
+      Object.assign(filtroPassagem, { tipo: 'passagem', busca: c.origem, destino: c.destino, cidade: c.cidade, programa: programaPassagem({ programa: c.programa }), ordem: c.ordem === 'milhas' ? 'milhas' : '', cabine: ['eco','exe'].includes(c.cabine) ? c.cabine : '', escopo: ['nac','int'].includes(c.escopo) ? c.escopo : '', mes: /^\d{4}-\d{2}$/.test(c.mes || '') ? c.mes : '', todas: false });
       [['#passagens-busca','busca'],['#passagens-destino','destino'],['#passagens-cidade','cidade'],['#passagens-programa','programa'],['#passagens-ordem','ordem']].forEach(([id,k]) => { $(id).value = filtroPassagem[k]; });
       [['#passagens-escopo','escopo'],['#passagens-cabine','cabine']].forEach(([id,k]) => $(id).querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset[k] === filtroPassagem[k]))));
       mostrarPassagens();
