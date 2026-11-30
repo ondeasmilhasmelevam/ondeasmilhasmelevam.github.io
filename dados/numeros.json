@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-11-30T16:41:00.921463Z",
+ "atualizado": "2026-11-30T16:47:09.315517Z",
  "dias": 30,
- "passagens": 5113,
+ "passagens": 5115,
  "promocoes": 296,
  "destinos": 189,
  "executiva": 1009,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1265,
+  "passagens": 1257,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -278,6 +278,19 @@
     "regiao": "caribe"
    },
    {
+    "id": "2008590742-16902",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Punta del Este",
+    "destino_iata": "PDP",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-11-30T16:42:52Z",
+    "milhas": 13500,
+    "nivel": "muito bom",
+    "regiao": "america-do-sul"
+   },
+   {
     "id": "2008590742-16767",
     "origem": "Florianópolis",
     "origem_iata": "FLN",
@@ -287,19 +300,6 @@
     "programa": "LATAM Pass",
     "data": "2026-11-28T18:27:38Z",
     "milhas": 14435,
-    "nivel": "muito bom",
-    "regiao": "america-do-sul"
-   },
-   {
-    "id": "2008590742-16656",
-    "origem": "Porto Alegre",
-    "origem_iata": "POA",
-    "destino": "Punta del Este",
-    "destino_iata": "PDP",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-11-27T15:49:50Z",
-    "milhas": 15000,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
    },
@@ -785,6 +785,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "3761373661-10792",
+    "origem": "Fortaleza",
+    "origem_iata": "FOR",
+    "destino": "Recife",
+    "destino_iata": "REC",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-11-30T16:42:31Z",
+    "milhas": 7000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-10617",
     "origem": "São Paulo",
     "origem_iata": "CGH",
@@ -924,19 +937,6 @@
     "programa": "Smiles",
     "data": "2026-11-27T16:25:30Z",
     "milhas": 7900,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "2008590742-16684",
-    "origem": "Belo Horizonte",
-    "origem_iata": "CNF",
-    "destino": "Uberlândia",
-    "destino_iata": "UDI",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-11-27T19:01:25Z",
-    "milhas": 8000,
     "nivel": "",
     "regiao": "brasil"
    },
