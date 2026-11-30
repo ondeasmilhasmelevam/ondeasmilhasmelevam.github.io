@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-11-30T11:41:25.010090Z",
+ "atualizado": "2026-11-30T11:47:45.942414Z",
  "dias": 30,
- "passagens": 5009,
+ "passagens": 5012,
  "promocoes": 294,
  "destinos": 188,
- "executiva": 988,
+ "executiva": 990,
  "destaques": [
   {
    "id": "seats-iberia-REC-MAD-eco",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1257,
+  "passagens": 1260,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -954,6 +954,19 @@
     "regiao": "america-do-norte"
    },
    {
+    "id": "2361370250-7213",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Dallas",
+    "destino_iata": "DFW",
+    "cabine": "Executiva",
+    "programa": "GOL Smiles",
+    "data": "2026-11-30T11:45:15Z",
+    "milhas": 198000,
+    "nivel": "espetacular",
+    "regiao": "america-do-norte"
+   },
+   {
     "id": "2361370250-7097",
     "origem": "Rio de Janeiro",
     "origem_iata": "GIG",
@@ -1030,19 +1043,6 @@
     "milhas": 197280,
     "nivel": "muito bom",
     "regiao": "europa"
-   },
-   {
-    "id": "robo-GIG-DFW-smiles-business",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Dallas",
-    "destino_iata": "DFW",
-    "cabine": "Executiva",
-    "programa": "Smiles",
-    "data": "2026-11-28T00:16:39.430575Z",
-    "milhas": 254000,
-    "nivel": "muito bom",
-    "regiao": "america-do-norte"
    },
    {
     "id": "2361370250-7011",

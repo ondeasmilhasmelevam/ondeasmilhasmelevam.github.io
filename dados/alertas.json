@@ -1,5 +1,60 @@
 [
  {
+  "id": "2361370250-7213",
+  "data": "2026-11-30T11:45:15Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Dallas",
+  "destino_iata": "DFW",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "198.000 milhas (188.100 no Clube Smiles)",
+  "volta": "",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
+  "id": "3761373661-10726",
+  "data": "2026-11-30T11:43:33Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Londrina",
+  "destino_iata": "LDB",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "4.800 milhas + Taxas",
+  "volta": "4.800 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2361370250-7212",
+  "data": "2026-11-30T11:41:34Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Orlando",
+  "destino_iata": "MCO",
+  "companhia": "GOL + American Airlines",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "192.500 milhas (182.800 no Clube Smiles)",
+  "volta": "",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-09"
+  ]
+ },
+ {
   "id": "3761373661-10725",
   "data": "2026-11-30T11:38:13Z",
   "origem": "Curitiba",
@@ -12278,42 +12333,6 @@
   "volta": "12.896 milhas",
   "link_nome": "LATAM Pass",
   "meses": [
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2008590742-16632",
-  "data": "2026-11-27T11:46:31Z",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "A partir de 67.900 milhas",
-  "volta": "A partir de 67.900 milhas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "3761373661-10508",
-  "data": "2026-11-27T11:46:22Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Imperatriz",
-  "destino_iata": "IMP",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "A partir de 9.008 milhas",
-  "volta": "A partir de 9.008 milhas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-04",
    "2027-05",
    "2027-06"
   ]
