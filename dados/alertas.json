@@ -1,5 +1,62 @@
 [
  {
+  "id": "2361370250-7210",
+  "data": "2026-11-30T11:33:46Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Joanesburgo",
+  "destino_iata": "JNB",
+  "companhia": "South African Airways",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "242.300 milhas + R$ 108,61",
+  "volta": "234.100 milhas + R$ 229,89",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "2361370250-7209",
+  "data": "2026-11-30T11:33:25Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "547.200 milhas (519.800 no Clube Smiles)",
+  "volta": "547.300 milhas (519.900 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-04",
+   "2027-08"
+  ]
+ },
+ {
+  "id": "3761373661-10723",
+  "data": "2026-11-30T11:29:04Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Uberlândia",
+  "destino_iata": "UDI",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "16.100 milhas + Taxas",
+  "volta": "16.100 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "3761373661-10722",
   "data": "2026-11-30T11:28:48Z",
   "origem": "Brasília",
@@ -12217,28 +12274,6 @@
   "link_nome": "LATAM Pass",
   "meses": [
    "2027-03"
-  ]
- },
- {
-  "id": "robo-FOR-MAD-iberia-business",
-  "data": "2026-11-27T11:32:09.881157Z",
-  "fonte": "robo-alertas",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "Iberia",
-  "cabine": "Executiva",
-  "programa": "Avios",
-  "ida": "40.500 Avios + taxas",
-  "volta": "40.500 Avios + taxas",
-  "link_nome": "Avios",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-03",
-   "2027-10",
-   "2027-11"
   ]
  },
  {
