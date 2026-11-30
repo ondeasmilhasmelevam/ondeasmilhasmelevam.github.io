@@ -1,5 +1,19 @@
 [
  {
+  "id": "3761373661-10716",
+  "data": "2026-11-30T02:19:23Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "9.400 milhas + R$ 35,90 de taxas",
+  "volta": "9.500 milhas + R$ 35,75 de taxas",
+  "link_nome": "Smiles"
+ },
+ {
   "id": "seats-smiles-GRU-MIA-exe",
   "data": "2026-11-30T02:03:51.034446Z",
   "fonte": "seats.aero",
@@ -1712,21 +1726,6 @@
   "programa": "Smiles",
   "ida": "7.500 milhas + R$ 62,14 de taxas",
   "volta": "7.300 milhas + R$ 37,13 de taxas",
-  "link_nome": "Smiles"
- },
- {
-  "id": "seats-smiles-GIG-EZE-eco",
-  "data": "2026-11-29T01:28:34.633463Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "American / Avianca / GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "42.000 milhas + taxas",
-  "volta": "",
   "link_nome": "Smiles"
  },
  {
