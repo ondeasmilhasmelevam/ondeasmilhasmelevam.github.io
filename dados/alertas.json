@@ -1,5 +1,41 @@
 [
  {
+  "id": "2008590742-16936",
+  "data": "2026-11-30T19:51:54Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Santiago",
+  "destino_iata": "SCL",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "31.000 milhas + Taxas",
+  "volta": "31.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2008590742-16935",
+  "data": "2026-11-30T19:51:49Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Córdoba",
+  "destino_iata": "COR",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "39.500 milhas + Taxas",
+  "volta": "39.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
   "id": "3761373661-10808",
   "data": "2026-11-30T19:41:37Z",
   "origem": "Porto Seguro",
@@ -12599,23 +12635,6 @@
   "link_nome": "Smiles",
   "meses": [
    "2027-01"
-  ]
- },
- {
-  "id": "3761373661-10605",
-  "data": "2026-11-27T19:49:57Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "10.700 milhas + R$ 34,54 de taxas",
-  "volta": "10.700 milhas + R$ 35,90 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03"
   ]
  },
  {
