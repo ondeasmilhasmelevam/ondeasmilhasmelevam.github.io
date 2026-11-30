@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-11-30T12:08:42.166287Z",
+ "atualizado": "2026-11-30T12:14:59.714475Z",
  "dias": 30,
- "passagens": 5030,
+ "passagens": 5037,
  "promocoes": 294,
- "destinos": 188,
- "executiva": 996,
+ "destinos": 189,
+ "executiva": 998,
  "destaques": [
   {
    "id": "seats-iberia-REC-MAD-eco",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1275,
+  "passagens": 1282,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -1045,6 +1045,19 @@
     "regiao": "europa"
    },
    {
+    "id": "2361370250-7222",
+    "origem": "Fortaleza",
+    "origem_iata": "FOR",
+    "destino": "Paris",
+    "destino_iata": "CDG",
+    "cabine": "Executiva",
+    "programa": "GOL Smiles",
+    "data": "2026-11-30T12:11:52Z",
+    "milhas": 380000,
+    "nivel": "bom",
+    "regiao": "europa"
+   },
+   {
     "id": "2361370250-7011",
     "origem": "Manaus",
     "origem_iata": "MAO",
@@ -1186,19 +1199,6 @@
     "milhas": 57500,
     "nivel": "",
     "regiao": "outros"
-   },
-   {
-    "id": "2361370250-7088",
-    "origem": "Manaus",
-    "origem_iata": "MAO",
-    "destino": "Cidade do Panamá",
-    "destino_iata": "PTY",
-    "cabine": "Executiva",
-    "programa": "Smiles",
-    "data": "2026-11-26T18:12:28Z",
-    "milhas": 63200,
-    "nivel": "",
-    "regiao": "caribe"
    }
   ]
  }
