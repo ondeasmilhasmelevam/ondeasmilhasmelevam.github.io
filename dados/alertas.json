@@ -13424,11 +13424,11 @@
   ]
  },
  {
-  "id": "seats-qatar-GRU-LIM-eco",
+  "id": "seats-qatar-POA-LIM-eco",
   "data": "2026-11-23T00:19:39.674453Z",
   "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
   "destino": "Lima",
   "destino_iata": "LIM",
   "companhia": "LATAM",
@@ -13438,7 +13438,6 @@
   "volta": "",
   "link_nome": "Qatar Privilege Club",
   "meses": [
-   "2026-11",
    "2026-12",
    "2027-01",
    "2027-02",
@@ -13446,11 +13445,11 @@
   ]
  },
  {
-  "id": "seats-qatar-POA-LIM-eco",
+  "id": "seats-qatar-GRU-LIM-eco",
   "data": "2026-11-23T00:19:39.674453Z",
   "fonte": "seats.aero",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
   "destino": "Lima",
   "destino_iata": "LIM",
   "companhia": "LATAM",
