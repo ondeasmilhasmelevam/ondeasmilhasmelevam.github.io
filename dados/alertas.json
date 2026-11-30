@@ -1,5 +1,24 @@
 [
  {
+  "id": "2008590742-16877",
+  "data": "2026-11-30T13:22:32Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "Copa Airlines",
+  "cabine": "Econômica",
+  "programa": "Azul pelo Mundo",
+  "ida": "A partir de 71.000 milhas",
+  "volta": "A partir de 71.000 milhas",
+  "link_nome": "Azul pelo Mundo",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
   "id": "1290836068-8140",
   "data": "2026-11-30T13:16:12Z",
   "tipo": "promocao",
@@ -12820,23 +12839,6 @@
   "meses": [
    "2027-02",
    "2027-03"
-  ]
- },
- {
-  "id": "2008590742-16645",
-  "data": "2026-11-27T13:23:31Z",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Foz do Iguaçu",
-  "destino_iata": "IGU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "10.200 milhas + Taxas",
-  "volta": "10.200 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-06"
   ]
  },
  {
