@@ -1,5 +1,20 @@
 [
  {
+  "id": "seats-smiles-BSB-PTY-eco",
+  "data": "2026-11-30T00:30:18.693742Z",
+  "fonte": "seats.aero",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Cidade do Panamá",
+  "destino_iata": "PTY",
+  "companhia": "American / Avianca / Copa",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "87.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles"
+ },
+ {
   "id": "seats-smiles-MAO-MIA-exe",
   "data": "2026-11-30T00:23:20.237026Z",
   "fonte": "seats.aero",
@@ -8978,21 +8993,6 @@
   "cabine": "Executiva",
   "programa": "Smiles",
   "ida": "316.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles"
- },
- {
-  "id": "seats-smiles-BSB-PTY-eco",
-  "data": "2026-11-15T16:08:54.197607Z",
-  "fonte": "seats.aero",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Cidade do Panamá",
-  "destino_iata": "PTY",
-  "companhia": "American / Avianca / Copa",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "87.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles"
  },
