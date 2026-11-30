@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-11-30T13:36:36.487968Z",
+ "atualizado": "2026-11-30T13:42:54.775864Z",
  "dias": 30,
- "passagens": 5067,
+ "passagens": 5064,
  "promocoes": 295,
  "destinos": 189,
  "executiva": 1004,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1282,
+  "passagens": 1279,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -733,14 +733,14 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-10193",
-    "origem": "Uberlândia",
-    "origem_iata": "UDI",
+    "id": "3761373661-10429",
+    "origem": "Florianópolis",
+    "origem_iata": "FLN",
     "destino": "São Paulo",
     "destino_iata": "GRU",
     "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-11-23T13:42:08Z",
+    "programa": "Smiles",
+    "data": "2026-11-26T13:07:15Z",
     "milhas": 6800,
     "nivel": "",
     "regiao": "brasil"
