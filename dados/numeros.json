@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-11-30T14:52:04.132374Z",
+ "atualizado": "2026-11-30T14:58:17.769773Z",
  "dias": 30,
- "passagens": 5087,
+ "passagens": 5096,
  "promocoes": 296,
  "destinos": 189,
- "executiva": 1010,
+ "executiva": 1011,
  "destaques": [
   {
    "id": "seats-iberia-REC-MAD-eco",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1286,
+  "passagens": 1293,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -252,6 +252,19 @@
     "regiao": "caribe"
    },
    {
+    "id": "2008590742-16895",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Nova York",
+    "destino_iata": "JFK",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-11-30T14:56:38Z",
+    "milhas": 46192,
+    "nivel": "espetacular",
+    "regiao": "america-do-norte"
+   },
+   {
     "id": "2008590742-16463",
     "origem": "Belo Horizonte",
     "origem_iata": "CNF",
@@ -343,15 +356,15 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-16636",
+    "id": "2008590742-16891",
     "origem": "São Paulo",
     "origem_iata": "GRU",
     "destino": "Lima",
     "destino_iata": "LIM",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-11-27T12:08:25Z",
-    "milhas": 28324,
+    "data": "2026-11-30T14:56:04Z",
+    "milhas": 27330,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
    },
@@ -471,19 +484,6 @@
     "milhas": 40000,
     "nivel": "bom",
     "regiao": "america-do-sul"
-   },
-   {
-    "id": "2008590742-16379",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Nova York",
-    "destino_iata": "JFK",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-11-23T21:37:16Z",
-    "milhas": 66000,
-    "nivel": "bom",
-    "regiao": "america-do-norte"
    },
    {
     "id": "2008590742-16606",
