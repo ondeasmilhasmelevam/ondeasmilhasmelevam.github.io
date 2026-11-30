@@ -49,7 +49,7 @@
 .sem-entrada #entrada{display:none}
 @media (prefers-reduced-motion:reduce){#entrada{display:none}}
 </style>
-<link rel="stylesheet" href="estilo.css?v=180">
+<link rel="stylesheet" href="estilo.css?v=181">
 </head>
 <body>
 <div id="entrada" aria-hidden="true"><div><img src="img/logo-entrada.webp" alt="" width="148" height="148" fetchpriority="high"></div></div>
@@ -384,6 +384,7 @@
         <div class="seats-res" id="seats-res"></div>
         <p class="seats-fonte">Disponibilidade do <a href="https://seats.aero" target="_blank" rel="noopener">seats.aero</a>, atualizada com frequência; confirme no site do programa antes de transferir pontos.</p>
       </details>
+      <div class="pass-meses-rapidos" id="passagens-meses" role="group" aria-label="Viajar em" hidden></div>
       <div class="passagens-filtros">
         <select id="passagens-cidade" aria-label="Minha cidade"><option value="">Saindo de todas as cidades</option></select>
         <input type="search" id="passagens-busca" placeholder="Saindo de… ex.: GRU" autocomplete="off" aria-label="Saindo de" list="passagens-cidades">
@@ -1861,7 +1862,7 @@
 <script src="planilha.js?v=3"></script>
 <script src="navegacao.js?v=1"></script>
 <script src="programas-base.js?v=3"></script>
-<script src="app.js?v=160"></script>
+<script src="app.js?v=161"></script>
 <script src="interface.js?v=4"></script>
 <script src="funil.js?v=9"></script>
 <script src="conta.js?v=7" defer></script>

@@ -1937,6 +1937,7 @@
     $('#lista-passagens').innerHTML = mostrar.map(p => promo ? promocaoHtml(p, agora) : passagemHtml(p, agora)).join('');
     if (promo) $('#pass-credito').hidden = true;
     else { buscarFotos(); preencherFiltros(doTipo); }
+    if (promo) $('#passagens-meses').hidden = true;
     ['#passagens-escopo', '#passagens-cabine', '#passagens-destino', '#passagens-programa', '#passagens-mes', '#passagens-ordem', '#passagens-cidade'].forEach(id => { $(id).hidden = promo; });
     const campo = $('#passagens-busca');
     campo.placeholder = promo ? 'Buscar programa ou loja, ex.: Livelo' : 'Saindo de… ex.: GRU';
@@ -1983,6 +1984,13 @@
       .map(([m, k]) => `<option value="${m}"${m === filtroPassagem.mes ? ' selected' : ''}>${esc(nomeMesLongo(m))} · ${k}</option>`).join('')}`;
     const selM = $('#passagens-mes');
     if (selM.innerHTML !== htmlMeses) selM.innerHTML = htmlMeses;
+    // Faixa rápida: os 6 próximos meses com passagem; tocar de novo no mês ativo limpa o filtro.
+    const proximos = [...porMes].filter(([, k]) => k).sort((a, b) => a[0].localeCompare(b[0])).slice(0, 6);
+    const htmlFaixa = proximos.length < 2 ? '' : `<span>Viajar em</span>${proximos.map(([m, k]) =>
+      `<button type="button" data-mes="${m}" aria-pressed="${m === filtroPassagem.mes}">${MES3[+m.slice(5, 7) - 1]}<small>/${m.slice(2, 4)}</small> <b>${k}</b></button>`).join('')}`;
+    const faixa = $('#passagens-meses');
+    if (faixa.innerHTML !== htmlFaixa) faixa.innerHTML = htmlFaixa;
+    faixa.hidden = !htmlFaixa;
     selM.classList.toggle('ativo', !!filtroPassagem.mes);
   }
   // Página de Promoções: as promoções de pontos dos alertas, por programa e por tipo, com a cor do programa.
@@ -2610,6 +2618,13 @@
   $('#passagens-programa').addEventListener('change', e => { filtroPassagem.programa = e.target.value; mostrarPassagens(); });
   $('#passagens-ordem').addEventListener('change', e => { filtroPassagem.ordem = e.target.value; mostrarPassagens(); });
   $('#passagens-mes').addEventListener('change', e => { filtroPassagem.mes = e.target.value; mostrarPassagens(); });
+  $('#passagens-meses').addEventListener('click', e => {
+    const b = e.target.closest('button[data-mes]');
+    if (!b) return;
+    filtroPassagem.mes = filtroPassagem.mes === b.dataset.mes ? '' : b.dataset.mes;
+    filtroPassagem.todas = false;
+    mostrarPassagens();
+  });
   $('#passagens-tipo').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.tipo === 'promocao') { location.hash = 'promocoes'; return; } // as promoções têm página própria
