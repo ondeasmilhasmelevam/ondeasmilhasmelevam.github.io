@@ -1,5 +1,81 @@
 [
  {
+  "id": "3761373661-10725",
+  "data": "2026-11-30T11:38:13Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Vitória",
+  "destino_iata": "VIX",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "10.000 milhas + Taxas",
+  "volta": "10.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-10724",
+  "data": "2026-11-30T11:38:07Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Campo Grande",
+  "destino_iata": "CGR",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "10.000 milhas + Taxas",
+  "volta": "10.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2008590742-16863",
+  "data": "2026-11-30T11:37:58Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Lima",
+  "destino_iata": "LIM",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "36.500 milhas + Taxas",
+  "volta": "36.500 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "2361370250-7211",
+  "data": "2026-11-30T11:37:53Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "170.200 milhas (161.700 no Clube Smiles)",
+  "volta": "",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "2361370250-7210",
   "data": "2026-11-30T11:33:46Z",
   "origem": "São Paulo",
@@ -12240,40 +12316,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "3761373661-10507",
-  "data": "2026-11-27T11:35:44Z",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Palmas",
-  "destino_iata": "PMW",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "8.000 milhas + Taxas",
-  "volta": "8.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "2008590742-16631",
-  "data": "2026-11-27T11:35:40Z",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Cidade do Cabo",
-  "destino_iata": "CPT",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "74.700 milhas + Taxas",
-  "volta": "74.700 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03"
   ]
  },
  {
