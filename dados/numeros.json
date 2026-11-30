@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T17:12:32.038429Z",
+ "atualizado": "2026-11-30T17:18:53.819073Z",
  "dias": 30,
  "passagens": 5126,
  "promocoes": 296,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1254,
+  "passagens": 1252,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -131,14 +131,14 @@
     "foto": "img/rotas/REC-MAD.jpg"
    },
    {
-    "id": "2008590742-16347",
+    "id": "2008590742-16542",
     "origem": "Manaus",
     "origem_iata": "MAO",
     "destino": "Cidade do Panamá",
     "destino_iata": "PTY",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-11-23T17:17:14Z",
+    "data": "2026-11-26T12:37:58Z",
     "milhas": 27800,
     "nivel": "espetacular",
     "grupo": "Internacional",
@@ -174,14 +174,14 @@
     "regiao": "europa"
    },
    {
-    "id": "2008590742-16347",
+    "id": "2008590742-16542",
     "origem": "Manaus",
     "origem_iata": "MAO",
     "destino": "Cidade do Panamá",
     "destino_iata": "PTY",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-11-23T17:17:14Z",
+    "data": "2026-11-26T12:37:58Z",
     "milhas": 27800,
     "nivel": "espetacular",
     "regiao": "caribe"
