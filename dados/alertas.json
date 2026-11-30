@@ -12637,48 +12637,6 @@
   ]
  },
  {
-  "id": "2361370250-7115",
-  "data": "2026-11-27T21:00:11Z",
-  "origem": "Cidade do Panamá",
-  "origem_iata": "PTY",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "Panamá",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "55.400 milhas + R$587",
-  "volta": "55.400 ~ 60.600 milhas + R$240",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09"
-  ]
- },
- {
-  "id": "2008590742-16691",
-  "data": "2026-11-27T20:57:13Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "American Airlines + GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "74.600 milhas + Taxas",
-  "volta": "79.100 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
   "id": "1290836068-8066",
   "data": "2026-11-27T14:09:53Z",
   "tipo": "promocao",
@@ -13286,24 +13244,6 @@
   "cabine": "Executiva",
   "programa": "Smiles",
   "ida": "250.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "seats-smiles-GIG-PTY-eco",
-  "data": "2026-11-22T03:40:28.927110Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Cidade do Panamá",
-  "destino_iata": "PTY",
-  "companhia": "American / Avianca / Copa",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "70.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "meses": [
