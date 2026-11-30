@@ -1,5 +1,44 @@
 [
  {
+  "id": "3761373661-10762",
+  "data": "2026-11-30T13:50:36Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "17.000 milhas + Taxas",
+  "volta": "17.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-16879",
+  "data": "2026-11-30T13:50:26Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Los Angeles",
+  "destino_iata": "LAX",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "50.040 milhas + Taxas",
+  "volta": "50.040 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
   "id": "3761373661-10761",
   "data": "2026-11-30T13:41:39Z",
   "origem": "Belém",
@@ -12837,54 +12876,6 @@
   "link_nome": "Azul Fidelidade",
   "meses": [
    "2027-05"
-  ]
- },
- {
-  "id": "2361370250-7102",
-  "data": "2026-11-27T13:54:38Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Veneza",
-  "destino_iata": "VCE",
-  "companhia": "Air France",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "85.000 milhas + US$ 64,95",
-  "volta": "85.000 milhas + US$ 64,95",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08"
-  ]
- },
- {
-  "id": "2008590742-16650",
-  "data": "2026-11-27T13:53:21Z",
-  "origem": "Goiânia",
-  "origem_iata": "GYN",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "Gol",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "36.500 milhas",
-  "volta": "36.500 milhas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
   ]
  },
  {
