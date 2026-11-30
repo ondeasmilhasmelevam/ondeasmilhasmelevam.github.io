@@ -1,5 +1,33 @@
 [
  {
+  "id": "3761373661-10710",
+  "data": "2026-11-30T00:01:15Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "14.000 milhas + R$ 35,15 de taxas",
+  "volta": "15.000 milhas + R$ 55,62 de taxas",
+  "link_nome": "Azul Fidelidade"
+ },
+ {
+  "id": "3761373661-10709",
+  "data": "2026-11-30T00:00:38Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "São Luís",
+  "destino_iata": "SLZ",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "11.200 milhas + R$ 55,62 de taxas",
+  "volta": "11.200 milhas + R$ 49,73 de taxas",
+  "link_nome": "Smiles"
+ },
+ {
   "id": "2008590742-16800",
   "data": "2026-11-29T23:20:09Z",
   "origem": "Rio de Janeiro",
