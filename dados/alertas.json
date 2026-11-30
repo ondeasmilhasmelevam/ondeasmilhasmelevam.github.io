@@ -1,5 +1,23 @@
 [
  {
+  "id": "3761373661-10810",
+  "data": "2026-11-30T20:21:00Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Florianópolis",
+  "destino_iata": "FLN",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "6.800 milhas + R$ 35,75 de taxas",
+  "volta": "6.800 milhas + R$ 56,99 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "2008590742-16938",
   "data": "2026-11-30T20:08:47Z",
   "origem": "Foz do Iguaçu",
