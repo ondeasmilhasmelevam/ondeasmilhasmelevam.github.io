@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-11-30T10:54:27.329333Z",
+ "atualizado": "2026-11-30T11:00:46.735693Z",
  "dias": 30,
- "passagens": 4974,
+ "passagens": 4979,
  "promocoes": 294,
  "destinos": 188,
- "executiva": 973,
+ "executiva": 976,
  "destaques": [
   {
    "id": "seats-iberia-REC-MAD-eco",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1236,
+  "passagens": 1240,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -551,19 +551,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-10145",
-    "origem": "Belém",
-    "origem_iata": "BEL",
-    "destino": "Macapá",
-    "destino_iata": "MCP",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-11-23T10:58:20Z",
-    "milhas": 3273,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-10178",
     "origem": "Curitiba",
     "origem_iata": "CWB",
@@ -937,6 +924,19 @@
     "programa": "AAdvantage",
     "data": "2026-11-30T00:19:32.703212Z",
     "milhas": 7500,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-10566",
+    "origem": "Brasília",
+    "origem_iata": "BSB",
+    "destino": "Palmas",
+    "destino_iata": "PMW",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-11-27T16:25:30Z",
+    "milhas": 7900,
     "nivel": "",
     "regiao": "brasil"
    },
