@@ -12878,57 +12878,6 @@
   ]
  },
  {
-  "id": "3761373661-10520",
-  "data": "2026-11-27T13:04:18Z",
-  "origem": "Natal",
-  "origem_iata": "NAT",
-  "destino": "São José do Rio Preto",
-  "destino_iata": "SJP",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "27.000 milhas + Taxas",
-  "volta": "27.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-10519",
-  "data": "2026-11-27T13:04:13Z",
-  "origem": "Natal",
-  "origem_iata": "NAT",
-  "destino": "Campo Grande",
-  "destino_iata": "CGR",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "17.800 milhas + Taxas",
-  "volta": "17.800 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
-  "id": "2008590742-16643",
-  "data": "2026-11-27T13:04:08Z",
-  "origem": "Natal",
-  "origem_iata": "NAT",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "70.200 milhas + Taxas",
-  "volta": "70.200 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-04"
-  ]
- },
- {
   "id": "seats-smiles-GRU-CDG-eco",
   "data": "2026-11-27T02:04:52.375507Z",
   "fonte": "seats.aero",
