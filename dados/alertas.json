@@ -1,5 +1,19 @@
 [
  {
+  "id": "3761373661-10717",
+  "data": "2026-11-30T03:01:32Z",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "São José do Rio Preto",
+  "destino_iata": "SJP",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "7.500 milhas + R$ 62,14 de taxas",
+  "volta": "7.500 milhas + R$ 37,13 de taxas",
+  "link_nome": "Smiles"
+ },
+ {
   "id": "3761373661-10716",
   "data": "2026-11-30T02:19:23Z",
   "origem": "Rio de Janeiro",
