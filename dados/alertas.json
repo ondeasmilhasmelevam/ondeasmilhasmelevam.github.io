@@ -1,5 +1,22 @@
 [
  {
+  "id": "2008590742-16945",
+  "data": "2026-12-01T01:26:20Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Buenos Aires",
+  "destino_iata": "AEP",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "22.000 milhas + R$ 108,17 de taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "2361370250-7254",
   "data": "2026-12-01T00:44:27Z",
   "origem": "Belém",
