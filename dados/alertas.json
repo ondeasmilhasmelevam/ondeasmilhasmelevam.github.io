@@ -1,5 +1,23 @@
 [
  {
+  "id": "3761373661-10822",
+  "data": "2026-12-01T02:27:15Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "6.800 milhas + R$ 35,15 de taxas",
+  "volta": "7.300 milhas + R$ 34,54 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "3761373661-10821",
   "data": "2026-12-01T02:20:14Z",
   "origem": "Rio de Janeiro",
@@ -12120,23 +12138,6 @@
   "link_nome": "Smiles",
   "meses": [
    "2027-06"
-  ]
- },
- {
-  "id": "2008590742-16699",
-  "data": "2026-11-28T02:23:04Z",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Orlando",
-  "destino_iata": "MCO",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "77.000 milhas + R$ 298,31 de taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-01"
   ]
  },
  {
