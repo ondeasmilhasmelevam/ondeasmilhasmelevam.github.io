@@ -1,5 +1,26 @@
 [
  {
+  "id": "2008590742-16950",
+  "data": "2026-12-01T20:39:06Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Dallas",
+  "destino_iata": "DFW",
+  "companhia": "American Airlines",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "A partir de 77.200 milhas",
+  "volta": "A partir de 77.200 milhas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "2361370250-7258",
   "data": "2026-12-01T20:04:23Z",
   "origem": "Lima",
