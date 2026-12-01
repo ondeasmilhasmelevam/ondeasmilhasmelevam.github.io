@@ -1,5 +1,22 @@
 [
  {
+  "id": "3761373661-10827",
+  "data": "2026-12-01T17:35:07Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "6.600 milhas + R$ 35,75 de taxas",
+  "volta": "6.600 milhas + R$ 48,63 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
   "id": "3996014557-2731",
   "data": "2026-12-01T17:14:39Z",
   "origem": "Rio de Janeiro",
