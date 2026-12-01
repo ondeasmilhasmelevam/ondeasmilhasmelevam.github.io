@@ -10697,47 +10697,6 @@
   ]
  },
  {
-  "id": "3761373661-10650",
-  "data": "2026-11-28T15:54:00Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "SDU",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "9.100 milhas + R$ 62,62 de taxas",
-  "volta": "9.100 milhas + R$ 62,14 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-05"
-  ]
- },
- {
-  "id": "3761373661-10649",
-  "data": "2026-11-28T15:48:22Z",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "17.100 milhas + Taxas",
-  "volta": "17.100 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
   "id": "1290836068-8099",
   "data": "2026-11-28T14:07:41Z",
   "tipo": "promocao",
