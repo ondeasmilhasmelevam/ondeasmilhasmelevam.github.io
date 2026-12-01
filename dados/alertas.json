@@ -1,5 +1,22 @@
 [
  {
+  "id": "2361370250-7253",
+  "data": "2026-12-01T00:27:14Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Orlando",
+  "destino_iata": "MCO",
+  "companhia": "Copa",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "50.000 milhas + CAD 118,10 de taxas",
+  "volta": "",
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "robo-GRU-MDZ-smiles-economy",
   "data": "2026-12-01T00:20:10.516997Z",
   "fonte": "robo-alertas",
