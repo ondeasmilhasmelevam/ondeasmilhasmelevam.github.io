@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T12:42:51.305013Z",
+ "atualizado": "2026-12-01T12:48:59.897415Z",
  "dias": 30,
  "passagens": 5205,
  "promocoes": 305,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1233,
+  "passagens": 1229,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -993,28 +993,28 @@
     "regiao": "europa"
    },
    {
-    "id": "2361370250-7033",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Barcelona",
-    "destino_iata": "BCN",
-    "cabine": "Executiva",
-    "programa": "Air Europa",
-    "data": "2026-11-24T12:44:37Z",
-    "milhas": 50000,
-    "nivel": "muito bom",
-    "regiao": "europa"
-   },
-   {
-    "id": "2361370250-7034",
+    "id": "2361370250-7094",
     "origem": "São Paulo",
     "origem_iata": "GRU",
     "destino": "Paris",
     "destino_iata": "ORY",
     "cabine": "Executiva",
-    "programa": "Air Europa",
-    "data": "2026-11-24T12:44:41Z",
+    "programa": "SUMA",
+    "data": "2026-11-26T20:28:18Z",
     "milhas": 58000,
+    "nivel": "muito bom",
+    "regiao": "europa"
+   },
+   {
+    "id": "seats-qatar-GRU-BCN-exe",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Barcelona",
+    "destino_iata": "BCN",
+    "cabine": "Executiva",
+    "programa": "Qatar Privilege Club",
+    "data": "2026-11-28T00:50:48.716838Z",
+    "milhas": 77250,
     "nivel": "muito bom",
     "regiao": "europa"
    },
