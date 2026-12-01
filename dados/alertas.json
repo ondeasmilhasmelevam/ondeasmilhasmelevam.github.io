@@ -11912,23 +11912,6 @@
   ]
  },
  {
-  "id": "2361370250-7121",
-  "data": "2026-11-28T03:50:08Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Orlando",
-  "destino_iata": "MCO",
-  "companhia": "Azul",
-  "cabine": "Executiva",
-  "programa": "Azul Fidelidade",
-  "ida": "280.000 milhas + R$ 331,38 de taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-smiles-POA-PTY-eco",
   "data": "2026-11-28T00:50:48.716838Z",
   "fonte": "seats.aero",
