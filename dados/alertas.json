@@ -10578,26 +10578,6 @@
   ]
  },
  {
-  "id": "2361370250-7146",
-  "data": "2026-11-28T22:03:40Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Roma",
-  "destino_iata": "FCO",
-  "companhia": "LATAM",
-  "cabine": "Executiva",
-  "programa": "LATAM Pass",
-  "ida": "197.280 milhas + R$ 68,61",
-  "volta": "197.280 milhas + R$ 261,09",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "1290836068-8099",
   "data": "2026-11-28T14:07:41Z",
   "tipo": "promocao",
