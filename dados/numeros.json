@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-01T13:38:30.140941Z",
+ "atualizado": "2026-12-01T13:44:37.997957Z",
  "dias": 30,
- "passagens": 5203,
+ "passagens": 5200,
  "promocoes": 305,
  "destinos": 189,
  "executiva": 1017,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1222,
+  "passagens": 1215,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -655,14 +655,14 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-10330",
+    "id": "3761373661-10560",
     "origem": "Salvador",
     "origem_iata": "SSA",
     "destino": "Porto Seguro",
     "destino_iata": "BPS",
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
-    "data": "2026-11-24T13:41:50Z",
+    "data": "2026-11-27T16:04:16Z",
     "milhas": 6000,
     "nivel": "",
     "regiao": "brasil"
