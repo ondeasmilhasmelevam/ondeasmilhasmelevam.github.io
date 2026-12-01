@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T01:31:35.160456Z",
+ "atualizado": "2026-12-01T01:37:55.888607Z",
  "dias": 30,
  "passagens": 5195,
  "promocoes": 304,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1265,
+  "passagens": 1264,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -1071,14 +1071,14 @@
     "regiao": "brasil"
    },
    {
-    "id": "2361370250-7011",
+    "id": "2361370250-7114",
     "origem": "Manaus",
     "origem_iata": "MAO",
     "destino": "Bogotá",
     "destino_iata": "BOG",
     "cabine": "Executiva",
     "programa": "Aeroplan",
-    "data": "2026-11-24T01:37:51Z",
+    "data": "2026-11-27T19:03:22Z",
     "milhas": 20000,
     "nivel": "",
     "regiao": "america-do-sul"
