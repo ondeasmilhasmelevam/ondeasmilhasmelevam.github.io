@@ -12124,23 +12124,6 @@
   ]
  },
  {
-  "id": "3761373661-10621",
-  "data": "2026-11-28T02:29:42Z",
-  "origem": "São Luís",
-  "origem_iata": "SLZ",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "SDU",
-  "companhia": "GOL Linhas Aéreas",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "13.400 milhas + R$ 49,73 de taxas",
-  "volta": "13.400 milhas + R$ 62,62 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-06"
-  ]
- },
- {
   "id": "seats-smiles-POA-PTY-eco",
   "data": "2026-11-28T00:50:48.716838Z",
   "fonte": "seats.aero",
