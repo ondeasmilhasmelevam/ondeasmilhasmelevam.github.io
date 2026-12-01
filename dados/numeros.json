@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-01T22:40:01.556979Z",
+ "atualizado": "2026-12-01T22:46:11.287352Z",
  "dias": 30,
- "passagens": 5197,
+ "passagens": 5201,
  "promocoes": 293,
  "destinos": 189,
  "executiva": 1021,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1195,
+  "passagens": 1199,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -408,6 +408,19 @@
     "regiao": "europa"
    },
    {
+    "id": "2008590742-16960",
+    "origem": "Natal",
+    "origem_iata": "NAT",
+    "destino": "Paris",
+    "destino_iata": "CDG",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-01T22:41:01Z",
+    "milhas": 67834,
+    "nivel": "muito bom",
+    "regiao": "europa"
+   },
+   {
     "id": "2008590742-16480",
     "origem": "Florianópolis",
     "origem_iata": "FLN",
@@ -443,19 +456,6 @@
     "programa": "Azul Fidelidade",
     "data": "2026-11-26T16:19:48Z",
     "milhas": 70000,
-    "nivel": "muito bom",
-    "regiao": "europa"
-   },
-   {
-    "id": "2008590742-16643",
-    "origem": "Natal",
-    "origem_iata": "NAT",
-    "destino": "Paris",
-    "destino_iata": "CDG",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-11-27T13:04:08Z",
-    "milhas": 70200,
     "nivel": "muito bom",
     "regiao": "europa"
    },
