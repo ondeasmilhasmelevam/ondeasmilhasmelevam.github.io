@@ -12106,24 +12106,6 @@
   ]
  },
  {
-  "id": "3761373661-10622",
-  "data": "2026-11-28T02:50:06Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "10.300 milhas + R$ 34,54 de taxas",
-  "volta": "9.300 milhas + R$ 59,96 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
   "id": "seats-smiles-POA-PTY-eco",
   "data": "2026-11-28T00:50:48.716838Z",
   "fonte": "seats.aero",
