@@ -1,5 +1,24 @@
 [
  {
+  "id": "3761373661-10826",
+  "data": "2026-12-01T16:19:19Z",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "São José do Rio Preto",
+  "destino_iata": "SJP",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "7.600 milhas + R$ 62,14 de taxas",
+  "volta": "7.600 milhas + R$ 37,13 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-05"
+  ]
+ },
+ {
   "id": "3761373661-10825",
   "data": "2026-12-01T12:19:44Z",
   "origem": "Belo Horizonte",
@@ -10480,25 +10499,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "2008590742-16760",
-  "data": "2026-11-28T16:20:15Z",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "44.310 milhas + Taxas",
-  "volta": "44.310 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04"
   ]
  },
  {
