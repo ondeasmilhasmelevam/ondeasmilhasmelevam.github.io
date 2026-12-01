@@ -11856,33 +11856,6 @@
   ]
  },
  {
-  "id": "2361370250-7136",
-  "data": "2026-11-28T10:58:52Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Düsseldorf",
-  "destino_iata": "DUS",
-  "companhia": "Air France",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "85.000 milhas + Taxas",
-  "volta": "85.000 milhas + Taxas",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-11",
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09"
-  ]
- },
- {
   "id": "seats-smiles-GRU-AEP-eco",
   "data": "2026-11-28T06:33:26.710498Z",
   "fonte": "seats.aero",
