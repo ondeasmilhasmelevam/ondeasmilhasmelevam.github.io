@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-01T21:39:48.103510Z",
+ "atualizado": "2026-12-01T21:46:02.969222Z",
  "dias": 30,
- "passagens": 5193,
+ "passagens": 5194,
  "promocoes": 293,
  "destinos": 188,
- "executiva": 1018,
+ "executiva": 1019,
  "destaques": [
   {
    "id": "seats-iberia-REC-MAD-eco",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1194,
+  "passagens": 1195,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -1110,6 +1110,19 @@
     "regiao": "outros"
    },
    {
+    "id": "2361370250-7259",
+    "origem": "Tóquio",
+    "origem_iata": "HND",
+    "destino": "Singapura",
+    "destino_iata": "SIN",
+    "cabine": "Primeira Classe",
+    "programa": "AAdvantage",
+    "data": "2026-12-01T21:43:43Z",
+    "milhas": 40000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
     "id": "robo-BOG-FRA-lufthansa-business",
     "origem": "Bogotá",
     "origem_iata": "BOG",
@@ -1186,19 +1199,6 @@
     "milhas": 55000,
     "nivel": "",
     "regiao": "europa"
-   },
-   {
-    "id": "2361370250-7090",
-    "origem": "Toronto",
-    "origem_iata": "YYZ",
-    "destino": "Helsinque",
-    "destino_iata": "HEL",
-    "cabine": "Executiva",
-    "programa": "AAdvantage",
-    "data": "2026-11-26T19:28:26Z",
-    "milhas": 57500,
-    "nivel": "",
-    "regiao": "outros"
    }
   ]
  }
