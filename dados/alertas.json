@@ -11876,23 +11876,6 @@
   ]
  },
  {
-  "id": "3761373661-10623",
-  "data": "2026-11-28T03:09:57Z",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Florianópolis",
-  "destino_iata": "FLN",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "7.700 milhas + R$ 62,14 de taxas",
-  "volta": "7.700 milhas + R$ 56,99 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
   "id": "seats-smiles-POA-PTY-eco",
   "data": "2026-11-28T00:50:48.716838Z",
   "fonte": "seats.aero",
@@ -12391,8 +12374,7 @@
   "link_nome": "Qatar Privilege Club",
   "meses": [
    "2026-12",
-   "2027-01",
-   "2027-02"
+   "2027-01"
   ]
  },
  {
