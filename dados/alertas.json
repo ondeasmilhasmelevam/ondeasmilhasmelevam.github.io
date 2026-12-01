@@ -1,5 +1,23 @@
 [
  {
+  "id": "seats-smiles-BSB-MIA-eco",
+  "data": "2026-12-01T09:05:49.005118Z",
+  "fonte": "seats.aero",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "American / Avianca / GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "83.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "2361370250-7256",
   "data": "2026-12-01T07:01:20Z",
   "origem": "Rio de Janeiro",
@@ -9967,6 +9985,24 @@
   ]
  },
  {
+  "id": "seats-smiles-BSB-AEP-eco",
+  "data": "2026-11-29T00:00:23.391473Z",
+  "fonte": "seats.aero",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Buenos Aires",
+  "destino_iata": "AEP",
+  "companhia": "Avianca / GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "43.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "1290836068-8117",
   "data": "2026-11-28T23:26:02Z",
   "tipo": "promocao",
@@ -11862,24 +11898,6 @@
   ]
  },
  {
-  "id": "seats-smiles-BSB-MIA-eco",
-  "data": "2026-11-28T06:40:07.413021Z",
-  "fonte": "seats.aero",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "American / Avianca / GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "84.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-smiles-GRU-AEP-eco",
   "data": "2026-11-28T06:33:26.710498Z",
   "fonte": "seats.aero",
@@ -11970,24 +11988,6 @@
   ]
  },
  {
-  "id": "seats-smiles-BEL-MIA-exe",
-  "data": "2026-11-28T00:50:48.716838Z",
-  "fonte": "seats.aero",
-  "origem": "Belém",
-  "origem_iata": "BEL",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "Avianca",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "251.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-smiles-GRU-CDG-eco",
   "data": "2026-11-27T02:04:52.375507Z",
   "fonte": "seats.aero",
@@ -11995,7 +11995,7 @@
   "origem_iata": "GRU",
   "destino": "Paris",
   "destino_iata": "CDG",
-  "companhia": "Air France / Aerolíneas Argentinas / Royal Air Maroc",
+  "companhia": "American / Air France / Aerolíneas Argentinas",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "140.000 milhas + taxas",
@@ -12031,7 +12031,7 @@
   "origem_iata": "GRU",
   "destino": "Londres",
   "destino_iata": "LHR",
-  "companhia": "American / Air Canada / Air France",
+  "companhia": "Air Canada / Air France / AM",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "139.000 milhas + taxas",
