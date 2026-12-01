@@ -1,5 +1,23 @@
 [
  {
+  "id": "3761373661-10841",
+  "data": "2026-12-01T21:20:26Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Uberlândia",
+  "destino_iata": "UDI",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "12.900 milhas + Taxas",
+  "volta": "14.370 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "3761373661-10840",
   "data": "2026-12-01T21:10:13Z",
   "origem": "São Paulo",
@@ -10520,98 +10538,6 @@
   "programa": "Smiles",
   "ida": "7.400 milhas + R$ 48,63 de taxas",
   "volta": "7.200 milhas + R$ 62,14 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02"
-  ]
- },
- {
-  "id": "1290836068-8116",
-  "data": "2026-11-28T21:20:23Z",
-  "tipo": "promocao",
-  "titulo": "LATAM Pass: VOOS SÃO PAULO-LISBOA A PARTIR DE 52.364 MILHAS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Latam oferece voos de São Paulo para Lisboa com milhas. O trecho custa 52.364 milhas LATAM Pass mais taxas. Viagens disponíveis entre fevereiro e maio de 2027.",
-  "detalhes": [
-   "valor: 52.364 milhas por trecho",
-   "taxas aeroportuárias incluídas",
-   "saída: Aeroporto de Guarulhos (GRU)",
-   "destino: Lisboa (LIS)",
-   "voos diretos disponíveis",
-   "pesquisa obrigatória ida e volta",
-   "São Paulo (GRU) x Lisboa (LIS) a partir de 52.364 milhas o trecho",
-   "Períodos de viagem: fevereiro e maio de 2027"
-  ],
-  "parceiros": "LATAM Pass",
-  "validade": "",
-  "links": [
-   "https://link.dia23.com.br/r/Askzqcj"
-  ],
-  "ate": ""
- },
- {
-  "id": "1290836068-8115",
-  "data": "2026-11-28T21:20:21Z",
-  "tipo": "promocao",
-  "titulo": "LATAM Pass: LOS ANGELES A PARTIR DE 42.342 MILHAS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Mega Promo da Latam oferece passagens para Los Angeles a partir de 42.342 milhas LATAM Pass por trecho. A promoção é válida para viagens de ida e volta entre março e abril de 2027. Os menores preços são saindo do Rio de Janeiro, com opções também a partir de São Paulo.",
-  "detalhes": [
-   "42.342 milhas LATAM Pass por trecho",
-   "taxas aeroportuárias incluídas",
-   "pesquisa de ida e volta obrigatória no site da Latam",
-   "preços podem mudar à medida que as passagens são vendidas",
-   "Rio de Janeiro (GIG) x Los Angeles (LAX) a partir de 42.342 milhas o trecho",
-   "São Paulo (GRU) x Los Angeles (LAX) a partir de 42.342 milhas o trecho",
-   "Períodos de viagem: março e abril de 2027"
-  ],
-  "parceiros": "LATAM Pass",
-  "validade": "",
-  "links": [
-   "https://link.dia23.com.br/r/Askzqcj"
-  ],
-  "ate": ""
- },
- {
-  "id": "1290836068-8114",
-  "data": "2026-11-28T21:20:17Z",
-  "tipo": "promocao",
-  "titulo": "PASSAGENS INTERNACIONAIS A PARTIR DE 21 MIL MILHAS SMILES + TAXAS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Promoção de passagens internacionais com milhas Smiles a partir de 21.500 milhas por trecho. Valores indicados são por trecho e por passageiro. Disponível em diversas rotas e datas.",
-  "detalhes": [
-   "Valores são por trecho e por passageiro",
-   "Valores indicados são as menores disponíveis em cada mês",
-   "Busca realizada no momento da produção, podendo haver alteração no valor ou disponibilidade a qualquer momento",
-   "Inclui taxas adicionais",
-   "Florianópolis (FLN) x Buenos Aires (AEP) a partir de 21.500 milhas o trecho",
-   "Belém (BEL) x Bogotá (BOG) a partir de 30.200 milhas o trecho",
-   "São Paulo (GRU) x Mendoza (MDZ) a partir de 37.500 milhas o trecho",
-   "Rio de Janeiro (GIG) x Salta (SLA) a partir de 41.500 milhas o trecho"
-  ],
-  "parceiros": "Smiles",
-  "validade": "",
-  "links": [
-   "https://link.dia23.com.br/r/J5ggvGP"
-  ],
-  "ate": ""
- },
- {
-  "id": "3761373661-10660",
-  "data": "2026-11-28T21:14:58Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "10.700 milhas + R$ 34,54 de taxas",
-  "volta": "10.500 milhas + R$ 62,14 de taxas",
   "link_nome": "Smiles",
   "meses": [
    "2027-01",
