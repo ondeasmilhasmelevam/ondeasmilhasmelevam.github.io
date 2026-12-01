@@ -1,5 +1,290 @@
 [
  {
+  "id": "robo-GRU-MDZ-smiles-economy",
+  "data": "2026-12-01T00:20:10.516997Z",
+  "fonte": "robo-alertas",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Mendoza",
+  "destino_iata": "MDZ",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "45.000 milhas + taxas",
+  "volta": "31.000 milhas + taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "robo-GRU-AEP-smiles-economy",
+  "data": "2026-12-01T00:20:10.516997Z",
+  "fonte": "robo-alertas",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Buenos Aires",
+  "destino_iata": "AEP",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "37.000 milhas + taxas",
+  "volta": "32.000 milhas + taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "robo-CNF-AEP-smiles-economy",
+  "data": "2026-12-01T00:20:10.516997Z",
+  "fonte": "robo-alertas",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Buenos Aires",
+  "destino_iata": "AEP",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "38.000 milhas + taxas",
+  "volta": "38.000 milhas + taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "robo-BOG-MAD-american-business",
+  "data": "2026-12-01T00:20:10.516997Z",
+  "fonte": "robo-alertas",
+  "origem": "Bogotá",
+  "origem_iata": "BOG",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "AAdvantage",
+  "ida": "67.500 milhas + taxas",
+  "volta": "67.500 milhas + taxas",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "robo-EZE-FCO-smiles-economy",
+  "data": "2026-12-01T00:20:10.516997Z",
+  "fonte": "robo-alertas",
+  "origem": "Buenos Aires",
+  "origem_iata": "EZE",
+  "destino": "Roma",
+  "destino_iata": "FCO",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "103.000 milhas + taxas",
+  "volta": "133.000 milhas + taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "robo-GIG-MAD-iberia-economy",
+  "data": "2026-12-01T00:20:10.516997Z",
+  "fonte": "robo-alertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "Iberia",
+  "cabine": "Econômica",
+  "programa": "Avios",
+  "ida": "24.250 Avios + taxas",
+  "volta": "20.000 Avios + taxas",
+  "link_nome": "Avios",
+  "meses": [
+   "2026-12",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "robo-GRU-FRA-latam-economy",
+  "data": "2026-12-01T00:20:10.516997Z",
+  "fonte": "robo-alertas",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Frankfurt",
+  "destino_iata": "FRA",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "65.053 milhas + taxas",
+  "volta": "57.295 milhas + taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "robo-FOR-CDG-smiles-economy",
+  "data": "2026-12-01T00:20:10.516997Z",
+  "fonte": "robo-alertas",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "105.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "robo-GIG-REC-american-economy",
+  "data": "2026-12-01T00:20:10.516997Z",
+  "fonte": "robo-alertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "American Airlines",
+  "cabine": "Econômica",
+  "programa": "AAdvantage",
+  "ida": "7.500 milhas + taxas",
+  "volta": "7.500 milhas + taxas",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "robo-GIG-CGB-american-economy",
+  "data": "2026-12-01T00:20:10.516997Z",
+  "fonte": "robo-alertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Cuiabá",
+  "destino_iata": "CGB",
+  "companhia": "American Airlines",
+  "cabine": "Econômica",
+  "programa": "AAdvantage",
+  "ida": "7.500 milhas + taxas",
+  "volta": "7.500 milhas + taxas",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "robo-SDU-GRU-american-economy",
+  "data": "2026-12-01T00:20:10.516997Z",
+  "fonte": "robo-alertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "SDU",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "American Airlines",
+  "cabine": "Econômica",
+  "programa": "AAdvantage",
+  "ida": "7.500 milhas + taxas",
+  "volta": "7.500 milhas + taxas",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "robo-GIG-UDI-smiles-economy",
+  "data": "2026-12-01T00:20:10.516997Z",
+  "fonte": "robo-alertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Uberlândia",
+  "destino_iata": "UDI",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "10.800 milhas + taxas",
+  "volta": "8.000 milhas + taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
   "id": "3761373661-10820",
   "data": "2026-12-01T00:00:58Z",
   "origem": "Belém",
@@ -7158,10 +7443,19 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "79.000 milhas + taxas",
-  "volta": "",
+  "volta": "89.000 milhas + taxas",
   "link_nome": "Smiles",
   "meses": [
-   "2026-11"
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
   ]
  },
  {
@@ -7179,7 +7473,6 @@
   "volta": "7.500 milhas + taxas",
   "link_nome": "AAdvantage",
   "meses": [
-   "2026-11",
    "2026-12",
    "2027-01",
    "2027-02",
@@ -7204,11 +7497,16 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "12.400 milhas + taxas",
-  "volta": "7.700 milhas + taxas",
+  "volta": "8.400 milhas + taxas",
   "link_nome": "Smiles",
   "meses": [
-   "2026-11",
-   "2026-12"
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
   ]
  },
  {
@@ -7279,7 +7577,6 @@
   "volta": "7.500 milhas + taxas",
   "link_nome": "AAdvantage",
   "meses": [
-   "2026-11",
    "2026-12",
    "2027-01",
    "2027-02",
@@ -7307,7 +7604,6 @@
   "volta": "7.500 milhas + taxas",
   "link_nome": "AAdvantage",
   "meses": [
-   "2026-11",
    "2026-12",
    "2027-01",
    "2027-02",
@@ -8621,7 +8917,6 @@
   "volta": "7.500 milhas + taxas",
   "link_nome": "AAdvantage",
   "meses": [
-   "2026-11",
    "2026-12",
    "2027-01",
    "2027-02",
@@ -8645,10 +8940,16 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "11.200 milhas + taxas",
-  "volta": "",
+  "volta": "4.800 milhas + taxas",
   "link_nome": "Smiles",
   "meses": [
-   "2026-11"
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
   ]
  },
  {
@@ -8666,7 +8967,6 @@
   "volta": "7.500 milhas + taxas",
   "link_nome": "AAdvantage",
   "meses": [
-   "2026-11",
    "2026-12",
    "2027-01",
    "2027-02",
@@ -8694,7 +8994,6 @@
   "volta": "7.500 milhas + taxas",
   "link_nome": "AAdvantage",
   "meses": [
-   "2026-11",
    "2026-12",
    "2027-01",
    "2027-02",
@@ -8703,7 +9002,8 @@
    "2027-05",
    "2027-06",
    "2027-08",
-   "2027-09"
+   "2027-09",
+   "2027-10"
   ]
  },
  {
@@ -8718,10 +9018,19 @@
   "cabine": "Econômica",
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
-  "volta": "",
+  "volta": "7.500 milhas + taxas",
   "link_nome": "AAdvantage",
   "meses": [
-   "2026-11"
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
   ]
  },
  {
@@ -8739,7 +9048,6 @@
   "volta": "7.500 milhas + taxas",
   "link_nome": "AAdvantage",
   "meses": [
-   "2026-11",
    "2026-12",
    "2027-01",
    "2027-02",
@@ -8767,7 +9075,6 @@
   "volta": "7.500 milhas + taxas",
   "link_nome": "AAdvantage",
   "meses": [
-   "2026-11",
    "2026-12",
    "2027-01",
    "2027-02",
@@ -8795,7 +9102,6 @@
   "volta": "7.500 milhas + taxas",
   "link_nome": "AAdvantage",
   "meses": [
-   "2026-11",
    "2026-12",
    "2027-01",
    "2027-02",
@@ -8820,11 +9126,19 @@
   "cabine": "Econômica",
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
-  "volta": "",
+  "volta": "7.500 milhas + taxas",
   "link_nome": "AAdvantage",
   "meses": [
-   "2026-11",
-   "2026-12"
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
   ]
  },
  {
@@ -8839,10 +9153,18 @@
   "cabine": "Econômica",
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
-  "volta": "",
+  "volta": "7.500 milhas + taxas",
   "link_nome": "AAdvantage",
   "meses": [
-   "2026-11"
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09"
   ]
  },
  {
@@ -8878,7 +9200,6 @@
   "volta": "7.500 milhas + taxas",
   "link_nome": "AAdvantage",
   "meses": [
-   "2026-11",
    "2026-12",
    "2027-01",
    "2027-02",
@@ -8903,10 +9224,19 @@
   "cabine": "Econômica",
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
-  "volta": "",
+  "volta": "7.500 milhas + taxas",
   "link_nome": "AAdvantage",
   "meses": [
-   "2026-12"
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
   ]
  },
  {
@@ -8921,10 +9251,19 @@
   "cabine": "Econômica",
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
-  "volta": "",
+  "volta": "7.500 milhas + taxas",
   "link_nome": "AAdvantage",
   "meses": [
-   "2026-12"
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
   ]
  },
  {
@@ -8939,10 +9278,19 @@
   "cabine": "Econômica",
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
-  "volta": "",
+  "volta": "7.500 milhas + taxas",
   "link_nome": "AAdvantage",
   "meses": [
-   "2026-12"
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
   ]
  },
  {
@@ -8957,10 +9305,16 @@
   "cabine": "Econômica",
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
-  "volta": "",
+  "volta": "7.500 milhas + taxas",
   "link_nome": "AAdvantage",
   "meses": [
-   "2026-12"
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-09"
   ]
  },
  {
@@ -8975,10 +9329,19 @@
   "cabine": "Econômica",
   "programa": "AAdvantage",
   "ida": "7.500 milhas + taxas",
-  "volta": "",
+  "volta": "7.500 milhas + taxas",
   "link_nome": "AAdvantage",
   "meses": [
-   "2026-12"
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
   ]
  },
  {
@@ -9254,19 +9617,11 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "90.000 milhas + taxas",
-  "volta": "126.000 milhas + taxas",
+  "volta": "43.000 milhas + taxas",
   "link_nome": "Smiles",
   "meses": [
-   "2026-11",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
+   "2026-12",
+   "2027-01"
   ]
  },
  {
@@ -9295,25 +9650,6 @@
    "2027-08",
    "2027-09",
    "2027-10"
-  ]
- },
- {
-  "id": "robo-GRU-MDZ-smiles-economy",
-  "data": "2026-11-29T00:16:37.938791Z",
-  "fonte": "robo-alertas",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Mendoza",
-  "destino_iata": "MDZ",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "47.000 milhas + taxas",
-  "volta": "31.000 milhas + taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-11",
-   "2026-12"
   ]
  },
  {
@@ -9457,7 +9793,6 @@
   "volta": "17.000 milhas + taxas",
   "link_nome": "Flying Club",
   "meses": [
-   "2026-11",
    "2026-12",
    "2027-02",
    "2027-03",
