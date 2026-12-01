@@ -10240,24 +10240,6 @@
   ]
  },
  {
-  "id": "3761373661-10658",
-  "data": "2026-11-28T19:54:06Z",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "10.300 milhas + R$ 62,14 de taxas",
-  "volta": "10.300 milhas + R$ 62,69 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
   "id": "1290836068-8099",
   "data": "2026-11-28T14:07:41Z",
   "tipo": "promocao",
