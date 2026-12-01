@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T15:54:02.818599Z",
+ "atualizado": "2026-12-01T16:00:17.642239Z",
  "dias": 30,
  "passagens": 5180,
  "promocoes": 301,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1207,
+  "passagens": 1203,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -512,19 +512,6 @@
     "regiao": "america-do-norte"
    },
    {
-    "id": "2008590742-16433",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Dallas",
-    "destino_iata": "DFW",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-11-24T15:57:51Z",
-    "milhas": 89900,
-    "nivel": "bom",
-    "regiao": "america-do-norte"
-   },
-   {
     "id": "2008590742-16598",
     "origem": "Vitória",
     "origem_iata": "VIX",
@@ -638,19 +625,6 @@
     "programa": "Smiles",
     "data": "2026-12-01T12:19:44Z",
     "milhas": 5600,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-10335",
-    "origem": "Fortaleza",
-    "origem_iata": "FOR",
-    "destino": "Belém",
-    "destino_iata": "BEL",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-11-24T15:57:57Z",
-    "milhas": 5648,
     "nivel": "",
     "regiao": "brasil"
    },
@@ -937,6 +911,32 @@
     "programa": "AAdvantage",
     "data": "2026-12-01T00:20:10.516997Z",
     "milhas": 7500,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-10566",
+    "origem": "Brasília",
+    "origem_iata": "BSB",
+    "destino": "Palmas",
+    "destino_iata": "PMW",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-11-27T16:25:30Z",
+    "milhas": 7900,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "2008590742-16684",
+    "origem": "Belo Horizonte",
+    "origem_iata": "CNF",
+    "destino": "Uberlândia",
+    "destino_iata": "UDI",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-11-27T19:01:25Z",
+    "milhas": 8000,
     "nivel": "",
     "regiao": "brasil"
    },
