@@ -1,5 +1,28 @@
 [
  {
+  "id": "robo-EZE-LHR-british-business",
+  "data": "2026-12-01T03:01:13.932543Z",
+  "fonte": "robo-alertas",
+  "origem": "Buenos Aires",
+  "origem_iata": "EZE",
+  "destino": "Londres",
+  "destino_iata": "LHR",
+  "companhia": "British Airways",
+  "cabine": "Executiva",
+  "programa": "Executive Club",
+  "ida": "77.000 Avios + taxas",
+  "volta": "77.000 Avios + taxas",
+  "link_nome": "Executive Club",
+  "meses": [
+   "2026-12",
+   "2027-04",
+   "2027-05",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "3761373661-10823",
   "data": "2026-12-01T02:55:22Z",
   "origem": "Porto Alegre",
@@ -1042,31 +1065,6 @@
    "https://surpreenda.naotempreco.com.br/codigo-promocional"
   ],
   "ate": ""
- },
- {
-  "id": "1290836068-8151",
-  "data": "2026-11-30T18:47:35Z",
-  "tipo": "promocao",
-  "titulo": "CUPONS DE ATÉ 30% OFF NA AZUL VIAGENS",
-  "ultimo_dia": true,
-  "selo": "",
-  "resumo": "Azul Viagens oferece cupons de até 30% de desconto em pacotes, hotéis e carros. Os cupons são válidos para pagamentos em reais ou resgate com pontos Azul. A promoção termina em 30/11/2026.",
-  "detalhes": [
-   "Desconto de 30% em pacotes selecionados (passagens aéreas + hospedagem)",
-   "Desconto de 20% em aluguéis de carros",
-   "Desconto válido apenas para pagamentos em reais ou resgate com pontos Azul",
-   "Descontos não cumulativos",
-   "Desconto cancelado em caso de cancelamento ou alteração do produto",
-   "Oferta válida até 30/11/2026",
-   "Oferta válida para voos operados pela Azul Linhas Aéreas e voos Amadeus",
-   "Oferta válida para compras até hoje, 30/11/2026, ou enquanto durarem os estoques"
-  ],
-  "parceiros": "Azul Fidelidade",
-  "validade": "até 30/11/2026",
-  "links": [
-   "https://link.dia23.com.br/r/Gvjvb8w"
-  ],
-  "ate": "2026-11-30T23:59:59-03:00"
  },
  {
   "id": "1290836068-8150",
@@ -3201,28 +3199,6 @@
   ]
  },
  {
-  "id": "1290836068-8142",
-  "data": "2026-11-30T13:55:39Z",
-  "tipo": "promocao",
-  "titulo": "LATAM Pass VOOS BRASÍLIA SALVADOR 4.811 MILHAS",
-  "ultimo_dia": true,
-  "selo": "",
-  "resumo": "LATAM Pass oferece voos diretos de Brasília a Salvador por 4.811 milhas por trecho, com taxas aeroportuárias. Promoção válida até 30/11 e disponível para viagens entre março e junho de 2027.",
-  "detalhes": [
-   "4.811 milhas por trecho",
-   "taxas aeroportuárias aplicáveis",
-   "viagens entre março e junho de 2027",
-   "Brasília (BSB) x Salvador (SSA) a partir de 4.811 milhas o trecho",
-   "Períodos de viagem: março e junho de 2027"
-  ],
-  "parceiros": "LATAM Pass",
-  "validade": "30/11",
-  "links": [
-   "https://link.dia23.com.br/r/Askzqcj"
-  ],
-  "ate": "2026-11-30T23:59:59-03:00"
- },
- {
   "id": "3761373661-10762",
   "data": "2026-11-30T13:50:36Z",
   "origem": "Cuiabá",
@@ -3529,27 +3505,6 @@
   ]
  },
  {
-  "id": "1290836068-8140",
-  "data": "2026-11-30T13:16:12Z",
-  "tipo": "promocao",
-  "titulo": "ASSINATURA DO CLUBE AZUL COM 65% DE DESCONTO",
-  "ultimo_dia": true,
-  "selo": "",
-  "resumo": "A Azul Fidelidade oferece 65% de desconto nas primeiras 12 mensalidades de qualquer plano anual do Clube Azul. Clientes com cartão Azul Itaú recebem 10% de desconto adicional. Promoção válida apenas no dia 30 de novembro de 2026.",
-  "detalhes": [
-   "65% de desconto nas primeiras 12 mensalidades",
-   "10% de desconto adicional para clientes do cartão Azul Itaú",
-   "custo por mil pontos reduzido",
-   "clientes que cancelaram adesões anteriores devem aguardar 365 dias para novas promoções"
-  ],
-  "parceiros": "Azul Fidelidade",
-  "validade": "até as 23h59 do dia 30/11/2026",
-  "links": [
-   "https://link.dia23.com.br/r/osKjcMP"
-  ],
-  "ate": "2026-11-30T23:59:59-03:00"
- },
- {
   "id": "2008590742-16874",
   "data": "2026-11-30T13:09:25Z",
   "origem": "Belo Horizonte",
@@ -3565,30 +3520,6 @@
   "meses": [
    "2027-06"
   ]
- },
- {
-  "id": "1290836068-8138",
-  "data": "2026-11-30T12:53:42Z",
-  "tipo": "promocao",
-  "titulo": "TRANSFIRA PONTOS UAU CAIXA PARA O AZUL FIDELIDADE COM ATÉ 120% DE BÔNUS E PONTOS EXTRAS",
-  "ultimo_dia": true,
-  "selo": "",
-  "resumo": "Transfira pontos Uau CAIXA para o Azul Fidelidade com até 120% de bônus e receba 2.000 pontos extras na primeira transferência.",
-  "detalhes": [
-   "60% de bônus para demais clientes Azul Fidelidade.",
-   "90% de bônus para assinantes do Clube Azul.",
-   "+ 2.000 pontos Azul extras na primeira transferência.",
-   "95% de bônus para Clube Azul ativo de 6 a 11 meses.",
-   "100% de bônus para Clube Azul ativo de 12 a 35 meses.",
-   "110% de bônus para Clube Azul ativo de 36 a 59 meses.",
-   "120% de bônus para Clube Azul ativo há 60 meses ou mais."
-  ],
-  "parceiros": "Uau CAIXA, Azul Fidelidade",
-  "validade": "30/11/2026",
-  "links": [
-   "https://www.voeazul.com.br/br/pt/ofertas/caixa"
-  ],
-  "ate": "2026-11-30T23:59:59-03:00"
  },
  {
   "id": "1290836068-8137",
@@ -3965,46 +3896,6 @@
    "https://all.accor.com/a/pt-br/loyalty-program/subscription-program/all-signature.html"
   ],
   "ate": "2026-12-02T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8135",
-  "data": "2026-11-30T12:29:02Z",
-  "tipo": "promocao",
-  "titulo": "CLUBE ESFERA: ADESÃO OU UPGRADE COM 300% DE BÔNUS",
-  "ultimo_dia": true,
-  "selo": "",
-  "resumo": "Assine ou atualize seu plano do Clube Esfera com 300% de bônus acumulando até 60.000 pontos bônus em 12 meses.",
-  "detalhes": [
-   "Pro (1.000): 3.000 pts bônus",
-   "Master (2.500): 7.500 pts bônus",
-   "VIP (5.000): 15.000 pts bônus",
-   "Exclusive (20.000): 60.000 pts bônus"
-  ],
-  "parceiros": "Esfera",
-  "validade": "30/11/2026",
-  "links": [
-   "https://www.esfera.com.vc/clube"
-  ],
-  "ate": "2026-11-30T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8134",
-  "data": "2026-11-30T12:28:58Z",
-  "tipo": "promocao",
-  "titulo": "PRORROGADA! CLUBE LIVELO ESPECIAL: ASSINE E ACUMULE ATÉ 105.000 PONTOS",
-  "ultimo_dia": true,
-  "selo": "",
-  "resumo": "Assine o Clube Livelo Especial 5.000 com cupom exclusivo e acumule até 105.000 pontos em 12 meses com milheiro a partir de R$ 21,60.",
-  "detalhes": [
-   "60.000 pontos do plano + 45.000 pontos extras em 12 meses (3.750 pts extras/mês).",
-   "Cupom obrigatório: CLUBEMDBF26."
-  ],
-  "parceiros": "Livelo",
-  "validade": "30/11/2026",
-  "links": [
-   "https://www.livelo.com.br/adesao-promo-CDC16587"
-  ],
-  "ate": "2026-11-30T23:59:59-03:00"
  },
  {
   "id": "2361370250-7226",
@@ -7535,7 +7426,6 @@
   "link_nome": "Executive Club",
   "meses": [
    "2027-02",
-   "2027-03",
    "2027-04",
    "2027-05",
    "2027-06"
@@ -11659,127 +11549,6 @@
   "ate": "2026-12-10T23:59:59-03:00"
  },
  {
-  "id": "1290836068-8098",
-  "data": "2026-11-28T14:07:38Z",
-  "tipo": "promocao",
-  "titulo": "SMILES: Reative milhas expiradas com até 350% de bônus",
-  "ultimo_dia": false,
-  "selo": "Milheiro Normal",
-  "resumo": "Reativação de milhas expiradas na Smiles com bônus progressivo conforme categoria ou plano do Clube.",
-  "detalhes": [
-   "Até 350% de bônus para Clube 20.000, Diamante ou Magno (milheiro a partir de R$ 15,56).",
-   "Custo de R$ 70,00 por 1.000 milhas."
-  ],
-  "parceiros": "Smiles",
-  "validade": "30/11/2026, às 21h",
-  "links": [
-   "https://www.smiles.com.br/portal/campanhas/reativacaodemilhas-350-20261124"
-  ],
-  "ate": "2026-11-30T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8097",
-  "data": "2026-11-28T14:07:35Z",
-  "tipo": "promocao",
-  "titulo": "SMILES & BANCOS PARCEIROS: Cartão de Crédito GOL Smiles com até 55.000 milhas",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Solicite cartões GOL Smiles emitidos por Bancos Parceiros e garanta milhas de aquisição e bônus por gastos.",
-  "detalhes": [
-   "Assinantes Clube Smiles / Diamante / Magno: Visa Infinite (55.000 milhas), Platinum (32.000 milhas), Gold (10.500 milhas).",
-   "Demais clientes: Visa Infinite (40.000 milhas), Platinum (17.000 milhas), Gold (7.000 milhas)."
-  ],
-  "parceiros": "Smiles, Banco do Brasil, Bradesco, Santander",
-  "validade": "30/11/2026",
-  "links": [
-   "https://www.smiles.com.br/portal/campanhas/cartao-de-credito/ate-55-mil-milhas"
-  ],
-  "ate": "2026-11-30T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8096",
-  "data": "2026-11-28T14:07:32Z",
-  "tipo": "promocao",
-  "titulo": "AZUL FIDELIDADE & SAM'S CLUB: 60% OFF na adesão + até 20.000 pontos Azul",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Assine o Sam's Club com desconto na anuidade e garanta milhares de pontos Azul Fidelidade.",
-  "detalhes": [
-   "Plano Club de R$ 95 por R$ 38 (60% OFF).",
-   "20.000 pontos Azul para assinantes do Clube Azul (milheiro a R$ 1,90).",
-   "15.000 pontos Azul para demais clientes (milheiro a R$ 2,53)."
-  ],
-  "parceiros": "Azul Fidelidade, Sam's Club",
-  "validade": "30/11/2026",
-  "links": [
-   "https://sejasocio.samsclub.com.br/index.php/parceria-azul-NOV60"
-  ],
-  "ate": "2026-11-30T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8095",
-  "data": "2026-11-28T14:07:29Z",
-  "tipo": "promocao",
-  "titulo": "LATAM Pass & ALL ACCOR: Transfira milhas com até 25% de bônus",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Transfira milhas LATAM Pass para pontos ALL Accor com paridade especial e bônus adicional para assinantes ALL Signature.",
-  "detalhes": [
-   "Paridade de 4 milhas LATAM Pass = 1 pontos ALL Accor (4:1).",
-   "15% de bônus para todos os associados ALL.",
-   "+10% de bônus adicionais para assinantes ativos do ALL Signature (totalizando 25%)."
-  ],
-  "parceiros": "LATAM Pass, ALL Accor",
-  "validade": "30/11/2026",
-  "links": [
-   "https://all.accor.com/a/pt-br/loyalty-program/partners/offers/oferta-transferencia-pontos.html"
-  ],
-  "ate": "2026-11-30T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8092",
-  "data": "2026-11-28T14:07:20Z",
-  "tipo": "promocao",
-  "titulo": "BLACK FRIDAY ELO 2026: Cumpra missões de gastos e ganhe até 60.000 pontos ou cashback",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Utilize seu cartão de crédito Elo elegível nas compras de novembro, selecione sua meta e garanta pontos Livelo/UAU ou cashback.",
-  "detalhes": [
-   "Missão 1 (R$ 3.000): 2.000 pontos ou R$ 50 de cashback",
-   "Missão 2 (R$ 5.000): 4.000 pontos ou R$ 100 de cashback",
-   "Missão 3 (R$ 7.000): 6.000 pontos ou R$ 150 de cashback",
-   "Missão 4 (R$ 10.000): 10.000 pontos ou R$ 300 de cashback",
-   "Missão 5 (R$ 20.000): 25.000 pontos ou R$ 600 de cashback",
-   "Missão 6 (R$ 40.000): 60.000 pontos ou R$ 1.500 de cashback"
-  ],
-  "parceiros": "Cartões Elo",
-  "validade": "30/11/2026",
-  "links": [
-   "https://campanhas.elo.com.br/promocoes/gamificacao/blackfriday"
-  ],
-  "ate": "2026-11-30T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8091",
-  "data": "2026-11-28T14:07:18Z",
-  "tipo": "promocao",
-  "titulo": "LIVELO: Compre pontos com até 56,6% OFF + 3% OFF no Pix!",
-  "ultimo_dia": false,
-  "selo": "Milheiro Normal",
-  "resumo": "Adquira pontos Livelo com desconto expressivo na modalidade 'Compra de pontos para você' para assinantes do Clube Livelo.",
-  "detalhes": [
-   "56,6% de desconto aplicado diretamente na conveniência.",
-   "Desconto adicional de 3% para pagamentos via Pix.",
-   "Limite de compra de até 500.000 pontos em um período de 30 dias."
-  ],
-  "parceiros": "Livelo",
-  "validade": "30/11/2026",
-  "links": [
-   "https://www.livelo.com.br/compra-promo-CDC16575"
-  ],
-  "ate": "2026-11-30T23:59:59-03:00"
- },
- {
   "id": "3761373661-10631",
   "data": "2026-11-28T14:03:12Z",
   "origem": "Porto Alegre",
@@ -12214,26 +11983,6 @@
   ]
  },
  {
-  "id": "1290836068-8066",
-  "data": "2026-11-27T14:09:53Z",
-  "tipo": "promocao",
-  "titulo": "TRANSFIRA BANCOS PARCEIROS PARA SMILES COM ATÉ 80% DE BÔNUS E CUPOM DE 79% OFF",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Transfira pontos de bancos parceiros para a Smiles com até 80% de bônus e receba cupom de 79% OFF para compra de milhas.",
-  "detalhes": [
-   "80% de bônus: Assinantes do Clube Smiles e/ou clientes Diamante ou Magno.",
-   "40% de bônus: Demais clientes Smiles.",
-   "Cupom de 79% OFF para compra de até 200.000 milhas Smiles (milheiro a R$ 16,80)."
-  ],
-  "parceiros": "Smiles",
-  "validade": "30/11/2026",
-  "links": [
-   "https://www.smiles.com.br/portal/campanhas/orangefriday-bancos-27-11-2026"
-  ],
-  "ate": "2026-11-30T23:59:59-03:00"
- },
- {
   "id": "seats-smiles-GRU-CDG-eco",
   "data": "2026-11-27T02:04:52.375507Z",
   "fonte": "seats.aero",
@@ -12250,50 +11999,6 @@
   "meses": [
    "2026-12"
   ]
- },
- {
-  "id": "1290836068-8037",
-  "data": "2026-11-26T15:32:09Z",
-  "tipo": "promocao",
-  "titulo": "CLUBE LIVELO ESSENCIAL: ASSINE COM O CUPOM CLUBEBF26 E ACUMULE ATÉ 25.000 PONTOS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Assine o Clube Livelo Essencial utilizando o cupom CLUBEBF26 e garanta até 25.000 pontos acumulados em 12 meses.",
-  "detalhes": [
-   "25.000 pontos na modalidade anual .",
-   "24.000 pontos na modalidade mensal ."
-  ],
-  "parceiros": "Livelo",
-  "validade": "30/11/2026",
-  "links": [
-   "https://www.livelo.com.br/adesao-promo-CDC16237"
-  ],
-  "ate": "2026-11-30T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8031",
-  "data": "2026-11-26T13:03:15Z",
-  "tipo": "promocao",
-  "titulo": "SMILES: COMPRE PONTOS E GANHE ATÉ 375% DE BÔNUS",
-  "ultimo_dia": false,
-  "selo": "Milheiro Normal",
-  "resumo": "Compre pontos na Smiles com bônus que variam de 325% a 375% para clientes do clube Smiles ou categoria Diamante/Magno.",
-  "detalhes": [
-   "Bônus de 325% a 375% para clientes do clube Smiles ou categoria Diamante/Magno",
-   "Custo do milheiro Smiles base: R$ 80,00",
-   "Plano 1.000 (325% bônus): R$ 18,82 o milheiro",
-   "Plano 2.000 (335% bônus): R$ 18,39 o milheiro",
-   "Plano 5.000 (345% bônus): R$ 17,98 o milheiro",
-   "Plano 7.000 (355% bônus): R$ 17,58 o milheiro",
-   "Plano 10.000 (365% bônus): R$ 17,20 o milheiro",
-   "Plano 20.000 e/ou Categoria Diamante (375% bônus): R$ 16,84 o milheiro"
-  ],
-  "parceiros": "Smiles",
-  "validade": "30/11/2026 até às 21h",
-  "links": [
-   "https://www.smiles.com.br/portal/campanhas/comprademilhas-375-20261119"
-  ],
-  "ate": "2026-11-30T23:59:59-03:00"
  },
  {
   "id": "seats-azul-REC-OPO-eco",
@@ -12445,31 +12150,6 @@
   "meses": [
    "2026-12"
   ]
- },
- {
-  "id": "1290836068-7989",
-  "data": "2026-11-24T12:00:01Z",
-  "tipo": "promocao",
-  "titulo": "VOO PREMIADO GOL: SORTEIO DE VIAGENS E 300 MIL MILHAS SMILES",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Sorteio de passagens nacionais e internacionais com acompanhante e hospedagem, além de 300 mil milhas Smiles. Cadastre-se, compre passagens GOL entre 19 e 30/11/2026 e receba números da sorte.",
-  "detalhes": [
-   "Cadastro único com nome e CPF no site oficial até 30/11/2026;",
-   "Compra de passagens GOL (nacionais ou internacionais) entre 19 e 30/11/2026;",
-   "Números da sorte variam conforme tipo de passagem:",
-   "Voos internacionais: 2 números por passageiro;",
-   "Voos nacionais: 1 número por passageiro;",
-   "Bônus de números extras para clientes Smiles:",
-   "Cartão GOL Smiles: +2 números;",
-   "Clube Smiles: +1 número;"
-  ],
-  "parceiros": "GOL, Smiles",
-  "validade": "23:59 de 30/11/2026",
-  "links": [
-   "https://www.voegol.com.br/promocao-voo-premiado"
-  ],
-  "ate": "2026-11-30T23:59:59-03:00"
  },
  {
   "id": "seats-iberia-GRU-MAD-eco",
@@ -12637,29 +12317,6 @@
   ]
  },
  {
-  "id": "1290836068-7972",
-  "data": "2026-11-23T16:32:05Z",
-  "tipo": "promocao",
-  "titulo": "OFERTA EXCLUSIVA: CLUBE SMILES 1.000 ANUAL COM 12.000 MILHAS NO PRIMEIRO MÊS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Assine o Clube Smiles 1.000 anual via chat e receba 12.000 milhas no primeiro mês .",
-  "detalhes": [
-   "12.000 milhas no primeiro mês .",
-   "Investimento anual parcelado: R$ 524,40 (12 × R$ 43,70).",
-   "Investimento anual à vista: R$ 496,80.",
-   "Total de milhas: 23.000 .",
-   "Milheiro anual parcelado: R$ 22,80.",
-   "Milheiro anual à vista: R$ 21,60."
-  ],
-  "parceiros": "Smiles",
-  "validade": "30/11/2026",
-  "links": [
-   "https://www.smiles.com.br/portal/campanha/clubesmiles/assineja"
-  ],
-  "ate": "2026-11-30T23:59:59-03:00"
- },
- {
   "id": "seats-smiles-FOR-CDG-eco",
   "data": "2026-11-23T00:19:39.674453Z",
   "fonte": "seats.aero",
@@ -12735,8 +12392,7 @@
   "meses": [
    "2026-12",
    "2027-01",
-   "2027-02",
-   "2027-03"
+   "2027-02"
   ]
  },
  {
@@ -12934,28 +12590,6 @@
   "ate": "2026-12-30T23:59:59-03:00"
  },
  {
-  "id": "1290836068-7859",
-  "data": "2026-11-18T14:06:40Z",
-  "tipo": "promocao",
-  "titulo": "ASSINATURA CLUBE SMILES 1.000 COM ATÉ 13.000 MILHAS BÔNUS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Assine o Clube Smiles 1.000 (mensal ou anual) e receba até 13.000 milhas bônus. Custo do milheiro a partir de R$13,07 (anual à vista).",
-  "detalhes": [
-   "Cupom exclusivo: VEMPROCLUBE.",
-   "Modalidade anual à vista: 1.000 milhas/mês + 13.000 milhas bônus (total de 19.000 milhas em 6 meses).",
-   "Modalidade anual parcelado: 1.000 milhas/mês + 13.000 milhas bônus (total de 19.000 milhas em 6 meses).",
-   "Modalidade mensal: 1.000 milhas/mês + bônus variável (total de 19.000 milhas em 6 meses).",
-   "Custo do milheiro: R$13,07 (anual à vista), R$13,80 (anual parcelado), R$14,52 (mensal)."
-  ],
-  "parceiros": "Smiles",
-  "validade": "30/11/2026",
-  "links": [
-   "https://www.smiles.com.br/clube-smiles/assine-ja/19-mil-milhas-6-meses/09042025"
-  ],
-  "ate": "2026-11-30T23:59:59-03:00"
- },
- {
   "id": "1290836068-7841",
   "data": "2026-11-17T16:34:21Z",
   "tipo": "promocao",
@@ -12993,25 +12627,6 @@
    "https://www.smiles.com.br/portal/campanhas/cartao-de-credito/isencao-da-anuidade-bb-07-2026⁠"
   ],
   "ate": "2026-12-31T23:59:59-03:00"
- },
- {
-  "id": "1290836068-7510",
-  "data": "2026-10-30T14:51:02Z",
-  "tipo": "promocao",
-  "titulo": "ALL ACCOR & EMIRATES SKYWARDS: 25% DE BÔNUS NA TRANSFERÊNCIA",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Transfira seus pontos Reward do ALL Accor para o Emirates Skywards e ganhe 25% de bônus em milhas.",
-  "detalhes": [
-   "Conversão padrão: 4.000 pontos Reward = 2.000 milhas Skywards.",
-   "Conversão promocional com bônus: 4.000 pontos Reward = 2.500 milhas Skywards."
-  ],
-  "parceiros": "ALL Accor e Emirates Skywards",
-  "validade": "30/11/2026",
-  "links": [
-   "https://all.accor.com/a/en/loyalty-program/partners/airlines/emirates.html"
-  ],
-  "ate": "2026-11-30T23:59:59-03:00"
  },
  {
   "id": "1290836068-7366",
