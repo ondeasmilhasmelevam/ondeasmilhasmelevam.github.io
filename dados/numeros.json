@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T20:05:10.272111Z",
+ "atualizado": "2026-12-01T20:11:33.892605Z",
  "dias": 30,
  "passagens": 5173,
  "promocoes": 293,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1185,
+  "passagens": 1183,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -237,19 +237,6 @@
     "milhas": 44310,
     "nivel": "espetacular",
     "regiao": "america-do-norte"
-   },
-   {
-    "id": "2008590742-16448",
-    "origem": "Belém",
-    "origem_iata": "BEL",
-    "destino": "Curaçao",
-    "destino_iata": "CUR",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-11-24T20:05:26Z",
-    "milhas": 45200,
-    "nivel": "espetacular",
-    "regiao": "caribe"
    },
    {
     "id": "2008590742-16895",
@@ -937,6 +924,19 @@
     "programa": "Smiles",
     "data": "2026-11-27T16:25:30Z",
     "milhas": 7900,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "2008590742-16684",
+    "origem": "Belo Horizonte",
+    "origem_iata": "CNF",
+    "destino": "Uberlândia",
+    "destino_iata": "UDI",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-11-27T19:01:25Z",
+    "milhas": 8000,
     "nivel": "",
     "regiao": "brasil"
    },
