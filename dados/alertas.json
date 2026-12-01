@@ -1,5 +1,23 @@
 [
  {
+  "id": "3761373661-10840",
+  "data": "2026-12-01T21:10:13Z",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Uberlândia",
+  "destino_iata": "UDI",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "8.100 milhas + R$ 62,14 de taxas",
+  "volta": "8.100 milhas + R$ 42,88 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "2008590742-16959",
   "data": "2026-12-01T21:07:16Z",
   "origem": "Brasília",
