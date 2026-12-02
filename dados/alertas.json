@@ -1,5 +1,45 @@
 [
  {
+  "id": "2008590742-17065",
+  "data": "2026-12-02T16:52:20Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Cidade do Panamá",
+  "destino_iata": "PTY",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "56.500 milhas + Taxas",
+  "volta": "56.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2008590742-17064",
+  "data": "2026-12-02T16:52:15Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Milão",
+  "destino_iata": "MXP",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "67.000 milhas + Taxas",
+  "volta": "67.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
   "id": "2008590742-17063",
   "data": "2026-12-02T16:42:40Z",
   "origem": "Aracaju",
@@ -14772,23 +14812,6 @@
   "link_nome": "LATAM Pass",
   "meses": [
    "2027-04"
-  ]
- },
- {
-  "id": "2008590742-16793",
-  "data": "2026-11-29T16:52:13Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Orlando",
-  "destino_iata": "MCO",
-  "companhia": "Avianca",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "45.100 milhas + Taxas",
-  "volta": "45.100 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-09"
   ]
  },
  {
