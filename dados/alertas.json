@@ -1,5 +1,42 @@
 [
  {
+  "id": "3761373661-10908",
+  "data": "2026-12-02T14:56:08Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Fortaleza",
+  "destino_iata": "FOR",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "12.930 milhas + Taxas",
+  "volta": "13.650 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2361370250-7346",
+  "data": "2026-12-02T14:55:14Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Toronto",
+  "destino_iata": "YYZ",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "A partir de 210.900 milhas",
+  "volta": "A partir de 210.900 milhas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "3761373661-10907",
   "data": "2026-12-02T14:53:17Z",
   "origem": "Sinop",
@@ -14676,23 +14713,6 @@
   "link_nome": "LATAM Pass",
   "meses": [
    "2027-03"
-  ]
- },
- {
-  "id": "3761373661-10678",
-  "data": "2026-11-29T14:56:21Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "19.100 milhas + Taxas",
-  "volta": "19.100 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04"
   ]
  },
  {
