@@ -14642,24 +14642,6 @@
   ]
  },
  {
-  "id": "2008590742-16786",
-  "data": "2026-11-29T16:08:14Z",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "47.960 milhas + Taxas",
-  "volta": "48.130 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "1290836068-8099",
   "data": "2026-11-28T14:07:41Z",
   "tipo": "promocao",
