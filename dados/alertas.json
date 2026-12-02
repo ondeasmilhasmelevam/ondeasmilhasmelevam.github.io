@@ -1,5 +1,75 @@
 [
  {
+  "id": "3761373661-10876",
+  "data": "2026-12-02T12:28:48Z",
+  "origem": "Maceió",
+  "origem_iata": "MCZ",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "24.300 milhas + Taxas",
+  "volta": "24.300 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2008590742-17033",
+  "data": "2026-12-02T12:28:42Z",
+  "origem": "Maceió",
+  "origem_iata": "MCZ",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "44.200 milhas + Taxas",
+  "volta": "44.200 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "3761373661-10875",
+  "data": "2026-12-02T12:28:37Z",
+  "origem": "Maceió",
+  "origem_iata": "MCZ",
+  "destino": "Goiânia",
+  "destino_iata": "GYN",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "16.200 milhas + Taxas",
+  "volta": "16.200 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
   "id": "2361370250-7338",
   "data": "2026-12-02T12:18:36Z",
   "origem": "São Paulo",
