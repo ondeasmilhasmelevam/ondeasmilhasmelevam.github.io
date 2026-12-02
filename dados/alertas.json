@@ -14726,42 +14726,6 @@
   ]
  },
  {
-  "id": "2008590742-16780",
-  "data": "2026-11-29T15:13:15Z",
-  "origem": "Maceió",
-  "origem_iata": "MCZ",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "23.300 milhas + Taxas",
-  "volta": "23.300 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-10679",
-  "data": "2026-11-29T15:11:17Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "Vitória",
-  "destino_iata": "VIX",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "20.300 milhas + Taxas",
-  "volta": "20.300 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
   "id": "1290836068-8099",
   "data": "2026-11-28T14:07:41Z",
   "tipo": "promocao",
