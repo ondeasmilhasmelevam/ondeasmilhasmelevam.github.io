@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T05:37:20.832967Z",
+ "atualizado": "2026-12-02T05:43:28.802260Z",
  "dias": 30,
  "passagens": 5214,
  "promocoes": 298,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1207,
+  "passagens": 1206,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -733,19 +733,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-10361",
-    "origem": "Campinas",
-    "origem_iata": "VCP",
-    "destino": "Rondonópolis",
-    "destino_iata": "ROO",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-11-25T05:41:23Z",
-    "milhas": 7000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-10386",
     "origem": "Campinas",
     "origem_iata": "VCP",
@@ -937,6 +924,19 @@
     "programa": "AAdvantage",
     "data": "2026-12-02T00:16:03.350965Z",
     "milhas": 7500,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-10566",
+    "origem": "Brasília",
+    "origem_iata": "BSB",
+    "destino": "Palmas",
+    "destino_iata": "PMW",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-11-27T16:25:30Z",
+    "milhas": 7900,
     "nivel": "",
     "regiao": "brasil"
    },
