@@ -1,5 +1,22 @@
 [
  {
+  "id": "2361370250-7339",
+  "data": "2026-12-02T12:47:34Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Lisboa",
+  "destino_iata": "LIS",
+  "companhia": "KLM",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 milhas + USD 41,20 de taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "3761373661-10883",
   "data": "2026-12-02T12:47:03Z",
   "origem": "Natal",
