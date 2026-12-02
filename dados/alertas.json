@@ -1,5 +1,56 @@
 [
  {
+  "id": "2361370250-7338",
+  "data": "2026-12-02T12:18:36Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Milão",
+  "destino_iata": "MXP",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 milhas + USD 30,30 de taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "2361370250-7337",
+  "data": "2026-12-02T12:17:49Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Barcelona",
+  "destino_iata": "BCN",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 milhas + USD 30,30 de taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "2361370250-7336",
+  "data": "2026-12-02T12:17:42Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Frankfurt",
+  "destino_iata": "FRA",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 milhas + USD 31,80 de taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "2008590742-17032",
   "data": "2026-12-02T12:10:53Z",
   "origem": "Goiânia",
