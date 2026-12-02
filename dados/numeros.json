@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-02T17:40:59.785719Z",
+ "atualizado": "2026-12-02T17:47:22.952198Z",
  "dias": 30,
- "passagens": 5365,
+ "passagens": 5369,
  "promocoes": 304,
  "destinos": 191,
- "executiva": 1062,
+ "executiva": 1063,
  "destaques": [
   {
    "id": "seats-iberia-REC-MAD-eco",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1438,
+  "passagens": 1442,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -1188,15 +1188,15 @@
     "regiao": "outros"
    },
    {
-    "id": "2361370250-7093",
-    "origem": "Joanesburgo",
-    "origem_iata": "JNB",
-    "destino": "Abu Dhabi",
-    "destino_iata": "AUH",
+    "id": "2361370250-7352",
+    "origem": "Doha",
+    "origem_iata": "DOH",
+    "destino": "Bangkok",
+    "destino_iata": "BKK",
     "cabine": "Executiva",
-    "programa": "AAdvantage",
-    "data": "2026-11-26T19:47:49Z",
-    "milhas": 55000,
+    "programa": "Privilege Club Qatar",
+    "data": "2026-12-02T17:41:31Z",
+    "milhas": 50000,
     "nivel": "",
     "regiao": "outros"
    }
