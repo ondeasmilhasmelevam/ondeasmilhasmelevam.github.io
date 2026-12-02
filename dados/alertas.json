@@ -10792,24 +10792,6 @@
   ]
  },
  {
-  "id": "seats-smiles-GRU-MVD-eco",
-  "data": "2026-11-28T06:33:26.710498Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Montevidéu",
-  "destino_iata": "MVD",
-  "companhia": "American / Avianca / GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "42.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-smiles-POA-PTY-eco",
   "data": "2026-11-28T00:50:48.716838Z",
   "fonte": "seats.aero",
@@ -11359,6 +11341,7 @@
   "link_nome": "Iberia Plus",
   "meses": [
    "2026-12",
+   "2027-02",
    "2027-03",
    "2027-04",
    "2027-05"
