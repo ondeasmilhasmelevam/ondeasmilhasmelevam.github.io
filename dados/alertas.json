@@ -1,5 +1,191 @@
 [
  {
+  "id": "3761373661-10855",
+  "data": "2026-12-02T10:52:23Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Vitória",
+  "destino_iata": "VIX",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 milhas + Taxas",
+  "volta": "18.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-10854",
+  "data": "2026-12-02T10:52:16Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Fernando de Noronha",
+  "destino_iata": "FEN",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "22.200 milhas + Taxas",
+  "volta": "22.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "3761373661-10853",
+  "data": "2026-12-02T10:52:07Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "8.900 milhas + Taxas",
+  "volta": "8.900 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17014",
+  "data": "2026-12-02T10:51:58Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Milão",
+  "destino_iata": "MXP",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "65.900 milhas + Taxas",
+  "volta": "65.900 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "2361370250-7310",
+  "data": "2026-12-02T10:51:37Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Lisboa",
+  "destino_iata": "LIS",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "135.000 milhas",
+  "volta": "135.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2008590742-17013",
+  "data": "2026-12-02T10:51:10Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Lisboa",
+  "destino_iata": "LIS",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Econômica",
+  "programa": "TAP Miles&Go",
+  "ida": "44.900 milhas",
+  "volta": "44.900 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2361370250-7309",
+  "data": "2026-12-02T10:48:52Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Roma",
+  "destino_iata": "FCO",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "135.000 milhas",
+  "volta": "135.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2008590742-17012",
+  "data": "2026-12-02T10:48:20Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Roma",
+  "destino_iata": "FCO",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Econômica",
+  "programa": "TAP Miles&Go",
+  "ida": "38.000 milhas",
+  "volta": "38.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
   "id": "3761373661-10852",
   "data": "2026-12-02T10:45:57Z",
   "origem": "Rio de Janeiro",
@@ -12750,23 +12936,6 @@
   "meses": [
    "2027-02",
    "2027-03"
-  ]
- },
- {
-  "id": "3761373661-10672",
-  "data": "2026-11-29T10:47:57Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Recife",
-  "destino_iata": "REC",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "14.900 milhas + R$ 35,75 de taxas",
-  "volta": "14.900 milhas + R$ 60,54 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04"
   ]
  },
  {
