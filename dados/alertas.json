@@ -15988,40 +15988,6 @@
   ]
  },
  {
-  "id": "3761373661-10706",
-  "data": "2026-11-29T22:52:16Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Goiânia",
-  "destino_iata": "GYN",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "8.400 milhas + R$ 34,54 de taxas",
-  "volta": "8.400 milhas + R$ 50,42 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01"
-  ]
- },
- {
-  "id": "3761373661-10705",
-  "data": "2026-11-29T22:48:08Z",
-  "origem": "Belém",
-  "origem_iata": "BEL",
-  "destino": "Manaus",
-  "destino_iata": "MAO",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "10.400 milhas + R$ 54,45 de taxas",
-  "volta": "10.400 milhas + R$ 55,17 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-05"
-  ]
- },
- {
   "id": "1290836068-8099",
   "data": "2026-11-28T14:07:41Z",
   "tipo": "promocao",
