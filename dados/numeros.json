@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-02T00:12:47.299931Z",
+ "atualizado": "2026-12-02T00:18:54.703941Z",
  "dias": 30,
- "passagens": 5202,
- "promocoes": 297,
+ "passagens": 5209,
+ "promocoes": 298,
  "destinos": 189,
- "executiva": 1022,
+ "executiva": 1027,
  "destaques": [
   {
    "id": "seats-iberia-REC-MAD-eco",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1198,
+  "passagens": 1205,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -928,15 +928,15 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-10566",
-    "origem": "Brasília",
-    "origem_iata": "BSB",
-    "destino": "Palmas",
-    "destino_iata": "PMW",
+    "id": "robo-GIG-VCP-american-economy",
+    "origem": "Rio de Janeiro",
+    "origem_iata": "GIG",
+    "destino": "Campinas",
+    "destino_iata": "VCP",
     "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-11-27T16:25:30Z",
-    "milhas": 7900,
+    "programa": "AAdvantage",
+    "data": "2026-12-02T00:16:03.350965Z",
+    "milhas": 7500,
     "nivel": "",
     "regiao": "brasil"
    },
