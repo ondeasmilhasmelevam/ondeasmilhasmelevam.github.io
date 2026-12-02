@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-02T13:00:03.709184Z",
+ "atualizado": "2026-12-02T13:06:14.007267Z",
  "dias": 30,
- "passagens": 5290,
+ "passagens": 5291,
  "promocoes": 295,
  "destinos": 189,
- "executiva": 1051,
+ "executiva": 1052,
  "destaques": [
   {
    "id": "seats-iberia-REC-MAD-eco",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1361,
+  "passagens": 1362,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -1084,6 +1084,19 @@
     "regiao": "america-do-sul"
    },
    {
+    "id": "2361370250-7340",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Lima",
+    "destino_iata": "LIM",
+    "cabine": "Executiva",
+    "programa": "Finnair AVIOS",
+    "data": "2026-12-02T13:02:04Z",
+    "milhas": 20000,
+    "nivel": "",
+    "regiao": "america-do-sul"
+   },
+   {
     "id": "2361370250-7074",
     "origem": "Rio de Janeiro",
     "origem_iata": "GIG",
@@ -1186,19 +1199,6 @@
     "milhas": 55000,
     "nivel": "",
     "regiao": "outros"
-   },
-   {
-    "id": "robo-GRU-LHR-british-premium",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Londres",
-    "destino_iata": "LHR",
-    "cabine": "Premium Economy",
-    "programa": "Executive Club",
-    "data": "2026-11-27T14:43:18.017052Z",
-    "milhas": 55000,
-    "nivel": "",
-    "regiao": "europa"
    }
   ]
  }
