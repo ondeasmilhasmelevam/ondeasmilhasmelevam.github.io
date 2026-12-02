@@ -1,5 +1,40 @@
 [
  {
+  "id": "3761373661-10902",
+  "data": "2026-12-02T14:32:09Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Foz do Iguaçu",
+  "destino_iata": "IGU",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "16.920 milhas + Taxas",
+  "volta": "17.810 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3761373661-10901",
+  "data": "2026-12-02T14:31:09Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Ribeirão Preto",
+  "destino_iata": "RAO",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "13.630 milhas + Taxas",
+  "volta": "13.630 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
   "id": "1290836068-8174",
   "data": "2026-12-02T14:12:19Z",
   "tipo": "promocao",
@@ -14554,25 +14589,6 @@
    "2027-02",
    "2027-03",
    "2027-04"
-  ]
- },
- {
-  "id": "2008590742-16773",
-  "data": "2026-11-29T14:34:14Z",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Santa Cruz de La Sierra",
-  "destino_iata": "VVI",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "36.000 milhas + Taxas",
-  "volta": "36.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-06"
   ]
  },
  {
