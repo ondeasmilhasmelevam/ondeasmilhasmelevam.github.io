@@ -1,5 +1,22 @@
 [
  {
+  "id": "2008590742-17096",
+  "data": "2026-12-02T20:54:12Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Zaventem",
+  "destino_iata": "BRU",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "56.490 milhas + Taxas",
+  "volta": "67.820 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
   "id": "2008590742-17095",
   "data": "2026-12-02T20:50:24Z",
   "origem": "Goiânia",
