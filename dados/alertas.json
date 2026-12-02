@@ -1,5 +1,26 @@
 [
  {
+  "id": "3761373661-10935",
+  "data": "2026-12-02T18:52:12Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Boa Vista",
+  "destino_iata": "BVB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "A partir de 10.500 milhas",
+  "volta": "A partir de 10.500 milhas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "1290836068-8180",
   "data": "2026-12-02T18:38:40Z",
   "tipo": "promocao",
