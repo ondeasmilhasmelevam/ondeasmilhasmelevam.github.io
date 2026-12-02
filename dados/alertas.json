@@ -10775,23 +10775,6 @@
   ]
  },
  {
-  "id": "3761373661-10671",
-  "data": "2026-11-29T03:41:16Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Porto Seguro",
-  "destino_iata": "BPS",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "12.100 milhas + R$ 35,15 de taxas",
-  "volta": "12.100 milhas + R$ 38,84 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-06"
-  ]
- },
- {
   "id": "seats-smiles-BSB-AEP-eco",
   "data": "2026-11-29T00:00:23.391473Z",
   "fonte": "seats.aero",
