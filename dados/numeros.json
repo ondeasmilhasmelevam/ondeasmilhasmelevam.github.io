@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-02T15:53:11.625550Z",
+ "atualizado": "2026-12-02T15:59:29.428630Z",
  "dias": 30,
- "passagens": 5330,
+ "passagens": 5333,
  "promocoes": 301,
- "destinos": 190,
+ "destinos": 191,
  "executiva": 1057,
  "destaques": [
   {
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1411,
+  "passagens": 1414,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -551,6 +551,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "3761373661-10916",
+    "origem": "Belém",
+    "origem_iata": "BEL",
+    "destino": "Macapá",
+    "destino_iata": "MCP",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-02T15:56:47Z",
+    "milhas": 3270,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "2008590742-17050",
     "origem": "Fortaleza",
     "origem_iata": "FOR",
@@ -627,6 +640,19 @@
     "milhas": 4700,
     "nivel": "",
     "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-10914",
+    "origem": "Porto Alegre",
+    "origem_iata": "POA",
+    "destino": "Santo Ângelo",
+    "destino_iata": "GEL",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-02T15:55:01Z",
+    "milhas": 5000,
+    "nivel": "",
+    "regiao": "outros"
    },
    {
     "id": "3761373661-10860",
@@ -911,32 +937,6 @@
     "programa": "AAdvantage",
     "data": "2026-12-01T00:20:10.516997Z",
     "milhas": 7500,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "robo-GIG-VCP-american-economy",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Campinas",
-    "destino_iata": "VCP",
-    "cabine": "Econômica",
-    "programa": "AAdvantage",
-    "data": "2026-12-02T00:16:03.350965Z",
-    "milhas": 7500,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-10566",
-    "origem": "Brasília",
-    "origem_iata": "BSB",
-    "destino": "Palmas",
-    "destino_iata": "PMW",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-11-27T16:25:30Z",
-    "milhas": 7900,
     "nivel": "",
     "regiao": "brasil"
    },
