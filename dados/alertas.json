@@ -1,5 +1,69 @@
 [
  {
+  "id": "1290836068-8179",
+  "data": "2026-12-02T17:21:35Z",
+  "tipo": "promocao",
+  "titulo": "PASSAGENS NACIONAIS LATAM A PARTIR DE R$ 160",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Passagens nacionais na LATAM a partir de R$ 160, com taxa de embarque inclusa e por passageiro. Pagamento pode ser parcelado em até 4 vezes sem juros, ou 10 vezes sem juros com cartão LATAM Pass Itaú. Parcelamento não inclui taxa de embarque nem adicional de emissão.",
+  "detalhes": [
+   "valor a partir de R$ 160, com taxa de embarque inclusa, por passageiro",
+   "parcelamento em até 4 vezes sem juros com parcela mínima de R$ 70",
+   "parcelamento em até 10 vezes sem juros válido apenas para cartão LATAM Pass Itaú",
+   "parcelamento não inclui taxa de embarque nem adicional de emissão",
+   "válido para todos os cartões de crédito aceitos pela LATAM, pessoa física, emitidos no Brasil, considerando exclusivamente o valor de tarifa anunciada",
+   "São Paulo (GRU) x Ribeirão Preto (RAO) a partir de R$ 161",
+   "Ribeirão Preto (RAO) x São Paulo (GRU) a partir de R$ 161",
+   "Campinas (VCP) x Porto Alegre (POA) a partir de R$ 162"
+  ],
+  "parceiros": "LATAM",
+  "validade": "",
+  "links": [
+   "https://link.dia23.com.br/r/DdiAS42"
+  ],
+  "ate": ""
+ },
+ {
+  "id": "1290836068-8178",
+  "data": "2026-12-02T17:21:31Z",
+  "tipo": "promocao",
+  "titulo": "ROMA CLASSE EXECUTIVA A PARTIR DE 198.188 MILHAS LATAM Pass",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Disponibilidade de bilhetes de ida e volta em Classe Executiva entre São Paulo (GRU) e Roma (FCO) via LATAM. Emissão a partir de 198.188 milhas LATAM Pass + taxas. Itinerário de volta disponível apenas para assinantes do programa de fidelidade.",
+  "detalhes": [
+   "198.188 milhas LATAM Pass + taxas",
+   "classe executiva",
+   "itinerário de volta apenas para assinantes",
+   "bônus de 40.000 pontos ao solicitar cartão LATAM Pass Itaú",
+   "São Paulo (GRU) x Roma (FCO) executiva a partir de 99.094 milhas o trecho"
+  ],
+  "parceiros": "LATAM Pass",
+  "validade": "",
+  "links": [
+   "https://link.dia23.com.br/r/oNjAKSl"
+  ],
+  "ate": ""
+ },
+ {
+  "id": "2361370250-7350",
+  "data": "2026-12-02T17:20:40Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Amsterdã",
+  "destino_iata": "AMS",
+  "companhia": "KLM",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 milhas + USD 12,30 de taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "3761373661-10922",
   "data": "2026-12-02T17:07:58Z",
   "origem": "São Paulo",
