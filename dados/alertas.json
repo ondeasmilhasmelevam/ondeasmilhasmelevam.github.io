@@ -10741,23 +10741,6 @@
   ]
  },
  {
-  "id": "2008590742-16771",
-  "data": "2026-11-29T04:24:57Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "34.000 milhas + R$ 63,59 de taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-smiles-BSB-AEP-eco",
   "data": "2026-11-29T00:00:23.391473Z",
   "fonte": "seats.aero",
