@@ -1,5 +1,57 @@
 [
  {
+  "id": "2008590742-17084",
+  "data": "2026-12-02T18:22:16Z",
+  "origem": "Foz do Iguaçu",
+  "origem_iata": "IGU",
+  "destino": "Santiago",
+  "destino_iata": "SCL",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "38.000 milhas + Taxas",
+  "volta": "38.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2008590742-17083",
+  "data": "2026-12-02T18:22:11Z",
+  "origem": "Foz do Iguaçu",
+  "origem_iata": "IGU",
+  "destino": "Montevidéu",
+  "destino_iata": "MVD",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "37.300 milhas + Taxas",
+  "volta": "37.300 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
   "id": "2008590742-17082",
   "data": "2026-12-02T18:18:39Z",
   "origem": "Natal",
@@ -15559,24 +15611,6 @@
   "meses": [
    "2027-03",
    "2027-04"
-  ]
- },
- {
-  "id": "3996014557-2660",
-  "data": "2026-11-29T18:23:10Z",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "56.070 pontos + R$ 59,17",
-  "volta": "58.590 pontos + R$ 154,16",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2026-12",
-   "2027-01"
   ]
  },
  {
