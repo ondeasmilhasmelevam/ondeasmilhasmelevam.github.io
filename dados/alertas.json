@@ -1,5 +1,24 @@
 [
  {
+  "id": "2361370250-7357",
+  "data": "2026-12-02T18:11:20Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Seul",
+  "destino_iata": "ICN",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "120.000 milhas + Taxas",
+  "volta": "120.000 milhas + Taxas",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-03",
+   "2027-08"
+  ]
+ },
+ {
   "id": "3761373661-10932",
   "data": "2026-12-02T17:56:24Z",
   "origem": "Belém",
@@ -15405,24 +15424,6 @@
   "ida": "56.070 pontos + R$ 59,17",
   "volta": "58.590 pontos + R$ 154,16",
   "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
-  "id": "3761373661-10695",
-  "data": "2026-11-29T18:11:05Z",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "7.700 milhas + R$ 56,99 de taxas",
-  "volta": "7.700 milhas + R$ 35,90 de taxas",
-  "link_nome": "Smiles",
   "meses": [
    "2026-12",
    "2027-01"
