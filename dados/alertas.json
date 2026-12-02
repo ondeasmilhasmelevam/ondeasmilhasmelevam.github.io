@@ -1,5 +1,22 @@
 [
  {
+  "id": "2008590742-17095",
+  "data": "2026-12-02T20:50:24Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Montevidéu",
+  "destino_iata": "MVD",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "48.000 Milhas + Taxas",
+  "volta": "48.000 Milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "2008590742-17094",
   "data": "2026-12-02T20:38:36Z",
   "origem": "Aracaju",
