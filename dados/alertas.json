@@ -10758,23 +10758,6 @@
   ]
  },
  {
-  "id": "2361370250-7147",
-  "data": "2026-11-29T03:57:57Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Lisboa",
-  "destino_iata": "LIS",
-  "companhia": "GOL",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "372.000 milhas + R$ 63,59 de taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-smiles-BSB-AEP-eco",
   "data": "2026-11-29T00:00:23.391473Z",
   "fonte": "seats.aero",
@@ -10935,11 +10918,10 @@
   "companhia": "Azul",
   "cabine": "Econômica",
   "programa": "Azul Fidelidade",
-  "ida": "85.000 pontos + taxas",
+  "ida": "105.000 pontos + taxas",
   "volta": "",
   "link_nome": "Azul Fidelidade",
   "meses": [
-   "2026-12",
    "2027-07",
    "2027-08",
    "2027-09"
@@ -11358,7 +11340,8 @@
   "link_nome": "Qatar Privilege Club",
   "meses": [
    "2026-12",
-   "2027-01"
+   "2027-01",
+   "2027-02"
   ]
  },
  {
@@ -11465,6 +11448,24 @@
   ]
  },
  {
+  "id": "seats-smiles-GIG-PTY-eco",
+  "data": "2026-11-22T03:40:28.927110Z",
+  "fonte": "seats.aero",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Cidade do Panamá",
+  "destino_iata": "PTY",
+  "companhia": "American / Avianca / Copa",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "70.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "seats-smiles-GIG-DFW-exe",
   "data": "2026-11-22T03:40:28.927110Z",
   "fonte": "seats.aero",
@@ -11490,10 +11491,10 @@
   "origem_iata": "GIG",
   "destino": "Miami",
   "destino_iata": "MIA",
-  "companhia": "American / Air Canada / Avianca",
+  "companhia": "Air Canada / Avianca",
   "cabine": "Executiva",
   "programa": "Smiles",
-  "ida": "281.000 milhas + taxas",
+  "ida": "315.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "meses": [
