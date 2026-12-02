@@ -1,5 +1,44 @@
 [
  {
+  "id": "3761373661-10898",
+  "data": "2026-12-02T14:04:58Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "23.700 Milhas Smiles + Taxas",
+  "volta": "23.700 Milhas Smiles + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "3761373661-10897",
+  "data": "2026-12-02T14:04:54Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Campo Grande",
+  "destino_iata": "CGR",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "21.600 Milhas Smiles + Taxas",
+  "volta": "21.600 Milhas Smiles + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "1290836068-8173",
   "data": "2026-12-02T14:00:44Z",
   "tipo": "promocao",
