@@ -1,5 +1,23 @@
 [
  {
+  "id": "3761373661-10888",
+  "data": "2026-12-02T13:41:15Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Aracaju",
+  "destino_iata": "AJU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "7.000 milhas + R$ 60,54 de taxas",
+  "volta": "9.000 milhas + R$ 52,04 de taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "2008590742-17036",
   "data": "2026-12-02T13:34:41Z",
   "origem": "Recife",

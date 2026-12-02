@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-02T13:37:43.534861Z",
+ "atualizado": "2026-12-02T13:44:10.622342Z",
  "dias": 30,
- "passagens": 5297,
+ "passagens": 5298,
  "promocoes": 295,
  "destinos": 189,
  "executiva": 1052,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1368,
+  "passagens": 1369,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -785,6 +785,19 @@
     "regiao": "outros"
    },
    {
+    "id": "3761373661-10888",
+    "origem": "Recife",
+    "origem_iata": "REC",
+    "destino": "Aracaju",
+    "destino_iata": "AJU",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-02T13:41:15Z",
+    "milhas": 7000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-10617",
     "origem": "São Paulo",
     "origem_iata": "CGH",
@@ -842,19 +855,6 @@
     "origem_iata": "SDU",
     "destino": "Salvador",
     "destino_iata": "SSA",
-    "cabine": "Econômica",
-    "programa": "AAdvantage",
-    "data": "2026-11-29T12:09:09.847081Z",
-    "milhas": 7500,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "robo-GIG-AJU-american-economy",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Aracaju",
-    "destino_iata": "AJU",
     "cabine": "Econômica",
     "programa": "AAdvantage",
     "data": "2026-11-29T12:09:09.847081Z",
