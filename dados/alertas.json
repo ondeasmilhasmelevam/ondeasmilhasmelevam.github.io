@@ -10738,61 +10738,6 @@
   ]
  },
  {
-  "id": "3761373661-10668",
-  "data": "2026-11-29T01:27:17Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "10.700 milhas + R$ 35,75 de taxas",
-  "volta": "11.000 milhas + R$ 34,54 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
-  "id": "3761373661-10667",
-  "data": "2026-11-29T01:27:06Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "9.900 milhas + R$ 35,90 de taxas",
-  "volta": "9.500 milhas + R$ 35,75 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "3761373661-10666",
-  "data": "2026-11-29T01:26:59Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "8.800 milhas + R$ 34,54 de taxas",
-  "volta": "8.800 milhas + R$ 55,62 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "1290836068-8099",
   "data": "2026-11-28T14:07:41Z",
   "tipo": "promocao",
