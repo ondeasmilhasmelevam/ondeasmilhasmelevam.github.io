@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-02T10:58:56.002097Z",
+ "atualizado": "2026-12-02T11:05:21.819533Z",
  "dias": 30,
- "passagens": 5250,
+ "passagens": 5255,
  "promocoes": 298,
  "destinos": 189,
- "executiva": 1041,
+ "executiva": 1042,
  "destaques": [
   {
    "id": "seats-iberia-REC-MAD-eco",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1298,
+  "passagens": 1306,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -616,6 +616,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "3761373661-10860",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Navegantes",
+    "destino_iata": "NVT",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-02T11:04:56Z",
+    "milhas": 5339,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-10825",
     "origem": "Belo Horizonte",
     "origem_iata": "CNF",
@@ -829,19 +842,6 @@
     "origem_iata": "SDU",
     "destino": "Salvador",
     "destino_iata": "SSA",
-    "cabine": "Econômica",
-    "programa": "AAdvantage",
-    "data": "2026-11-29T12:09:09.847081Z",
-    "milhas": 7500,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "robo-GIG-NVT-american-economy",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Navegantes",
-    "destino_iata": "NVT",
     "cabine": "Econômica",
     "programa": "AAdvantage",
     "data": "2026-11-29T12:09:09.847081Z",
