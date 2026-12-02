@@ -1,5 +1,40 @@
 [
  {
+  "id": "3996014557-2782",
+  "data": "2026-12-02T20:18:14Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "San José",
+  "destino_iata": "SJO",
+  "companhia": "LatamPass",
+  "cabine": "Econômica",
+  "programa": "LatamPass",
+  "ida": "44.000 pontos milhas o trecho + taxas",
+  "volta": "",
+  "link_nome": "LatamPass",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3996014557-2778",
+  "data": "2026-12-02T20:16:56Z",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Navegantes",
+  "destino_iata": "NVT",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul",
+  "ida": "18.000 pontos milhas + taxas, ida e volta",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "2361370250-7363",
   "data": "2026-12-02T20:03:13Z",
   "origem": "Joanesburgo",
