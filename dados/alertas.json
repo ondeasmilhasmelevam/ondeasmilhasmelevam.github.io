@@ -1,5 +1,42 @@
 [
  {
+  "id": "2008590742-17051",
+  "data": "2026-12-02T15:36:11Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "San Andrés",
+  "destino_iata": "ADZ",
+  "companhia": "Copa Airlines + Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "41.900 milhas + Taxas",
+  "volta": "36.400 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
+  "id": "2008590742-17050",
+  "data": "2026-12-02T15:35:09Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Juazeiro do Norte",
+  "destino_iata": "JDO",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "3.330 milhas + Taxas",
+  "volta": "3.330 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "2008590742-17049",
   "data": "2026-12-02T15:28:28Z",
   "origem": "Sinop",
@@ -14671,29 +14708,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "2008590742-16783",
-  "data": "2026-11-29T15:37:22Z",
-  "origem": "Foz do Iguaçu",
-  "origem_iata": "IGU",
-  "destino": "Cuiabá",
-  "destino_iata": "CGB",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "16.420 milhas + Taxas",
-  "volta": "16.420 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-09",
-   "2027-10"
   ]
  },
  {

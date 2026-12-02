@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-02T15:29:34.854859Z",
+ "atualizado": "2026-12-02T15:40:02.517945Z",
  "dias": 30,
- "passagens": 5331,
+ "passagens": 5330,
  "promocoes": 301,
  "destinos": 190,
  "executiva": 1057,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1409,
+  "passagens": 1411,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -551,6 +551,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "2008590742-17050",
+    "origem": "Fortaleza",
+    "origem_iata": "FOR",
+    "destino": "Juazeiro do Norte",
+    "destino_iata": "JDO",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-02T15:35:09Z",
+    "milhas": 3330,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "2008590742-16794",
     "origem": "Curitiba",
     "origem_iata": "CWB",
@@ -676,19 +689,6 @@
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
     "data": "2026-11-27T19:01:21Z",
-    "milhas": 6000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-10828",
-    "origem": "Recife",
-    "origem_iata": "REC",
-    "destino": "Juazeiro do Norte",
-    "destino_iata": "JDO",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-01T18:22:05Z",
     "milhas": 6000,
     "nivel": "",
     "regiao": "brasil"
