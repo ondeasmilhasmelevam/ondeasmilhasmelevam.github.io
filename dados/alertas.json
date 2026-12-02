@@ -1,5 +1,54 @@
 [
  {
+  "id": "2361370250-7363",
+  "data": "2026-12-02T20:03:13Z",
+  "origem": "Joanesburgo",
+  "origem_iata": "JNB",
+  "destino": "Perth",
+  "destino_iata": "PER",
+  "companhia": "South African Airways",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "115.000 milhas + R$ 1984,58",
+  "volta": "115.000 milhas + R$ 2056,80",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "1290836068-8181",
+  "data": "2026-12-02T20:02:49Z",
+  "tipo": "promocao",
+  "titulo": "CLUBE TAP MILES&GO: ACUMULE ATÉ 170.000 MILHAS BÔNUS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Adira ou renove os planos Club TAP Miles&Go e acumule até 170.000 milhas em 12 meses, com bônus de adesão, milhas mensais e promoção exclusiva. Validade até 16/12/2026.",
+  "detalhes": [
+   "Club Top: 4.000 milhas/mês + 8.000 milhas de adesão/renovação + 4.000 milhas bônus promocionais (Total: 60.000 milhas/ano).",
+   "Club Platinum: 8.000 milhas/mês + 16.000 milhas de adesão/renovação + 8.000 milhas bônus promocionais (Total: 120.000 milhas/ano).",
+   "Club Platinum+: 10.000 milhas/mês + 38.000 milhas de adesão/renovação + 12.000 milhas bônus promocionais (Total: 170.000 milhas/ano).",
+   "Milhas mensais creditadas no dia 20 de cada mês.",
+   "Bônus promocional creditado na ativação do Clube."
+  ],
+  "parceiros": "TAP Miles&Go",
+  "validade": "16/12/2026",
+  "links": [
+   "https://www.flytap.com/pt-br/miles-and-go/club"
+  ],
+  "ate": "2026-12-16T23:59:59-03:00"
+ },
+ {
   "id": "2008590742-17092",
   "data": "2026-12-02T19:47:20Z",
   "origem": "Navegantes",
