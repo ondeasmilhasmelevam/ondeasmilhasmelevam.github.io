@@ -1,5 +1,62 @@
 [
  {
+  "id": "1290836068-8174",
+  "data": "2026-12-02T14:12:19Z",
+  "tipo": "promocao",
+  "titulo": "TRANSFIRA PICPAY PARA LATAM Pass COM 25% DE BÔNUS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Transfira pontos PicPay para LATAM Pass e ganhe 25% de milhas bônus. Promoção válida até 06/12/2026.",
+  "detalhes": [
+   "25% de bônus em milhas para transferências de pontos PicPay para LATAM Pass.",
+   "Cadastro obrigatório vinculando CPF às contas LATAM Pass e PicPay entre 02 e 06/12/2026."
+  ],
+  "parceiros": "LATAM Pass, PicPay",
+  "validade": "06/12/2026",
+  "links": [
+   "https://latampass.latam.com/br/pt/promocoes/picpay-milhas-extras"
+  ],
+  "ate": "2026-12-06T23:59:59-03:00"
+ },
+ {
+  "id": "3761373661-10900",
+  "data": "2026-12-02T14:11:21Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "23.100 milhas + Taxas",
+  "volta": "23.100 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-10899",
+  "data": "2026-12-02T14:11:18Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "Fortaleza",
+  "destino_iata": "FOR",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "37.400 milhas + Taxas",
+  "volta": "37.400 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-06"
+  ]
+ },
+ {
   "id": "3761373661-10898",
   "data": "2026-12-02T14:04:58Z",
   "origem": "Uberlândia",
