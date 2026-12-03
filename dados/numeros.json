@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T16:48:56.483073Z",
+ "atualizado": "2026-12-03T16:55:28.644166Z",
  "dias": 30,
  "passagens": 5395,
  "promocoes": 311,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1437,
+  "passagens": 1433,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -460,15 +460,15 @@
     "regiao": "europa"
    },
    {
-    "id": "2008590742-16580",
-    "origem": "Porto Alegre",
-    "origem_iata": "POA",
+    "id": "2008590742-16912",
+    "origem": "Curitiba",
+    "origem_iata": "CWB",
     "destino": "Santiago",
     "destino_iata": "SCL",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-11-26T16:49:43Z",
-    "milhas": 18300,
+    "data": "2026-11-30T17:26:19Z",
+    "milhas": 22300,
     "nivel": "bom",
     "regiao": "america-do-sul"
    },
