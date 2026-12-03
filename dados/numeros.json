@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-03T15:03:04.504117Z",
+ "atualizado": "2026-12-03T15:15:19.330438Z",
  "dias": 30,
  "passagens": 5368,
- "promocoes": 314,
+ "promocoes": 313,
  "destinos": 189,
- "executiva": 1086,
+ "executiva": 1088,
  "destaques": [
   {
    "id": "seats-iberia-REC-MAD-eco",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1434,
+  "passagens": 1430,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -1149,14 +1149,14 @@
     "regiao": "outros"
    },
    {
-    "id": "2361370250-7080",
-    "origem": "Belém",
-    "origem_iata": "BEL",
+    "id": "2361370250-7107",
+    "origem": "Manaus",
+    "origem_iata": "MAO",
     "destino": "Fort Lauderdale",
     "destino_iata": "FLL",
     "cabine": "Executiva",
     "programa": "Aeroplan",
-    "data": "2026-11-26T15:12:37Z",
+    "data": "2026-11-27T16:18:34Z",
     "milhas": 50000,
     "nivel": "",
     "regiao": "outros"
