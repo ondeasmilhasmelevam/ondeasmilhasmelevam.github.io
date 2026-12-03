@@ -1,5 +1,75 @@
 [
  {
+  "id": "3761373661-10955",
+  "data": "2026-12-03T12:32:09Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "João Pessoa",
+  "destino_iata": "JPA",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "24.000 milhas + Taxas",
+  "volta": "24.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-10954",
+  "data": "2026-12-03T12:32:04Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "15.600 milhas + Taxas",
+  "volta": "15.600 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "1290836068-8191",
+  "data": "2026-12-03T12:31:09Z",
+  "tipo": "promocao",
+  "titulo": "MARRIOTT BONVOY OFERECE BÔNUS NA COMPRA DE PONTOS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Marriott Bonvoy oferece até 45% de bônus na compra de pontos. A compra mínima é de 2.000 pontos e o máximo é 200.000. O custo por mil pontos é US$ 8,62.",
+  "detalhes": [
+   "Compra mínima de 2.000 pontos para bônus de 45%",
+   "Compra máxima de 200.000 pontos",
+   "Custo por mil pontos US$ 8,62",
+   "Oferta válida até 07/12/2026",
+   "Pontos comprados não contam para status Marriott Bonvoy Elite",
+   "Não é permitido cancelamento após compra",
+   "Pontos creditados em até 72 horas",
+   "Conta deve estar aberta há pelo menos 90 dias (30 dias se houver atividade)"
+  ],
+  "parceiros": "Marriott Bonvoy",
+  "validade": "até 07/12/2026",
+  "links": [
+   "https://link.dia23.com.br/r/RuEugO5"
+  ],
+  "ate": "2026-12-07T23:59:59-03:00"
+ },
+ {
   "id": "3761373661-10953",
   "data": "2026-12-03T12:22:29Z",
   "origem": "Salvador",
@@ -13070,40 +13140,6 @@
   "link_nome": "Smiles",
   "meses": [
    "2027-03"
-  ]
- },
- {
-  "id": "2361370250-7228",
-  "data": "2026-11-30T12:33:11Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "American Airlines",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "231.500 milhas (219.800 no Clube Smiles)",
-  "volta": "",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "2361370250-7227",
-  "data": "2026-11-30T12:30:12Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Cidade do Cabo",
-  "destino_iata": "CPT",
-  "companhia": "South African Airways",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "171.000 milhas (162.400 no Clube Smiles)",
-  "volta": "",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2027-10"
   ]
  },
  {
