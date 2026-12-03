@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-03T16:17:43.554386Z",
+ "atualizado": "2026-12-03T16:23:59.805383Z",
  "dias": 30,
- "passagens": 5380,
+ "passagens": 5388,
  "promocoes": 311,
  "destinos": 189,
  "executiva": 1090,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1435,
+  "passagens": 1440,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -460,19 +460,6 @@
     "regiao": "europa"
    },
    {
-    "id": "2008590742-16566",
-    "origem": "Recife",
-    "origem_iata": "REC",
-    "destino": "Porto",
-    "destino_iata": "OPO",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-11-26T16:19:48Z",
-    "milhas": 70000,
-    "nivel": "muito bom",
-    "regiao": "europa"
-   },
-   {
     "id": "2008590742-16580",
     "origem": "Porto Alegre",
     "origem_iata": "POA",
@@ -508,6 +495,19 @@
     "programa": "Smiles",
     "data": "2026-11-26T18:49:21Z",
     "milhas": 66800,
+    "nivel": "bom",
+    "regiao": "america-do-norte"
+   },
+   {
+    "id": "2008590742-17121",
+    "origem": "Vitória",
+    "origem_iata": "VIX",
+    "destino": "Boston",
+    "destino_iata": "BOS",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-03T16:19:31Z",
+    "milhas": 71000,
     "nivel": "bom",
     "regiao": "america-do-norte"
    },
