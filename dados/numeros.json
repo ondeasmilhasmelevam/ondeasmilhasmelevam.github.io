@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T20:25:12.380074Z",
+ "atualizado": "2026-12-03T20:31:34.407030Z",
  "dias": 30,
  "passagens": 5456,
  "promocoes": 310,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1445,
+  "passagens": 1443,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -993,19 +993,6 @@
     "regiao": "europa"
    },
    {
-    "id": "2361370250-7094",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Paris",
-    "destino_iata": "ORY",
-    "cabine": "Executiva",
-    "programa": "SUMA",
-    "data": "2026-11-26T20:28:18Z",
-    "milhas": 58000,
-    "nivel": "muito bom",
-    "regiao": "europa"
-   },
-   {
     "id": "seats-qatar-GRU-BCN-exe",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -1199,6 +1186,19 @@
     "milhas": 55000,
     "nivel": "",
     "regiao": "europa"
+   },
+   {
+    "id": "2361370250-7221",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Buenos Aires",
+    "destino_iata": "EZE",
+    "cabine": "Executiva",
+    "programa": "Azul pelo Mundo",
+    "data": "2026-11-30T12:10:08Z",
+    "milhas": 56000,
+    "nivel": "",
+    "regiao": "america-do-sul"
    }
   ]
  }

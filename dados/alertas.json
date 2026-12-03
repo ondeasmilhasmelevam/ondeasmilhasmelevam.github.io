@@ -13702,23 +13702,6 @@
   ]
  },
  {
-  "id": "2008590742-16939",
-  "data": "2026-11-30T20:29:55Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "31.000 milhas + R$ 63,59 de taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-05"
-  ]
- },
- {
   "id": "1290836068-8153",
   "data": "2026-11-30T19:12:35Z",
   "tipo": "promocao",
