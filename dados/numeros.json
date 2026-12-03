@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-03T18:11:31.781285Z",
+ "atualizado": "2026-12-03T18:17:55.012809Z",
  "dias": 30,
- "passagens": 5437,
+ "passagens": 5439,
  "promocoes": 312,
  "destinos": 190,
  "executiva": 1094,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1453,
+  "passagens": 1454,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -837,6 +837,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "3761373661-11026",
+    "origem": "Curitiba",
+    "origem_iata": "CWB",
+    "destino": "Campinas",
+    "destino_iata": "VCP",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-03T18:15:21Z",
+    "milhas": 7080,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-10978",
     "origem": "Rio de Janeiro",
     "origem_iata": "SDU",
@@ -920,19 +933,6 @@
     "origem_iata": "GIG",
     "destino": "Maceió",
     "destino_iata": "MCZ",
-    "cabine": "Econômica",
-    "programa": "AAdvantage",
-    "data": "2026-11-30T00:19:32.703212Z",
-    "milhas": 7500,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "robo-GIG-GYN-american-economy",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Goiânia",
-    "destino_iata": "GYN",
     "cabine": "Econômica",
     "programa": "AAdvantage",
     "data": "2026-11-30T00:19:32.703212Z",
