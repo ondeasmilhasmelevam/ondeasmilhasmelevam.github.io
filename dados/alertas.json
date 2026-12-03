@@ -1,5 +1,22 @@
 [
  {
+  "id": "3761373661-11014",
+  "data": "2026-12-03T16:56:26Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "8.260 milhas + Taxas",
+  "volta": "8.260 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
   "id": "3761373661-11013",
   "data": "2026-12-03T16:43:02Z",
   "origem": "Maceió",
