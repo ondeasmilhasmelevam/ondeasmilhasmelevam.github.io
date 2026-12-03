@@ -13362,42 +13362,6 @@
   ]
  },
  {
-  "id": "3761373661-10765",
-  "data": "2026-11-30T14:10:46Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "9.100 milhas + Taxas",
-  "volta": "9.100 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-05"
-  ]
- },
- {
-  "id": "3761373661-10764",
-  "data": "2026-11-30T14:05:04Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "9.500 milhas + R$ 35,90 de taxas",
-  "volta": "10.200 milhas + R$ 48,63 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "1290836068-8099",
   "data": "2026-11-28T14:07:41Z",
   "tipo": "promocao",
