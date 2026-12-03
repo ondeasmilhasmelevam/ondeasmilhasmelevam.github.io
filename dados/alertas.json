@@ -1,5 +1,22 @@
 [
  {
+  "id": "2008590742-17194",
+  "data": "2026-12-03T21:25:58Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "51.500 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
   "id": "2008590742-17193",
   "data": "2026-12-03T21:16:58Z",
   "origem": "São Luís",
