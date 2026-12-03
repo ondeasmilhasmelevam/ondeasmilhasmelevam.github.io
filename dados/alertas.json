@@ -1,5 +1,188 @@
 [
  {
+  "id": "2008590742-17142",
+  "data": "2026-12-03T17:19:00Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Roma",
+  "destino_iata": "FCO",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "79.000 milhas + Taxas",
+  "volta": "79.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2008590742-17141",
+  "data": "2026-12-03T17:18:55Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Boston",
+  "destino_iata": "BOS",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "70.000 milhas + Taxas",
+  "volta": "70.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08"
+  ]
+ },
+ {
+  "id": "2008590742-17140",
+  "data": "2026-12-03T17:18:50Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Cidade do Cabo",
+  "destino_iata": "CPT",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "80.000 milhas + Taxas",
+  "volta": "80.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17139",
+  "data": "2026-12-03T17:18:47Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Mendoza",
+  "destino_iata": "MDZ",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "58.000 milhas + Taxas",
+  "volta": "58.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17138",
+  "data": "2026-12-03T17:18:43Z",
+  "origem": "Natal",
+  "origem_iata": "NAT",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "39.400 milhas + Taxas",
+  "volta": "39.400 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "3761373661-11016",
+  "data": "2026-12-03T17:18:40Z",
+  "origem": "Natal",
+  "origem_iata": "NAT",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "19.900 milhas + Taxas",
+  "volta": "19.900 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-05",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2008590742-17137",
+  "data": "2026-12-03T17:18:37Z",
+  "origem": "Natal",
+  "origem_iata": "NAT",
+  "destino": "Santa Cruz de La Sierra",
+  "destino_iata": "VVI",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "62.000 milhas + Taxas",
+  "volta": "62.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3761373661-11015",
+  "data": "2026-12-03T17:18:31Z",
+  "origem": "Natal",
+  "origem_iata": "NAT",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "8.900 milhas + Taxas",
+  "volta": "8.900 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17136",
+  "data": "2026-12-03T17:15:21Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Cartagena",
+  "destino_iata": "CTG",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "A partir de 45.428 milhas",
+  "volta": "A partir de 45.428 milhas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "2008590742-17135",
   "data": "2026-12-03T17:13:20Z",
   "origem": "Recife",
