@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T19:46:46.901918Z",
+ "atualizado": "2026-12-03T19:53:00.084675Z",
  "dias": 30,
  "passagens": 5457,
  "promocoes": 311,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1445,
+  "passagens": 1444,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -1188,17 +1188,17 @@
     "regiao": "outros"
    },
    {
-    "id": "2361370250-7093",
-    "origem": "Joanesburgo",
-    "origem_iata": "JNB",
-    "destino": "Abu Dhabi",
-    "destino_iata": "AUH",
-    "cabine": "Executiva",
-    "programa": "AAdvantage",
-    "data": "2026-11-26T19:47:49Z",
+    "id": "robo-GRU-LHR-british-premium",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Londres",
+    "destino_iata": "LHR",
+    "cabine": "Premium Economy",
+    "programa": "Executive Club",
+    "data": "2026-11-27T14:43:18.017052Z",
     "milhas": 55000,
     "nivel": "",
-    "regiao": "outros"
+    "regiao": "europa"
    }
   ]
  }
