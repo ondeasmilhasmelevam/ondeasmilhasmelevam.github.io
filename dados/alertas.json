@@ -1,5 +1,26 @@
 [
  {
+  "id": "3761373661-10991",
+  "data": "2026-12-03T14:18:07Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "6.000 milhas + R$ 35,15 de taxas",
+  "volta": "6.000 milhas + R$ 34,54 de taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "3761373661-10990",
   "data": "2026-12-03T14:15:54Z",
   "origem": "Rio de Janeiro",
