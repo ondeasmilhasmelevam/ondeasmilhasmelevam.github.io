@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-03T13:26:40.285908Z",
+ "atualizado": "2026-12-03T13:33:00.431292Z",
  "dias": 30,
- "passagens": 5365,
- "promocoes": 312,
+ "passagens": 5368,
+ "promocoes": 315,
  "destinos": 189,
  "executiva": 1087,
  "destaques": [
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1430,
+  "passagens": 1429,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -1149,19 +1149,6 @@
     "regiao": "outros"
    },
    {
-    "id": "2361370250-7076",
-    "origem": "Belo Horizonte",
-    "origem_iata": "CNF",
-    "destino": "Orlando",
-    "destino_iata": "MCO",
-    "cabine": "Executiva",
-    "programa": "Aeroplan",
-    "data": "2026-11-26T13:27:27Z",
-    "milhas": 50000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
     "id": "2361370250-7080",
     "origem": "Belém",
     "origem_iata": "BEL",
@@ -1170,6 +1157,19 @@
     "cabine": "Executiva",
     "programa": "Aeroplan",
     "data": "2026-11-26T15:12:37Z",
+    "milhas": 50000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
+    "id": "2361370250-7253",
+    "origem": "Belo Horizonte",
+    "origem_iata": "CNF",
+    "destino": "Orlando",
+    "destino_iata": "MCO",
+    "cabine": "Executiva",
+    "programa": "Aeroplan",
+    "data": "2026-12-01T00:27:14Z",
     "milhas": 50000,
     "nivel": "",
     "regiao": "outros"
