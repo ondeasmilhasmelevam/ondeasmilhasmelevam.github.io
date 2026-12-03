@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-03T12:10:41.623745Z",
+ "atualizado": "2026-12-03T12:17:00.685193Z",
  "dias": 30,
- "passagens": 5387,
+ "passagens": 5385,
  "promocoes": 304,
  "destinos": 190,
- "executiva": 1082,
+ "executiva": 1083,
  "destaques": [
   {
    "id": "seats-iberia-REC-MAD-eco",
@@ -1097,19 +1097,6 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2361370250-7074",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Buenos Aires",
-    "destino_iata": "EZE",
-    "cabine": "Executiva",
-    "programa": "British Airways Executive Club",
-    "data": "2026-11-26T12:11:06Z",
-    "milhas": 30000,
-    "nivel": "",
-    "regiao": "america-do-sul"
-   },
-   {
     "id": "2361370250-7091",
     "origem": "Bangkok",
     "origem_iata": "BKK",
@@ -1197,6 +1184,19 @@
     "programa": "Privilege Club Qatar",
     "data": "2026-12-02T17:41:31Z",
     "milhas": 50000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
+    "id": "2361370250-7093",
+    "origem": "Joanesburgo",
+    "origem_iata": "JNB",
+    "destino": "Abu Dhabi",
+    "destino_iata": "AUH",
+    "cabine": "Executiva",
+    "programa": "AAdvantage",
+    "data": "2026-11-26T19:47:49Z",
+    "milhas": 55000,
     "nivel": "",
     "regiao": "outros"
    }
