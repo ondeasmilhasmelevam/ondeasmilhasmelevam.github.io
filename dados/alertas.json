@@ -70,24 +70,6 @@
   ]
  },
  {
-  "id": "seats-smiles-FOR-MVD-eco",
-  "data": "2026-12-03T01:23:34.003199Z",
-  "fonte": "seats.aero",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Montevidéu",
-  "destino_iata": "MVD",
-  "companhia": "Avianca / GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "38.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-smiles-GIG-EZE-eco",
   "data": "2026-12-03T01:23:34.003199Z",
   "fonte": "seats.aero",
@@ -12590,25 +12572,6 @@
   ]
  },
  {
-  "id": "1290836068-8136",
-  "data": "2026-11-30T12:29:05Z",
-  "tipo": "promocao",
-  "titulo": "ALL SIGNATURE BLACK FRIDAY: ATÉ 40% OFF NA ASSINATURA DE PLANOS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Assine o clube de pontos ALL Signature da rede de hotéis Accor com até 40% de desconto no primeiro ciclo de cobrança.",
-  "detalhes": [
-   "Novos assinantes: 40% OFF no Mensal, 30% no Trimestral e 27% no Anual com cupom BLACKFRIDAY2026.",
-   "Ex-assinantes: 30% OFF no Mensal e 20% no Trimestral/Anual com cupom VOLTABLACK2026."
-  ],
-  "parceiros": "ALL Accor",
-  "validade": "02/12/2026",
-  "links": [
-   "https://all.accor.com/a/pt-br/loyalty-program/subscription-program/all-signature.html"
-  ],
-  "ate": "2026-12-02T23:59:59-03:00"
- },
- {
   "id": "2361370250-7226",
   "data": "2026-11-30T12:26:50Z",
   "origem": "Manaus",
@@ -15762,23 +15725,6 @@
   ]
  },
  {
-  "id": "3761373661-10717",
-  "data": "2026-11-30T03:01:32Z",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "São José do Rio Preto",
-  "destino_iata": "SJP",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "7.500 milhas + R$ 62,14 de taxas",
-  "volta": "7.500 milhas + R$ 37,13 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01"
-  ]
- },
- {
   "id": "seats-smiles-MAO-MIA-exe",
   "data": "2026-11-30T00:23:20.237026Z",
   "fonte": "seats.aero",
@@ -15827,7 +15773,7 @@
   "companhia": "American / Avianca / GOL",
   "cabine": "Econômica",
   "programa": "Smiles",
-  "ida": "31.000 milhas + taxas",
+  "ida": "30.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "meses": [
@@ -15924,7 +15870,6 @@
   "volta": "",
   "link_nome": "Azul Fidelidade",
   "meses": [
-   "2027-03",
    "2027-07",
    "2027-08"
   ]
@@ -16034,7 +15979,7 @@
   "origem_iata": "GRU",
   "destino": "Dallas",
   "destino_iata": "DFW",
-  "companhia": "American / Air Canada / Avianca",
+  "companhia": "American / Air Canada / AM",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "100.000 milhas + taxas",
@@ -16480,27 +16425,6 @@
    "https://www.voeazul.com.br/br/pt/ofertas/azul-friday-cartao-azul-itau"
   ],
   "ate": "2026-12-30T23:59:59-03:00"
- },
- {
-  "id": "1290836068-7841",
-  "data": "2026-11-17T16:34:21Z",
-  "tipo": "promocao",
-  "titulo": "TRANSFIRA PONTOS DE BANCOS PARCEIROS PARA SMILES COM ATÉ 80% DE BÔNUS",
-  "ultimo_dia": false,
-  "selo": "Milheiro Normal",
-  "resumo": "Transfira pontos de bancos parceiros para o Smiles e ganhe até 80% de bônus. Validade até 02/12/2026.",
-  "detalhes": [
-   "80% de bônus para assinantes do Clube Smiles e clientes Diamante ou Magno.",
-   "40% de bônus para demais clientes Smiles.",
-   "Transferências de pontos de bancos parceiros elegíveis.",
-   "Limite de 300.000 milhas bônus por CPF ou Conta Família."
-  ],
-  "parceiros": "Smiles, Bancos Parceiros",
-  "validade": "02/12/2026 (crédito dos bônus) / 17/11/2026 (horário de validade: 10h às 23h59)",
-  "links": [
-   "https://www.smiles.com.br/portal/campanhas/orangefriday-bancos-17-11-2026"
-  ],
-  "ate": "2026-12-02T23:59:59-03:00"
  },
  {
   "id": "1290836068-7538",
