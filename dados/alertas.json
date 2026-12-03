@@ -1,5 +1,202 @@
 [
  {
+  "id": "3761373661-10953",
+  "data": "2026-12-03T12:22:29Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "11.800 milhas + Taxas",
+  "volta": "11.800 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3761373661-10952",
+  "data": "2026-12-03T12:22:23Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "13.100 milhas + Taxas",
+  "volta": "13.100 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2361370250-7370",
+  "data": "2026-12-03T12:21:38Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Roma",
+  "destino_iata": "FCO",
+  "companhia": "KLM",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 milhas + USD 41,20 de taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3761373661-10951",
+  "data": "2026-12-03T12:20:59Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "19.700 Smiles + Taxas",
+  "volta": "19.700 Smiles + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "1290836068-8190",
+  "data": "2026-12-03T12:17:45Z",
+  "tipo": "promocao",
+  "titulo": "MASTERCARD SURPREENDA: GANHE 15 PONTOS COM CUPOM",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Resgate pontos bônus gratuitos no Mastercard Surpreenda inserindo o cupom promocional na sua conta.",
+  "detalhes": [
+   "Ganhe 15 pontos com o cupom DEZ26."
+  ],
+  "parceiros": "Mastercard Surpreenda",
+  "validade": "Até durar o estoque",
+  "links": [
+   "https://surpreenda.naotempreco.com.br/codigo-promocional"
+  ],
+  "ate": ""
+ },
+ {
+  "id": "1290836068-8189",
+  "data": "2026-12-03T12:17:41Z",
+  "tipo": "promocao",
+  "titulo": "AZUL FIDELIDADE & SAM'S CLUB: 50% OFF NA ADESÃO + ATÉ 15.000 PONTOS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Assine o Sam's Club com 50% de desconto na anuidade e ganhe até 15.000 pontos Azul.",
+  "detalhes": [
+   "15.000 pontos Azul para assinantes do Clube Azul.",
+   "11.000 pontos Azul para demais clientes."
+  ],
+  "parceiros": "Azul Fidelidade e Sam's Club",
+  "validade": "31/12/2026",
+  "links": [
+   "https://sejasocio.samsclub.com.br/index.php/parceria-azul-dez/"
+  ],
+  "ate": "2026-12-31T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8188",
+  "data": "2026-12-03T12:17:38Z",
+  "tipo": "promocao",
+  "titulo": "SICREDI & LATAM Pass: 25% DE BÔNUS NA TRANSFERÊNCIA",
+  "ultimo_dia": true,
+  "selo": "",
+  "resumo": "Transfira seus pontos do Sicredi para o LATAM Pass e receba 25% de milhas bônus.",
+  "detalhes": [
+   "25% de bônus para todos os clientes elegíveis."
+  ],
+  "parceiros": "Sicredi e LATAM Pass",
+  "validade": "03/12/2026",
+  "links": [
+   "https://latampass.latam.com/br/pt/promocoes/sicredi-milhas-extras"
+  ],
+  "ate": "2026-12-03T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8187",
+  "data": "2026-12-03T12:17:35Z",
+  "tipo": "promocao",
+  "titulo": "LIVELO & AZUL FIDELIDADE: ATÉ 100% DE BÔNUS NA TRANSFERÊNCIA ‼️ PRORROGADA ‼️",
+  "ultimo_dia": true,
+  "selo": "",
+  "resumo": "Transfira seus pontos da Livelo para o Azul Fidelidade com até 100% de bônus mais 1.000 pontos extras na primeira transferência.",
+  "detalhes": [
+   "40% a 100% de bônus conforme o tempo de Clube Azul.",
+   "+ 1.000 pontos extras na primeira transferência."
+  ],
+  "parceiros": "Livelo e Azul Fidelidade",
+  "validade": "04/12/2026",
+  "links": [
+   "https://www.voeazul.com.br/br/pt/ofertas/livelo"
+  ],
+  "ate": "2026-12-04T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8186",
+  "data": "2026-12-03T12:17:31Z",
+  "tipo": "promocao",
+  "titulo": "LIVELO & SAM'S CLUB: 150 PONTOS POR REAL E DESCONTO NA ANUIDADE",
+  "ultimo_dia": true,
+  "selo": "",
+  "resumo": "Assine o Sam's Club com desconto na anuidade e ganhe até 150 pontos por real na adesão mais pontos extras.",
+  "detalhes": [
+   "150 pontos por real no Plano Club.",
+   "14 pontos por real no Plano Plus.",
+   "+1.000 pontos Livelo ao incluir sócio adicional."
+  ],
+  "parceiros": "Livelo e Sam's Club",
+  "validade": "03/12/2026",
+  "links": [
+   "https://sejasocio.samsclub.com.br/index.php/parceria-livelo"
+  ],
+  "ate": "2026-12-03T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8184",
+  "data": "2026-12-03T12:17:17Z",
+  "tipo": "promocao",
+  "titulo": "CLUBE LIVELO ESSENCIAL: ATÉ 25.000 PONTOS EM 12 MESES",
+  "ultimo_dia": true,
+  "selo": "",
+  "resumo": "Assine o Clube Livelo Essencial e acumule até 25.000 pontos em 12 meses com bônus extras na modalidade anual ou mensal.",
+  "detalhes": [
+   "25.000 pontos no plano anual .",
+   "24.000 pontos no plano mensal ."
+  ],
+  "parceiros": "Livelo",
+  "validade": "03/12/2026",
+  "links": [
+   "https://www.livelo.com.br/adesao-promo-CDC16770"
+  ],
+  "ate": "2026-12-03T23:59:59-03:00"
+ },
+ {
   "id": "2361370250-7369",
   "data": "2026-12-03T12:10:46Z",
   "origem": "São Paulo",
@@ -3349,24 +3546,6 @@
    "https://www.voeazul.com.br/br/pt/ofertas/adesao-clube"
   ],
   "ate": "2026-12-06T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8168",
-  "data": "2026-12-02T14:00:27Z",
-  "tipo": "promocao",
-  "titulo": "SICREDI & LATAM Pass: 25% DE BÔNUS NA TRANSFERÊNCIA",
-  "ultimo_dia": true,
-  "selo": "",
-  "resumo": "Transfira seus pontos do Sicredi para o LATAM Pass e garanta 25% de bônus em sua pontuação.",
-  "detalhes": [
-   "25% de bônus para todos os clientes elegíveis."
-  ],
-  "parceiros": "Sicredi e LATAM Pass",
-  "validade": "Até 03/12",
-  "links": [
-   "https://latampass.latam.com/br/pt/promocoes/sicredi-milhas-extras"
-  ],
-  "ate": "2026-12-03T23:59:59-03:00"
  },
  {
   "id": "2008590742-17044",
@@ -12948,43 +13127,6 @@
    "2027-07",
    "2027-08",
    "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2361370250-7225",
-  "data": "2026-11-30T12:22:24Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "Air France",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "569.700 milhas (541.200 no Clube Smiles)",
-  "volta": "492.500 milhas (468.000 no Clube Smiles)",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "2361370250-7224",
-  "data": "2026-11-30T12:19:11Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Joanesburgo",
-  "destino_iata": "JNB",
-  "companhia": "South African Airways",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "202.500 milhas (192.500 no Clube Smiles)",
-  "volta": "",
-  "link_nome": "GOL Smiles",
-  "meses": [
    "2027-10"
   ]
  },
