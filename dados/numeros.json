@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T21:34:44.989768Z",
+ "atualizado": "2026-12-03T21:41:06.277461Z",
  "dias": 30,
  "passagens": 5469,
  "promocoes": 311,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1452,
+  "passagens": 1449,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -447,15 +447,15 @@
     "regiao": "europa"
    },
    {
-    "id": "2008590742-16622",
-    "origem": "Recife",
-    "origem_iata": "REC",
+    "id": "2008590742-16881",
+    "origem": "Brasília",
+    "origem_iata": "BSB",
     "destino": "Barcelona",
     "destino_iata": "BCN",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-11-26T21:35:21Z",
-    "milhas": 69720,
+    "data": "2026-11-30T14:11:17Z",
+    "milhas": 73710,
     "nivel": "muito bom",
     "regiao": "europa"
    },
