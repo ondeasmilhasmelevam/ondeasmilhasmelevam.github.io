@@ -1,5 +1,63 @@
 [
  {
+  "id": "2008590742-17191",
+  "data": "2026-12-03T21:01:27Z",
+  "origem": "Maceió",
+  "origem_iata": "MCZ",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "39.500 milhas + Taxas",
+  "volta": "39.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08"
+  ]
+ },
+ {
+  "id": "2008590742-17190",
+  "data": "2026-12-03T21:00:57Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Tóquio",
+  "destino_iata": "NRT",
+  "companhia": "LATAM + parceira",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "127.150 milhas + Taxas",
+  "volta": "127.150 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "2008590742-17189",
+  "data": "2026-12-03T20:56:57Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Montevidéu",
+  "destino_iata": "MVD",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "46.500 milhas + Taxas",
+  "volta": "46.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "2008590742-17188",
   "data": "2026-12-03T20:43:59Z",
   "origem": "Foz do Iguaçu",
