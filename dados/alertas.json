@@ -1,5 +1,123 @@
 [
  {
+  "id": "2361370250-7391",
+  "data": "2026-12-03T20:36:35Z",
+  "origem": "Maiquetía",
+  "origem_iata": "CCS",
+  "destino": "Doha",
+  "destino_iata": "DOH",
+  "companhia": "Qatar Airways",
+  "cabine": "Executiva",
+  "programa": "Qatar Privilege Club",
+  "ida": "70.000 AVIOS + Taxas",
+  "volta": "70.000 AVIOS + Taxas",
+  "link_nome": "Privilege Club",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2361370250-7390",
+  "data": "2026-12-03T20:36:32Z",
+  "origem": "Bogotá",
+  "origem_iata": "BOG",
+  "destino": "Doha",
+  "destino_iata": "DOH",
+  "companhia": "Qatar Airways",
+  "cabine": "Executiva",
+  "programa": "Qatar Privilege Club",
+  "ida": "70.000 AVIOS + Taxas",
+  "volta": "70.000 AVIOS + Taxas",
+  "link_nome": "Privilege Club",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "1290836068-8203",
+  "data": "2026-12-03T20:32:40Z",
+  "tipo": "promocao",
+  "titulo": "SMILES: VOOS SÃO PAULO-ORLANDO A PARTIR DE 72 MIL MILHAS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "A Smiles oferece voos de São Paulo para Orlando com bagagem despachada de até 23 kg por 72 mil milhas por trecho. A tarifa inclui taxas aeroportuárias e está disponível para viajar entre fevereiro e outubro de 2027, exceto julho. Os menores valores são para clientes Clube Smiles, Smiles Diamante ou Magno.",
+  "detalhes": [
+   "72 mil milhas por trecho",
+   "bagagem despachada de até 23 kg",
+   "taxas aeroportuárias a incluir",
+   "tarifa disponível para viajar entre fevereiro e outubro de 2027, exceto julho",
+   "menores valores para clientes Clube Smiles e/ou Smiles Diamante ou Magno",
+   "São Paulo x Orlando (MCO) a partir de 72.000 milhas o trecho",
+   "Períodos de viagem: fevereiro e outubro de 2027, exceto julho"
+  ],
+  "parceiros": "Smiles, American Airlines",
+  "validade": "",
+  "links": [
+   "https://link.dia23.com.br/r/sGPH4Ht"
+  ],
+  "ate": ""
+ },
+ {
+  "id": "1290836068-8202",
+  "data": "2026-12-03T20:32:36Z",
+  "tipo": "promocao",
+  "titulo": "PASSAGENS PPV LATAM Pass",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Promoção de passagens nacionais usando LATAM Pass a partir de 3.273 milhas por trecho. Valores listados por trecho e por passageiro. Taxas aeroportuárias adicionais.",
+  "detalhes": [
+   "valor mínimo 3.273 milhas por trecho",
+   "taxas aeroportuárias adicionais",
+   "valor por trecho e por passageiro",
+   "Macapá (MCP) x Belém (BEL) a partir de 3.273 milhas o trecho",
+   "Belém (BEL) x Macapá (MCP) a partir de 3.273 milhas o trecho",
+   "Fortaleza (FOR) x Juazeiro do Norte (JDO) a partir de 3.332 milhas o trecho",
+   "Porto Alegre (POA) x Campinas (VCP) a partir de 3.581 milhas o trecho",
+   "Ribeirão Preto (RAO) x São Paulo (GRU) a partir de 3.687 milhas o trecho"
+  ],
+  "parceiros": "LATAM Pass",
+  "validade": "",
+  "links": [
+   "https://link.dia23.com.br/r/K31MpzT"
+  ],
+  "ate": ""
+ },
+ {
+  "id": "2361370250-7389",
+  "data": "2026-12-03T20:32:15Z",
+  "origem": "Los Angeles",
+  "origem_iata": "LAX",
+  "destino": "Nadi",
+  "destino_iata": "NAN",
+  "companhia": "Fiji Airways",
+  "cabine": "Executiva",
+  "programa": "Qatar Privilege Club",
+  "ida": "92.750 AVIOS + Taxas",
+  "volta": "92.750 AVIOS + Taxas",
+  "link_nome": "Privilege Club",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
   "id": "2008590742-17186",
   "data": "2026-12-03T20:23:16Z",
   "origem": "Cuiabá",
