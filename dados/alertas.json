@@ -1,5 +1,132 @@
 [
  {
+  "id": "1290836068-8207",
+  "data": "2026-12-03T22:20:09Z",
+  "tipo": "promocao",
+  "titulo": "VOO PARA BOGOTÁ A PARTIR DE 38.633 MILHAS LATAM Pass",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Promoção de passagem aérea com LATAM Pass para Bogotá, com itinerário Rio de Janeiro (GIG) > São Paulo (GRU) > Bogotá (BOG). O trecho custa 38.633 milhas LATAM Pass + taxas. Retorno disponível apenas para assinantes do Passageiro de Primeira.",
+  "detalhes": [
+   "milhas por trecho: 38.633",
+   "classe econômica",
+   "retorno apenas para assinantes PP",
+   "Rio de Janeiro (GIG) x Bogotá (BOG) economica a partir de 19.316 milhas o trecho"
+  ],
+  "parceiros": "LATAM Pass",
+  "validade": "",
+  "links": [
+   "https://link.dia23.com.br/r/pfgF2Xo"
+  ],
+  "ate": ""
+ },
+ {
+  "id": "1290836068-8206",
+  "data": "2026-12-03T22:20:06Z",
+  "tipo": "promocao",
+  "titulo": "PASSAGENS SÃO PAULO A PARTIR DE 4.700 PONTOS AZUL",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "A promoção oferece passagens para São Paulo com pontos Azul Fidelidade. Os valores são por trecho e por passageiro. As tarifas são as menores disponíveis em cada mês.",
+  "detalhes": [
+   "Valores são por trecho e por passageiro",
+   "Taxa de resgate adicionada para reservas com menos de 90 dias de antecedência, exceto para clientes Diamante",
+   "Emissões encontradas no site da Azul",
+   "Curitiba (CWB) x Congonhas (CGH) a partir de 4.700 milhas o trecho",
+   "Belo Horizonte (CNF) x São Paulo (GRU) a partir de 6.300 milhas o trecho",
+   "Brasília (BSB) x Congonhas (CGH) a partir de 7.520 milhas o trecho",
+   "Porto Alegre (POA) x São Paulo (GRU) a partir de 7.520 milhas o trecho",
+   "Rio de Janeiro (SDU) x Congonhas (CGH) a partir de 7.520 milhas o trecho"
+  ],
+  "parceiros": "Azul Fidelidade",
+  "validade": "",
+  "links": [
+   "https://link.dia23.com.br/r/GD7TMvm"
+  ],
+  "ate": ""
+ },
+ {
+  "id": "1290836068-8205",
+  "data": "2026-12-03T22:20:02Z",
+  "tipo": "promocao",
+  "titulo": "AZUL FIDELIDADE: BILHETE IDA E VOLTA RECIFE-PORTO A PARTIR DE 87.300 PONTOS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Azul oferece bilhete ida e volta entre Recife e Porto por 87.300 pontos por trecho mais taxas. Também pode ser emitido por R$ 1.230,24 mais taxas usando pontos + dinheiro. Transferências de Livelo para Azul Fidelidade têm bônus de até 100% em promoções.",
+  "detalhes": [
+   "valor em pontos por trecho",
+   "bônus de transferência Livelo",
+   "bônus de Clube Azul",
+   "parcelamento em até 6x sem juros",
+   "Recife (REC) x Porto (OPO) economica a partir de 87.300 milhas o trecho a partir de R$ 1.230"
+  ],
+  "parceiros": "Azul Fidelidade",
+  "validade": "",
+  "links": [
+   "https://link.dia23.com.br/r/ciwjRzD"
+  ],
+  "ate": ""
+ },
+ {
+  "id": "1290836068-8204",
+  "data": "2026-12-03T22:19:53Z",
+  "tipo": "promocao",
+  "titulo": "AEROMÉXICO: STOPOVER DE ATÉ SETE DIAS NA CIDADE DO MÉXICO",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Aeromexico oferece stopover de até sete dias na Cidade do México. Viajantes podem incluir até duas paradas no itinerário, uma na ida e outra na volta. A elegibilidade e custos variam conforme tarifa escolhida.",
+  "detalhes": [
+   "até 7 dias de duração",
+   "até 2 paradas na Cidade do México",
+   "uma parada na ida e outra na volta",
+   "stopover aplicável a todos os passageiros na reserva",
+   "eligibilidade e condições variam por tarifa",
+   "consultar custos e condições antes da compra",
+   "baggage allowance sujeito à tarifa e condições por trecho",
+   "opção de aeroporto: MEX ou FLN"
+  ],
+  "parceiros": "Aeroméxico",
+  "validade": "",
+  "links": [
+   "https://link.dia23.com.br/r/6HPOApz"
+  ],
+  "ate": ""
+ },
+ {
+  "id": "2008590742-17196",
+  "data": "2026-12-03T22:15:14Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Porto",
+  "destino_iata": "OPO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "105.000 pontos + R$ 100,62",
+  "volta": "105.000 pontos + R$ 179,24",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11042",
+  "data": "2026-12-03T22:15:03Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "LATAM Airlines",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "11.455 milhas + R$ 60,54",
+  "volta": "14.756 milhas + R$ 62,14",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
   "id": "3761373661-11041",
   "data": "2026-12-03T22:13:13Z",
   "origem": "Recife",
