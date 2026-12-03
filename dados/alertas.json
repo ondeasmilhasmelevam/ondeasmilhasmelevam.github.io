@@ -1,5 +1,71 @@
 [
  {
+  "id": "2008590742-17177",
+  "data": "2026-12-03T19:02:06Z",
+  "origem": "Maceió",
+  "origem_iata": "MCZ",
+  "destino": "Santiago",
+  "destino_iata": "SCL",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "41.700 milhas + Taxas",
+  "volta": "41.700 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2008590742-17176",
+  "data": "2026-12-03T19:02:02Z",
+  "origem": "Maceió",
+  "origem_iata": "MCZ",
+  "destino": "Santa Cruz de La Sierra",
+  "destino_iata": "VVI",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "57.500 milhas + Taxas",
+  "volta": "57.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17175",
+  "data": "2026-12-03T18:57:00Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "42.500 milhas + Taxas",
+  "volta": "42.500 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "2008590742-17174",
   "data": "2026-12-03T18:55:04Z",
   "origem": "Manaus",
@@ -13723,23 +13789,6 @@
    "https://www.voeazul.com.br/br/pt/ofertas/bonus-verao-azul-itau"
   ],
   "ate": "2026-12-12T23:59:59-03:00"
- },
- {
-  "id": "2361370250-7250",
-  "data": "2026-11-30T18:57:59Z",
-  "origem": "Dublin",
-  "origem_iata": "DUB",
-  "destino": "Abu Dhabi",
-  "destino_iata": "AUH",
-  "companhia": "Etihad Airways",
-  "cabine": "Executiva",
-  "programa": "Azul pelo Mundo",
-  "ida": "212.500 milhas + R$ 78,72",
-  "volta": "212.500 milhas + R$ 211,19",
-  "link_nome": "Azul pelo Mundo",
-  "meses": [
-   "2026-12"
-  ]
  },
  {
   "id": "1290836068-8099",
