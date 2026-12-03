@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-03T19:40:26.638969Z",
+ "atualizado": "2026-12-03T19:46:46.901918Z",
  "dias": 30,
- "passagens": 5459,
+ "passagens": 5457,
  "promocoes": 311,
  "destinos": 190,
- "executiva": 1090,
+ "executiva": 1089,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -46,14 +46,14 @@
    "foto": "img/rotas/GRU-LIM.jpg"
   },
   {
-   "id": "2008590742-14583",
+   "id": "2008590742-14922",
    "origem": "Manaus",
    "origem_iata": "MAO",
    "destino": "Cidade do Panamá",
    "destino_iata": "PTY",
    "cabine": "Econômica",
    "programa": "Smiles",
-   "data": "2026-11-03T19:45:25Z",
+   "data": "2026-11-06T12:02:54Z",
    "milhas": 25400,
    "nivel": "espetacular",
    "foto": "img/rotas/MAO-PTY.jpg"
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1449,
+  "passagens": 1445,
   "destaques": [
    {
     "id": "3761373661-10516",
