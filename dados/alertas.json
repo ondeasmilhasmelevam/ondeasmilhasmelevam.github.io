@@ -1,5 +1,43 @@
 [
  {
+  "id": "2361370250-7393",
+  "data": "2026-12-03T21:33:08Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Joanesburgo",
+  "destino_iata": "JNB",
+  "companhia": "South African Airways",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "234.100 milhas + R$ 108,61",
+  "volta": "220.300 milhas + R$ 225,96",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-07",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2008590742-17195",
+  "data": "2026-12-03T21:29:00Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Assunção",
+  "destino_iata": "ASU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "42.000 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
   "id": "2008590742-17194",
   "data": "2026-12-03T21:25:58Z",
   "origem": "Manaus",
