@@ -1,5 +1,60 @@
 [
  {
+  "id": "3761373661-11086",
+  "data": "2026-12-04T13:42:39Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Uruguaiana",
+  "destino_iata": "URG",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "7.000 pontos + R$ 62,69",
+  "volta": "7.000 pontos + R$ 48,63",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17271",
+  "data": "2026-12-04T13:42:34Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "GOL Linhas Aéreas",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "23.500 milhas + R$ 497,51",
+  "volta": "23.500 milhas + R$ 497,51",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
+  "id": "2008590742-17270",
+  "data": "2026-12-04T13:40:38Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Montreal",
+  "destino_iata": "YUL",
+  "companhia": "Air Canada",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "83.600 milhas + Taxas",
+  "volta": "83.600 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
   "id": "3761373661-11085",
   "data": "2026-12-04T13:38:13Z",
   "origem": "Cuiabá",
