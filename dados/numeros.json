@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T16:20:08.663524Z",
+ "atualizado": "2026-12-04T16:26:18.363644Z",
  "dias": 30,
  "passagens": 5531,
  "promocoes": 310,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1509,
+  "passagens": 1506,
   "destaques": [
    {
     "id": "3761373661-10570",
@@ -196,19 +196,6 @@
     "programa": "Smiles",
     "data": "2026-12-02T17:47:23Z",
     "milhas": 27800,
-    "nivel": "espetacular",
-    "regiao": "caribe"
-   },
-   {
-    "id": "2008590742-16662",
-    "origem": "Brasília",
-    "origem_iata": "BSB",
-    "destino": "San José",
-    "destino_iata": "SJO",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-11-27T16:25:39Z",
-    "milhas": 35900,
     "nivel": "espetacular",
     "regiao": "caribe"
    },
@@ -354,6 +341,19 @@
     "milhas": 27330,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
+   },
+   {
+    "id": "2008590742-17075",
+    "origem": "Vitória",
+    "origem_iata": "VIX",
+    "destino": "San José",
+    "destino_iata": "SJO",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-02T17:47:37Z",
+    "milhas": 44000,
+    "nivel": "muito bom",
+    "regiao": "caribe"
    },
    {
     "id": "2008590742-16679",
