@@ -1,5 +1,24 @@
 [
  {
+  "id": "2361370250-7449",
+  "data": "2026-12-04T11:18:07Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Amsterdã",
+  "destino_iata": "AMS",
+  "companhia": "Air France + KLM",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "603.000 milhas (572.900 no Clube Smiles)",
+  "volta": "644.500 milhas (612.400 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-02",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "2008590742-17247",
   "data": "2026-12-04T11:13:06Z",
   "origem": "São Paulo",
