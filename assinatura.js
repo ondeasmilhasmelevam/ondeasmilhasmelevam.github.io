@@ -1015,8 +1015,10 @@ async function mostrarPrecos(email) {
     $('#ass-economia').hidden = economia <= 0;
     // Prazo do preço de lançamento: o servidor diz até quando vale; depois disso, o selo volta ao normal.
     const ate = p.lancamentoAte ? new Date(Date.parse(p.lancamentoAte) - 1) : null;
-    $('#ass-selo-anual').textContent = ate && p.anual < p.anualCheio
-      ? `Melhor preço · 50% off até ${ate.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', timeZone: 'America/Sao_Paulo' })}` : 'Melhor preço';
+    const dm = d => d.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', timeZone: 'America/Sao_Paulo' });
+    // Assinante anual perto de vencer: renovação com 10% off (o servidor diz até quando).
+    $('#ass-selo-anual').textContent = p.renovacao ? `Sua renovação · ${p.renovacao}% off até ${dm(new Date(p.renovaAte))}`
+      : ate && p.anual < p.anualCheio ? `Melhor preço · 50% off até ${dm(ate)}` : 'Melhor preço';
     // Os planos do Início usam os mesmos preços.
     const valores = { mensal: p.mensal, anual: p.anual, 'anual-mes': Math.round(p.anual / 12) };
     document.querySelectorAll('[data-preco]').forEach(el => { if (valores[el.dataset.preco]) el.textContent = reais(valores[el.dataset.preco]); });
