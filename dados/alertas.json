@@ -1,5 +1,60 @@
 [
  {
+  "id": "2008590742-17283",
+  "data": "2026-12-04T15:22:03Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Tóquio",
+  "destino_iata": "NRT",
+  "companhia": "LATAM + parceira",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "123.000 milhas + Taxas",
+  "volta": "123.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2008590742-17282",
+  "data": "2026-12-04T15:21:56Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Mendoza",
+  "destino_iata": "MDZ",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "48.000 milhas + Taxas",
+  "volta": "48.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "3761373661-11107",
+  "data": "2026-12-04T15:21:50Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "SDU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "17.200 milhas + Taxas",
+  "volta": "17.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
   "id": "3761373661-11106",
   "data": "2026-12-04T15:10:46Z",
   "origem": "Foz do Iguaçu",
