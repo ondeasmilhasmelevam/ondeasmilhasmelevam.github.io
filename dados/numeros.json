@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T22:19:16.397080Z",
+ "atualizado": "2026-12-04T22:25:24.996375Z",
  "dias": 30,
  "passagens": 5502,
  "promocoes": 306,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1485,
+  "passagens": 1483,
   "destaques": [
    {
     "id": "3761373661-10719",
@@ -213,19 +213,6 @@
     "regiao": "america-do-norte"
    },
    {
-    "id": "2008590742-16695",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Los Angeles",
-    "destino_iata": "LAX",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-11-27T22:21:45Z",
-    "milhas": 43000,
-    "nivel": "espetacular",
-    "regiao": "america-do-norte"
-   },
-   {
     "id": "2008590742-16895",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -235,6 +222,19 @@
     "programa": "LATAM Pass",
     "data": "2026-11-30T14:56:38Z",
     "milhas": 46192,
+    "nivel": "espetacular",
+    "regiao": "america-do-norte"
+   },
+   {
+    "id": "2008590742-16867",
+    "origem": "Belo Horizonte",
+    "origem_iata": "CNF",
+    "destino": "Los Angeles",
+    "destino_iata": "LAX",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-11-30T12:12:07Z",
+    "milhas": 50000,
     "nivel": "espetacular",
     "regiao": "america-do-norte"
    },
