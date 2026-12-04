@@ -1,5 +1,42 @@
 [
  {
+  "id": "2008590742-17294",
+  "data": "2026-12-04T15:54:29Z",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "61.000 milhas + Taxas",
+  "volta": "61.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2008590742-17293",
+  "data": "2026-12-04T15:52:30Z",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "46.000 milhas + Taxas",
+  "volta": "46.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "2008590742-17292",
   "data": "2026-12-04T15:48:33Z",
   "origem": "Florianópolis",
