@@ -66,7 +66,11 @@ async function lerAssinatura(user) {
 async function lerAlertas() {
   try {
     const s = await getDoc(doc(db, 'privado', 'alertas'));
-    return s.exists() ? JSON.parse(s.data().json) : {};
+    if (!s.exists()) return {};
+    // Muitas passagens não cabem num documento só: as outras partes ficam em privado/alertas-1, -2...
+    const n = Number(s.data().partes) || 1;
+    const resto = await Promise.all(Array.from({ length: n - 1 }, (_, i) => getDoc(doc(db, 'privado', `alertas-${i + 1}`)).catch(() => null)));
+    return Object.assign(JSON.parse(s.data().json), ...resto.filter(r => r && r.exists()).map(r => JSON.parse(r.data().json)));
   } catch (e) { return {}; }
 }
 // Passagens novas chegam a cada poucos minutos; quem assina recebe as datas delas também.
