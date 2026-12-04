@@ -1,5 +1,48 @@
 [
  {
+  "id": "3761373661-11134",
+  "data": "2026-12-04T19:55:27Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Juazeiro do Norte",
+  "destino_iata": "JDO",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "A partir de 17.200 milhas",
+  "volta": "A partir de 17.200 milhas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17322",
+  "data": "2026-12-04T19:53:19Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Joanesburgo",
+  "destino_iata": "JNB",
+  "companhia": "South African Airways",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "90.200 milhas",
+  "volta": "90.200 milhas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08"
+  ]
+ },
+ {
   "id": "2361370250-7487",
   "data": "2026-12-04T19:47:06Z",
   "origem": "Abu Dhabi",
