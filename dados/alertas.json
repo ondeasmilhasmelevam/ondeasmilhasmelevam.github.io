@@ -1,5 +1,106 @@
 [
  {
+  "id": "2361370250-7474",
+  "data": "2026-12-04T14:02:53Z",
+  "origem": "Perth",
+  "origem_iata": "PER",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "South African Airways",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "466.300 milhas + R$ 521,00",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-07",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "1290836068-8210",
+  "data": "2026-12-04T14:01:06Z",
+  "tipo": "promocao",
+  "titulo": "COMPRA DE PONTOS LIVELO COM 56% DE DESCONTO",
+  "ultimo_dia": false,
+  "selo": "Milheiro Normal",
+  "resumo": "Assinantes do Clube Livelo podem comprar pontos com até 56% de desconto, mais 3% adicional ao pagar via Pix. O milheiro sai por R$ 29,88 com os descontos aplicados.",
+  "detalhes": [
+   "Desconto de 56% para assinantes do Clube Livelo na compra de pontos.",
+   "Desconto adicional de 3% ao pagar via Pix.",
+   "Milheiro por R$ 29,88 (com descontos)."
+  ],
+  "parceiros": "Livelo",
+  "validade": "06/12/2026",
+  "links": [
+   "https://www.livelo.com.br/compra-de-pontos/produto/LIVCompraDePontos"
+  ],
+  "ate": "2026-12-06T23:59:59-03:00"
+ },
+ {
+  "id": "3761373661-11090",
+  "data": "2026-12-04T13:59:06Z",
+  "origem": "Aracaju",
+  "origem_iata": "AJU",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "24.800 milhas + Taxas",
+  "volta": "24.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "3761373661-11089",
+  "data": "2026-12-04T13:59:03Z",
+  "origem": "Aracaju",
+  "origem_iata": "AJU",
+  "destino": "Navegantes",
+  "destino_iata": "NVT",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "21.300 milhas + Taxas",
+  "volta": "21.300 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11088",
+  "data": "2026-12-04T13:58:59Z",
+  "origem": "Aracaju",
+  "origem_iata": "AJU",
+  "destino": "Foz do Iguaçu",
+  "destino_iata": "IGU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "34.900 milhas + Taxas",
+  "volta": "34.900 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "2361370250-7473",
   "data": "2026-12-04T13:57:24Z",
   "origem": "Campinas",
