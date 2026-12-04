@@ -1,5 +1,49 @@
 [
  {
+  "id": "3761373661-11120",
+  "data": "2026-12-04T17:11:40Z",
+  "origem": "Navegantes",
+  "origem_iata": "NVT",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "6.900 milhas + Taxas",
+  "volta": "6.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "3761373661-11119",
+  "data": "2026-12-04T17:10:27Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "7.000 milhas + R$ 35,90 de taxas",
+  "volta": "7.000 milhas + R$ 48,63 de taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "2008590742-17302",
   "data": "2026-12-04T17:05:59Z",
   "origem": "Uberlândia",
@@ -19080,41 +19124,6 @@
   "link_nome": "Smiles",
   "meses": [
    "2027-05"
-  ]
- },
- {
-  "id": "3996014557-2731",
-  "data": "2026-12-01T17:14:39Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "João Pessoa",
-  "destino_iata": "JPA",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "26.000 pontos, ida e volta",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-03",
-   "2026-04"
-  ]
- },
- {
-  "id": "3996014557-2730",
-  "data": "2026-12-01T17:14:28Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Fernando de Noronha",
-  "destino_iata": "FEN",
-  "companhia": "Latam Pass",
-  "cabine": "Econômica",
-  "programa": "Latam Pass",
-  "ida": "45.000 pontos, ida e volta",
-  "volta": "",
-  "link_nome": "Latam Pass",
-  "meses": [
-   "2026-03"
   ]
  },
  {
