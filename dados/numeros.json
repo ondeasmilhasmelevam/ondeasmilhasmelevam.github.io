@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-04T17:53:38.534257Z",
+ "atualizado": "2026-12-04T17:59:49.850191Z",
  "dias": 30,
- "passagens": 5514,
+ "passagens": 5515,
  "promocoes": 310,
  "destinos": 188,
- "executiva": 1107,
+ "executiva": 1108,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1503,
+  "passagens": 1504,
   "destaques": [
    {
     "id": "3761373661-10719",
@@ -980,6 +980,19 @@
     "regiao": "america-do-norte"
    },
    {
+    "id": "2361370250-7478",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Milão",
+    "destino_iata": "MXP",
+    "cabine": "Executiva",
+    "programa": "SUMA",
+    "data": "2026-12-04T17:58:22Z",
+    "milhas": 58000,
+    "nivel": "muito bom",
+    "regiao": "europa"
+   },
+   {
     "id": "robo-REC-MAD-iberia-business",
     "origem": "Recife",
     "origem_iata": "REC",
@@ -1186,19 +1199,6 @@
     "milhas": 60500,
     "nivel": "",
     "regiao": "europa"
-   },
-   {
-    "id": "2361370250-7111",
-    "origem": "Paris",
-    "origem_iata": "CDG",
-    "destino": "Abu Dhabi",
-    "destino_iata": "AUH",
-    "cabine": "Primeira Classe",
-    "programa": "AAdvantage",
-    "data": "2026-11-27T19:03:09Z",
-    "milhas": 62500,
-    "nivel": "",
-    "regiao": "outros"
    }
   ]
  }

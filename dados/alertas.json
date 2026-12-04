@@ -1,5 +1,28 @@
 [
  {
+  "id": "2361370250-7478",
+  "data": "2026-12-04T17:58:22Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Milão",
+  "destino_iata": "MXP",
+  "companhia": "Air Europa",
+  "cabine": "Executiva",
+  "programa": "SUMA",
+  "ida": "58.000 milhas + Taxas",
+  "volta": "58.000 milhas + Taxas",
+  "link_nome": "SUMA",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08"
+  ]
+ },
+ {
   "id": "2008590742-17310",
   "data": "2026-12-04T17:52:26Z",
   "origem": "Porto Alegre",
