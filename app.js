@@ -1814,8 +1814,8 @@
   let fotosFixas = null;
   // Melhor época de cada destino (dados/epocas.json, texto nosso): uma linha no cartão e o calendário na página da rota.
   const MES_LONGO = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
-  const epocas = {};
-  const carregarEpocas = fetch('dados/epocas.json?v=1').then(r => r.json()).then(d => { for (const e of d.destinos || []) for (const i of e.iata) epocas[i] = e; }).catch(() => {});
+  const epocas = {}, epocasGuia = {};
+  const carregarEpocas = fetch('dados/epocas.json?v=3').then(r => r.json()).then(d => { for (const e of d.destinos || []) for (const i of e.iata) epocas[i] = e; Object.assign(epocasGuia, d.guias || {}); }).catch(() => {});
   const juntarE = l => (l.length > 1 ? `${l.slice(0, -1).join(', ')} e ${l[l.length - 1]}` : l[0] || '');
   // Três ou mais meses seguidos viram faixa ("dezembro a abril"), dando a volta no ano.
   function faixasMeses(ms) {
@@ -1839,7 +1839,7 @@
     const ns = [...new Set(meses.map(m => +m.slice(5, 7)).filter(Boolean))];
     const boas = ns.filter(m => e.bom.includes(m)).slice(0, 3);
     if (boas.length) return ['bom', `🌤 <b>${maiuscula(juntarE(boas.map(m => MES_LONGO[m - 1])))} ${boas.length > 1 ? 'são' : 'é'} boa época em ${esc(e.nome)}:</b> ${esc(e.porque)}`];
-    if (ns.length && ns.every(m => e.ruim.includes(m))) return ['ruim', `⚠️ <b>Não é a melhor época em ${esc(e.nome)}:</b> ${esc(maiuscula(e.atencao))} A melhor vai de ${esc(faixasMeses(e.bom))}.`.replace('vai de o ano', 'é o ano')];
+    if (ns.length && ns.every(m => e.ruim.includes(m))) return ['ruim', `⚠️ <b>Não é a melhor época em ${esc(e.nome)}:</b> ${esc(e.atencao)} Melhor época: ${esc(faixasMeses(e.bom))}.`];
     return ['neutro', `📅 <b>Melhor época em ${esc(e.nome)}:</b> ${esc(faixasMeses(e.bom))}.`];
   }
   function pintarEpocas() {
@@ -2483,12 +2483,24 @@
       const n = g.aeroporto_iata ? passagensPara(g.aeroporto_iata).length : 0;
       return `<li><button type="button" class="guia-card" data-guia="${esc(g.slug)}">
         <span class="guia-foto"${fotosGuia[g.slug] ? ` style="background-image:url('${esc(fotosGuia[g.slug].url)}')"` : ` data-foto="${esc(`${g.nome}|${g.aeroporto_iata || ''}`)}"`}><small>${esc([g.regiao, g.tipo === 'internacional' ? g.pais : ''].filter(Boolean).join(' · '))}</small>${n ? `<em>${n} ${n === 1 ? 'passagem' : 'passagens'} no ar</em>` : ''}</span>
-        <span class="guia-texto"><b>${esc(g.nome)}</b><span>${esc(g.resumo)}</span></span>
+        <span class="guia-texto"><b>${esc(g.nome)}</b>${(epocasGuia[g.slug.replace(/\.html?$/, '')] || { bom: [] }).bom.includes(new Date().getMonth() + 1) ? `<em class="guia-agora">🌤 Boa época em ${MES_LONGO[new Date().getMonth()]}</em>` : ''}<span>${esc(g.resumo)}</span></span>
       </button></li>`;
     }).join('');
     vazio.hidden = !!lista.length;
     vazio.textContent = 'Nenhum destino com esse filtro.';
     buscarFotos();
+  }
+  // Calendário mês a mês do guia (meses marcados a partir do próprio texto de "Melhor época").
+  // Pontinho dourado: mês com passagem no ar para o aeroporto do destino.
+  function calendarioGuia(g) {
+    const ep = epocasGuia[g.slug.replace(/\.html?$/, '')];
+    if (!ep) return '';
+    const tem = new Set(g.aeroporto_iata ? passagensPara(g.aeroporto_iata).flatMap(p => mesesDe(p)).map(m => +m.slice(5, 7)) : []);
+    const agora = new Date().getMonth() + 1;
+    return `<div class="epoca epoca-guia"><div class="epoca-cab"><b>Mês a mês</b>${ep.bom.includes(agora) ? `<span>🌤 ${maiuscula(MES_LONGO[agora - 1])} é boa época</span>` : ''}</div>
+      <div class="epoca-meses">${MES3.map((m, i) => { const n = i + 1, c = ep.bom.includes(n) ? 'bom' : ep.ruim.includes(n) ? 'ruim' : '';
+        return `<i class="${c}${tem.has(n) ? ' tem' : ''}${n === agora ? ' agora' : ''}" title="${MES_LONGO[i]}${c === 'bom' ? ': boa época' : c === 'ruim' ? ': evite, se puder' : ''}${tem.has(n) ? ' · tem passagem no ar' : ''}">${m}</i>`; }).join('')}</div>
+      <div class="epoca-leg"><em class="l-bom">Boa época</em>${ep.ruim.length ? '<em class="l-ruim">Evite, se puder</em>' : ''}${tem.size ? '<em class="l-tem">Tem passagem no ar</em>' : ''}</div></div>`;
   }
   function abrirGuia(slug) {
     const g = guias.find(x => x.slug === slug); if (!g) return;
@@ -2510,6 +2522,7 @@
         <div class="gd-painel" data-painel="geral">
           <p>${esc(g.resumo)}</p>
           <dl class="gd-fatos">${fatos.map(([a, b]) => `<div${b.length > 60 ? ' class="longo"' : ''}><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl>
+          ${calendarioGuia(g)}
           ${g.destaques && g.destaques.length ? `<div><h4>Não deixe de ver</h4><ul>${g.destaques.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
           ${g.dicas && g.dicas.length ? `<div><h4>Dicas</h4><ul>${g.dicas.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
         </div>
@@ -2549,6 +2562,7 @@
   (async () => {
     try { guias = ((await (await fetch('dados/guias.json', { cache: 'no-store' })).json()).destinos || []); } catch (e) { guias = []; }
     try { fotosGuia = (await (await fetch('dados/fotos-guias.json')).json()).fotos || {}; } catch (e) { fotosGuia = {}; }
+    await carregarEpocas;
     mostrarGuias();
   })();
 

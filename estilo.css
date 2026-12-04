@@ -616,6 +616,10 @@ section{padding-block:56px 12px;scroll-margin-top:70px}
 .guia-foto em{position:absolute;right:10px;top:10px;z-index:1;font-style:normal;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px;background:var(--ouro);color:var(--sobre-ouro)}
 .guia-texto{display:grid;gap:6px;padding:12px 14px 16px}
 .guia-texto b{font-size:17px}
+.guia-agora{font-style:normal;font-size:12px;font-weight:700;color:#7fe0ac}
+:root[data-theme="light"] .guia-agora{color:#14583b}
+.epoca-guia{margin:16px 0}
+.epoca-meses i.agora{outline:1.5px solid var(--ouro);outline-offset:-1.5px}
 .guia-texto span{font-size:13.5px;line-height:1.5;color:var(--ash);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .guia-detalhe{width:min(1040px,calc(100vw - 24px));max-height:calc(100vh - 40px);padding:0;border:1px solid var(--line);border-radius:20px;background:var(--ink-2);color:var(--rice);overflow:auto}
 .guia-detalhe::backdrop{background:rgba(3,6,12,.72)}

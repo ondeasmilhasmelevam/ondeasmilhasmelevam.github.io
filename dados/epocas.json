@@ -1540,6 +1540,2023 @@
    ],
    "porque": "seca no Pantanal: os animais se juntam perto da água e ficam fáceis de ver.",
    "atencao": "de janeiro a março o Pantanal está cheio e muitas estradas ficam alagadas."
+  },
+  {
+   "nome": "Porto Alegre (Serra Gaúcha)",
+   "iata": [
+    "POA"
+   ],
+   "bom": [
+    6,
+    7,
+    8,
+    12
+   ],
+   "ruim": [
+    1,
+    2
+   ],
+   "porque": "inverno de serra, com Gramado e Canela no auge e fondue em todo canto; dezembro tem o Natal Luz.",
+   "atencao": "janeiro e fevereiro são muito quentes em Porto Alegre. Julho em Gramado fica lotado e caro."
+  },
+  {
+   "nome": "Navegantes (Balneário Camboriú)",
+   "iata": [
+    "NVT"
+   ],
+   "bom": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "ruim": [
+    6,
+    7,
+    8
+   ],
+   "porque": "verão de praia em Balneário Camboriú e parques como o Beto Carrero a todo vapor.",
+   "atencao": "de junho a agosto faz frio e o mar fica gelado. Em janeiro, tudo lotado."
+  },
+  {
+   "nome": "Campo Grande (Bonito)",
+   "iata": [
+    "CGR"
+   ],
+   "bom": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": [
+    1,
+    2
+   ],
+   "porque": "estação seca: os rios de Bonito ficam mais transparentes para a flutuação.",
+   "atencao": "em janeiro e fevereiro a chuva pode deixar alguns rios turvos. Em julho a água fica bem fria."
+  },
+  {
+   "nome": "Santarém (Alter do Chão)",
+   "iata": [
+    "STM"
+   ],
+   "bom": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "ruim": [
+    3,
+    4,
+    5
+   ],
+   "porque": "rio baixo: aparecem as praias de areia branca de Alter do Chão.",
+   "atencao": "de março a maio o rio está cheio e cobre boa parte das praias."
+  },
+  {
+   "nome": "Parintins",
+   "iata": [
+    "PIN"
+   ],
+   "bom": [
+    6
+   ],
+   "ruim": [],
+   "porque": "o Festival de Parintins, com os bois Garantido e Caprichoso, acontece no último fim de semana de junho.",
+   "atencao": "em junho passagens e hospedagens esgotam cedo. Fora do festival, a cidade é tranquila."
+  },
+  {
+   "nome": "Caldas Novas",
+   "iata": [
+    "CLV"
+   ],
+   "bom": [
+    5,
+    6,
+    8
+   ],
+   "ruim": [],
+   "porque": "tempo seco e noites frescas, perfeitas para as piscinas de água quente.",
+   "atencao": "julho tem férias escolares, com parques cheios e preços altos. De dezembro a março chove bastante."
+  },
+  {
+   "nome": "Vitória",
+   "iata": [
+    "VIX"
+   ],
+   "bom": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "ruim": [],
+   "porque": "verão de praia em Vitória, Vila Velha e Guarapari.",
+   "atencao": "no inverno o mar esfria e venta mais, mas o clima segue ameno."
+  },
+  {
+   "nome": "Curitiba",
+   "iata": [
+    "CWB"
+   ],
+   "bom": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "ruim": [],
+   "porque": "temperatura agradável para parques e para o trem da Serra do Mar.",
+   "atencao": "de junho a agosto faz frio de verdade, com geada. O verão tem chuva quase toda tarde."
+  },
+  {
+   "nome": "Córdoba",
+   "iata": [
+    "COR"
+   ],
+   "bom": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "ruim": [],
+   "porque": "dias amenos para a cidade e as serras ao redor.",
+   "atencao": "janeiro é quente e as serras ficam cheias de turistas argentinos."
+  },
+  {
+   "nome": "Rosario",
+   "iata": [
+    "ROS"
+   ],
+   "bom": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "ruim": [
+    1,
+    7
+   ],
+   "porque": "clima agradável para a beira do rio Paraná.",
+   "atencao": "janeiro é quente e úmido. Julho é frio e cinzento."
   }
- ]
+ ],
+ "guias": {
+  "alter-do-chao-para": {
+   "bom": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ruim": []
+  },
+  "aracaju": {
+   "bom": [
+    1,
+    2,
+    3,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ruim": [
+    5,
+    6
+   ]
+  },
+  "arraial-dajuda-bahia": {
+   "bom": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "arraial-do-cabo": {
+   "bom": [
+    4,
+    5
+   ],
+   "ruim": [
+    1,
+    2,
+    3
+   ]
+  },
+  "balneario-camboriu-santa-catarina": {
+   "bom": [
+    1,
+    2,
+    3,
+    4,
+    12
+   ],
+   "ruim": []
+  },
+  "belem-para": {
+   "bom": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "ruim": []
+  },
+  "belo-horizonte-minas-gerais": {
+   "bom": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "bento-goncalves": {
+   "bom": [
+    1,
+    2,
+    3,
+    6,
+    7
+   ],
+   "ruim": []
+  },
+  "beto-carrero-world": {
+   "bom": [
+    4,
+    5,
+    6,
+    8
+   ],
+   "ruim": []
+  },
+  "blumenau-santa-catarina": {
+   "bom": [
+    6,
+    7,
+    8,
+    10
+   ],
+   "ruim": []
+  },
+  "bombinhas-santa-catarina": {
+   "bom": [
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "ruim": []
+  },
+  "bonito-100-c": {
+   "bom": [
+    5,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "brasilia-df": {
+   "bom": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "ruim": [
+    1,
+    2,
+    11,
+    12
+   ]
+  },
+  "buzios-rj": {
+   "bom": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "ruim": []
+  },
+  "caldas-novas-214-c": {
+   "bom": [
+    6,
+    7
+   ],
+   "ruim": []
+  },
+  "campos-do-jordao": {
+   "bom": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ruim": []
+  },
+  "canoa-quebrada-ceara": {
+   "bom": [
+    1,
+    12
+   ],
+   "ruim": [
+    3,
+    4,
+    5
+   ]
+  },
+  "capitolio-minas-gerais": {
+   "bom": [
+    4,
+    5,
+    8,
+    9,
+    10
+   ],
+   "ruim": []
+  },
+  "chapada-diamantina-bahia": {
+   "bom": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "chapada-dos-veadeiros": {
+   "bom": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "ruim": [
+    1,
+    2,
+    3,
+    11,
+    12
+   ]
+  },
+  "cumuruxatiba-bahia": {
+   "bom": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "curitiba": {
+   "bom": [
+    4,
+    9
+   ],
+   "ruim": []
+  },
+  "diamantina-minas-gerais": {
+   "bom": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "fernando-de-noronha": {
+   "bom": [
+    9,
+    10
+   ],
+   "ruim": []
+  },
+  "florianopolis-65-c": {
+   "bom": [
+    1,
+    2,
+    3,
+    4,
+    12
+   ],
+   "ruim": []
+  },
+  "fortaleza-142-c": {
+   "bom": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ruim": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "foz-do-iguacu": {
+   "bom": [
+    7,
+    8
+   ],
+   "ruim": []
+  },
+  "gramado-canela": {
+   "bom": [
+    6,
+    8,
+    11,
+    12
+   ],
+   "ruim": []
+  },
+  "guaruja": {
+   "bom": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "ruim": []
+  },
+  "ilhabela": {
+   "bom": [
+    4,
+    5
+   ],
+   "ruim": []
+  },
+  "ilha-grande": {
+   "bom": [
+    4,
+    5,
+    6,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "itacare-bahia": {
+   "bom": [
+    8,
+    9,
+    10
+   ],
+   "ruim": []
+  },
+  "jalapao-tocantins": {
+   "bom": [
+    5,
+    6,
+    7
+   ],
+   "ruim": []
+  },
+  "jericoacoara": {
+   "bom": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "ruim": []
+  },
+  "joao-pessoa-109-c": {
+   "bom": [
+    1,
+    2,
+    11,
+    12
+   ],
+   "ruim": []
+  },
+  "lencois-maranhenses": {
+   "bom": [
+    6,
+    7,
+    8
+   ],
+   "ruim": [
+    11,
+    12
+   ]
+  },
+  "maceio-alagoas": {
+   "bom": [
+    1,
+    2,
+    11,
+    12
+   ],
+   "ruim": []
+  },
+  "manaus-99-c": {
+   "bom": [
+    1,
+    2,
+    10,
+    11,
+    12
+   ],
+   "ruim": []
+  },
+  "maragogi": {
+   "bom": [
+    1,
+    2,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ruim": []
+  },
+  "morro-de-sao-paulo-bahia": {
+   "bom": [
+    1,
+    2,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ruim": []
+  },
+  "natal-rn": {
+   "bom": [
+    1,
+    2,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ruim": []
+  },
+  "ouro-preto-minas-gerais": {
+   "bom": [
+    5,
+    6,
+    8
+   ],
+   "ruim": [
+    1,
+    2,
+    12
+   ]
+  },
+  "paraty": {
+   "bom": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "ruim": [
+    1,
+    2,
+    3,
+    12
+   ]
+  },
+  "barra-grande-peninsula-marau-bahia": {
+   "bom": [
+    1,
+    2,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ruim": []
+  },
+  "petropolis": {
+   "bom": [
+    6,
+    7,
+    8
+   ],
+   "ruim": []
+  },
+  "pirenopolis-goias": {
+   "bom": [
+    5,
+    6,
+    7
+   ],
+   "ruim": [
+    1,
+    12
+   ]
+  },
+  "porto-alegre": {
+   "bom": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ruim": [
+    1,
+    2
+   ]
+  },
+  "porto-de-galinhas": {
+   "bom": [
+    1,
+    2,
+    3,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ruim": []
+  },
+  "porto-seguro-bahia": {
+   "bom": [
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "praia-da-pipa-rio-grande-do-norte-19-c": {
+   "bom": [
+    1,
+    2,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ruim": []
+  },
+  "praia-do-rosa": {
+   "bom": [
+    4
+   ],
+   "ruim": []
+  },
+  "recife": {
+   "bom": [
+    9,
+    10,
+    11
+   ],
+   "ruim": []
+  },
+  "rio-de-janeiro-4-c": {
+   "bom": [
+    6,
+    7,
+    8
+   ],
+   "ruim": []
+  },
+  "salvador-bahia": {
+   "bom": [
+    1,
+    2,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ruim": []
+  },
+  "santos-sao-paulo": {
+   "bom": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "ruim": []
+  },
+  "sao-luis-maranhao": {
+   "bom": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ruim": []
+  },
+  "sao-miguel-dos-milagres": {
+   "bom": [
+    3,
+    9,
+    10,
+    11
+   ],
+   "ruim": []
+  },
+  "sao-paulo-sp": {
+   "bom": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "ruim": []
+  },
+  "sao-sebastiao-maresias": {
+   "bom": [
+    1,
+    2
+   ],
+   "ruim": []
+  },
+  "tiradentes-minas-gerais": {
+   "bom": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "trancoso-bahia": {
+   "bom": [
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11
+   ],
+   "ruim": []
+  },
+  "ubatuba": {
+   "bom": [
+    4,
+    5
+   ],
+   "ruim": []
+  },
+  "vitoria-62-c": {
+   "bom": [
+    1,
+    2,
+    3,
+    12
+   ],
+   "ruim": [
+    11
+   ]
+  },
+  "aruba": {
+   "bom": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "ruim": []
+  },
+  "bahamas": {
+   "bom": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    12
+   ],
+   "ruim": []
+  },
+  "bocas-del-toro-panama": {
+   "bom": [
+    9,
+    10
+   ],
+   "ruim": []
+  },
+  "cancun-mexico": {
+   "bom": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    12
+   ],
+   "ruim": [
+    9,
+    10
+   ]
+  },
+  "cidade-do-mexico": {
+   "bom": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "ruim": []
+  },
+  "cidade-panama": {
+   "bom": [
+    1,
+    2,
+    3
+   ],
+   "ruim": []
+  },
+  "costa-rica": {
+   "bom": [
+    1,
+    2,
+    3,
+    4,
+    12
+   ],
+   "ruim": []
+  },
+  "curacao": {
+   "bom": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "havana-81-c": {
+   "bom": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    11,
+    12
+   ],
+   "ruim": [
+    9,
+    10
+   ]
+  },
+  "isla-contadora-panama": {
+   "bom": [
+    1,
+    2,
+    3,
+    4,
+    12
+   ],
+   "ruim": []
+  },
+  "los-roques-200-c": {
+   "bom": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "ruim": []
+  },
+  "playa-del-carmen-mexico": {
+   "bom": [
+    1,
+    2,
+    12
+   ],
+   "ruim": [
+    9,
+    10
+   ]
+  },
+  "punta-cana": {
+   "bom": [
+    1,
+    2,
+    3,
+    4,
+    12
+   ],
+   "ruim": [
+    8,
+    9,
+    10
+   ]
+  },
+  "riviera-nayarit-135-c": {
+   "bom": [
+    1,
+    2,
+    3,
+    12
+   ],
+   "ruim": []
+  },
+  "san-andres": {
+   "bom": [
+    2,
+    3,
+    4
+   ],
+   "ruim": []
+  },
+  "san-blas-168-c": {
+   "bom": [
+    1,
+    2,
+    3,
+    4,
+    12
+   ],
+   "ruim": [
+    10
+   ]
+  },
+  "st-barth-122-c": {
+   "bom": [
+    5,
+    6
+   ],
+   "ruim": [
+    8,
+    9,
+    10
+   ]
+  },
+  "st-maarten-st-martin-121-c": {
+   "bom": [
+    1,
+    2,
+    3,
+    4,
+    12
+   ],
+   "ruim": [
+    8,
+    9,
+    10
+   ]
+  },
+  "bariloche": {
+   "bom": [
+    1,
+    2,
+    7,
+    8
+   ],
+   "ruim": []
+  },
+  "bogota-colombia": {
+   "bom": [
+    1,
+    2,
+    7,
+    8,
+    12
+   ],
+   "ruim": []
+  },
+  "buenos-aires-argentina": {
+   "bom": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "ruim": [
+    1
+   ]
+  },
+  "cartagena": {
+   "bom": [
+    1,
+    2,
+    3,
+    12
+   ],
+   "ruim": []
+  },
+  "cusco-peru": {
+   "bom": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": [
+    1,
+    2,
+    3,
+    12
+   ]
+  },
+  "deserto-atacama-chile": {
+   "bom": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "ruim": []
+  },
+  "el-calafate-argentina": {
+   "bom": [
+    1,
+    2,
+    3,
+    11,
+    12
+   ],
+   "ruim": [
+    6,
+    7,
+    8
+   ]
+  },
+  "ilha-de-pascoa": {
+   "bom": [
+    1,
+    2,
+    3
+   ],
+   "ruim": [
+    5
+   ]
+  },
+  "lima-peru": {
+   "bom": [
+    1,
+    2,
+    3,
+    12
+   ],
+   "ruim": []
+  },
+  "machu-picchu": {
+   "bom": [
+    5,
+    6,
+    9
+   ],
+   "ruim": [
+    1,
+    2
+   ]
+  },
+  "mendoza-argentina": {
+   "bom": [
+    2,
+    3,
+    4,
+    10,
+    11
+   ],
+   "ruim": []
+  },
+  "montevideu-uruguai": {
+   "bom": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11
+   ],
+   "ruim": []
+  },
+  "providencia-santa-catalina-colombia": {
+   "bom": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ruim": [
+    8,
+    9,
+    10
+   ]
+  },
+  "pucon-chile": {
+   "bom": [
+    1,
+    2,
+    12
+   ],
+   "ruim": []
+  },
+  "puerto-varas-chile": {
+   "bom": [
+    1,
+    2,
+    12
+   ],
+   "ruim": []
+  },
+  "punta-del-este-106-c": {
+   "bom": [
+    1,
+    2,
+    3,
+    12
+   ],
+   "ruim": []
+  },
+  "salar-uyuni-165-c": {
+   "bom": [
+    3,
+    4
+   ],
+   "ruim": []
+  },
+  "santiago-chile": {
+   "bom": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "ruim": []
+  },
+  "patagonia-chile": {
+   "bom": [
+    1,
+    2,
+    12
+   ],
+   "ruim": []
+  },
+  "ushuaia-argentina": {
+   "bom": [
+    1,
+    2,
+    3,
+    11,
+    12
+   ],
+   "ruim": []
+  },
+  "valle-nevado-188-c": {
+   "bom": [
+    7,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "banff-rochosas-canada-canada": {
+   "bom": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "boston-estados-unidos": {
+   "bom": [
+    9,
+    10
+   ],
+   "ruim": [
+    1,
+    2
+   ]
+  },
+  "chicago-estados-unidos": {
+   "bom": [
+    5,
+    9
+   ],
+   "ruim": [
+    1,
+    2
+   ]
+  },
+  "disney": {
+   "bom": [
+    1,
+    9,
+    12
+   ],
+   "ruim": []
+  },
+  "fort-lauderdale-estados-unidos": {
+   "bom": [
+    1,
+    2,
+    3,
+    4,
+    12
+   ],
+   "ruim": [
+    8,
+    9,
+    10
+   ]
+  },
+  "las-vegas-estados-unidos": {
+   "bom": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "ruim": [
+    7
+   ]
+  },
+  "los-angeles-estados-unidos": {
+   "bom": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "ruim": []
+  },
+  "miami": {
+   "bom": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "ruim": [
+    8,
+    9,
+    10
+   ]
+  },
+  "montreal-canada": {
+   "bom": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": [
+    1
+   ]
+  },
+  "nova-orleans": {
+   "bom": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "ruim": [
+    6,
+    7,
+    8
+   ]
+  },
+  "nova-york": {
+   "bom": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "ruim": []
+  },
+  "orlando": {
+   "bom": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "ruim": [
+    6,
+    7
+   ]
+  },
+  "ottawa-canada": {
+   "bom": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "cidade-de-quebec-189-c": {
+   "bom": [
+    7,
+    8
+   ],
+   "ruim": []
+  },
+  "sao-francisco-california": {
+   "bom": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "ruim": []
+  },
+  "toronto-184-c": {
+   "bom": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "vancouver-canada-195-c": {
+   "bom": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "washington-dc": {
+   "bom": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "ruim": []
+  },
+  "amsterda": {
+   "bom": [
+    4,
+    5
+   ],
+   "ruim": []
+  },
+  "atenas-grecia": {
+   "bom": [
+    5,
+    6,
+    9
+   ],
+   "ruim": [
+    7,
+    8
+   ]
+  },
+  "barcelona-espanha": {
+   "bom": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "ruim": []
+  },
+  "berlim-alemanha": {
+   "bom": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "bruges-belgica": {
+   "bom": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "ruim": []
+  },
+  "bruxelas-belgica": {
+   "bom": [
+    3,
+    4,
+    5,
+    9,
+    10
+   ],
+   "ruim": []
+  },
+  "budapeste-hungria": {
+   "bom": [
+    5,
+    6,
+    9,
+    12
+   ],
+   "ruim": []
+  },
+  "copenhague": {
+   "bom": [
+    5,
+    6,
+    9
+   ],
+   "ruim": []
+  },
+  "dublin-irlanda": {
+   "bom": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "edimburgo-escocia": {
+   "bom": [
+    6,
+    7,
+    8,
+    9,
+    12
+   ],
+   "ruim": []
+  },
+  "florenca-italia": {
+   "bom": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "ruim": []
+  },
+  "frankfurt-alemanha": {
+   "bom": [
+    4,
+    5,
+    9,
+    10,
+    12
+   ],
+   "ruim": []
+  },
+  "genebra-suica": {
+   "bom": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "ibiza": {
+   "bom": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "lisboa": {
+   "bom": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "ruim": []
+  },
+  "londres": {
+   "bom": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "madri": {
+   "bom": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "ruim": []
+  },
+  "maiorca": {
+   "bom": [
+    6,
+    9
+   ],
+   "ruim": []
+  },
+  "malta": {
+   "bom": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "milao-91-c": {
+   "bom": [
+    4,
+    5
+   ],
+   "ruim": []
+  },
+  "munique-alemanha": {
+   "bom": [
+    5,
+    6
+   ],
+   "ruim": []
+  },
+  "normandia-franca": {
+   "bom": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "ruim": [
+    1,
+    2,
+    12
+   ]
+  },
+  "paris-franca": {
+   "bom": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "ruim": []
+  },
+  "pisa-180-c": {
+   "bom": [
+    4,
+    5,
+    6,
+    9
+   ],
+   "ruim": []
+  },
+  "porto-portugal": {
+   "bom": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "ruim": []
+  },
+  "praga-tcheca": {
+   "bom": [
+    5,
+    6,
+    9
+   ],
+   "ruim": []
+  },
+  "roma-italia": {
+   "bom": [
+    4,
+    5
+   ],
+   "ruim": [
+    7,
+    8
+   ]
+  },
+  "sao-petersburgo-138-c": {
+   "bom": [
+    6,
+    7,
+    8
+   ],
+   "ruim": []
+  },
+  "siena-181-c": {
+   "bom": [
+    4,
+    5,
+    9
+   ],
+   "ruim": []
+  },
+  "split-117-c": {
+   "bom": [
+    4,
+    5,
+    9
+   ],
+   "ruim": []
+  },
+  "suica": {
+   "bom": [
+    5,
+    9
+   ],
+   "ruim": []
+  },
+  "toscana": {
+   "bom": [
+    4,
+    5,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "vale-do-loire-franca": {
+   "bom": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "ruim": []
+  },
+  "veneza-italia": {
+   "bom": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "ruim": [
+    7,
+    8
+   ]
+  },
+  "verona-italia": {
+   "bom": [
+    5,
+    6,
+    9
+   ],
+   "ruim": []
+  },
+  "viena": {
+   "bom": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "ruim": []
+  },
+  "zurique-suica": {
+   "bom": [
+    5,
+    6,
+    9
+   ],
+   "ruim": []
+  },
+  "gold-coast-172-c": {
+   "bom": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "ruim": []
+  },
+  "melbourne-australia": {
+   "bom": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+   ],
+   "ruim": []
+  },
+  "nova-zelandia": {
+   "bom": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    12
+   ],
+   "ruim": []
+  },
+  "perth-australia": {
+   "bom": [
+    1,
+    2,
+    12
+   ],
+   "ruim": []
+  },
+  "sydney-176-c": {
+   "bom": [
+    2,
+    3,
+    4,
+    9,
+    10,
+    11
+   ],
+   "ruim": []
+  },
+  "africa-do-sul-3": {
+   "bom": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "ruim": []
+  },
+  "cidade-do-cabo-africa-sul": {
+   "bom": [
+    4,
+    5,
+    10,
+    11
+   ],
+   "ruim": []
+  },
+  "egito": {
+   "bom": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "ruim": [
+    6,
+    7,
+    8
+   ]
+  },
+  "johannesburgo-africa-sul": {
+   "bom": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "maputo-215-c": {
+   "bom": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "ruim": []
+  },
+  "namibia": {
+   "bom": [
+    4,
+    5
+   ],
+   "ruim": []
+  },
+  "bali-indonesia": {
+   "bom": [
+    5,
+    6,
+    9
+   ],
+   "ruim": [
+    1,
+    2,
+    3,
+    12
+   ]
+  },
+  "bangkok": {
+   "bom": [
+    1,
+    2,
+    11,
+    12
+   ],
+   "ruim": []
+  },
+  "capadocia": {
+   "bom": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "ruim": []
+  },
+  "filipinas-240-c": {
+   "bom": [
+    1,
+    2,
+    11,
+    12
+   ],
+   "ruim": []
+  },
+  "hong-kong": {
+   "bom": [
+    10,
+    11
+   ],
+   "ruim": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "istambul": {
+   "bom": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "ruim": [
+    7,
+    8
+   ]
+  },
+  "kuala-lumpur-207-c": {
+   "bom": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "kyoto-japao-198-c": {
+   "bom": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "ruim": []
+  },
+  "maldivas": {
+   "bom": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ruim": []
+  },
+  "singapura-208-c": {
+   "bom": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": []
+  },
+  "tailandia": {
+   "bom": [
+    1,
+    2
+   ],
+   "ruim": [
+    9,
+    10
+   ]
+  },
+  "tokyo-japao-199-c": {
+   "bom": [
+    4,
+    5,
+    10,
+    11
+   ],
+   "ruim": []
+  },
+  "dubai": {
+   "bom": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "ruim": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "israel": {
+   "bom": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "ruim": [
+    7,
+    8
+   ]
+  },
+  "praias-de-ubatuba": {
+   "bom": [
+    1,
+    2
+   ],
+   "ruim": []
+  }
+ }
 }
