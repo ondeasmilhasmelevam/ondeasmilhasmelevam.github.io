@@ -1,5 +1,45 @@
 [
  {
+  "id": "2008590742-17302",
+  "data": "2026-12-04T17:05:59Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "84.000 milhas + Taxas",
+  "volta": "84.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "2008590742-17301",
+  "data": "2026-12-04T17:05:28Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Punta Cana",
+  "destino_iata": "PUJ",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "58.000 milhas + Taxas",
+  "volta": "58.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
   "id": "2008590742-17300",
   "data": "2026-12-04T17:02:42Z",
   "origem": "São Paulo",

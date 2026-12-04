@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-04T17:03:59.109996Z",
+ "atualizado": "2026-12-04T17:10:10.663597Z",
  "dias": 30,
- "passagens": 5514,
+ "passagens": 5516,
  "promocoes": 310,
  "destinos": 189,
  "executiva": 1108,
@@ -89,20 +89,6 @@
   "passagens": 1507,
   "destaques": [
    {
-    "id": "3761373661-10570",
-    "origem": "Vitória",
-    "origem_iata": "VIX",
-    "destino": "Rio de Janeiro",
-    "destino_iata": "GIG",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-11-27T17:05:16Z",
-    "milhas": 2831,
-    "nivel": "",
-    "grupo": "Nacional",
-    "foto": "img/rotas/VIX-GIG.jpg"
-   },
-   {
     "id": "3761373661-10719",
     "origem": "Curitiba",
     "origem_iata": "CWB",
@@ -115,6 +101,20 @@
     "nivel": "",
     "grupo": "Nacional",
     "foto": "img/rotas/CWB-POA.jpg"
+   },
+   {
+    "id": "3761373661-10916",
+    "origem": "Belém",
+    "origem_iata": "BEL",
+    "destino": "Macapá",
+    "destino_iata": "MCP",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-02T15:56:47Z",
+    "milhas": 3270,
+    "nivel": "",
+    "grupo": "Nacional",
+    "foto": "img/rotas/BEL-MCP.jpg"
    },
    {
     "id": "2008590742-17120",
@@ -551,19 +551,6 @@
     "regiao": "europa"
    },
    {
-    "id": "3761373661-10570",
-    "origem": "Vitória",
-    "origem_iata": "VIX",
-    "destino": "Rio de Janeiro",
-    "destino_iata": "GIG",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-11-27T17:05:16Z",
-    "milhas": 2831,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-10719",
     "origem": "Curitiba",
     "origem_iata": "CWB",
@@ -640,6 +627,19 @@
     "milhas": 3800,
     "nivel": "",
     "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-10657",
+    "origem": "São José dos Campos",
+    "origem_iata": "SJK",
+    "destino": "Rio de Janeiro",
+    "destino_iata": "GIG",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-11-28T18:29:02Z",
+    "milhas": 4400,
+    "nivel": "",
+    "regiao": "outros"
    },
    {
     "id": "3761373661-10718",
