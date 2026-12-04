@@ -1,5 +1,23 @@
 [
  {
+  "id": "3761373661-11135",
+  "data": "2026-12-04T20:23:22Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Teresina",
+  "destino_iata": "THE",
+  "companhia": "LATAM Airlines Brasil",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "18.278 milhas + R$ 55,17",
+  "volta": "14.548 milhas + R$ 50,65",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "2361370250-7488",
   "data": "2026-12-04T20:03:18Z",
   "origem": "Nova York",
