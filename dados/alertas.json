@@ -14149,41 +14149,6 @@
   ]
  },
  {
-  "id": "2008590742-16944",
-  "data": "2026-12-01T00:30:26Z",
-  "origem": "Belém",
-  "origem_iata": "BEL",
-  "destino": "Fort Lauderdale",
-  "destino_iata": "FLL",
-  "companhia": "Avianca",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "55.600 milhas + Taxas",
-  "volta": "55.600 milhas + R$ 277,42 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "2361370250-7253",
-  "data": "2026-12-01T00:27:14Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Orlando",
-  "destino_iata": "MCO",
-  "companhia": "Copa",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "50.000 milhas + CAD 118,10 de taxas",
-  "volta": "",
-  "link_nome": "Aeroplan",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "1290836068-8153",
   "data": "2026-11-30T19:12:35Z",
   "tipo": "promocao",
