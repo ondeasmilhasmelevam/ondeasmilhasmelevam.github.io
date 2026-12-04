@@ -1,5 +1,22 @@
 [
  {
+  "id": "2361370250-7487",
+  "data": "2026-12-04T19:47:06Z",
+  "origem": "Abu Dhabi",
+  "origem_iata": "AUH",
+  "destino": "Joanesburgo",
+  "destino_iata": "JNB",
+  "companhia": "Etihad Airways",
+  "cabine": "Primeira Classe",
+  "programa": "AAdvantage",
+  "ida": "80.000 milhas + R$ 205,54",
+  "volta": "",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "3761373661-11133",
   "data": "2026-12-04T19:42:12Z",
   "origem": "Belo Horizonte",
