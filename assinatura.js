@@ -79,7 +79,10 @@ setInterval(async () => {
   avisar({ ...window.oammlAssinatura, alertas: await lerAlertas() });
 }, 5 * 60e3);
 
+let precosDe = null;
 function desenharConta(estado) {
+  // Quem entrou vê o preço da própria conta (ex.: a oferta de fim de cortesia).
+  if (estado.email && precosDe !== estado.email) { precosDe = estado.email; mostrarPrecos(estado.email); }
   const conta = $('#ass-conta');
   if (!estado.email) { conta.hidden = true; $('#ass-entrar').hidden = false; return; }
   $('#ass-entrar').hidden = true;
@@ -992,12 +995,16 @@ async function mostrarPrecos(email) {
   try {
     const q = email ? `?email=${encodeURIComponent(email)}` : '';
     const p = await (await fetch(`${SERVIDOR}/precos${q}`)).json();
+    const cheio = p.mensalCheio || p.mensal;
     $('#ass-preco-mensal').textContent = reais(p.mensal);
-    $('#ass-parcela-mensal').textContent = `Pix ou cartão · ${reais(p.mensal * 12)} em 12 meses`;
+    // Oferta de fim de cortesia: 1º mês com 25% off até a data que o servidor mandou.
+    $('#ass-parcela-mensal').textContent = p.ofertaAte
+      ? `1º mês com 25% off até ${new Date(p.ofertaAte).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', timeZone: 'America/Sao_Paulo' })} · depois ${reais(cheio)}`
+      : `Pix ou cartão · ${reais(cheio * 12)} em 12 meses`;
     $('#ass-preco-anual').textContent = reais(p.anual);
     $('#ass-mes-anual').textContent = reais(Math.round(p.anual / 12));
     $('#ass-de-anual').hidden = p.anual >= p.anualCheio;
-    const economia = p.mensal * 12 - p.anual;
+    const economia = cheio * 12 - p.anual;
     $('#ass-economia').textContent = `Você economiza ${reais(economia)} em relação a 12 meses do mensal`;
     $('#ass-economia').hidden = economia <= 0;
     // Prazo do preço de lançamento: o servidor diz até quando vale; depois disso, o selo volta ao normal.
