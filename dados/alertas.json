@@ -5089,24 +5089,6 @@
   "ate": "2026-12-31T23:59:59-03:00"
  },
  {
-  "id": "1290836068-8188",
-  "data": "2026-12-03T12:17:38Z",
-  "tipo": "promocao",
-  "titulo": "SICREDI & LATAM Pass: 25% DE BÔNUS NA TRANSFERÊNCIA",
-  "ultimo_dia": true,
-  "selo": "",
-  "resumo": "Transfira seus pontos do Sicredi para o LATAM Pass e receba 25% de milhas bônus.",
-  "detalhes": [
-   "25% de bônus para todos os clientes elegíveis."
-  ],
-  "parceiros": "Sicredi e LATAM Pass",
-  "validade": "03/12/2026",
-  "links": [
-   "https://latampass.latam.com/br/pt/promocoes/sicredi-milhas-extras"
-  ],
-  "ate": "2026-12-03T23:59:59-03:00"
- },
- {
   "id": "1290836068-8187",
   "data": "2026-12-03T12:17:35Z",
   "tipo": "promocao",
@@ -5124,45 +5106,6 @@
    "https://www.voeazul.com.br/br/pt/ofertas/livelo"
   ],
   "ate": "2026-12-04T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8186",
-  "data": "2026-12-03T12:17:31Z",
-  "tipo": "promocao",
-  "titulo": "LIVELO & SAM'S CLUB: 150 PONTOS POR REAL E DESCONTO NA ANUIDADE",
-  "ultimo_dia": true,
-  "selo": "",
-  "resumo": "Assine o Sam's Club com desconto na anuidade e ganhe até 150 pontos por real na adesão mais pontos extras.",
-  "detalhes": [
-   "150 pontos por real no Plano Club.",
-   "14 pontos por real no Plano Plus.",
-   "+1.000 pontos Livelo ao incluir sócio adicional."
-  ],
-  "parceiros": "Livelo e Sam's Club",
-  "validade": "03/12/2026",
-  "links": [
-   "https://sejasocio.samsclub.com.br/index.php/parceria-livelo"
-  ],
-  "ate": "2026-12-03T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8184",
-  "data": "2026-12-03T12:17:17Z",
-  "tipo": "promocao",
-  "titulo": "CLUBE LIVELO ESSENCIAL: ATÉ 25.000 PONTOS EM 12 MESES",
-  "ultimo_dia": true,
-  "selo": "",
-  "resumo": "Assine o Clube Livelo Essencial e acumule até 25.000 pontos em 12 meses com bônus extras na modalidade anual ou mensal.",
-  "detalhes": [
-   "25.000 pontos no plano anual .",
-   "24.000 pontos no plano mensal ."
-  ],
-  "parceiros": "Livelo",
-  "validade": "03/12/2026",
-  "links": [
-   "https://www.livelo.com.br/adesao-promo-CDC16770"
-  ],
-  "ate": "2026-12-03T23:59:59-03:00"
  },
  {
   "id": "2361370250-7369",
@@ -8420,25 +8363,6 @@
    "2027-05",
    "2027-06"
   ]
- },
- {
-  "id": "1290836068-8173",
-  "data": "2026-12-02T14:00:44Z",
-  "tipo": "promocao",
-  "titulo": "CLUBE LIVELO ESPECIAL: UPGRADE COM ATÉ 104.000 PONTOS EM 12 MESES",
-  "ultimo_dia": true,
-  "selo": "",
-  "resumo": "Faça o upgrade para o Clube Livelo Especial e garanta até 104.000 pontos acumulados em 12 meses.",
-  "detalhes": [
-   "104.000 pontos na modalidade anual .",
-   "102.000 pontos na modalidade mensal ."
-  ],
-  "parceiros": "Livelo",
-  "validade": "Até 03/12/2026",
-  "links": [
-   "https://www.livelo.com.br/upgrade-promo-CDC16772"
-  ],
-  "ate": "2026-12-03T23:59:59-03:00"
  },
  {
   "id": "1290836068-8171",
@@ -14176,29 +14100,6 @@
   "meses": [
    "2027-03",
    "2027-04"
-  ]
- },
- {
-  "id": "robo-EZE-LHR-british-business",
-  "data": "2026-12-01T03:01:13.932543Z",
-  "fonte": "robo-alertas",
-  "origem": "Buenos Aires",
-  "origem_iata": "EZE",
-  "destino": "Londres",
-  "destino_iata": "LHR",
-  "companhia": "British Airways",
-  "cabine": "Executiva",
-  "programa": "Executive Club",
-  "ida": "77.000 Avios + taxas",
-  "volta": "77.000 Avios + taxas",
-  "link_nome": "Executive Club",
-  "meses": [
-   "2026-12",
-   "2027-04",
-   "2027-05",
-   "2027-09",
-   "2027-10",
-   "2027-11"
   ]
  },
  {
