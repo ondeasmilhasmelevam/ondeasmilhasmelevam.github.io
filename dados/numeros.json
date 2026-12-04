@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-04T19:58:54.678218Z",
+ "atualizado": "2026-12-04T20:05:18.803298Z",
  "dias": 30,
- "passagens": 5512,
+ "passagens": 5513,
  "promocoes": 311,
  "destinos": 190,
- "executiva": 1113,
+ "executiva": 1114,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1490,
+  "passagens": 1491,
   "destaques": [
    {
     "id": "3761373661-10719",
@@ -1188,15 +1188,15 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2361370250-7486",
-    "origem": "Doha",
-    "origem_iata": "DOH",
-    "destino": "Seul",
-    "destino_iata": "ICN",
+    "id": "2361370250-7488",
+    "origem": "Nova York",
+    "origem_iata": "JFK",
+    "destino": "Helsinque",
+    "destino_iata": "HEL",
     "cabine": "Executiva",
-    "programa": "Privilege Club Qatar",
-    "data": "2026-12-04T19:36:42Z",
-    "milhas": 60000,
+    "programa": "AAdvantage",
+    "data": "2026-12-04T20:03:18Z",
+    "milhas": 57500,
     "nivel": "",
     "regiao": "outros"
    }
