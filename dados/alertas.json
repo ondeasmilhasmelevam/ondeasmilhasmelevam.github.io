@@ -14084,27 +14084,6 @@
   ]
  },
  {
-  "id": "2361370250-7256",
-  "data": "2026-12-01T07:01:20Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Lisboa",
-  "destino_iata": "LIS",
-  "companhia": "GOL",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "372.000 milhas + R$ 63,59 de taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
   "id": "1290836068-8153",
   "data": "2026-11-30T19:12:35Z",
   "tipo": "promocao",
