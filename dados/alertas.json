@@ -1,5 +1,63 @@
 [
  {
+  "id": "2008590742-17311",
+  "data": "2026-12-04T18:08:30Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Cidade do Panamá",
+  "destino_iata": "PTY",
+  "companhia": "Copa Airlines",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "27.800 milhas + Taxas",
+  "volta": "27.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "3761373661-11126",
+  "data": "2026-12-04T18:08:26Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Parintins",
+  "destino_iata": "PIN",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "13.000 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
+  "id": "3761373661-11125",
+  "data": "2026-12-04T18:08:21Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Tabatinga",
+  "destino_iata": "TBT",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "22.000 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
   "id": "2361370250-7482",
   "data": "2026-12-04T18:04:43Z",
   "origem": "São Paulo",
