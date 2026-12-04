@@ -1,5 +1,82 @@
 [
  {
+  "id": "3761373661-11050",
+  "data": "2026-12-04T01:42:24Z",
+  "origem": "São José do Rio Preto",
+  "origem_iata": "SJP",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "7.000 milhas + R$ 37,13 de taxas",
+  "volta": "7.000 milhas + R$ 33,44 de taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11049",
+  "data": "2026-12-04T01:41:53Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "9.000 milhas + R$ 62,69 de taxas",
+  "volta": "9.000 milhas + R$ 35,90 de taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3761373661-11048",
+  "data": "2026-12-04T01:41:40Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "5.000 milhas + R$ 48,63 de taxas",
+  "volta": "5.000 milhas + R$ 62,69 de taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11047",
+  "data": "2026-12-04T01:41:05Z",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Florianópolis",
+  "destino_iata": "FLN",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "11.200 milhas + R$ 62,14 de taxas",
+  "volta": "11.200 milhas + R$ 56,99 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "3761373661-11046",
   "data": "2026-12-04T01:29:10Z",
   "origem": "São Paulo",

@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-04T01:36:19.166411Z",
+ "atualizado": "2026-12-04T01:42:28.037438Z",
  "dias": 30,
- "passagens": 5481,
+ "passagens": 5485,
  "promocoes": 314,
  "destinos": 190,
  "executiva": 1094,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1443,
+  "passagens": 1446,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -837,15 +837,15 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11026",
-    "origem": "Curitiba",
-    "origem_iata": "CWB",
+    "id": "3761373661-11050",
+    "origem": "São José do Rio Preto",
+    "origem_iata": "SJP",
     "destino": "Campinas",
     "destino_iata": "VCP",
     "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-03T18:15:21Z",
-    "milhas": 7080,
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-04T01:42:24Z",
+    "milhas": 7000,
     "nivel": "",
     "regiao": "brasil"
    },
