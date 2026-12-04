@@ -1,5 +1,24 @@
 [
  {
+  "id": "2008590742-17269",
+  "data": "2026-12-04T13:28:25Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Cancún",
+  "destino_iata": "CUN",
+  "companhia": "Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "A partir de 69.900 milhas",
+  "volta": "A partir de 69.900 milhas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
   "id": "1290836068-8209",
   "data": "2026-12-04T13:18:22Z",
   "tipo": "promocao",
