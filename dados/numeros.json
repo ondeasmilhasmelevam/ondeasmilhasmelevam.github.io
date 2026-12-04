@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T15:13:41.731830Z",
+ "atualizado": "2026-12-04T15:19:53.245296Z",
  "dias": 30,
  "passagens": 5518,
  "promocoes": 310,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1505,
+  "passagens": 1501,
   "destaques": [
    {
     "id": "3761373661-10570",
@@ -317,19 +317,6 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-16655",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Santa Cruz de la Sierra",
-    "destino_iata": "VVI",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-11-27T15:13:44Z",
-    "milhas": 17000,
-    "nivel": "muito bom",
-    "regiao": "america-do-sul"
-   },
-   {
     "id": "2008590742-16917",
     "origem": "Manaus",
     "origem_iata": "MAO",
@@ -495,6 +482,19 @@
     "programa": "LATAM Pass",
     "data": "2026-11-30T17:26:19Z",
     "milhas": 22300,
+    "nivel": "bom",
+    "regiao": "america-do-sul"
+   },
+   {
+    "id": "2008590742-16773",
+    "origem": "Porto Alegre",
+    "origem_iata": "POA",
+    "destino": "Santa Cruz de La Sierra",
+    "destino_iata": "VVI",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-11-29T14:34:14Z",
+    "milhas": 36000,
     "nivel": "bom",
     "regiao": "america-do-sul"
    },
