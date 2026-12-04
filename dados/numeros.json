@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-04T12:29:48.980219Z",
+ "atualizado": "2026-12-04T12:36:00.591257Z",
  "dias": 30,
- "passagens": 5488,
+ "passagens": 5489,
  "promocoes": 314,
  "destinos": 190,
  "executiva": 1106,
@@ -89,20 +89,6 @@
   "passagens": 1505,
   "destaques": [
    {
-    "id": "3761373661-10516",
-    "origem": "Campinas",
-    "origem_iata": "VCP",
-    "destino": "Porto Alegre",
-    "destino_iata": "POA",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-11-27T12:31:20Z",
-    "milhas": 2535,
-    "nivel": "",
-    "grupo": "Nacional",
-    "foto": "img/rotas/VCP-POA.jpg"
-   },
-   {
     "id": "3761373661-10570",
     "origem": "Vitória",
     "origem_iata": "VIX",
@@ -115,6 +101,20 @@
     "nivel": "",
     "grupo": "Nacional",
     "foto": "img/rotas/VIX-GIG.jpg"
+   },
+   {
+    "id": "3761373661-10719",
+    "origem": "Curitiba",
+    "origem_iata": "CWB",
+    "destino": "Porto Alegre",
+    "destino_iata": "POA",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-11-30T11:23:02Z",
+    "milhas": 3250,
+    "nivel": "",
+    "grupo": "Nacional",
+    "foto": "img/rotas/CWB-POA.jpg"
    },
    {
     "id": "2008590742-17120",
@@ -525,19 +525,6 @@
     "regiao": "america-do-norte"
    },
    {
-    "id": "3761373661-10516",
-    "origem": "Campinas",
-    "origem_iata": "VCP",
-    "destino": "Porto Alegre",
-    "destino_iata": "POA",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-11-27T12:31:20Z",
-    "milhas": 2535,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-10570",
     "origem": "Vitória",
     "origem_iata": "VIX",
@@ -547,6 +534,19 @@
     "programa": "LATAM Pass",
     "data": "2026-11-27T17:05:16Z",
     "milhas": 2831,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-10719",
+    "origem": "Curitiba",
+    "origem_iata": "CWB",
+    "destino": "Porto Alegre",
+    "destino_iata": "POA",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-11-30T11:23:02Z",
+    "milhas": 3250,
     "nivel": "",
     "regiao": "brasil"
    },
