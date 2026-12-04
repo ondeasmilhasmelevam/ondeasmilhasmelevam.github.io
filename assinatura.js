@@ -874,6 +874,67 @@ addEventListener('hashchange', () => {
   desenharPainel();
 });
 
+/* ---------- Painel do parceiro (#parceiro): só quem é parceiro de algum link vê ---------- */
+async function desenharParceiro(user) {
+  const el = $('#parceiro-conteudo'), menu = $('#menu-parceiro');
+  const vazio = t => { el.innerHTML = `<p class="passagens-vazio">${t}</p>`; };
+  menu.hidden = true;
+  if (!user) { vazio('Entre em <a href="#assinar">Assinar / Entrar</a> com o e-mail que você usa como parceiro.'); return; }
+  let d;
+  try {
+    const r = await fetch(`${SERVIDOR}/parceiro`, { headers: { authorization: `Bearer ${await user.getIdToken()}` } });
+    d = await r.json();
+    if (!r.ok) throw new Error(d.erro);
+  } catch (e) { vazio('Não deu para carregar o painel agora. Tente de novo em instantes.'); return; }
+  if (!d.parceiro) { vazio('Esta conta não é de parceiro. Se você divulga o site, fale com a gente para receber o seu link.'); return; }
+  menu.hidden = false;
+  const dt = x => (x ? new Date(x).toLocaleDateString('pt-BR') : '');
+  const t = d.totais;
+  const SIT = { garantia: c => `🕒 Na garantia · libera em ${dt(c.liberaEm)}`, liberada: () => '✅ Liberada · a receber', paga: c => `💸 Paga em ${dt(c.pagaEm)}`, cancelada: () => '❌ Cancelada (o cliente pediu reembolso)' };
+  el.innerHTML = `${d.nome ? `<p class="parc-ola">Olá, <b>${escR(d.nome)}</b>! Obrigado pela parceria.</p>` : ''}
+    <div class="parc-cards">
+      <div><small>Assinaram pelo seu link</small><b>${t.assinaram}</b></div>
+      <div class="lib"><small>A receber</small><b>${reais(t.liberada)}</b></div>
+      <div><small>Na garantia</small><b>${reais(t.garantia)}</b>${t.proxima ? `<span>próxima libera em ${dt(t.proxima)}</span>` : ''}</div>
+      <div><small>Já recebido</small><b>${reais(t.paga)}</b></div>
+    </div>
+    ${d.links.map(l => `<div class="parc-link">
+      <p><b>Seu link</b>${d.links.length > 1 ? ` · ${escR(l.nome)}` : ''}${l.ativo ? '' : ' <span class="ass-sit cancelado">Encerrado</span>'}</p>
+      <div class="indica-link"><input type="text" readonly value="${escR(l.url)}" aria-label="Seu link"><button type="button" class="cta cta-a" data-parc-copiar>Copiar link</button></div>
+      <p class="parc-regra">Quem entra ganha <b>${l.dias} dias</b> de acesso completo, grátis. <b>${l.cadastros}</b> ${l.cadastros === 1 ? 'pessoa já entrou' : 'pessoas já entraram'}. Você ganha <b>${l.comissao}% no mensal</b> e <b>${l.comissaoAnual}% no anual</b>, sobre o primeiro pagamento de cada uma.</p>
+    </div>`).join('')}
+    <h3 class="parc-tit">Assinaturas pelo seu link</h3>
+    ${d.assinaturas.length ? `<div class="quanto-rolar"><table class="quanto-tab parc-tab"><thead><tr><th>Data</th><th>Plano</th><th>Sua comissão</th><th>Situação</th></tr></thead><tbody>
+      ${d.assinaturas.map(c => `<tr class="parc-${c.situacao}"><td>${dt(c.data)}</td><td>${c.plano === 'anual' ? 'Anual' : 'Mensal'}</td><td>${c.situacao === 'cancelada' ? `<s>${reais(c.valor)}</s>` : reais(c.valor)} <small>(${c.pct}%)</small></td><td>${SIT[c.situacao](c)}</td></tr>`).join('')}
+    </tbody></table></div>` : '<p class="passagens-vazio">Ainda ninguém assinou pelo seu link. Quando alguém assinar, aparece aqui e você recebe um e-mail.</p>'}
+    <form class="parc-pix" id="parc-pix"><label><b>Sua chave Pix</b> <small>para receber as comissões</small><input name="pix" maxlength="120" value="${escR(d.pix)}" placeholder="CPF, e-mail, telefone ou chave aleatória" autocomplete="off"></label><button type="submit" class="cta cta-b">Salvar chave</button><span role="status"></span></form>
+    <details class="parc-como"><summary>Como funciona</summary><ul>
+      <li>A comissão vale para o <b>primeiro pagamento</b> de quem entrou pelo seu link (mensal ou anual).</li>
+      <li>Ela fica <b>${d.garantiaDias} dias na garantia</b>: é o prazo em que o cliente pode pedir reembolso. Se ele pedir, a comissão é cancelada.</li>
+      <li>Depois disso ela fica <b>liberada</b> e é paga por Pix na chave que você cadastrar aqui.</li>
+      <li>Você recebe um e-mail quando alguém assina e quando o pagamento é feito.</li>
+      <li>Por privacidade, não mostramos quem assinou: só a data, o plano e o valor.</li>
+    </ul></details>`;
+}
+$('#parceiro-conteudo').addEventListener('click', async e => {
+  const b = e.target.closest('[data-parc-copiar]'); if (!b) return;
+  const campo = b.parentElement.querySelector('input');
+  try { await navigator.clipboard.writeText(campo.value); b.textContent = 'Copiado!'; } catch (er) { campo.select(); }
+  setTimeout(() => { b.textContent = 'Copiar link'; }, 1800);
+});
+$('#parceiro-conteudo').addEventListener('submit', async e => {
+  if (e.target.id !== 'parc-pix') return;
+  e.preventDefault();
+  const f = e.target, st = f.querySelector('[role=status]'), b = f.querySelector('button');
+  b.disabled = true; st.textContent = '';
+  try {
+    const r = await fetch(`${SERVIDOR}/parceiro/pix`, { method: 'POST', headers: { authorization: `Bearer ${await auth.currentUser.getIdToken()}`, 'content-type': 'application/json' }, body: JSON.stringify({ pix: f.elements.pix.value }) });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(d.erro || 'Não deu agora.');
+    st.textContent = 'Chave salva.';
+  } catch (er) { st.textContent = er.message; } finally { b.disabled = false; }
+});
+
 // Aba Painel no menu: aparece só para o e-mail do dono (quem decide o acesso é o servidor, pela lista ADMINS).
 const DONO = 'ondeasmilhasmelevam@gmail.com';
 // Trocou de conta (ou saiu): apaga o que o painel mostrou na conta anterior antes de qualquer coisa.
@@ -894,6 +955,7 @@ async function sincronizarConta(user) {
   desenharConta(estado);
   desenharIndicacao(estado);
   desenharDepoimento(estado);
+  desenharParceiro(user);
   if (location.hash === '#painel') desenharPainel();
   desenharHistorico(estado.email);
   await lerRadares(estado.ativo ? estado.email : '');
@@ -1666,8 +1728,9 @@ async function desenharGruposPainel() {
   const parceiroHtml = l => {
     const r = l.resumo || {};
     if (!l.parceiro) return r.pagantes ? `<p class="grupo-conv"><b>${n(r.pagantes)}</b> ${r.pagantes === 1 ? 'convidado assinou' : 'convidados assinaram'} · ${reais(r.receita)}</p>` : '';
-    return `<div class="grupo-comissao"><p><b>Parceiro: ${escR(l.parceiro)}</b> · 1º pagamento: ${l.comissao}% no mensal, ${l.comissaoAnual}% no anual · <b>${n(r.pagantes || 0)}</b> ${r.pagantes === 1 ? 'assinou' : 'assinaram'}${r.receita ? ` (${reais(r.receita)})` : ''}</p>
+    return `<div class="grupo-comissao"><p><b>Parceiro: ${escR(l.parceiro)}</b>${l.parceiroEmail ? ` <small>(${escR(l.parceiroEmail)})</small>` : ' <small>(sem e-mail: ele não vê o painel)</small>'} · 1º pagamento: ${l.comissao}% no mensal, ${l.comissaoAnual}% no anual · <b>${n(r.pagantes || 0)}</b> ${r.pagantes === 1 ? 'assinou' : 'assinaram'}${r.receita ? ` (${reais(r.receita)})` : ''}</p>
       <dl><div><dt>Na garantia</dt><dd>${reais(r.aguardando || 0)}</dd></div><div><dt>Liberado para pagar</dt><dd class="lib">${reais(r.liberado || 0)}</dd></div><div><dt>Já pago</dt><dd>${reais(r.pago || 0)}</dd></div></dl>
+      ${l.pix ? `<p class="grupo-pix">Pix do parceiro: <b>${escR(l.pix)}</b></p>` : ''}
       ${r.liberado ? `<button type="button" class="cta cta-a" data-pagar-comissao="${reais(r.liberado)}">Marquei como pago (${reais(r.liberado)})</button>` : ''}</div>`;
   };
   el.innerHTML = `<form class="cortesia-nova" id="grupo-novo">
@@ -1675,14 +1738,14 @@ async function desenharGruposPainel() {
       <select name="dias" aria-label="Dias de cortesia"><option value="7">7 dias</option><option value="15" selected>15 dias</option><option value="30">30 dias</option><option value="90">90 dias</option><option value="180">6 meses</option><option value="365">1 ano</option><option value="outro">Outro…</option></select><input name="diasOutro" type="number" min="1" max="730" step="1" inputmode="numeric" placeholder="Dias" aria-label="Quantos dias" class="dias-outro" hidden>
       <input name="limite" type="number" min="1" max="100000" step="1" inputmode="numeric" placeholder="Máximo de cadastros (ex.: 3500)" aria-label="Máximo de cadastros" required>
       <label class="grupo-parceiro-chk"><input type="checkbox" name="ehParceiro"> Link de parceiro (paga comissão)</label>
-      <span class="grupo-parceiro" hidden><input name="parceiro" maxlength="60" placeholder="Nome do parceiro (ex.: @criador)" aria-label="Nome do parceiro"><label class="grupo-pct"><input name="comissao" type="number" min="1" max="90" step="1" value="20" inputmode="numeric" aria-label="Comissão no mensal, em %"> % no mensal</label><label class="grupo-pct"><input name="comissaoAnual" type="number" min="1" max="90" step="1" value="30" inputmode="numeric" aria-label="Comissão no anual, em %"> % no anual</label></span>
+      <span class="grupo-parceiro" hidden><input name="parceiro" maxlength="60" placeholder="Nome do parceiro (ex.: @criador)" aria-label="Nome do parceiro"><input name="parceiroEmail" type="email" placeholder="E-mail do parceiro (para o painel dele)" aria-label="E-mail do parceiro"><label class="grupo-pct"><input name="comissao" type="number" min="1" max="90" step="1" value="20" inputmode="numeric" aria-label="Comissão no mensal, em %"> % no mensal</label><label class="grupo-pct"><input name="comissaoAnual" type="number" min="1" max="90" step="1" value="30" inputmode="numeric" aria-label="Comissão no anual, em %"> % no anual</label></span>
       <button class="cta cta-a" type="submit">Gerar link</button>
     </form>
     ${links.length ? `<h4 class="painel-sub">Seus links</h4><div class="painel-lista curta"><ul class="cortesias grupos">${links.map(l => `<li data-codigo="${escR(l.codigo)}">
       <p><b>${escR(l.nome)}</b> · ${prazoCortesia(l.dias)} · <b>${n(l.usos)}</b> de ${n(l.limite)} cadastros ${situ(l)} <small>criado em ${dt(l.criadoEm)}</small></p>
       ${parceiroHtml(l)}
       <input class="grupo-url" readonly value="${escR(l.url)}" aria-label="Link para enviar">
-      <div class="cort-reenviar"><button type="button" class="cta cta-a" data-copiar-link>Copiar link</button><button type="button" class="cta cta-b" data-ver-link>Ver convidados</button><button type="button" class="cta cta-b" data-dias-link="${l.dias}">Mudar dias</button><button type="button" class="cta cta-b" data-limite="${l.limite}">Mudar limite</button><button type="button" class="cta cta-b" data-parceiro="${escR(l.parceiro || '')}" data-comissao="${l.parceiro ? l.comissao : 20}" data-comissao-anual="${l.parceiro ? l.comissaoAnual : 30}">${l.parceiro ? 'Mudar parceiro' : 'Tornar de parceiro'}</button><button type="button" class="cta cta-b" data-ativo="${l.ativo ? '0' : '1'}">${l.ativo ? 'Encerrar' : 'Reabrir'}</button></div></li>`).join('')}</ul></div>` : ''}
+      <div class="cort-reenviar"><button type="button" class="cta cta-a" data-copiar-link>Copiar link</button><button type="button" class="cta cta-b" data-ver-link>Ver convidados</button><button type="button" class="cta cta-b" data-dias-link="${l.dias}">Mudar dias</button><button type="button" class="cta cta-b" data-limite="${l.limite}">Mudar limite</button><button type="button" class="cta cta-b" data-parceiro="${escR(l.parceiro || '')}" data-email-parceiro="${escR(l.parceiroEmail || '')}" data-comissao="${l.parceiro ? l.comissao : 20}" data-comissao-anual="${l.parceiro ? l.comissaoAnual : 30}">${l.parceiro ? 'Mudar parceiro' : 'Tornar de parceiro'}</button><button type="button" class="cta cta-b" data-ativo="${l.ativo ? '0' : '1'}">${l.ativo ? 'Encerrar' : 'Reabrir'}</button></div></li>`).join('')}</ul></div>` : ''}
     <h4 class="painel-sub" id="convidados-titulo">Convidados</h4>
     ${convidados.length ? `${filtrosHtml('links', [['todas', 'Todos'], ['ativo', 'Em cortesia'], ['vencido', 'Vencidos'], ['assinou', 'Assinaram']], convidados.map(estadoConv),
       `<select data-filtro-link aria-label="Filtrar por link"><option value="">Todos os links</option>${links.map(l => `<option value="${escR(l.codigo)}">${escR(l.nome)}</option>`).join('')}</select>`)}
@@ -1705,7 +1768,7 @@ $('#painel-grupos')?.addEventListener('submit', async e => {
   try {
     const r = await fetch(`${SERVIDOR}/grupos/criar`, { method: 'POST', headers: { authorization: `Bearer ${await auth.currentUser.getIdToken()}`, 'content-type': 'application/json' },
       body: JSON.stringify({ nome: f.elements.nome.value, dias: diasDoForm(f), limite: Number(f.elements.limite.value),
-        ...(f.elements.ehParceiro.checked ? { parceiro: f.elements.parceiro.value || f.elements.nome.value, comissao: Number(f.elements.comissao.value), comissaoAnual: Number(f.elements.comissaoAnual.value) } : {}) }) });
+        ...(f.elements.ehParceiro.checked ? { parceiro: f.elements.parceiro.value || f.elements.nome.value, comissao: Number(f.elements.comissao.value), comissaoAnual: Number(f.elements.comissaoAnual.value), parceiroEmail: f.elements.parceiroEmail.value.trim() } : {}) }) });
     const d = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(d.erro || 'Não deu agora.');
     try { await navigator.clipboard.writeText(d.url); alert(`Link criado e copiado:\n${d.url}`); } catch (er) { alert(`Link criado:\n${d.url}`); }
@@ -1743,8 +1806,10 @@ $('#painel-grupos')?.addEventListener('click', async e => {
     if (pct === null) return;
     const pctA = prompt('Comissão em % no PLANO ANUAL (de 1 a 90).', b.dataset.comissaoAnual || '30');
     if (pctA === null) return;
+    const em = prompt('E-mail do parceiro (é com ele que o parceiro entra para ver o painel dele). Pode deixar vazio.', b.dataset.emailParceiro || '');
+    if (em === null) return;
     const c = num(pct), ca = num(pctA);
-    if (c >= 1 && c <= 90 && ca >= 1 && ca <= 90) editarGrupo(codigo, { parceiro: nome.trim(), comissao: c, comissaoAnual: ca }); else alert('A comissão vai de 1% a 90%.');
+    if (c >= 1 && c <= 90 && ca >= 1 && ca <= 90) editarGrupo(codigo, { parceiro: nome.trim(), comissao: c, comissaoAnual: ca, parceiroEmail: em.trim() }); else alert('A comissão vai de 1% a 90%.');
   } else if (b.dataset.pagarComissao) {
     if (!confirm(`Confirma que já pagou ${b.dataset.pagarComissao} ao parceiro (por Pix, por fora)? Isso marca como paga a comissão liberada deste link.`)) return;
     b.disabled = true;
