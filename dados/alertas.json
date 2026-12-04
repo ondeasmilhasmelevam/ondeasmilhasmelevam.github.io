@@ -1,5 +1,24 @@
 [
  {
+  "id": "2008590742-17297",
+  "data": "2026-12-04T16:28:26Z",
+  "origem": "Aracaju",
+  "origem_iata": "AJU",
+  "destino": "Tóquio",
+  "destino_iata": "NRT",
+  "companhia": "LATAM + parceira",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "140.000 milhas + Taxas",
+  "volta": "140.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
   "id": "2361370250-7476",
   "data": "2026-12-04T16:06:53Z",
   "origem": "São Paulo",
