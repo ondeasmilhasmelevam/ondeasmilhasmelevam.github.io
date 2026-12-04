@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T06:38:13.126768Z",
+ "atualizado": "2026-12-04T06:44:32.146244Z",
  "dias": 30,
  "passagens": 5488,
  "promocoes": 314,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1444,
+  "passagens": 1403,
   "destaques": [
    {
     "id": "3761373661-10516",
@@ -1110,19 +1110,6 @@
     "regiao": "outros"
    },
    {
-    "id": "robo-BOG-FRA-lufthansa-business",
-    "origem": "Bogotá",
-    "origem_iata": "BOG",
-    "destino": "Frankfurt",
-    "destino_iata": "FRA",
-    "cabine": "Executiva",
-    "programa": "Miles & More",
-    "data": "2026-11-27T06:42:11.393783Z",
-    "milhas": 43871,
-    "nivel": "",
-    "regiao": "europa"
-   },
-   {
     "id": "2361370250-7142",
     "origem": "Joanesburgo",
     "origem_iata": "JNB",
@@ -1199,6 +1186,19 @@
     "milhas": 56000,
     "nivel": "",
     "regiao": "america-do-sul"
+   },
+   {
+    "id": "2361370250-7111",
+    "origem": "Paris",
+    "origem_iata": "CDG",
+    "destino": "Abu Dhabi",
+    "destino_iata": "AUH",
+    "cabine": "Primeira Classe",
+    "programa": "AAdvantage",
+    "data": "2026-11-27T19:03:09Z",
+    "milhas": 62500,
+    "nivel": "",
+    "regiao": "outros"
    }
   ]
  }
