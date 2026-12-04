@@ -1,5 +1,44 @@
 [
  {
+  "id": "2008590742-17249",
+  "data": "2026-12-04T11:37:40Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "63.400 milhas + Taxas",
+  "volta": "63.400 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2361370250-7455",
+  "data": "2026-12-04T11:36:46Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "547.300 milhas (519.900 no Clube Smiles)",
+  "volta": "",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-07",
+   "2027-08"
+  ]
+ },
+ {
   "id": "2361370250-7454",
   "data": "2026-12-04T11:32:30Z",
   "origem": "São Paulo",
