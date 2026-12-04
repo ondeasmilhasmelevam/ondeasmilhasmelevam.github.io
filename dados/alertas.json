@@ -1,5 +1,43 @@
 [
  {
+  "id": "2008590742-17277",
+  "data": "2026-12-04T14:21:55Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "43.500 Milhas Smiles + Taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "3761373661-11091",
+  "data": "2026-12-04T14:16:56Z",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "18.000 milhas + Taxas",
+  "volta": "13.460 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "2361370250-7474",
   "data": "2026-12-04T14:02:53Z",
   "origem": "Perth",
