@@ -1,5 +1,42 @@
 [
  {
+  "id": "3761373661-11051",
+  "data": "2026-12-04T05:39:17Z",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "13.000 milhas + R$ 33,44 de taxas",
+  "volta": "13.000 milhas + R$ 55,62 de taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "2361370250-7396",
+  "data": "2026-12-04T05:36:09Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Lisboa",
+  "destino_iata": "LIS",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 milhas + USD 30,10 de taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "2361370250-7395",
   "data": "2026-12-04T02:25:08Z",
   "origem": "Manaus",
