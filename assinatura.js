@@ -516,7 +516,7 @@ async function desenharCortesiasPainel() {
       <button class="cta cta-a" type="submit">Dar cortesia</button>
       <p class="lead-msg" role="status" hidden></p>
     </form>
-    ${lista.length ? `${filtrosHtml('dadas', [['todas', 'Todas'], ['ativa', 'Ativas'], ['espera', 'Não ativaram'], ['encerrada', 'Encerradas']], lista.map(estadoCortesia))}<div class="painel-lista"><ul class="cortesias">${lista.map(c => `<li data-situacao="${estadoCortesia(c)}" data-busca="${escR(`${c.nome || ''} ${c.email}`.toLowerCase())}"><p><b>${prazoCortesia(c.dias)}</b> · ${c.nome ? `${escR(c.nome)} · ` : ''}${escR(c.email)}${c.telefone ? ` · <a href="https://wa.me/${escR(c.telefone)}" target="_blank" rel="noopener">WhatsApp</a>` : ''} <small>dada em ${data(c.criadoEm)} · ${c.pendente ? `<em class="cort-espera">ainda não ativou</em>${c.reenviadoEm ? ` · e-mail reenviado em ${data(c.reenviadoEm)}` : ''}` : `${c.ativadaEm ? `ativou em ${data(c.ativadaEm)}, ` : ''}até ${data(c.ate)}`}</small></p><div class="cort-reenviar">${c.pendente ? `<button type="button" class="cta cta-b" data-reenviar="${escR(c.email)}">Reenviar e-mail</button>` : ''}<button type="button" class="cta cta-b cort-excluir" data-excluir="${escR(c.id)}" data-email="${escR(c.email)}" data-dias="${escR(c.dias)}" data-estado="${c.pendente ? 'pendente' : c.ate && new Date(c.ate).getTime() > Date.now() ? 'ativa' : 'encerrada'}">Excluir</button>${renovarCortesiaHtml(c)}<span role="status"></span></div></li>`).join('')}</ul></div>` : ''}`;
+    ${lista.length ? `${filtrosHtml('dadas', [['todas', 'Todas'], ['ativa', 'Ativas'], ['espera', 'Não ativaram'], ['encerrada', 'Encerradas']], lista.map(estadoCortesia))}<div class="painel-lista"><ul class="cortesias">${lista.map(c => `<li data-situacao="${estadoCortesia(c)}" ${attrsLinha(c.nome || c.email, c.criadoEm, c.ate)} data-busca="${escR(`${c.nome || ''} ${c.email} ${c.telefone || ''}`.toLowerCase())}"><p><b>${prazoCortesia(c.dias)}</b> · ${c.nome ? `${escR(c.nome)} · ` : ''}${escR(c.email)}${c.telefone ? ` · <a href="https://wa.me/${escR(c.telefone)}" target="_blank" rel="noopener">WhatsApp</a>` : ''} <small>dada em ${data(c.criadoEm)} · ${c.pendente ? `<em class="cort-espera">ainda não ativou</em>${c.reenviadoEm ? ` · e-mail reenviado em ${data(c.reenviadoEm)}` : ''}` : `${c.ativadaEm ? `ativou em ${data(c.ativadaEm)}, ` : ''}até ${data(c.ate)}`}</small></p><div class="cort-reenviar">${c.pendente ? `<button type="button" class="cta cta-b" data-reenviar="${escR(c.email)}">Reenviar e-mail</button>` : ''}<button type="button" class="cta cta-b cort-excluir" data-excluir="${escR(c.id)}" data-email="${escR(c.email)}" data-dias="${escR(c.dias)}" data-estado="${c.pendente ? 'pendente' : c.ate && new Date(c.ate).getTime() > Date.now() ? 'ativa' : 'encerrada'}">Excluir</button>${renovarCortesiaHtml(c)}<span role="status"></span></div></li>`).join('')}</ul></div>` : ''}`;
   $('#painel-acessos').hidden = false;
   aplicarFiltro('dadas');
 }
@@ -602,9 +602,10 @@ async function desenharAssinantesPainel() {
   const forma = f => ({ pix: 'Pix', credit_card: 'cartão' }[f] || f);
   const pag = p => (p ? `${reais(p.preco)}${p.forma ? ` · ${escR(forma(p.forma))}` : ''}${p.parcelas > 1 ? ` ${p.parcelas}x` : ''}<small>${data(p.pagoEm)}${p.status === 'cancelado' ? ' · cancelado' : ''}</small>` : '—');
   const ativos = lista.filter(a => a.ativo).length;
+  const estadoAss = a => (a.pendente && !a.ativo ? 'espera' : a.cancelado && !a.ativo ? 'cancelado' : a.ativo ? 'ativo' : 'vencido');
   el.innerHTML = `<h3 class="prova-sub">Assinantes · ${ativos} ${ativos === 1 ? 'ativo' : 'ativos'} de ${lista.length}</h3>` + (lista.length
-    ? `<div class="quanto-rolar"><table class="quanto-tab painel-ass"><thead><tr><th>Assinante</th><th>Plano</th><th>Válido até</th><th>Pagamento</th><th></th></tr></thead><tbody>
-      ${lista.map(a => `<tr data-email="${escR(a.email)}">
+    ? `${filtrosHtml('assinantes', [['todas', 'Todos'], ['ativo', 'Ativos'], ['vencido', 'Vencidos'], ['cancelado', 'Cancelados'], ['espera', 'Falta 1º acesso']], lista.map(estadoAss), '', 'Pagamento')}<div class="quanto-rolar"><table class="quanto-tab painel-ass"><thead><tr><th>Assinante</th><th>Plano</th><th>Válido até</th><th>Pagamento</th><th></th></tr></thead><tbody>
+      ${lista.map(a => `<tr data-email="${escR(a.email)}" data-situacao="${estadoAss(a)}" ${attrsLinha(a.nome, a.pagamento && a.pagamento.pagoEm, a.validoAte)} data-busca="${escR(`${a.nome} ${a.email} ${a.instagram} ${a.telefone}`.toLowerCase())}">
         <th>${a.nome ? escR(a.nome) : '<span class="ass-semnome">sem nome</span>'}<small>${escR(a.email)}${a.instagram ? ` · <a href="https://instagram.com/${escR(a.instagram)}" target="_blank" rel="noopener">@${escR(a.instagram)}</a>` : ''}${a.telefone ? ` · <a href="https://wa.me/${escR(a.telefone)}" target="_blank" rel="noopener">WhatsApp ${escR(a.telefone.replace(/^55(\d\d)(\d+)(\d{4})$/, '($1) $2-$3'))}</a>` : ''}</small></th>
         <td>${escR(a.plano === 'anual' ? 'Anual' : a.plano === 'mensal' ? 'Mensal' : a.plano === 'cortesia' ? 'Cortesia' : a.plano || '—')}</td>
         <td>${situacao(a)}<small>${data(a.validoAte)}</small></td>
@@ -613,6 +614,7 @@ async function desenharAssinantesPainel() {
       </tr>`).join('')}</tbody></table></div>
       <p class="sec-note">Nome e @ aparecem quando a pessoa entrou com o Google ou deixou depoimento. Estornou na InfinitePay? Use "Cancelar acesso": a InfinitePay não avisa o site do estorno.</p>`
     : '<p class="passagens-vazio">Nenhum assinante ainda.</p>');
+  aplicarFiltro('assinantes');
 }
 $('#painel-assinantes').addEventListener('click', async e => {
   const c = e.target.closest('[data-conferir]');
@@ -1636,7 +1638,7 @@ async function desenharGruposPainel() {
     <h4 class="painel-sub" id="convidados-titulo">Convidados</h4>
     ${convidados.length ? `${filtrosHtml('links', [['todas', 'Todos'], ['ativo', 'Ativos'], ['vencido', 'Vencidos']], convidados.map(estadoConv),
       `<select data-filtro-link aria-label="Filtrar por link"><option value="">Todos os links</option>${links.map(l => `<option value="${escR(l.codigo)}">${escR(l.nome)}</option>`).join('')}</select>`)}
-      <div class="painel-lista"><div class="grupo-tabela"><table><thead><tr><th>Nome</th><th>E-mail</th><th>WhatsApp</th><th>Instagram</th><th>CPF</th><th>Link</th><th>Cadastro</th><th>Até</th><th></th></tr></thead><tbody>${convidados.map(c => `<tr data-situacao="${estadoConv(c)}" data-link="${escR(c.link)}" data-busca="${escR(`${c.nome} ${c.email} ${c.instagram}`.toLowerCase())}"><td>${escR(c.nome)}</td><td>${escR(c.email)}</td><td>${c.telefone ? `<a href="https://wa.me/${escR(c.telefone)}" target="_blank" rel="noopener">${escR(c.telefone.replace(/^55/, ''))}</a>` : ''}</td><td>${c.instagram ? `<a href="https://instagram.com/${escR(c.instagram)}" target="_blank" rel="noopener">@${escR(c.instagram)}</a>` : ''}</td><td>•••-${escR(c.cpfFim)}</td><td>${escR(nomeLink[c.link] || '')}</td><td>${dt(c.criadoEm)}</td><td>${dt(c.ate)}</td><td><button type="button" class="cta cta-b grupo-dar" data-dar="${escR(c.email)}" data-nome="${escR(c.nome)}" data-telefone="${escR(c.telefone)}">Dar mais dias</button></td></tr>`).join('')}</tbody></table></div></div>`
+      <div class="painel-lista"><div class="grupo-tabela"><table><thead><tr><th>Nome</th><th>E-mail</th><th>WhatsApp</th><th>Instagram</th><th>CPF</th><th>Link</th><th>Cadastro</th><th>Até</th><th></th></tr></thead><tbody>${convidados.map(c => `<tr data-situacao="${estadoConv(c)}" data-link="${escR(c.link)}" ${attrsLinha(c.nome, c.criadoEm, c.ate)} data-busca="${escR(`${c.nome} ${c.email} ${c.instagram} ${c.telefone || ''}`.toLowerCase())}"><td>${escR(c.nome)}</td><td>${escR(c.email)}</td><td>${c.telefone ? `<a href="https://wa.me/${escR(c.telefone)}" target="_blank" rel="noopener">${escR(c.telefone.replace(/^55/, ''))}</a>` : ''}</td><td>${c.instagram ? `<a href="https://instagram.com/${escR(c.instagram)}" target="_blank" rel="noopener">@${escR(c.instagram)}</a>` : ''}</td><td>•••-${escR(c.cpfFim)}</td><td>${escR(nomeLink[c.link] || '')}</td><td>${dt(c.criadoEm)}</td><td>${dt(c.ate)}</td><td><button type="button" class="cta cta-b grupo-dar" data-dar="${escR(c.email)}" data-nome="${escR(c.nome)}" data-telefone="${escR(c.telefone)}">Dar mais dias</button></td></tr>`).join('')}</tbody></table></div></div>`
     : '<p class="sugestoes-vazio">Ninguém entrou por link ainda.</p>'}`;
   $('#painel-acessos').hidden = false;
   aplicarFiltro('links');
@@ -1691,47 +1693,117 @@ $('#painel-grupos')?.addEventListener('click', async e => {
 
 /* ---------- Painel: abas e filtros da caixa de acessos grátis ---------- */
 // Cada lista guarda o filtro escolhido (situação, link e busca); ele continua igual quando a lista é redesenhada.
-const filtros = { dadas: { estado: 'todas', busca: '' }, links: { estado: 'todas', busca: '', link: '' } };
+const FILTRO_BASE = { estado: 'todas', busca: '', ordem: 'nome', cad: '', ven: '', cadDe: '', cadAte: '', venDe: '', venAte: '' };
+const filtros = { dadas: { ...FILTRO_BASE }, links: { ...FILTRO_BASE, link: '' }, assinantes: { ...FILTRO_BASE } };
 const estadoCortesia = c => (c.pendente ? 'espera' : c.ate && new Date(c.ate).getTime() > Date.now() ? 'ativa' : 'encerrada');
-function filtrosHtml(chave, opcoes, estados, extra = '') {
+// Atributos de cada linha para ordenar e filtrar por data: nome, cadastro (ISO) e vencimento (ISO).
+const attrsLinha = (nome, cad, ate) => `data-nome="${escR(String(nome || '').trim())}" data-cad="${escR(cad || '')}" data-ate="${escR(ate || '')}"`;
+const PERIODOS_CAD = [['', 'Qualquer data'], ['hoje', 'Hoje'], ['-7', 'Últimos 7 dias'], ['-30', 'Últimos 30 dias'], ['mes', 'Este mês'], ['mes-1', 'Mês passado'], ['datas', 'Escolher datas…']];
+const PERIODOS_VEN = [['', 'Qualquer vencimento'], ['venceu', 'Já venceu'], ['+7', 'Vence em 7 dias'], ['+30', 'Vence em 30 dias'], ['mes', 'Vence este mês'], ['mes+1', 'Vence no próximo mês'], ['datas', 'Escolher datas…']];
+function filtrosHtml(chave, opcoes, estados, extra = '', rotuloCad = 'Cadastro') {
+  const f = filtros[chave];
   const conta = v => (v === 'todas' ? estados.length : estados.filter(x => x === v).length);
+  const sel = (campo, lista, rotulo) => `<label class="painel-campo"><span>${rotulo}</span><select data-filtro="${campo}">${lista.map(([v, r]) => `<option value="${v}"${f[campo] === v ? ' selected' : ''}>${r}</option>`).join('')}</select></label>`;
+  const entre = (campo, rotulo) => `<div class="painel-entre" data-entre="${campo}"${f[campo] === 'datas' ? '' : ' hidden'}><span>${rotulo} entre</span><input type="date" data-filtro="${campo}De" value="${escR(f[campo + 'De'])}" aria-label="${rotulo}: de"><span>e</span><input type="date" data-filtro="${campo}Ate" value="${escR(f[campo + 'Ate'])}" aria-label="${rotulo}: até"></div>`;
   return `<div class="painel-filtros" data-filtros="${chave}">
-    <div class="atalhos">${opcoes.map(([v, r]) => `<button type="button" data-f="${v}" aria-pressed="${filtros[chave].estado === v}">${r} <span>${conta(v)}</span></button>`).join('')}</div>
-    <div class="painel-busca">${extra}<input type="search" data-busca-campo placeholder="Buscar nome ou e-mail" aria-label="Buscar nome ou e-mail" value="${escR(filtros[chave].busca)}"></div>
+    <div class="atalhos">${opcoes.map(([v, r]) => `<button type="button" data-f="${v}" aria-pressed="${f.estado === v}">${r} <span>${conta(v)}</span></button>`).join('')}</div>
+    <div class="painel-busca">${extra}<input type="search" data-busca-campo placeholder="Buscar nome, e-mail ou WhatsApp" aria-label="Buscar nome, e-mail ou WhatsApp" value="${escR(f.busca)}"></div>
+    <div class="painel-ordem">
+      ${sel('ordem', [['nome', 'Nome (A–Z)'], ['nome-z', 'Nome (Z–A)'], ['cad-novo', `${rotuloCad}: mais recente`], ['cad-velho', `${rotuloCad}: mais antigo`], ['ven-cedo', 'Vence primeiro'], ['ven-tarde', 'Vence por último']], 'Ordenar')}
+      ${sel('cad', PERIODOS_CAD, rotuloCad)}
+      ${sel('ven', PERIODOS_VEN, 'Vencimento')}
+      <button type="button" class="painel-limpar" data-limpar>Limpar filtros</button>
+    </div>
+    ${entre('cad', rotuloCad)}${entre('ven', 'Vencimento')}
     <p class="painel-mostrando" aria-live="polite"></p></div>`;
 }
+// Período relativo a hoje (meia-noite local). Sem data, a linha só passa quando não há filtro.
+function noPeriodo(iso, p, de, ate) {
+  if (!p) return true;
+  if (!iso) return false;
+  const t = new Date(iso).getTime(), dia = 864e5;
+  const h = new Date(); h.setHours(0, 0, 0, 0); const hoje = h.getTime();
+  const mes = k => { const a = new Date(h.getFullYear(), h.getMonth() + k, 1).getTime(); return t >= a && t < new Date(h.getFullYear(), h.getMonth() + k + 1, 1).getTime(); };
+  switch (p) {
+    case 'hoje': return t >= hoje && t < hoje + dia;
+    case '-7': return t >= hoje - 6 * dia && t < hoje + dia;
+    case '-30': return t >= hoje - 29 * dia && t < hoje + dia;
+    case 'mes': return mes(0);
+    case 'mes-1': return mes(-1);
+    case 'mes+1': return mes(1);
+    case 'venceu': return t <= Date.now();
+    case '+7': return t > Date.now() && t < hoje + 8 * dia;
+    case '+30': return t > Date.now() && t < hoje + 31 * dia;
+    case 'datas': return (!de || t >= new Date(`${de}T00:00`).getTime()) && (!ate || t < new Date(`${ate}T00:00`).getTime() + dia);
+    default: return true;
+  }
+}
+const ORDENS = {
+  nome: (a, b) => (!a.dataset.nome - !b.dataset.nome) || a.dataset.nome.localeCompare(b.dataset.nome, 'pt-BR', { sensitivity: 'base' }),
+  'nome-z': (a, b) => (!a.dataset.nome - !b.dataset.nome) || b.dataset.nome.localeCompare(a.dataset.nome, 'pt-BR', { sensitivity: 'base' }),
+  'cad-novo': (a, b) => (!a.dataset.cad - !b.dataset.cad) || b.dataset.cad.localeCompare(a.dataset.cad),
+  'cad-velho': (a, b) => (!a.dataset.cad - !b.dataset.cad) || a.dataset.cad.localeCompare(b.dataset.cad),
+  'ven-cedo': (a, b) => (!a.dataset.ate - !b.dataset.ate) || a.dataset.ate.localeCompare(b.dataset.ate),
+  'ven-tarde': (a, b) => (!a.dataset.ate - !b.dataset.ate) || b.dataset.ate.localeCompare(a.dataset.ate)
+};
 function aplicarFiltro(chave) {
   const caixa = document.querySelector(`[data-aba-painel="${chave}"]`);
   if (!caixa) return;
   const f = filtros[chave];
   const sel = caixa.querySelector('[data-filtro-link]');
   if (sel) sel.value = f.link || '';
+  caixa.querySelectorAll('[data-entre]').forEach(d => { d.hidden = f[d.dataset.entre] !== 'datas'; });
   const itens = [...caixa.querySelectorAll('[data-situacao]')];
+  const ordem = ORDENS[f.ordem] || ORDENS.nome;
+  if (itens.length) {
+    const pai = itens[0].parentElement;
+    itens.slice().sort(ordem).forEach(it => pai.appendChild(it));
+  }
+  const busca = f.busca.toLowerCase(), digitos = f.busca.replace(/\D/g, '');
   let vis = 0;
   for (const it of itens) {
+    const texto = it.dataset.busca || '';
     const ok = (f.estado === 'todas' || it.dataset.situacao === f.estado) && (!f.link || it.dataset.link === f.link)
-      && (!f.busca || (it.dataset.busca || '').includes(f.busca.toLowerCase()));
+      && (!busca || texto.includes(busca) || (digitos.length >= 4 && texto.replace(/\D/g, '').includes(digitos)))
+      && noPeriodo(it.dataset.cad, f.cad, f.cadDe, f.cadAte) && noPeriodo(it.dataset.ate, f.ven, f.venDe, f.venAte);
     it.hidden = !ok;
     if (ok) vis++;
   }
   const m = caixa.querySelector('.painel-mostrando');
-  if (m) m.textContent = vis === itens.length ? '' : `Mostrando ${vis} de ${itens.length}`;
+  if (m) m.textContent = vis === itens.length ? '' : vis ? `Mostrando ${vis} de ${itens.length}` : `Nenhum resultado com esses filtros (de ${itens.length}).`;
 }
-$('#painel-acessos')?.addEventListener('click', e => {
-  const b = e.target.closest('[data-filtros] [data-f]');
-  if (!b) return;
-  const chave = b.closest('[data-filtros]').dataset.filtros;
-  filtros[chave].estado = b.dataset.f;
-  b.parentElement.querySelectorAll('[data-f]').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
-  aplicarFiltro(chave);
-});
-$('#painel-acessos')?.addEventListener('input', e => {
-  const box = e.target.closest('[data-filtros]');
-  if (!box) return;
-  const chave = box.dataset.filtros;
-  if (e.target.matches('[data-busca-campo]')) filtros[chave].busca = e.target.value.trim();
-  if (e.target.matches('[data-filtro-link]')) filtros[chave].link = e.target.value;
-  aplicarFiltro(chave);
+['#painel-acessos', '#painel-assinantes'].forEach(id => {
+  const raiz = $(id);
+  if (!raiz) return;
+  raiz.addEventListener('click', e => {
+    const box = e.target.closest('[data-filtros]');
+    if (!box) return;
+    const chave = box.dataset.filtros;
+    if (e.target.closest('[data-limpar]')) {
+      filtros[chave] = { ...FILTRO_BASE, ...(chave === 'links' ? { link: '' } : {}) };
+      box.querySelectorAll('[data-filtro]').forEach(x => { x.value = filtros[chave][x.dataset.filtro] ?? ''; });
+      box.querySelector('[data-busca-campo]').value = '';
+      box.querySelectorAll('[data-f]').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.f === 'todas')));
+      aplicarFiltro(chave);
+      return;
+    }
+    const b = e.target.closest('[data-f]');
+    if (!b) return;
+    filtros[chave].estado = b.dataset.f;
+    b.parentElement.querySelectorAll('[data-f]').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    aplicarFiltro(chave);
+  });
+  const mudou = e => {
+    const box = e.target.closest('[data-filtros]');
+    if (!box) return;
+    const chave = box.dataset.filtros;
+    if (e.target.matches('[data-busca-campo]')) filtros[chave].busca = e.target.value.trim();
+    if (e.target.matches('[data-filtro-link]')) filtros[chave].link = e.target.value;
+    if (e.target.matches('[data-filtro]')) filtros[chave][e.target.dataset.filtro] = e.target.value;
+    aplicarFiltro(chave);
+  };
+  raiz.addEventListener('input', mudou);
+  raiz.addEventListener('change', mudou);
 });
 
 

@@ -2879,6 +2879,15 @@ details.menu-grupo[open]>summary::after{transform:rotate(45deg)}
 .painel-busca{display:flex;gap:8px;flex-wrap:wrap}
 .painel-busca input,.painel-busca select{flex:1 1 200px;background:var(--ink);border:1px solid var(--line);border-radius:12px;padding:9px 12px;color:var(--rice);font:inherit;font-size:14px}
 .painel-mostrando{margin:0;font-size:12.5px;color:var(--ash-dim)}
+.painel-ordem{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}
+.painel-campo{display:grid;gap:4px;flex:1 1 170px;font-size:11.5px;color:var(--ash-dim)}
+.painel-campo select,.painel-entre input{background:var(--ink);border:1px solid var(--line);border-radius:12px;padding:9px 12px;color:var(--rice);font:inherit;font-size:14px;color-scheme:dark}
+.painel-limpar{background:none;border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--ash-dim);font:inherit;font-size:13px;cursor:pointer}
+.painel-limpar:hover{color:var(--rice);border-color:rgba(226,180,88,.5)}
+.painel-entre{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13px;color:var(--ash-dim)}
+.painel-entre[hidden]{display:none}
+.painel-entre input{flex:1 1 140px}
+#painel-assinantes tr[hidden],.cortesias li[hidden]{display:none}
 .painel-mostrando:empty{display:none}
 .painel-lista{max-height:560px;overflow:auto;padding-right:4px;overscroll-behavior:contain}
 .painel-lista.curta{max-height:380px;margin-bottom:8px}
