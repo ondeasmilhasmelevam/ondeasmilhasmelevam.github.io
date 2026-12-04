@@ -1,5 +1,70 @@
 [
  {
+  "id": "3761373661-11094",
+  "data": "2026-12-04T14:23:24Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Vitória",
+  "destino_iata": "VIX",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "18.200 milhas + Taxas",
+  "volta": "18.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "3761373661-11093",
+  "data": "2026-12-04T14:23:21Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "14.900 milhas + Taxas",
+  "volta": "14.900 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "3761373661-11092",
+  "data": "2026-12-04T14:23:16Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Campo Grande",
+  "destino_iata": "CGR",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "18.700 milhas + Taxas",
+  "volta": "18.700 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08"
+  ]
+ },
+ {
   "id": "2008590742-17277",
   "data": "2026-12-04T14:21:55Z",
   "origem": "Fortaleza",
