@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-04T14:41:07.519611Z",
+ "atualizado": "2026-12-04T14:47:18.640280Z",
  "dias": 30,
- "passagens": 5511,
+ "passagens": 5513,
  "promocoes": 311,
  "destinos": 189,
  "executiva": 1106,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1519,
+  "passagens": 1517,
   "destaques": [
    {
     "id": "3761373661-10570",
@@ -980,15 +980,15 @@
     "regiao": "america-do-norte"
    },
    {
-    "id": "robo-GRU-MAD-iberia-premium",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
+    "id": "robo-REC-MAD-iberia-business",
+    "origem": "Recife",
+    "origem_iata": "REC",
     "destino": "Madrid",
     "destino_iata": "MAD",
-    "cabine": "Premium Economy",
+    "cabine": "Executiva",
     "programa": "Avios",
-    "data": "2026-11-27T14:43:18.017052Z",
-    "milhas": 36750,
+    "data": "2026-12-04T00:18:30.095872Z",
+    "milhas": 59000,
     "nivel": "muito bom",
     "regiao": "europa"
    },
@@ -1162,19 +1162,6 @@
     "regiao": "outros"
    },
    {
-    "id": "robo-GRU-LHR-british-premium",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Londres",
-    "destino_iata": "LHR",
-    "cabine": "Premium Economy",
-    "programa": "Executive Club",
-    "data": "2026-11-27T14:43:18.017052Z",
-    "milhas": 55000,
-    "nivel": "",
-    "regiao": "europa"
-   },
-   {
     "id": "2361370250-7221",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -1186,6 +1173,19 @@
     "milhas": 56000,
     "nivel": "",
     "regiao": "america-do-sul"
+   },
+   {
+    "id": "robo-EZE-LHR-british-premium",
+    "origem": "Buenos Aires",
+    "origem_iata": "EZE",
+    "destino": "Londres",
+    "destino_iata": "LHR",
+    "cabine": "Premium Economy",
+    "programa": "Executive Club",
+    "data": "2026-11-28T00:16:39.430575Z",
+    "milhas": 60500,
+    "nivel": "",
+    "regiao": "europa"
    },
    {
     "id": "2361370250-7111",
