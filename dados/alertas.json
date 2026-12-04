@@ -1,5 +1,23 @@
 [
  {
+  "id": "3761373661-11044",
+  "data": "2026-12-04T01:00:37Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Florianópolis",
+  "destino_iata": "FLN",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "7.300 milhas + R$ 62,69 de taxas",
+  "volta": "7.500 milhas + R$ 56,99 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
   "id": "robo-GIG-MAD-iberia-economy",
   "data": "2026-12-04T00:18:30.095872Z",
   "fonte": "robo-alertas",
