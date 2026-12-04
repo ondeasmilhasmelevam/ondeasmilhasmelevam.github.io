@@ -1,5 +1,80 @@
 [
  {
+  "id": "2008590742-17292",
+  "data": "2026-12-04T15:48:33Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Córdoba",
+  "destino_iata": "COR",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "23.500 milhas + Taxas",
+  "volta": "23.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17291",
+  "data": "2026-12-04T15:47:31Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Santa Cruz de La Sierra",
+  "destino_iata": "VVI",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "46.000 milhas + Taxas",
+  "volta": "46.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2008590742-17290",
+  "data": "2026-12-04T15:46:28Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Rosario",
+  "destino_iata": "ROS",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "23.500 milhas + Taxas",
+  "volta": "23.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
+  "id": "2361370250-7475",
+  "data": "2026-12-04T15:45:50Z",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Lisboa",
+  "destino_iata": "LIS",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "135.000 milhas + R$ 237",
+  "volta": "135.000 milhas + R$ 452",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "2008590742-17289",
   "data": "2026-12-04T15:36:33Z",
   "origem": "Navegantes",
