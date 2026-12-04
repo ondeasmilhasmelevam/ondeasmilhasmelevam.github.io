@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-04T19:33:42.438412Z",
+ "atualizado": "2026-12-04T19:40:19.928357Z",
  "dias": 30,
- "passagens": 5511,
+ "passagens": 5513,
  "promocoes": 311,
  "destinos": 190,
- "executiva": 1111,
+ "executiva": 1113,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1486,
+  "passagens": 1487,
   "destaques": [
    {
     "id": "3761373661-10719",
@@ -1188,17 +1188,17 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "robo-EZE-LHR-british-premium",
-    "origem": "Buenos Aires",
-    "origem_iata": "EZE",
-    "destino": "Londres",
-    "destino_iata": "LHR",
-    "cabine": "Premium Economy",
-    "programa": "Executive Club",
-    "data": "2026-11-28T00:16:39.430575Z",
-    "milhas": 60500,
+    "id": "2361370250-7486",
+    "origem": "Doha",
+    "origem_iata": "DOH",
+    "destino": "Seul",
+    "destino_iata": "ICN",
+    "cabine": "Executiva",
+    "programa": "Privilege Club Qatar",
+    "data": "2026-12-04T19:36:42Z",
+    "milhas": 60000,
     "nivel": "",
-    "regiao": "europa"
+    "regiao": "outros"
    }
   ]
  }
