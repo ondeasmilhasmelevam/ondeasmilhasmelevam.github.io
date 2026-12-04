@@ -1,5 +1,131 @@
 [
  {
+  "id": "2361370250-7482",
+  "data": "2026-12-04T18:04:43Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Bogotá",
+  "destino_iata": "BOG",
+  "companhia": "Avianca",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "35.000 milhas + CAD 78,00",
+  "volta": "35.000 milhas + CAD 168,00",
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "2361370250-7481",
+  "data": "2026-12-04T18:04:37Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Lisboa",
+  "destino_iata": "LIS",
+  "companhia": "TAP",
+  "cabine": "Executiva",
+  "programa": "TAP Miles & Go",
+  "ida": "130.000 milhas + Taxas",
+  "volta": "130.000 milhas + Taxas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2361370250-7480",
+  "data": "2026-12-04T18:04:31Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Bogotá",
+  "destino_iata": "BOG",
+  "companhia": "GOL",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "69.500 milhas + Taxas",
+  "volta": "69.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-05",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2361370250-7479",
+  "data": "2026-12-04T18:04:24Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "San Andrés",
+  "destino_iata": "ADZ",
+  "companhia": "GOL",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "108.600 milhas + Taxas",
+  "volta": "108.600 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-08"
+  ]
+ },
+ {
+  "id": "1290836068-8217",
+  "data": "2026-12-04T18:03:10Z",
+  "tipo": "promocao",
+  "titulo": "MONTEVIDÉU A PARTIR DE 7.120 PONTOS AZUL",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Promoção oferece bilhete ida e volta entre Porto Alegre (POA) e Montevidéu (MVD) com Azul, a partir de 7.120 pontos Azul Fidelidade por trecho, ou R$ 99,53 + taxas. Transferência de Livelo + dinheiro permite emissão a partir de R$ 99,53. Bônus de até 70% na transferência para assinantes do Clube Azul.",
+  "detalhes": [
+   "7.120 pontos Azul Fidelidade por trecho",
+   "R$ 99,53 + taxas por trecho",
+   "Transferência Livelo + dinheiro com até 70% bônus para assinantes do Clube Azul",
+   "Primeira transferência recebe 1.000 pontos extras",
+   "CPM de R$ 13,98 por mil pontos em melhor cenário",
+   "Parcelamento em até 6x sem juros",
+   "Porto Alegre (POA) x Montevidéu (MVD) economica a partir de 7.120 milhas o trecho a partir de R$ 100"
+  ],
+  "parceiros": "Azul Fidelidade",
+  "validade": "até sexta-feira (4)",
+  "links": [
+   "https://link.dia23.com.br/r/pvwvcDq"
+  ],
+  "ate": ""
+ },
+ {
+  "id": "3761373661-11124",
+  "data": "2026-12-04T18:00:25Z",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "20.000 milhas + Taxas",
+  "volta": "20.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
   "id": "2361370250-7478",
   "data": "2026-12-04T17:58:22Z",
   "origem": "São Paulo",
