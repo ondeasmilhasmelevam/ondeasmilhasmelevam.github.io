@@ -1,5 +1,43 @@
 [
  {
+  "id": "1290836068-8212",
+  "data": "2026-12-04T15:00:15Z",
+  "tipo": "promocao",
+  "titulo": "CLUBE AZUL: ASSINE COM 50% OFF + ATÉ 40.000 PONTOS BÔNUS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Assine qualquer plano do Clube Azul com 50% de desconto por 12 meses e receba até 40.000 pontos bônus para titulares do Cartão Azul Itaú.",
+  "detalhes": [
+   "50% OFF por 12 meses na modalidade mensal ou anual",
+   "+10% OFF adicional pagando com o Cartão Azul Itaú",
+   "100% de bônus no 1º e 12º mês para titulares de Cartão Azul Itaú na modalidade anual"
+  ],
+  "parceiros": "Azul Fidelidade e Itaú",
+  "validade": "06/12/2026",
+  "links": [
+   "https://www.voeazul.com.br/br/pt/ofertas/adesao-clube"
+  ],
+  "ate": "2026-12-06T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8211",
+  "data": "2026-12-04T15:00:11Z",
+  "tipo": "promocao",
+  "titulo": "PICPAY & LATAM Pass: TRANSFIRA PONTOS COM 25% DE BÔNUS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Transfira seus pontos PicPay para o LATAM Pass e garanta 25% de milhas extras com validade de 36 meses.",
+  "detalhes": [
+   "25% de bônus para todos os clientes elegíveis, assinantes do Clube LATAM Pass ou não."
+  ],
+  "parceiros": "PicPay e LATAM Pass",
+  "validade": "06/12/2026",
+  "links": [
+   "https://latampass.latam.com/br/pt/promocoes/picpay-milhas-extras"
+  ],
+  "ate": "2026-12-06T23:59:59-03:00"
+ },
+ {
   "id": "3761373661-11105",
   "data": "2026-12-04T14:54:03Z",
   "origem": "Fortaleza",
@@ -12675,25 +12713,6 @@
   ]
  },
  {
-  "id": "1290836068-8174",
-  "data": "2026-12-02T14:12:19Z",
-  "tipo": "promocao",
-  "titulo": "TRANSFIRA PICPAY PARA LATAM Pass COM 25% DE BÔNUS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Transfira pontos PicPay para LATAM Pass e ganhe 25% de milhas bônus. Promoção válida até 06/12/2026.",
-  "detalhes": [
-   "25% de bônus em milhas para transferências de pontos PicPay para LATAM Pass.",
-   "Cadastro obrigatório vinculando CPF às contas LATAM Pass e PicPay entre 02 e 06/12/2026."
-  ],
-  "parceiros": "LATAM Pass, PicPay",
-  "validade": "06/12/2026",
-  "links": [
-   "https://latampass.latam.com/br/pt/promocoes/picpay-milhas-extras"
-  ],
-  "ate": "2026-12-06T23:59:59-03:00"
- },
- {
   "id": "3761373661-10900",
   "data": "2026-12-02T14:11:21Z",
   "origem": "Sinop",
@@ -12805,26 +12824,6 @@
   "validade": "Até 06/12",
   "links": [
    "https://www.voeazul.com.br/br/pt/ofertas/pontos-e-reais"
-  ],
-  "ate": "2026-12-06T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8169",
-  "data": "2026-12-02T14:00:30Z",
-  "tipo": "promocao",
-  "titulo": "CLUBE AZUL: 50% OFF + ATÉ 40.000 PONTOS BÔNUS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Assine qualquer plano do Clube Azul com 50% de desconto e aproveite bônus exclusivos para titulares do Cartão Azul Itaú.",
-  "detalhes": [
-   "50% OFF por 12 meses na assinatura de qualquer plano.",
-   "+10% OFF para pagamentos com Cartão Azul Itaú.",
-   "100% de bônus no 1º e 12º mês para modalidade anual com Cartão Azul Itaú."
-  ],
-  "parceiros": "Azul Fidelidade e Itaú",
-  "validade": "Até 06/12",
-  "links": [
-   "https://www.voeazul.com.br/br/pt/ofertas/adesao-clube"
   ],
   "ate": "2026-12-06T23:59:59-03:00"
  },
