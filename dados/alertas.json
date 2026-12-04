@@ -1,5 +1,48 @@
 [
  {
+  "id": "1290836068-8209",
+  "data": "2026-12-04T13:18:22Z",
+  "tipo": "promocao",
+  "titulo": "TRANSFIRA PONTOS C6 BANK PARA AZUL FIDELIDADE COM BÔNUS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Transfira pontos do programa Átomos (C6 Bank) para Azul Fidelidade com bônus de até 100% para assinantes do Clube Azul há mais de 5 anos. Bônus de 70% para assinantes do Clube Azul e 40% para não assinantes.",
+  "detalhes": [
+   "Bônus de até 100% para assinantes do Clube Azul há mais de 5 anos (com limite de 100.000 pontos/ano).",
+   "Bônus de 70% para assinantes do Clube Azul Fidelidade.",
+   "Bônus de 40% para não assinantes dos Clubes.",
+   "Bônus adicional por tempo de adesão ao Clube Azul: +5% (6 a 35 meses), +10% (36 a 59 meses), +20% .",
+   "Bônus adicional limitado a 100.000 pontos por ano."
+  ],
+  "parceiros": "C6 Bank, Azul Fidelidade",
+  "validade": "07/12/2026",
+  "links": [
+   "https://www.voeazul.com.br/br/pt/ofertas/c6"
+  ],
+  "ate": "2026-12-07T23:59:59-03:00"
+ },
+ {
+  "id": "2008590742-17268",
+  "data": "2026-12-04T13:13:21Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Curaçao",
+  "destino_iata": "CUR",
+  "companhia": "Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "A partir de 61.800 milhas",
+  "volta": "A partir de 61.800 milhas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "3761373661-11081",
   "data": "2026-12-04T13:07:33Z",
   "origem": "Florianópolis",
