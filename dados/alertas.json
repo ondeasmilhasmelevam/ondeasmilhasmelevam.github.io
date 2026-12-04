@@ -1,5 +1,25 @@
 [
  {
+  "id": "3761373661-11117",
+  "data": "2026-12-04T16:42:27Z",
+  "origem": "Aracaju",
+  "origem_iata": "AJU",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "13.000 milhas + Taxas",
+  "volta": "13.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "3761373661-11116",
   "data": "2026-12-04T16:37:07Z",
   "origem": "Aracaju",
