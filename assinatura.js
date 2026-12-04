@@ -1646,21 +1646,32 @@ async function desenharGruposPainel() {
   const dt = x => (x ? new Date(x).toLocaleDateString('pt-BR') : '');
   const nomeLink = Object.fromEntries(links.map(l => [l.codigo, l.nome]));
   const situ = l => (!l.ativo ? '<span class="ass-sit cancelado">Encerrado</span>' : l.usos >= l.limite ? '<span class="ass-sit vencido">Esgotado</span>' : '<span class="ass-sit ativo">Aberto</span>');
-  const estadoConv = c => (c.ate && new Date(c.ate).getTime() > Date.now() ? 'ativo' : 'vencido');
+  const estadoConv = c => (c.pagou && c.pagou.status !== 'cancelada' ? 'assinou' : c.ate && new Date(c.ate).getTime() > Date.now() ? 'ativo' : 'vencido');
+  // Link de parceiro: % e o que ele tem a receber (aguardando a garantia de 7 dias, liberado para pagar, já pago).
+  const parceiroHtml = l => {
+    const r = l.resumo || {};
+    if (!l.parceiro) return r.pagantes ? `<p class="grupo-conv"><b>${n(r.pagantes)}</b> ${r.pagantes === 1 ? 'convidado assinou' : 'convidados assinaram'} · ${reais(r.receita)}</p>` : '';
+    return `<div class="grupo-comissao"><p><b>Parceiro: ${escR(l.parceiro)}</b> · 1º pagamento: ${l.comissao}% no mensal, ${l.comissaoAnual}% no anual · <b>${n(r.pagantes || 0)}</b> ${r.pagantes === 1 ? 'assinou' : 'assinaram'}${r.receita ? ` (${reais(r.receita)})` : ''}</p>
+      <dl><div><dt>Na garantia</dt><dd>${reais(r.aguardando || 0)}</dd></div><div><dt>Liberado para pagar</dt><dd class="lib">${reais(r.liberado || 0)}</dd></div><div><dt>Já pago</dt><dd>${reais(r.pago || 0)}</dd></div></dl>
+      ${r.liberado ? `<button type="button" class="cta cta-a" data-pagar-comissao="${reais(r.liberado)}">Marquei como pago (${reais(r.liberado)})</button>` : ''}</div>`;
+  };
   el.innerHTML = `<form class="cortesia-nova" id="grupo-novo">
       <input name="nome" maxlength="60" placeholder="Nome do grupo (só você vê)" aria-label="Nome do grupo" required>
-      <select name="dias" aria-label="Dias de cortesia"><option value="7">7 dias</option><option value="15">15 dias</option><option value="30" selected>30 dias</option><option value="90">90 dias</option><option value="180">6 meses</option><option value="365">1 ano</option><option value="outro">Outro…</option></select><input name="diasOutro" type="number" min="1" max="730" step="1" inputmode="numeric" placeholder="Dias" aria-label="Quantos dias" class="dias-outro" hidden>
+      <select name="dias" aria-label="Dias de cortesia"><option value="7">7 dias</option><option value="15" selected>15 dias</option><option value="30">30 dias</option><option value="90">90 dias</option><option value="180">6 meses</option><option value="365">1 ano</option><option value="outro">Outro…</option></select><input name="diasOutro" type="number" min="1" max="730" step="1" inputmode="numeric" placeholder="Dias" aria-label="Quantos dias" class="dias-outro" hidden>
       <input name="limite" type="number" min="1" max="100000" step="1" inputmode="numeric" placeholder="Máximo de cadastros (ex.: 3500)" aria-label="Máximo de cadastros" required>
+      <label class="grupo-parceiro-chk"><input type="checkbox" name="ehParceiro"> Link de parceiro (paga comissão)</label>
+      <span class="grupo-parceiro" hidden><input name="parceiro" maxlength="60" placeholder="Nome do parceiro (ex.: @criador)" aria-label="Nome do parceiro"><label class="grupo-pct"><input name="comissao" type="number" min="1" max="90" step="1" value="30" inputmode="numeric" aria-label="Comissão no mensal, em %"> % no mensal</label><label class="grupo-pct"><input name="comissaoAnual" type="number" min="1" max="90" step="1" value="15" inputmode="numeric" aria-label="Comissão no anual, em %"> % no anual</label></span>
       <button class="cta cta-a" type="submit">Gerar link</button>
     </form>
     ${links.length ? `<h4 class="painel-sub">Seus links</h4><div class="painel-lista curta"><ul class="cortesias grupos">${links.map(l => `<li data-codigo="${escR(l.codigo)}">
       <p><b>${escR(l.nome)}</b> · ${prazoCortesia(l.dias)} · <b>${n(l.usos)}</b> de ${n(l.limite)} cadastros ${situ(l)} <small>criado em ${dt(l.criadoEm)}</small></p>
+      ${parceiroHtml(l)}
       <input class="grupo-url" readonly value="${escR(l.url)}" aria-label="Link para enviar">
-      <div class="cort-reenviar"><button type="button" class="cta cta-a" data-copiar-link>Copiar link</button><button type="button" class="cta cta-b" data-ver-link>Ver convidados</button><button type="button" class="cta cta-b" data-dias-link="${l.dias}">Mudar dias</button><button type="button" class="cta cta-b" data-limite="${l.limite}">Mudar limite</button><button type="button" class="cta cta-b" data-ativo="${l.ativo ? '0' : '1'}">${l.ativo ? 'Encerrar' : 'Reabrir'}</button></div></li>`).join('')}</ul></div>` : ''}
+      <div class="cort-reenviar"><button type="button" class="cta cta-a" data-copiar-link>Copiar link</button><button type="button" class="cta cta-b" data-ver-link>Ver convidados</button><button type="button" class="cta cta-b" data-dias-link="${l.dias}">Mudar dias</button><button type="button" class="cta cta-b" data-limite="${l.limite}">Mudar limite</button><button type="button" class="cta cta-b" data-parceiro="${escR(l.parceiro || '')}" data-comissao="${l.comissao || 30}" data-comissao-anual="${l.parceiro ? l.comissaoAnual : 15}">${l.parceiro ? 'Mudar parceiro' : 'Tornar de parceiro'}</button><button type="button" class="cta cta-b" data-ativo="${l.ativo ? '0' : '1'}">${l.ativo ? 'Encerrar' : 'Reabrir'}</button></div></li>`).join('')}</ul></div>` : ''}
     <h4 class="painel-sub" id="convidados-titulo">Convidados</h4>
-    ${convidados.length ? `${filtrosHtml('links', [['todas', 'Todos'], ['ativo', 'Ativos'], ['vencido', 'Vencidos']], convidados.map(estadoConv),
+    ${convidados.length ? `${filtrosHtml('links', [['todas', 'Todos'], ['ativo', 'Em cortesia'], ['vencido', 'Vencidos'], ['assinou', 'Assinaram']], convidados.map(estadoConv),
       `<select data-filtro-link aria-label="Filtrar por link"><option value="">Todos os links</option>${links.map(l => `<option value="${escR(l.codigo)}">${escR(l.nome)}</option>`).join('')}</select>`)}
-      <div class="painel-lista"><div class="grupo-tabela"><table><thead><tr><th>Nome</th><th>E-mail</th><th>WhatsApp</th><th>Instagram</th><th>CPF</th><th>Link</th><th>Cadastro</th><th>Até</th><th></th></tr></thead><tbody>${convidados.map(c => `<tr data-situacao="${estadoConv(c)}" data-link="${escR(c.link)}" ${attrsLinha(c.nome, c.criadoEm, c.ate)} data-busca="${escR(`${c.nome} ${c.email} ${c.instagram} ${c.telefone || ''}`.toLowerCase())}"><td>${escR(c.nome)}</td><td>${escR(c.email)}</td><td>${c.telefone ? `<a href="https://wa.me/${escR(c.telefone)}" target="_blank" rel="noopener">${escR(c.telefone.replace(/^55/, ''))}</a>` : ''}</td><td>${c.instagram ? `<a href="https://instagram.com/${escR(c.instagram)}" target="_blank" rel="noopener">@${escR(c.instagram)}</a>` : ''}</td><td>•••-${escR(c.cpfFim)}</td><td>${escR(nomeLink[c.link] || '')}</td><td>${dt(c.criadoEm)}</td><td>${dt(c.ate)}</td><td><button type="button" class="cta cta-b grupo-dar" data-dar="${escR(c.email)}" data-nome="${escR(c.nome)}" data-telefone="${escR(c.telefone)}">Dar mais dias</button></td></tr>`).join('')}</tbody></table></div></div>`
+      <div class="painel-lista"><div class="grupo-tabela"><table><thead><tr><th>Nome</th><th>E-mail</th><th>WhatsApp</th><th>Instagram</th><th>CPF</th><th>Link</th><th>Cadastro</th><th>Até</th><th>Assinou?</th><th></th></tr></thead><tbody>${convidados.map(c => `<tr data-situacao="${estadoConv(c)}" data-link="${escR(c.link)}" ${attrsLinha(c.nome, c.criadoEm, c.ate)} data-busca="${escR(`${c.nome} ${c.email} ${c.instagram} ${c.telefone || ''}`.toLowerCase())}"><td>${escR(c.nome)}</td><td>${escR(c.email)}</td><td>${c.telefone ? `<a href="https://wa.me/${escR(c.telefone)}" target="_blank" rel="noopener">${escR(c.telefone.replace(/^55/, ''))}</a>` : ''}</td><td>${c.instagram ? `<a href="https://instagram.com/${escR(c.instagram)}" target="_blank" rel="noopener">@${escR(c.instagram)}</a>` : ''}</td><td>•••-${escR(c.cpfFim)}</td><td>${escR(nomeLink[c.link] || '')}</td><td>${dt(c.criadoEm)}</td><td>${dt(c.ate)}</td><td>${c.pagou && c.pagou.status !== 'cancelada' ? `<span class="ass-sit ativo">${c.pagou.plano === 'anual' ? 'Anual' : 'Mensal'}</span>` : c.pagou ? '<span class="ass-sit cancelado">Estornou</span>' : '—'}</td><td><button type="button" class="cta cta-b grupo-dar" data-dar="${escR(c.email)}" data-nome="${escR(c.nome)}" data-telefone="${escR(c.telefone)}">Dar mais dias</button></td></tr>`).join('')}</tbody></table></div></div>`
     : '<p class="sugestoes-vazio">Ninguém entrou por link ainda.</p>'}`;
   $('#painel-acessos').hidden = false;
   aplicarFiltro('links');
@@ -1678,7 +1689,8 @@ $('#painel-grupos')?.addEventListener('submit', async e => {
   b.disabled = true;
   try {
     const r = await fetch(`${SERVIDOR}/grupos/criar`, { method: 'POST', headers: { authorization: `Bearer ${await auth.currentUser.getIdToken()}`, 'content-type': 'application/json' },
-      body: JSON.stringify({ nome: f.elements.nome.value, dias: diasDoForm(f), limite: Number(f.elements.limite.value) }) });
+      body: JSON.stringify({ nome: f.elements.nome.value, dias: diasDoForm(f), limite: Number(f.elements.limite.value),
+        ...(f.elements.ehParceiro.checked ? { parceiro: f.elements.parceiro.value || f.elements.nome.value, comissao: Number(f.elements.comissao.value), comissaoAnual: Number(f.elements.comissaoAnual.value) } : {}) }) });
     const d = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(d.erro || 'Não deu agora.');
     try { await navigator.clipboard.writeText(d.url); alert(`Link criado e copiado:\n${d.url}`); } catch (er) { alert(`Link criado:\n${d.url}`); }
@@ -1707,6 +1719,26 @@ $('#painel-grupos')?.addEventListener('click', async e => {
   } else if (b.dataset.limite) {
     const novo = prompt('Novo máximo de cadastros para este link:', b.dataset.limite);
     if (novo !== null && Number(novo) >= 1) editarGrupo(codigo, { limite: Math.floor(Number(novo)) });
+  } else if (b.hasAttribute('data-parceiro')) {
+    const nome = prompt('Nome do parceiro deste link (ex.: @criador). Deixe vazio para tirar o parceiro e a comissão.', b.dataset.parceiro || '');
+    if (nome === null) return;
+    if (!nome.trim()) { editarGrupo(codigo, { parceiro: '', comissao: 0, comissaoAnual: 0 }); return; }
+    const num = t => Math.round(Number(String(t).replace(/[^\d.]/g, '')));
+    const pct = prompt('Comissão em % no PLANO MENSAL (sobre o 1º pagamento do convidado, de 1 a 90). Vale para os próximos pagamentos.', b.dataset.comissao || '30');
+    if (pct === null) return;
+    const pctA = prompt('Comissão em % no PLANO ANUAL (de 1 a 90).', b.dataset.comissaoAnual || '15');
+    if (pctA === null) return;
+    const c = num(pct), ca = num(pctA);
+    if (c >= 1 && c <= 90 && ca >= 1 && ca <= 90) editarGrupo(codigo, { parceiro: nome.trim(), comissao: c, comissaoAnual: ca }); else alert('A comissão vai de 1% a 90%.');
+  } else if (b.dataset.pagarComissao) {
+    if (!confirm(`Confirma que já pagou ${b.dataset.pagarComissao} ao parceiro (por Pix, por fora)? Isso marca como paga a comissão liberada deste link.`)) return;
+    b.disabled = true;
+    try {
+      const r = await fetch(`${SERVIDOR}/grupos/comissao/pagar`, { method: 'POST', headers: { authorization: `Bearer ${await auth.currentUser.getIdToken()}`, 'content-type': 'application/json' }, body: JSON.stringify({ codigo }) });
+      const d = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(d.erro || 'Não deu agora.');
+      desenharGruposPainel();
+    } catch (er) { alert(er.message); b.disabled = false; }
   } else if (b.dataset.ativo) {
     const abrir = b.dataset.ativo === '1';
     if (confirm(abrir ? 'Reabrir este link? Quem tiver o link volta a conseguir se cadastrar.' : 'Encerrar este link? Ninguém mais consegue se cadastrar por ele. Quem já se cadastrou continua com a cortesia.')) editarGrupo(codigo, { ativo: abrir });
@@ -1885,4 +1917,9 @@ function mostrarOutro(f) {
 }
 ['#painel-cortesias', '#painel-grupos'].forEach(s => $(s)?.addEventListener('change', e => {
   if (e.target.name === 'dias' && e.target.form) mostrarOutro(e.target.form);
+  if (e.target.name === 'ehParceiro' && e.target.form) {
+    const c = e.target.form.querySelector('.grupo-parceiro');
+    c.hidden = !e.target.checked;
+    if (!c.hidden) e.target.form.elements.parceiro.focus();
+  }
 }));

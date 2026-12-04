@@ -2933,6 +2933,22 @@ details.menu-grupo[open]>summary::after{transform:rotate(45deg)}
 .painel-lista.curta{max-height:380px;margin-bottom:8px}
 .painel-sub{margin:18px 0 10px;font-size:15px;color:var(--rice)}
 .grupo-tabela tr[hidden]{display:none}
+.grupo-parceiro-chk{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--ash);cursor:pointer;flex:1 1 100%}
+.grupo-parceiro-chk input{width:18px;height:18px;accent-color:var(--ouro)}
+.grupo-parceiro{display:flex;flex-wrap:wrap;gap:8px;flex:1 1 100%}
+.grupo-parceiro[hidden]{display:none}
+.grupo-parceiro > input{flex:2 1 200px}
+.grupo-pct{display:flex;align-items:center;gap:8px;flex:1 1 180px;font-size:13px;color:var(--ash-dim)}
+.grupo-pct input{width:80px}
+.grupo-conv{margin:4px 0 8px;font-size:13px;color:var(--ash)}
+.grupo-comissao{margin:6px 0 10px;padding:12px;border:1px solid rgba(226,180,88,.35);border-radius:12px;background:rgba(226,180,88,.06)}
+.grupo-comissao p{margin:0 0 8px;font-size:13.5px}
+.grupo-comissao dl{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 8px}
+.grupo-comissao dl div{background:rgba(255,255,255,.04);border-radius:10px;padding:8px 10px}
+.grupo-comissao dt{font-size:11px;color:var(--ash-dim)}
+.grupo-comissao dd{margin:2px 0 0;font-weight:700;font-size:14px}
+.grupo-comissao dd.lib{color:var(--ouro)}
+@media (max-width:480px){.grupo-comissao dl{grid-template-columns:1fr}}
 @media (max-width:520px){.painel-caixa{padding:12px}.painel-abas button{padding:8px 12px;font-size:13px}}
 .painel-sub-1{margin-top:0}
 
@@ -3005,3 +3021,7 @@ details.menu-grupo[open]>summary::after{transform:rotate(45deg)}
 .quanto-tab td.c-bom{background:rgba(43,100,112,.12)}.quanto-tab td.c-acima{background:rgba(138,75,31,.13)}.quanto-tab td.c-nao{background:rgba(122,46,42,.16)}
 .quanto-nota-exe{margin:0 0 8px;font-size:13px;color:var(--ash)}
 @media (max-width:600px){#quanto-tipo{display:grid;grid-template-columns:1fr 1fr;width:100%;border-radius:18px}#quanto-tipo button{white-space:normal;padding:9px 10px;font-size:13.5px}}
+.cortesia-nova .grupo-parceiro-chk{justify-content:flex-start}
+.cortesia-nova .grupo-parceiro-chk input{flex:0 0 18px;width:18px;min-width:0;padding:0;margin:0}
+.cortesia-nova .grupo-pct input{flex:0 0 80px;width:80px;min-width:0}
+.cortesia-nova .grupo-pct{flex:0 1 auto;white-space:nowrap}
