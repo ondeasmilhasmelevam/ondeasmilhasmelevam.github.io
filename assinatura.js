@@ -1660,14 +1660,14 @@ async function desenharGruposPainel() {
       <select name="dias" aria-label="Dias de cortesia"><option value="7">7 dias</option><option value="15" selected>15 dias</option><option value="30">30 dias</option><option value="90">90 dias</option><option value="180">6 meses</option><option value="365">1 ano</option><option value="outro">Outro…</option></select><input name="diasOutro" type="number" min="1" max="730" step="1" inputmode="numeric" placeholder="Dias" aria-label="Quantos dias" class="dias-outro" hidden>
       <input name="limite" type="number" min="1" max="100000" step="1" inputmode="numeric" placeholder="Máximo de cadastros (ex.: 3500)" aria-label="Máximo de cadastros" required>
       <label class="grupo-parceiro-chk"><input type="checkbox" name="ehParceiro"> Link de parceiro (paga comissão)</label>
-      <span class="grupo-parceiro" hidden><input name="parceiro" maxlength="60" placeholder="Nome do parceiro (ex.: @criador)" aria-label="Nome do parceiro"><label class="grupo-pct"><input name="comissao" type="number" min="1" max="90" step="1" value="30" inputmode="numeric" aria-label="Comissão no mensal, em %"> % no mensal</label><label class="grupo-pct"><input name="comissaoAnual" type="number" min="1" max="90" step="1" value="15" inputmode="numeric" aria-label="Comissão no anual, em %"> % no anual</label></span>
+      <span class="grupo-parceiro" hidden><input name="parceiro" maxlength="60" placeholder="Nome do parceiro (ex.: @criador)" aria-label="Nome do parceiro"><label class="grupo-pct"><input name="comissao" type="number" min="1" max="90" step="1" value="20" inputmode="numeric" aria-label="Comissão no mensal, em %"> % no mensal</label><label class="grupo-pct"><input name="comissaoAnual" type="number" min="1" max="90" step="1" value="30" inputmode="numeric" aria-label="Comissão no anual, em %"> % no anual</label></span>
       <button class="cta cta-a" type="submit">Gerar link</button>
     </form>
     ${links.length ? `<h4 class="painel-sub">Seus links</h4><div class="painel-lista curta"><ul class="cortesias grupos">${links.map(l => `<li data-codigo="${escR(l.codigo)}">
       <p><b>${escR(l.nome)}</b> · ${prazoCortesia(l.dias)} · <b>${n(l.usos)}</b> de ${n(l.limite)} cadastros ${situ(l)} <small>criado em ${dt(l.criadoEm)}</small></p>
       ${parceiroHtml(l)}
       <input class="grupo-url" readonly value="${escR(l.url)}" aria-label="Link para enviar">
-      <div class="cort-reenviar"><button type="button" class="cta cta-a" data-copiar-link>Copiar link</button><button type="button" class="cta cta-b" data-ver-link>Ver convidados</button><button type="button" class="cta cta-b" data-dias-link="${l.dias}">Mudar dias</button><button type="button" class="cta cta-b" data-limite="${l.limite}">Mudar limite</button><button type="button" class="cta cta-b" data-parceiro="${escR(l.parceiro || '')}" data-comissao="${l.comissao || 30}" data-comissao-anual="${l.parceiro ? l.comissaoAnual : 15}">${l.parceiro ? 'Mudar parceiro' : 'Tornar de parceiro'}</button><button type="button" class="cta cta-b" data-ativo="${l.ativo ? '0' : '1'}">${l.ativo ? 'Encerrar' : 'Reabrir'}</button></div></li>`).join('')}</ul></div>` : ''}
+      <div class="cort-reenviar"><button type="button" class="cta cta-a" data-copiar-link>Copiar link</button><button type="button" class="cta cta-b" data-ver-link>Ver convidados</button><button type="button" class="cta cta-b" data-dias-link="${l.dias}">Mudar dias</button><button type="button" class="cta cta-b" data-limite="${l.limite}">Mudar limite</button><button type="button" class="cta cta-b" data-parceiro="${escR(l.parceiro || '')}" data-comissao="${l.parceiro ? l.comissao : 20}" data-comissao-anual="${l.parceiro ? l.comissaoAnual : 30}">${l.parceiro ? 'Mudar parceiro' : 'Tornar de parceiro'}</button><button type="button" class="cta cta-b" data-ativo="${l.ativo ? '0' : '1'}">${l.ativo ? 'Encerrar' : 'Reabrir'}</button></div></li>`).join('')}</ul></div>` : ''}
     <h4 class="painel-sub" id="convidados-titulo">Convidados</h4>
     ${convidados.length ? `${filtrosHtml('links', [['todas', 'Todos'], ['ativo', 'Em cortesia'], ['vencido', 'Vencidos'], ['assinou', 'Assinaram']], convidados.map(estadoConv),
       `<select data-filtro-link aria-label="Filtrar por link"><option value="">Todos os links</option>${links.map(l => `<option value="${escR(l.codigo)}">${escR(l.nome)}</option>`).join('')}</select>`)}
@@ -1724,9 +1724,9 @@ $('#painel-grupos')?.addEventListener('click', async e => {
     if (nome === null) return;
     if (!nome.trim()) { editarGrupo(codigo, { parceiro: '', comissao: 0, comissaoAnual: 0 }); return; }
     const num = t => Math.round(Number(String(t).replace(/[^\d.]/g, '')));
-    const pct = prompt('Comissão em % no PLANO MENSAL (sobre o 1º pagamento do convidado, de 1 a 90). Vale para os próximos pagamentos.', b.dataset.comissao || '30');
+    const pct = prompt('Comissão em % no PLANO MENSAL (sobre o 1º pagamento do convidado, de 1 a 90). Vale para os próximos pagamentos.', b.dataset.comissao || '20');
     if (pct === null) return;
-    const pctA = prompt('Comissão em % no PLANO ANUAL (de 1 a 90).', b.dataset.comissaoAnual || '15');
+    const pctA = prompt('Comissão em % no PLANO ANUAL (de 1 a 90).', b.dataset.comissaoAnual || '30');
     if (pctA === null) return;
     const c = num(pct), ca = num(pctA);
     if (c >= 1 && c <= 90 && ca >= 1 && ca <= 90) editarGrupo(codigo, { parceiro: nome.trim(), comissao: c, comissaoAnual: ca }); else alert('A comissão vai de 1% a 90%.');
