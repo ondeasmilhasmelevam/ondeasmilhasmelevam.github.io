@@ -1,0 +1,1545 @@
+{
+ "_sobre": "Melhor época de cada destino (texto próprio). bom/ruim = meses 1-12. Usado no cartão da passagem e na página da rota.",
+ "destinos": [
+  {
+   "nome": "Lisboa",
+   "iata": [
+    "LIS"
+   ],
+   "bom": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "ruim": [
+    8
+   ],
+   "porque": "sol, temperatura boa para subir e descer as colinas e filas menores que no auge do verão.",
+   "atencao": "agosto deixa a cidade cheia, com filas longas e hotéis caros."
+  },
+  {
+   "nome": "Porto",
+   "iata": [
+    "OPO"
+   ],
+   "bom": [
+    5,
+    6,
+    9
+   ],
+   "ruim": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "porque": "dias secos e longos para a Ribeira e um passeio pelo Douro.",
+   "atencao": "de novembro a fevereiro chove muito e venta na beira do rio."
+  },
+  {
+   "nome": "Madrid",
+   "iata": [
+    "MAD"
+   ],
+   "bom": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "ruim": [
+    7,
+    8
+   ],
+   "porque": "dias amenos para andar a pé e ficar nas praças até tarde.",
+   "atencao": "julho e agosto passam fácil de 35 °C, e em agosto muito restaurante de bairro fecha."
+  },
+  {
+   "nome": "Barcelona",
+   "iata": [
+    "BCN"
+   ],
+   "bom": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "ruim": [
+    8
+   ],
+   "porque": "praia e cidade com calor agradável e mar já bom para nadar.",
+   "atencao": "agosto junta calor úmido, praias lotadas e os preços mais altos do ano."
+  },
+  {
+   "nome": "Bilbao",
+   "iata": [
+    "BIO"
+   ],
+   "bom": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": [
+    11,
+    12,
+    1
+   ],
+   "porque": "verão ameno, sem o calor forte do sul da Espanha.",
+   "atencao": "de novembro a janeiro o tempo é frio, úmido e chove quase todo dia."
+  },
+  {
+   "nome": "Roma",
+   "iata": [
+    "FCO"
+   ],
+   "bom": [
+    4,
+    5,
+    10
+   ],
+   "ruim": [
+    7,
+    8
+   ],
+   "porque": "temperatura boa para caminhar entre as ruínas sem sofrer no sol.",
+   "atencao": "julho e agosto têm calor forte e filas enormes no Vaticano e no Coliseu."
+  },
+  {
+   "nome": "Milão",
+   "iata": [
+    "MXP"
+   ],
+   "bom": [
+    4,
+    5,
+    6,
+    9
+   ],
+   "ruim": [
+    8
+   ],
+   "porque": "clima agradável para a cidade e para esticar até os lagos.",
+   "atencao": "em agosto a cidade esvazia, muita loja fecha e o calor é abafado."
+  },
+  {
+   "nome": "Paris",
+   "iata": [
+    "CDG",
+    "ORY"
+   ],
+   "bom": [
+    5,
+    6,
+    9
+   ],
+   "ruim": [
+    1,
+    2
+   ],
+   "porque": "dias longos e amenos para os parques e a beira do Sena.",
+   "atencao": "janeiro e fevereiro são frios, cinzentos e escurece cedo."
+  },
+  {
+   "nome": "Londres",
+   "iata": [
+    "LHR",
+    "LGW"
+   ],
+   "bom": [
+    5,
+    6,
+    7,
+    9
+   ],
+   "ruim": [
+    1,
+    2
+   ],
+   "porque": "dias longos, parques cheios de vida e menos chuva.",
+   "atencao": "janeiro e fevereiro são frios e úmidos, e escurece antes das cinco da tarde."
+  },
+  {
+   "nome": "Frankfurt",
+   "iata": [
+    "FRA"
+   ],
+   "bom": [
+    5,
+    6,
+    9,
+    12
+   ],
+   "ruim": [
+    1,
+    2
+   ],
+   "porque": "primavera e começo do outono são amenos, e dezembro tem os mercados de Natal.",
+   "atencao": "janeiro e fevereiro são frios e cinzentos, com pouca coisa ao ar livre."
+  },
+  {
+   "nome": "Munique",
+   "iata": [
+    "MUC"
+   ],
+   "bom": [
+    5,
+    6,
+    7,
+    9,
+    12
+   ],
+   "ruim": [
+    1,
+    2,
+    11
+   ],
+   "porque": "verão bom para os jardins de cerveja e os Alpes; dezembro tem mercados de Natal.",
+   "atencao": "novembro, janeiro e fevereiro são frios e nublados. Na Oktoberfest (fim de setembro) os hotéis disparam."
+  },
+  {
+   "nome": "Zurique",
+   "iata": [
+    "ZRH"
+   ],
+   "bom": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": [
+    11
+   ],
+   "porque": "lagos, trilhas e montanhas no auge; dias longos e quentes.",
+   "atencao": "novembro tem céu fechado e as estações de esqui ainda sem neve garantida."
+  },
+  {
+   "nome": "Genebra",
+   "iata": [
+    "GVA"
+   ],
+   "bom": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": [
+    11
+   ],
+   "porque": "o lago e os Alpes no melhor momento, com dias longos.",
+   "atencao": "novembro é cinzento e fica entre o verão e a temporada de esqui."
+  },
+  {
+   "nome": "Amsterdã",
+   "iata": [
+    "AMS"
+   ],
+   "bom": [
+    4,
+    5,
+    6,
+    9
+   ],
+   "ruim": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "porque": "tulipas na primavera e dias longos e amenos para pedalar pela cidade.",
+   "atencao": "de novembro a fevereiro faz frio úmido, venta e escurece cedo."
+  },
+  {
+   "nome": "Viena",
+   "iata": [
+    "VIE"
+   ],
+   "bom": [
+    5,
+    6,
+    9,
+    12
+   ],
+   "ruim": [
+    1,
+    2
+   ],
+   "porque": "clima agradável para palácios e cafés; dezembro tem os mercados de Natal.",
+   "atencao": "janeiro e fevereiro são bem frios e cinzentos."
+  },
+  {
+   "nome": "Bruxelas",
+   "iata": [
+    "BRU"
+   ],
+   "bom": [
+    5,
+    6,
+    9
+   ],
+   "ruim": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "porque": "dias amenos para a cidade e para esticar até Bruges.",
+   "atencao": "de novembro a fevereiro chove muito e faz frio úmido."
+  },
+  {
+   "nome": "Atenas",
+   "iata": [
+    "ATH"
+   ],
+   "bom": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "ruim": [
+    7,
+    8
+   ],
+   "porque": "sol, mar já quente e calor ainda suportável para as ruínas.",
+   "atencao": "julho e agosto passam de 35 °C e a Acrópole fica lotada."
+  },
+  {
+   "nome": "Dublin",
+   "iata": [
+    "DUB"
+   ],
+   "bom": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": [
+    12,
+    1,
+    2
+   ],
+   "porque": "os dias mais longos e secos para a cidade e o interior verde.",
+   "atencao": "de dezembro a fevereiro chove muito, venta e o dia é curto."
+  },
+  {
+   "nome": "Helsinque",
+   "iata": [
+    "HEL"
+   ],
+   "bom": [
+    6,
+    7,
+    8
+   ],
+   "ruim": [
+    11,
+    1,
+    2
+   ],
+   "porque": "verão de dias muito longos e clima fresco e agradável.",
+   "atencao": "de novembro a fevereiro faz frio forte e há poucas horas de luz."
+  },
+  {
+   "nome": "Berlim",
+   "iata": [
+    "BER"
+   ],
+   "bom": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": [
+    1,
+    2
+   ],
+   "porque": "parques, lagos e vida ao ar livre até tarde.",
+   "atencao": "janeiro e fevereiro são frios e cinzentos."
+  },
+  {
+   "nome": "Cairo",
+   "iata": [
+    "CAI"
+   ],
+   "bom": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "ruim": [
+    6,
+    7,
+    8
+   ],
+   "porque": "calor moderado para as pirâmides e os templos.",
+   "atencao": "de junho a agosto o calor passa de 40 °C."
+  },
+  {
+   "nome": "Doha",
+   "iata": [
+    "DOH"
+   ],
+   "bom": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "ruim": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "porque": "temperatura boa para andar na rua e ir ao deserto.",
+   "atencao": "de junho a setembro faz calor extremo e muito úmido."
+  },
+  {
+   "nome": "Dubai",
+   "iata": [
+    "DXB"
+   ],
+   "bom": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "ruim": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "porque": "calor agradável para praia, deserto e passeios a pé.",
+   "atencao": "de junho a setembro faz calor extremo; no Réveillon tudo fica caro e lotado."
+  },
+  {
+   "nome": "Abu Dhabi",
+   "iata": [
+    "AUH"
+   ],
+   "bom": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "ruim": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "porque": "calor agradável para praia, deserto e passeios a pé.",
+   "atencao": "de junho a setembro faz calor extremo e úmido."
+  },
+  {
+   "nome": "Cidade do Cabo",
+   "iata": [
+    "CPT"
+   ],
+   "bom": [
+    2,
+    3,
+    4,
+    11
+   ],
+   "ruim": [
+    6,
+    7,
+    8
+   ],
+   "porque": "verão seco com praia, vinícolas e trilhas, e menos gente que no fim de ano.",
+   "atencao": "de junho a agosto é inverno: frio, vento e chuva. Dezembro e janeiro ficam lotados e caros."
+  },
+  {
+   "nome": "Joanesburgo",
+   "iata": [
+    "JNB"
+   ],
+   "bom": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": [
+    1,
+    2
+   ],
+   "porque": "estação seca, a melhor para safári: os animais ficam perto da água e fáceis de ver.",
+   "atencao": "janeiro e fevereiro têm calor e temporais à tarde, e o mato alto esconde os animais."
+  },
+  {
+   "nome": "Miami",
+   "iata": [
+    "MIA",
+    "FLL"
+   ],
+   "bom": [
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "ruim": [
+    8,
+    9,
+    10
+   ],
+   "porque": "inverno seco, com sol, praia e mar sem o calor abafado.",
+   "atencao": "de agosto a outubro é o auge da temporada de furacões, com calor úmido e chuva à tarde."
+  },
+  {
+   "nome": "Orlando",
+   "iata": [
+    "MCO"
+   ],
+   "bom": [
+    2,
+    3,
+    4,
+    10,
+    11
+   ],
+   "ruim": [
+    7,
+    8
+   ],
+   "porque": "temperatura amena e parques com filas menores fora das férias escolares.",
+   "atencao": "julho e agosto têm calor abafado, temporal quase todo fim de tarde e parques cheios."
+  },
+  {
+   "nome": "Nova York",
+   "iata": [
+    "JFK",
+    "EWR",
+    "LGA"
+   ],
+   "bom": [
+    5,
+    9,
+    10,
+    12
+   ],
+   "ruim": [
+    1,
+    2
+   ],
+   "porque": "temperatura ótima para andar a pé; dezembro tem a cidade toda decorada.",
+   "atencao": "janeiro e fevereiro têm frio forte e neve. Julho e agosto são abafados."
+  },
+  {
+   "nome": "Boston",
+   "iata": [
+    "BOS"
+   ],
+   "bom": [
+    6,
+    9,
+    10
+   ],
+   "ruim": [
+    1,
+    2
+   ],
+   "porque": "dias amenos, e em outubro as folhas mudam de cor.",
+   "atencao": "janeiro e fevereiro têm frio intenso e nevascas."
+  },
+  {
+   "nome": "Chicago",
+   "iata": [
+    "ORD"
+   ],
+   "bom": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": [
+    12,
+    1,
+    2
+   ],
+   "porque": "verão com festivais, lago e terraços abertos.",
+   "atencao": "de dezembro a fevereiro o frio é severo, com vento cortante."
+  },
+  {
+   "nome": "Dallas",
+   "iata": [
+    "DFW"
+   ],
+   "bom": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "ruim": [
+    7,
+    8
+   ],
+   "porque": "temperatura agradável, sem o calor do verão texano.",
+   "atencao": "julho e agosto passam de 35 °C quase todo dia."
+  },
+  {
+   "nome": "Houston",
+   "iata": [
+    "IAH"
+   ],
+   "bom": [
+    3,
+    4,
+    11
+   ],
+   "ruim": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "porque": "clima ameno e seco para passeios.",
+   "atencao": "de junho a setembro o calor é úmido e é época de furacões."
+  },
+  {
+   "nome": "Atlanta",
+   "iata": [
+    "ATL"
+   ],
+   "bom": [
+    4,
+    5,
+    10
+   ],
+   "ruim": [
+    7,
+    8
+   ],
+   "porque": "primavera florida e outono ameno.",
+   "atencao": "julho e agosto são quentes e muito úmidos."
+  },
+  {
+   "nome": "Los Angeles",
+   "iata": [
+    "LAX"
+   ],
+   "bom": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "ruim": [],
+   "porque": "sol firme, mar mais quente e menos neblina na costa.",
+   "atencao": "maio e junho podem ter manhãs nubladas na praia; o resto do ano é estável."
+  },
+  {
+   "nome": "São Francisco",
+   "iata": [
+    "SFO"
+   ],
+   "bom": [
+    9,
+    10
+   ],
+   "ruim": [],
+   "porque": "setembro e outubro são os meses mais quentes e limpos da cidade.",
+   "atencao": "no verão a neblina é comum e venta frio: leve casaco mesmo em julho."
+  },
+  {
+   "nome": "Honolulu",
+   "iata": [
+    "HNL"
+   ],
+   "bom": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "ruim": [],
+   "porque": "tempo bom, mar calmo e preços mais baixos que na alta temporada.",
+   "atencao": "dezembro e julho são alta temporada, com tudo mais caro e cheio."
+  },
+  {
+   "nome": "Toronto",
+   "iata": [
+    "YYZ"
+   ],
+   "bom": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "porque": "verão agradável e as Cataratas do Niágara no melhor momento.",
+   "atencao": "de dezembro a março faz frio forte e neva bastante."
+  },
+  {
+   "nome": "Montreal",
+   "iata": [
+    "YUL"
+   ],
+   "bom": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "porque": "verão de festivais e ruas cheias de vida.",
+   "atencao": "de dezembro a março o frio é intenso e neva muito."
+  },
+  {
+   "nome": "Cancún",
+   "iata": [
+    "CUN"
+   ],
+   "bom": [
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "ruim": [
+    8,
+    9,
+    10
+   ],
+   "porque": "temporada seca, com mar azul e pouca chuva.",
+   "atencao": "de agosto a outubro é o pico dos furacões e da chuva."
+  },
+  {
+   "nome": "Punta Cana",
+   "iata": [
+    "PUJ"
+   ],
+   "bom": [
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "ruim": [
+    8,
+    9,
+    10
+   ],
+   "porque": "temporada seca, com sol firme e mar calmo.",
+   "atencao": "de agosto a outubro é o pico dos furacões e da chuva."
+  },
+  {
+   "nome": "Aruba",
+   "iata": [
+    "AUA"
+   ],
+   "bom": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "ruim": [],
+   "porque": "sol quase garantido, vento constante e mar calmo.",
+   "atencao": "de outubro a dezembro chove um pouco mais, mas a ilha fica fora da rota dos furacões."
+  },
+  {
+   "nome": "Curaçao",
+   "iata": [
+    "CUR"
+   ],
+   "bom": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "ruim": [],
+   "porque": "sol, pouca chuva e água clara para mergulho.",
+   "atencao": "de outubro a dezembro chove um pouco mais, mas a ilha fica fora da rota dos furacões."
+  },
+  {
+   "nome": "Cidade do México",
+   "iata": [
+    "MEX"
+   ],
+   "bom": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "ruim": [
+    7,
+    8
+   ],
+   "porque": "estação seca com dias quentes e noites frescas.",
+   "atencao": "julho e agosto têm chuva forte quase toda tarde."
+  },
+  {
+   "nome": "Cidade do Panamá",
+   "iata": [
+    "PTY"
+   ],
+   "bom": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ruim": [
+    9,
+    10,
+    11
+   ],
+   "porque": "estação seca, boa para a cidade e as ilhas de San Blas.",
+   "atencao": "de setembro a novembro chove forte quase todo dia."
+  },
+  {
+   "nome": "San José (Costa Rica)",
+   "iata": [
+    "SJO"
+   ],
+   "bom": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ruim": [
+    9,
+    10
+   ],
+   "porque": "estação seca, com trilhas e praias no melhor estado.",
+   "atencao": "setembro e outubro são os meses mais chuvosos."
+  },
+  {
+   "nome": "Cartagena",
+   "iata": [
+    "CTG"
+   ],
+   "bom": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "ruim": [
+    10,
+    11
+   ],
+   "porque": "tempo seco, com brisa e mar bom nas ilhas do Rosário.",
+   "atencao": "outubro e novembro são os mais chuvosos."
+  },
+  {
+   "nome": "San Andrés",
+   "iata": [
+    "ADZ"
+   ],
+   "bom": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ruim": [
+    10,
+    11
+   ],
+   "porque": "mar mais calmo e transparente e pouca chuva.",
+   "atencao": "outubro e novembro têm mais chuva e mar agitado."
+  },
+  {
+   "nome": "Bogotá",
+   "iata": [
+    "BOG"
+   ],
+   "bom": [
+    12,
+    1,
+    2,
+    7,
+    8
+   ],
+   "ruim": [
+    4,
+    5,
+    10,
+    11
+   ],
+   "porque": "os meses mais secos da cidade; o clima é fresco o ano todo.",
+   "atencao": "abril, maio, outubro e novembro são os mais chuvosos."
+  },
+  {
+   "nome": "Lima",
+   "iata": [
+    "LIM"
+   ],
+   "bom": [
+    1,
+    2,
+    3,
+    12
+   ],
+   "ruim": [
+    7,
+    8
+   ],
+   "porque": "verão com sol em Lima, bom para o litoral e a gastronomia.",
+   "atencao": "de junho a setembro Lima fica cinza e com garoa. É a época seca em Cusco e Machu Picchu."
+  },
+  {
+   "nome": "Santiago",
+   "iata": [
+    "SCL"
+   ],
+   "bom": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "ruim": [],
+   "porque": "temperatura agradável, e março e abril têm a vindima nas vinícolas.",
+   "atencao": "julho e agosto são frios na cidade, mas é a temporada de esqui nos Andes."
+  },
+  {
+   "nome": "Mendoza",
+   "iata": [
+    "MDZ"
+   ],
+   "bom": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "ruim": [
+    6,
+    7
+   ],
+   "porque": "março e abril têm a colheita da uva; a primavera tem dias amenos.",
+   "atencao": "junho e julho são frios e muitas vinícolas ficam paradas."
+  },
+  {
+   "nome": "Buenos Aires",
+   "iata": [
+    "EZE",
+    "AEP"
+   ],
+   "bom": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "ruim": [
+    1
+   ],
+   "porque": "temperatura boa para andar a pé, com os jacarandás floridos em novembro.",
+   "atencao": "janeiro é quente e úmido, e muita gente da cidade sai de férias."
+  },
+  {
+   "nome": "Montevidéu",
+   "iata": [
+    "MVD"
+   ],
+   "bom": [
+    11,
+    12,
+    3,
+    4
+   ],
+   "ruim": [
+    6,
+    7,
+    8
+   ],
+   "porque": "clima ameno para a rambla e as praias próximas.",
+   "atencao": "de junho a agosto faz frio e venta forte na costa."
+  },
+  {
+   "nome": "Punta del Este",
+   "iata": [
+    "PDP"
+   ],
+   "bom": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "ruim": [
+    6,
+    7,
+    8
+   ],
+   "porque": "temporada de praia, com a cidade toda funcionando.",
+   "atencao": "de junho a agosto a cidade fica vazia, fria e com muita coisa fechada."
+  },
+  {
+   "nome": "Assunção",
+   "iata": [
+    "ASU"
+   ],
+   "bom": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": [
+    12,
+    1,
+    2
+   ],
+   "porque": "calor moderado e menos chuva.",
+   "atencao": "de dezembro a fevereiro o calor passa de 35 °C."
+  },
+  {
+   "nome": "Santa Cruz de la Sierra",
+   "iata": [
+    "VVI"
+   ],
+   "bom": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": [
+    1,
+    2,
+    3
+   ],
+   "porque": "estação seca, com estradas boas para os passeios.",
+   "atencao": "de janeiro a março chove forte e alaga com facilidade."
+  },
+  {
+   "nome": "Tóquio",
+   "iata": [
+    "NRT",
+    "HND"
+   ],
+   "bom": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "ruim": [
+    6,
+    7,
+    8
+   ],
+   "porque": "as cerejeiras no fim de março e começo de abril; o outono tem folhas coloridas.",
+   "atencao": "junho é chuvoso; julho e agosto têm calor úmido e risco de tufão."
+  },
+  {
+   "nome": "Seul",
+   "iata": [
+    "ICN"
+   ],
+   "bom": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "ruim": [
+    7,
+    8,
+    1
+   ],
+   "porque": "primavera florida e outono seco com céu limpo.",
+   "atencao": "julho e agosto têm calor e chuva de monção; janeiro é muito frio."
+  },
+  {
+   "nome": "Xangai",
+   "iata": [
+    "PVG"
+   ],
+   "bom": [
+    4,
+    5,
+    10,
+    11
+   ],
+   "ruim": [
+    6,
+    7,
+    8
+   ],
+   "porque": "temperatura amena e menos chuva.",
+   "atencao": "de junho a agosto o calor é úmido, com chuva constante e risco de tufão."
+  },
+  {
+   "nome": "Singapura",
+   "iata": [
+    "SIN"
+   ],
+   "bom": [
+    2,
+    3,
+    4,
+    7,
+    8
+   ],
+   "ruim": [
+    11,
+    12
+   ],
+   "porque": "menos chuva, mesmo com o calor de sempre.",
+   "atencao": "novembro e dezembro são os meses mais chuvosos."
+  },
+  {
+   "nome": "Bangkok",
+   "iata": [
+    "BKK"
+   ],
+   "bom": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "ruim": [
+    4,
+    9,
+    10
+   ],
+   "porque": "menos chuva e calor mais suportável para passear.",
+   "atencao": "abril é o mês mais quente; setembro e outubro têm chuva forte de monção."
+  },
+  {
+   "nome": "Maldivas",
+   "iata": [
+    "MLE"
+   ],
+   "bom": [
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "ruim": [
+    6,
+    7
+   ],
+   "porque": "temporada seca, com mar calmo e água muito transparente.",
+   "atencao": "junho e julho têm monção, com mar agitado e mais chuva."
+  },
+  {
+   "nome": "Sydney",
+   "iata": [
+    "SYD"
+   ],
+   "bom": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "ruim": [
+    1
+   ],
+   "porque": "primavera e outono com temperatura boa e menos gente.",
+   "atencao": "janeiro é férias de verão: praias e atrações lotadas e tudo mais caro."
+  },
+  {
+   "nome": "Perth",
+   "iata": [
+    "PER"
+   ],
+   "bom": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "ruim": [
+    6,
+    7
+   ],
+   "porque": "sol, praia e temperatura agradável sem o pico do calor.",
+   "atencao": "junho e julho são o inverno chuvoso da cidade."
+  },
+  {
+   "nome": "Auckland",
+   "iata": [
+    "AKL"
+   ],
+   "bom": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "ruim": [
+    6,
+    7,
+    8
+   ],
+   "porque": "verão, com trilhas, ilhas e praias no melhor momento.",
+   "atencao": "de junho a agosto é inverno: frio, chuva e dias curtos."
+  },
+  {
+   "nome": "Nadi (Fiji)",
+   "iata": [
+    "NAN"
+   ],
+   "bom": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "ruim": [
+    1,
+    2,
+    3
+   ],
+   "porque": "estação seca, com mar calmo e menos umidade.",
+   "atencao": "de janeiro a março é época de ciclones e chuva forte."
+  },
+  {
+   "nome": "Rio de Janeiro",
+   "iata": [
+    "GIG",
+    "SDU"
+   ],
+   "bom": [
+    5,
+    6,
+    8,
+    9
+   ],
+   "ruim": [],
+   "porque": "calor ameno, menos chuva e praia sem o sol de rachar.",
+   "atencao": "janeiro e fevereiro têm calor forte e pancadas de chuva. Carnaval e Réveillon encarecem tudo."
+  },
+  {
+   "nome": "Salvador",
+   "iata": [
+    "SSA"
+   ],
+   "bom": [
+    9,
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "ruim": [
+    4,
+    5,
+    6
+   ],
+   "porque": "tempo seco e sol para as praias e o Pelourinho.",
+   "atencao": "de abril a junho é a época mais chuvosa."
+  },
+  {
+   "nome": "Recife",
+   "iata": [
+    "REC"
+   ],
+   "bom": [
+    9,
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "ruim": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "porque": "sol firme e mar bom em Porto de Galinhas e Carneiros.",
+   "atencao": "de abril a julho chove bastante."
+  },
+  {
+   "nome": "Fortaleza",
+   "iata": [
+    "FOR"
+   ],
+   "bom": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ruim": [
+    3,
+    4,
+    5
+   ],
+   "porque": "pouca chuva e vento bom para Jericoacoara e o kitesurf.",
+   "atencao": "de março a maio é o auge das chuvas."
+  },
+  {
+   "nome": "Natal",
+   "iata": [
+    "NAT"
+   ],
+   "bom": [
+    9,
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "ruim": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "porque": "sol, dunas e piscinas naturais em boas condições.",
+   "atencao": "de abril a julho chove bastante."
+  },
+  {
+   "nome": "Maceió",
+   "iata": [
+    "MCZ"
+   ],
+   "bom": [
+    9,
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "ruim": [
+    5,
+    6,
+    7
+   ],
+   "porque": "mar verde e calmo, bom para as piscinas naturais.",
+   "atencao": "de maio a julho é a época das chuvas."
+  },
+  {
+   "nome": "João Pessoa",
+   "iata": [
+    "JPA"
+   ],
+   "bom": [
+    9,
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "ruim": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "porque": "sol e mar calmo nas piscinas naturais.",
+   "atencao": "de abril a julho chove bastante."
+  },
+  {
+   "nome": "Aracaju",
+   "iata": [
+    "AJU"
+   ],
+   "bom": [
+    9,
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "ruim": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "porque": "sol e praia sem chuva.",
+   "atencao": "de abril a julho é a época mais chuvosa."
+  },
+  {
+   "nome": "São Luís (Lençóis)",
+   "iata": [
+    "SLZ"
+   ],
+   "bom": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "ruim": [
+    11,
+    12
+   ],
+   "porque": "as lagoas dos Lençóis Maranhenses estão cheias depois das chuvas.",
+   "atencao": "em novembro e dezembro muitas lagoas já secaram."
+  },
+  {
+   "nome": "Fernando de Noronha",
+   "iata": [
+    "FEN"
+   ],
+   "bom": [
+    9,
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "ruim": [
+    4,
+    5
+   ],
+   "porque": "mar calmo e água transparente para mergulho.",
+   "atencao": "abril e maio são os meses mais chuvosos."
+  },
+  {
+   "nome": "Florianópolis",
+   "iata": [
+    "FLN"
+   ],
+   "bom": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "ruim": [
+    6,
+    7,
+    8
+   ],
+   "porque": "verão de praia e mar mais quente; março é tão bom e mais vazio.",
+   "atencao": "de junho a agosto faz frio e as praias ficam vazias."
+  },
+  {
+   "nome": "Foz do Iguaçu",
+   "iata": [
+    "IGU"
+   ],
+   "bom": [
+    3,
+    4,
+    5,
+    9,
+    10
+   ],
+   "ruim": [],
+   "porque": "cataratas com bom volume e temperatura agradável para as trilhas.",
+   "atencao": "de dezembro a fevereiro faz muito calor e chove; no inverno a água das cataratas baixa."
+  },
+  {
+   "nome": "Manaus",
+   "iata": [
+    "MAO"
+   ],
+   "bom": [
+    6,
+    7,
+    8
+   ],
+   "ruim": [
+    2,
+    3,
+    4
+   ],
+   "porque": "rios altos para entrar de barco na floresta, com menos chuva.",
+   "atencao": "de fevereiro a abril chove forte quase todo dia."
+  },
+  {
+   "nome": "Belém",
+   "iata": [
+    "BEL"
+   ],
+   "bom": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "ruim": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "porque": "os meses menos chuvosos para passear pela cidade e ilhas.",
+   "atencao": "de janeiro a abril chove muito todos os dias."
+  },
+  {
+   "nome": "Cuiabá (Pantanal)",
+   "iata": [
+    "CGB"
+   ],
+   "bom": [
+    7,
+    8,
+    9
+   ],
+   "ruim": [
+    1,
+    2,
+    3
+   ],
+   "porque": "seca no Pantanal: os animais se juntam perto da água e ficam fáceis de ver.",
+   "atencao": "de janeiro a março o Pantanal está cheio e muitas estradas ficam alagadas."
+  }
+ ]
+}

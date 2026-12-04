@@ -1247,6 +1247,7 @@ async function desenharRota(forcar = false) {
   $('#rota-titulo').innerHTML = `${escR(nomeO)} <small>(${oi})</small> <i>✈</i> ${escR(nomeD)} <small>(${di})</small>`;
   const n = R ? R.n : pts.length, desde = R ? R.desde : (pts[pts.length - 1] || {}).data;
   $('#rota-meta').textContent = `${n} ${n === 1 ? 'alerta' : 'alertas'} desde ${desde ? diaBr(desde) : '—'}${R && R.ult ? ' · último ' + haDias(R.ult) : ''}`;
+  pintarEpocaRota(chave, di, D.noAr);
   const progs = {}; pts.forEach(p => { progs[p.prog] = (progs[p.prog] || 0) + 1; });
   $('#rota-chips').innerHTML = [['', 'Todos os programas'], ...Object.entries(progs).sort((a, b) => b[1] - a[1]).map(([p, k]) => [p, `${p} · ${k}`])]
     .map(([v, t]) => `<button type="button" data-p="${escR(v)}" aria-pressed="${v === rotaFiltro}">${escR(t)}</button>`).join('');
@@ -1257,6 +1258,27 @@ async function desenharRota(forcar = false) {
   $('#rota-parecidas').innerHTML = (D.parecidas || []).map(p => `<a href="#rota/${escR(p.c)}">${p.volta ? '<span class="rota-tag">VOLTA</span>' : ''}<b>${escR(p.o)} → ${escR(p.d)}</b>
       <small>${p.n} ${p.n === 1 ? 'alerta' : 'alertas'}</small><span>a partir de ${milHist(p.min)} milhas</span></a>`).join('') || '<p class="rota-nota">Nenhuma rota parecida no histórico ainda.</p>';
   rotaTudo();
+}
+// Calendário de melhor época do destino (dados/epocas.json). Pontinho dourado: mês com passagem no ar nesta rota.
+async function pintarEpocaRota(chave, di, noAr) {
+  const el = $('#rota-epoca');
+  el.innerHTML = '';
+  const E = window.oammlEpoca;
+  if (!E) return;
+  const ep = (await E.carregar())[di];
+  if (!ep || location.hash !== `#rota/${chave}`) return;
+  const tem = new Set();
+  (noAr || []).forEach(p => [...(p.datas_ida || []), ...(p.datas_volta || [])].forEach(d => { const m = E.mesNum(d && d.mes); if (m) tem.add(m); }));
+  const M3 = ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'];
+  const casa = ep.bom.filter(m => tem.has(m));
+  const nomes = ms => { const l = ms.map(m => E.MES_LONGO[m - 1]); return l.length > 1 ? `${l.slice(0, -1).join(', ')} e ${l[l.length - 1]}` : l[0]; };
+  el.innerHTML = `<div class="epoca"><div class="epoca-cab"><b>Quando ir a ${escR(ep.nome)}</b><span>Melhor: ${escR(E.faixas(ep.bom))}</span></div>
+    <div class="epoca-meses">${M3.map((m, i) => { const n = i + 1, c = ep.bom.includes(n) ? 'bom' : ep.ruim.includes(n) ? 'ruim' : '';
+      return `<i class="${c}${tem.has(n) ? ' tem' : ''}" title="${E.MES_LONGO[i]}${c === 'bom' ? ': boa época' : c === 'ruim' ? ': evite, se puder' : ''}${tem.has(n) ? ' · tem passagem nesta rota' : ''}">${m}</i>`; }).join('')}</div>
+    <div class="epoca-leg"><em class="l-bom">Boa época</em>${ep.ruim.length ? '<em class="l-ruim">Evite, se puder</em>' : ''}${tem.size ? '<em class="l-tem">Tem passagem nesta rota</em>' : ''}</div>
+    <p><b>Por que ir:</b> ${escR(ep.porque.charAt(0).toUpperCase() + ep.porque.slice(1))}</p>
+    <p><b>Atenção:</b> ${escR(ep.atencao.charAt(0).toUpperCase() + ep.atencao.slice(1))}</p>
+    ${casa.length ? `<p class="epoca-casa">✈ <b>${escR(nomes(casa).replace(/^./, c => c.toUpperCase()))}</b> ${casa.length > 1 ? 'são' : 'é'} boa época <b>e</b> ${casa.length > 1 ? 'têm' : 'tem'} passagem nos alertas de agora.</p>` : ''}</div>`;
 }
 const rotaLista = () => (rotaDados.lista || []).filter(a => !rotaFiltro || a.prog === rotaFiltro);
 function rotaTudo() { rotaResumo(); rotaGrafico(); rotaAlertas(); rotaOfertas(); }

@@ -2005,6 +2005,42 @@ details.menu-grupo[open]>summary::after{transform:rotate(45deg)}
 /* ---------- Página da rota (#rota/GRU-MIA-economica), só assinantes ---------- */
 .pass-hist{display:inline-block;margin:8px 0 2px;font-size:13px;font-weight:700;color:var(--ouro);text-decoration:none}
 .pass-hist:hover{text-decoration:underline}
+.pass-epoca{margin:12px 0 2px;padding:10px 12px;border-radius:12px;font-size:13px;line-height:1.45;color:var(--ash);background:rgba(255,255,255,.04)}
+.pass-epoca:empty{display:none}
+.pass-epoca b{color:var(--rice)}
+.pass-epoca.pe-bom{background:rgba(76,207,138,.09)}
+.pass-epoca.pe-bom b{color:#7fe0ac}
+.pass-epoca.pe-ruim{background:rgba(232,98,98,.09)}
+.pass-epoca.pe-ruim b{color:#f3a3a3}
+:root[data-theme="light"] .pass-epoca{background:rgba(0,0,0,.04)}
+:root[data-theme="light"] .pass-epoca.pe-bom{background:rgba(30,138,90,.09)}
+:root[data-theme="light"] .pass-epoca.pe-bom b{color:#14583b}
+:root[data-theme="light"] .pass-epoca.pe-ruim{background:rgba(194,60,60,.08)}
+:root[data-theme="light"] .pass-epoca.pe-ruim b{color:#8a2222}
+.epoca{margin:18px 0;padding:18px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.02)}
+.epoca-cab{display:flex;justify-content:space-between;align-items:baseline;gap:6px 12px;flex-wrap:wrap}
+.epoca-cab b{font-size:16px;color:var(--rice)}
+.epoca-cab span{font-size:13px;color:var(--ouro)}
+.epoca-meses{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;margin:14px 0 8px}
+.epoca-meses i{position:relative;font-style:normal;text-align:center;font-size:11.5px;font-weight:700;padding:9px 0 11px;border-radius:8px;background:rgba(255,255,255,.05);color:var(--ash-dim)}
+.epoca-meses i.bom{background:rgba(76,207,138,.18);color:#7fe0ac}
+.epoca-meses i.ruim{background:rgba(232,98,98,.16);color:#f3a3a3}
+.epoca-meses i.tem::after{content:'';position:absolute;left:50%;bottom:3px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--ouro)}
+.epoca-leg{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:12px;color:var(--ash-dim);margin:4px 0 12px}
+.epoca-leg em{font-style:normal;display:inline-flex;align-items:center;gap:6px}
+.epoca-leg em::before{content:'';width:9px;height:9px;border-radius:3px;background:rgba(255,255,255,.12)}
+.epoca-leg .l-bom::before{background:rgba(76,207,138,.6)}
+.epoca-leg .l-ruim::before{background:rgba(232,98,98,.6)}
+.epoca-leg .l-tem::before{width:6px;height:6px;border-radius:50%;background:var(--ouro)}
+.epoca p{margin:6px 0 0;font-size:13.5px;line-height:1.5;color:var(--ash)}
+.epoca p b{color:var(--rice)}
+.epoca .epoca-casa{margin-top:10px;color:var(--ouro)}
+.epoca .epoca-casa b{color:var(--ouro)}
+:root[data-theme="light"] .epoca-meses i{background:rgba(0,0,0,.05)}
+:root[data-theme="light"] .epoca-meses i.bom{background:rgba(30,138,90,.14);color:#14583b}
+:root[data-theme="light"] .epoca-meses i.ruim{background:rgba(194,60,60,.12);color:#8a2222}
+:root[data-theme="light"] .epoca .epoca-casa,:root[data-theme="light"] .epoca .epoca-casa b{color:var(--ouro-dk)}
+@media (max-width:480px){.epoca{padding:14px}.epoca-meses{grid-template-columns:repeat(6,1fr)}}
 #rota-corpo{margin-top:6px}
 .rota-hero{padding:22px;border-radius:18px;border:1px solid var(--line);background:linear-gradient(135deg,var(--ink-3),var(--ink-2));margin-bottom:14px}
 .rota-cab{display:inline-block;font-size:11px;font-weight:800;letter-spacing:1.5px;color:var(--sobre-ouro);background:var(--ouro);border-radius:999px;padding:3px 10px}

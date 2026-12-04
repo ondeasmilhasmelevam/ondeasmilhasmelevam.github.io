@@ -1770,6 +1770,7 @@
         </dl>${custoHtml(p)}${milhasTrecho(p.ida) ? `<button type="button" class="pass-comparar" data-prog="${esc(p.programa || '')}" data-milhas="${milhasTrecho(p.ida)}" data-taxa="${taxaReais(p.ida) || ''}">🧮 Comparar com o preço em dinheiro</button>` : ''}
         <p class="pass-carteira" data-prog="${esc(p.programa || '')}" data-milhas="${(milhasTrecho(p.ida) || 0) + (p.volta ? milhasTrecho(p.volta) || 0 : 0)}" data-volta="${p.volta ? 1 : 0}" data-taxas="${Math.round(taxaReais(p.ida) + (p.volta ? taxaReais(p.volta) : 0)) || ''}" data-rota="${esc(`${p.origem_iata} ${p.origem} → ${p.destino_iata} ${p.destino}`)}" data-cabine="${esc(p.cabine || '')}" hidden></p>
         <a class="pass-hist" href="#rota/${esc(p.origem_iata)}-${esc(p.destino_iata)}-${slugCabine(p.cabine)}">📈 Histórico desta rota</a>
+        ${p.destino_iata ? `<p class="pass-epoca" data-iata="${esc(p.destino_iata)}" data-meses="${esc(mesesDe(p).join(','))}"></p>` : ''}
         <div class="pass-picote" aria-hidden="true"></div>
         ${completo && httpOk(completo.link) ? calendarioHtml(p, completo) : travaHtml()}
       </li>`;
@@ -1811,6 +1812,45 @@
   // Uma foto escolhida a dedo para cada aeroporto (dados/fotos-aeroportos.json, a mesma dos stories).
   // Vale antes de qualquer busca e da memória do celular; só aeroporto fora da lista cai na busca automática.
   let fotosFixas = null;
+  // Melhor época de cada destino (dados/epocas.json, texto nosso): uma linha no cartão e o calendário na página da rota.
+  const MES_LONGO = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+  const epocas = {};
+  const carregarEpocas = fetch('dados/epocas.json?v=1').then(r => r.json()).then(d => { for (const e of d.destinos || []) for (const i of e.iata) epocas[i] = e; }).catch(() => {});
+  const juntarE = l => (l.length > 1 ? `${l.slice(0, -1).join(', ')} e ${l[l.length - 1]}` : l[0] || '');
+  // Três ou mais meses seguidos viram faixa ("dezembro a abril"), dando a volta no ano.
+  function faixasMeses(ms) {
+    const s = new Set(ms), ant = m => (m === 1 ? 12 : m - 1), prox = m => (m === 12 ? 1 : m + 1);
+    if (s.size === 12) return 'o ano todo';
+    const partes = [];
+    for (let m = 1; m <= 12; m++) {
+      if (!s.has(m) || s.has(ant(m))) continue;
+      const run = [m];
+      while (s.has(prox(run[run.length - 1])) && run.length < 12) run.push(prox(run[run.length - 1]));
+      if (run.length >= 3) partes.push([run[0], `${MES_LONGO[run[0] - 1]} a ${MES_LONGO[run[run.length - 1] - 1]}`]);
+      else run.forEach(x => partes.push([x, MES_LONGO[x - 1]]));
+    }
+    return juntarE(partes.sort((a, b) => a[0] - b[0]).map(x => x[1]));
+  }
+  const mesNum = txt => { const t = String(txt || '').normalize('NFD').replace(/[̀-ͯ]/g, '').trim().slice(0, 3).toLowerCase(); const i = MES3.findIndex(x => x.toLowerCase() === t); return i < 0 ? 0 : i + 1; };
+  const maiuscula = t => t.charAt(0).toUpperCase() + t.slice(1);
+  function epocaLinha(iata, meses) {
+    const e = epocas[iata];
+    if (!e) return null;
+    const ns = [...new Set(meses.map(m => +m.slice(5, 7)).filter(Boolean))];
+    const boas = ns.filter(m => e.bom.includes(m)).slice(0, 3);
+    if (boas.length) return ['bom', `🌤 <b>${maiuscula(juntarE(boas.map(m => MES_LONGO[m - 1])))} ${boas.length > 1 ? 'são' : 'é'} boa época em ${esc(e.nome)}:</b> ${esc(e.porque)}`];
+    if (ns.length && ns.every(m => e.ruim.includes(m))) return ['ruim', `⚠️ <b>Não é a melhor época em ${esc(e.nome)}:</b> ${esc(maiuscula(e.atencao))} A melhor vai de ${esc(faixasMeses(e.bom))}.`.replace('vai de o ano', 'é o ano')];
+    return ['neutro', `📅 <b>Melhor época em ${esc(e.nome)}:</b> ${esc(faixasMeses(e.bom))}.`];
+  }
+  function pintarEpocas() {
+    document.querySelectorAll('.pass-epoca[data-iata]:empty').forEach(el => {
+      const r = epocaLinha(el.dataset.iata, (el.dataset.meses || '').split(',').filter(Boolean));
+      if (!r) { el.remove(); return; }
+      el.classList.add(`pe-${r[0]}`);
+      el.innerHTML = r[1];
+    });
+  }
+  window.oammlEpoca = { carregar: () => carregarEpocas.then(() => epocas), faixas: faixasMeses, mesNum, MES_LONGO };
   const carregarFixas = fetch('dados/fotos-aeroportos.json?v=1').then(r => r.json()).then(d => { fotosFixas = d.fotos || {}; }).catch(() => { fotosFixas = {}; });
   const fotoFixa = c => { const f = fotosFixas && fotosFixas[String(c).split('|')[1]]; return f ? f.url : null; };
   const fotosDe = c => { const f = fotoFixa(c); return f ? [f] : fotos[c] || []; };
@@ -1898,6 +1938,7 @@
     return [...new Set(lista)];
   }
   async function buscarFotos() {
+    carregarEpocas.then(pintarEpocas);
     await carregarFixas;
     pintarFotos();
     const faltam = [...new Set([...document.querySelectorAll('#lista-passagens .pass-foto [data-cidade], #inicio-passagens .pass-foto [data-cidade], #inicio-destaque .pass-foto [data-cidade]')].map(el => el.dataset.cidade)
