@@ -2933,6 +2933,10 @@ details.menu-grupo[open]>summary::after{transform:rotate(45deg)}
 .painel-lista.curta{max-height:380px;margin-bottom:8px}
 .painel-sub{margin:18px 0 10px;font-size:15px;color:var(--rice)}
 .grupo-tabela tr[hidden]{display:none}
+.ass-somar{margin:0 0 14px;padding:12px 14px;border-radius:12px;background:rgba(76,207,138,.09);border:1px solid rgba(76,207,138,.3);font-size:14px;line-height:1.5;color:var(--ash)}
+.ass-somar b{color:#7fe0ac}
+.ass-somar[hidden]{display:none}
+:root[data-theme="light"] .ass-somar b{color:#14583b}
 .grupo-parceiro-chk{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--ash);cursor:pointer;flex:1 1 100%}
 .grupo-parceiro-chk input{width:18px;height:18px;accent-color:var(--ouro)}
 .grupo-parceiro{display:flex;flex-wrap:wrap;gap:8px;flex:1 1 100%}

@@ -83,6 +83,12 @@ let precosDe = null;
 function desenharConta(estado) {
   // Quem entrou vê o preço da própria conta (ex.: a oferta de fim de cortesia).
   if (estado.email && precosDe !== estado.email) { precosDe = estado.email; mostrarPrecos(estado.email); }
+  // Quem ainda tem dias (cortesia ou assinatura) não perde nada ao assinar: o plano começa a contar depois deles.
+  const somar = $('#ass-somar'), resta = estado.ativo && estado.validoAte ? Math.ceil((estado.validoAte - Date.now()) / 864e5) : 0;
+  if (somar) {
+    somar.hidden = !(resta > 0);
+    if (resta > 0) somar.innerHTML = `<b>${estado.plano === 'cortesia' ? `Seus ${resta} ${resta === 1 ? 'dia' : 'dias'} de cortesia continuam.` : `Você ainda tem ${resta} ${resta === 1 ? 'dia' : 'dias'} de acesso.`}</b> O plano que você escolher começa a contar depois deles, a partir de ${estado.validoAte.toLocaleDateString('pt-BR')}: nada se perde.`;
+  }
   const conta = $('#ass-conta');
   if (!estado.email) { conta.hidden = true; $('#ass-entrar').hidden = false; return; }
   $('#ass-entrar').hidden = true;
