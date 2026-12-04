@@ -14105,23 +14105,6 @@
   ]
  },
  {
-  "id": "2361370250-7255",
-  "data": "2026-12-01T06:50:14Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "Air France",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "63.750 milhas + USD 12,40 de taxas",
-  "volta": "",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "1290836068-8153",
   "data": "2026-11-30T19:12:35Z",
   "tipo": "promocao",
