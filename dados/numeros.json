@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T21:39:58.914258Z",
+ "atualizado": "2026-12-04T21:46:07.326321Z",
  "dias": 30,
  "passagens": 5505,
  "promocoes": 306,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1489,
+  "passagens": 1488,
   "destaques": [
    {
     "id": "3761373661-10719",
@@ -603,15 +603,15 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-10610",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
+    "id": "3761373661-10613",
+    "origem": "Curitiba",
+    "origem_iata": "CWB",
     "destino": "Ribeirão Preto",
     "destino_iata": "RAO",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-11-27T21:44:18Z",
-    "milhas": 3750,
+    "data": "2026-11-27T21:51:28Z",
+    "milhas": 3800,
     "nivel": "",
     "regiao": "brasil"
    },
