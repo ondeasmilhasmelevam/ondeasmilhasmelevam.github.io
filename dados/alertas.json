@@ -1,5 +1,83 @@
 [
  {
+  "id": "2008590742-17310",
+  "data": "2026-12-04T17:52:26Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Santiago",
+  "destino_iata": "SCL",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "33.000 milhas + Taxas",
+  "volta": "33.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "2008590742-17309",
+  "data": "2026-12-04T17:52:21Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Santa Cruz de La Sierra",
+  "destino_iata": "VVI",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "46.000 milhas + Taxas",
+  "volta": "46.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "3761373661-11123",
+  "data": "2026-12-04T17:52:16Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Santo Ângelo",
+  "destino_iata": "GEL",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "5.000 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11122",
+  "data": "2026-12-04T17:47:33Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "6.000 milhas + R$ 62,69 de taxas",
+  "volta": "6.000 milhas + R$ 35,75 de taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "2008590742-17308",
   "data": "2026-12-04T17:43:51Z",
   "origem": "Sinop",
