@@ -1,5 +1,76 @@
 [
  {
+  "id": "3761373661-11116",
+  "data": "2026-12-04T16:37:07Z",
+  "origem": "Aracaju",
+  "origem_iata": "AJU",
+  "destino": "Sinop",
+  "destino_iata": "OPS",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "23.600 milhas + Taxas",
+  "volta": "23.600 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2008590742-17299",
+  "data": "2026-12-04T16:35:00Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "69.800 milhas + Taxas",
+  "volta": "69.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
+  "id": "3761373661-11115",
+  "data": "2026-12-04T16:34:46Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Ribeirão Preto",
+  "destino_iata": "RAO",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "12.925 milhas + R$ 60,54",
+  "volta": "12.925 milhas + R$ 36,40",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
+  "id": "2008590742-17298",
+  "data": "2026-12-04T16:32:38Z",
+  "origem": "Aracaju",
+  "origem_iata": "AJU",
+  "destino": "Barcelona",
+  "destino_iata": "BCN",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "91.000 milhas + Taxas",
+  "volta": "91.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "2008590742-17297",
   "data": "2026-12-04T16:28:26Z",
   "origem": "Aracaju",
