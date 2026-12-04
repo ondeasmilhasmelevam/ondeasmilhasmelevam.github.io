@@ -1,5 +1,22 @@
 [
  {
+  "id": "2361370250-7395",
+  "data": "2026-12-04T02:25:08Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "Avianca",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "50.000 milhas + CAD 124,00 de taxas",
+  "volta": "",
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
   "id": "3761373661-11050",
   "data": "2026-12-04T01:42:24Z",
   "origem": "São José do Rio Preto",
@@ -14200,24 +14217,6 @@
   "meses": [
    "2027-01",
    "2027-02"
-  ]
- },
- {
-  "id": "3761373661-10822",
-  "data": "2026-12-01T02:27:15Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "6.800 milhas + R$ 35,15 de taxas",
-  "volta": "7.300 milhas + R$ 34,54 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03"
   ]
  },
  {
