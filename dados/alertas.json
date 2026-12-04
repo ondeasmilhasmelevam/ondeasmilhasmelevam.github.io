@@ -1,5 +1,23 @@
 [
  {
+  "id": "2008590742-17318",
+  "data": "2026-12-04T18:59:43Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "San Andrés",
+  "destino_iata": "ADZ",
+  "companhia": "Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "36.400 milhas + Taxas",
+  "volta": "36.400 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-08",
+   "2027-10"
+  ]
+ },
+ {
   "id": "2008590742-17317",
   "data": "2026-12-04T18:55:14Z",
   "origem": "Buenos Aires",
