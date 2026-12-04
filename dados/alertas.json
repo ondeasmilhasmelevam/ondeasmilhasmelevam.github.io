@@ -14168,10 +14168,10 @@
   "origem_iata": "GRU",
   "destino": "Miami",
   "destino_iata": "MIA",
-  "companhia": "American / Avianca",
+  "companhia": "Avianca",
   "cabine": "Executiva",
   "programa": "Smiles",
-  "ida": "190.000 milhas + taxas",
+  "ida": "316.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "meses": [
@@ -14763,6 +14763,24 @@
   ]
  },
  {
+  "id": "seats-smiles-GIG-PTY-eco",
+  "data": "2026-11-22T03:40:28.927110Z",
+  "fonte": "seats.aero",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Cidade do Panamá",
+  "destino_iata": "PTY",
+  "companhia": "American / Avianca / Copa",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "90.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "seats-smiles-GIG-DFW-exe",
   "data": "2026-11-22T03:40:28.927110Z",
   "fonte": "seats.aero",
@@ -14799,24 +14817,6 @@
    "2027-03",
    "2027-04",
    "2027-06"
-  ]
- },
- {
-  "id": "seats-smiles-GIG-PTY-eco",
-  "data": "2026-11-22T03:40:28.927110Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Cidade do Panamá",
-  "destino_iata": "PTY",
-  "companhia": "Avianca / Copa / GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "114.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
   ]
  },
  {
