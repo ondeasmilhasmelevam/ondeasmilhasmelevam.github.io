@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-04T15:32:15.025519Z",
+ "atualizado": "2026-12-04T15:42:59.829536Z",
  "dias": 30,
- "passagens": 5519,
- "promocoes": 310,
+ "passagens": 5523,
+ "promocoes": 311,
  "destinos": 189,
  "executiva": 1106,
  "destaques": [
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1509,
+  "passagens": 1511,
   "destaques": [
    {
     "id": "3761373661-10570",
@@ -499,15 +499,15 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-16759",
-    "origem": "Goiânia",
-    "origem_iata": "GYN",
+    "id": "2008590742-17287",
+    "origem": "Rio de Janeiro",
+    "origem_iata": "GIG",
     "destino": "Assunção",
     "destino_iata": "ASU",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-11-28T16:18:11Z",
-    "milhas": 40000,
+    "data": "2026-12-04T15:35:35Z",
+    "milhas": 36000,
     "nivel": "bom",
     "regiao": "america-do-sul"
    },

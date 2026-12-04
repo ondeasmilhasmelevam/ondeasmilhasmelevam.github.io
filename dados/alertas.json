@@ -1,5 +1,108 @@
 [
  {
+  "id": "2008590742-17289",
+  "data": "2026-12-04T15:36:33Z",
+  "origem": "Navegantes",
+  "origem_iata": "NVT",
+  "destino": "Santiago",
+  "destino_iata": "SCL",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "35.000 milhas + Taxas",
+  "volta": "35.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2008590742-17288",
+  "data": "2026-12-04T15:35:39Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Santiago",
+  "destino_iata": "SCL",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "40.000 milhas + Taxas",
+  "volta": "40.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2008590742-17287",
+  "data": "2026-12-04T15:35:35Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Assunção",
+  "destino_iata": "ASU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "36.000 milhas + Taxas",
+  "volta": "36.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "3761373661-11110",
+  "data": "2026-12-04T15:35:28Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "11.800 milhas + Taxas",
+  "volta": "11.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
+  "id": "1290836068-8213",
+  "data": "2026-12-04T15:32:19Z",
+  "tipo": "promocao",
+  "titulo": "CLUBE LIVELO ESPECIAL COM ATÉ 40.000 PONTOS BÔNUS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Assine o Clube Livelo Especial e receba até 40.000 pontos bônus em 12 meses, com opções de pagamento mensal, anual parcelado ou à vista. Ideal para novos assinantes ou quem cancelou há mais de 1 ano.",
+  "detalhes": [
+   "5.000 pontos mensais pela assinatura do Clube Especial 5.000.",
+   "3.337 pontos extras creditados por mês durante 12 meses.",
+   "Total acumulado em 12 meses: 100.000 pontos Livelo.",
+   "Modalidades: Mensal (R$ 210/mês), Anual parcelado (R$ 199,50/mês) ou Anual à vista (R$ 2.268).",
+   "Custo do milheiro: R$ 25,20 (mensal), R$ 23,94 (anual parcelado) ou R$ 22,68 (anual à vista)."
+  ],
+  "parceiros": "Livelo",
+  "validade": "06/12/2026",
+  "links": [
+   "https://www.livelo.com.br/clube"
+  ],
+  "ate": "2026-12-06T23:59:59-03:00"
+ },
+ {
   "id": "3761373661-11109",
   "data": "2026-12-04T15:28:40Z",
   "origem": "Salvador",
