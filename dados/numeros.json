@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-04T21:46:07.326321Z",
+ "atualizado": "2026-12-04T21:52:26.088918Z",
  "dias": 30,
- "passagens": 5505,
+ "passagens": 5502,
  "promocoes": 306,
  "destinos": 190,
  "executiva": 1117,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1488,
+  "passagens": 1485,
   "destaques": [
    {
     "id": "3761373661-10719",
@@ -603,19 +603,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-10613",
-    "origem": "Curitiba",
-    "origem_iata": "CWB",
-    "destino": "Ribeirão Preto",
-    "destino_iata": "RAO",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-11-27T21:51:28Z",
-    "milhas": 3800,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-10657",
     "origem": "São José dos Campos",
     "origem_iata": "SJK",
@@ -936,6 +923,19 @@
     "cabine": "Econômica",
     "programa": "AAdvantage",
     "data": "2026-11-29T12:09:09.847081Z",
+    "milhas": 7500,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "robo-GIG-MAO-american-economy",
+    "origem": "Rio de Janeiro",
+    "origem_iata": "GIG",
+    "destino": "Manaus",
+    "destino_iata": "MAO",
+    "cabine": "Econômica",
+    "programa": "AAdvantage",
+    "data": "2026-11-30T00:19:32.703212Z",
     "milhas": 7500,
     "nivel": "",
     "regiao": "brasil"
