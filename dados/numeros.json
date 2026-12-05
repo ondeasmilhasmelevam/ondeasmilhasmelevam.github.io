@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T14:12:29.809456Z",
+ "atualizado": "2026-12-05T14:18:49.859858Z",
  "dias": 30,
  "passagens": 5438,
  "promocoes": 315,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1454,
+  "passagens": 1439,
   "destaques": [
    {
     "id": "3761373661-10719",
@@ -434,15 +434,15 @@
     "regiao": "europa"
    },
    {
-    "id": "2008590742-16745",
-    "origem": "Curitiba",
-    "origem_iata": "CWB",
+    "id": "2008590742-16955",
+    "origem": "Recife",
+    "origem_iata": "REC",
     "destino": "Amsterdã",
     "destino_iata": "AMS",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-11-28T14:12:57Z",
-    "milhas": 67748,
+    "data": "2026-12-01T20:56:39Z",
+    "milhas": 67834,
     "nivel": "muito bom",
     "regiao": "europa"
    },
