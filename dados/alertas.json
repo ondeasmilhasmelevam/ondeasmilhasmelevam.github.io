@@ -11880,25 +11880,6 @@
   "ate": "2026-12-31T23:59:59-03:00"
  },
  {
-  "id": "1290836068-8187",
-  "data": "2026-12-03T12:17:35Z",
-  "tipo": "promocao",
-  "titulo": "LIVELO & AZUL FIDELIDADE: ATÉ 100% DE BÔNUS NA TRANSFERÊNCIA ‼️ PRORROGADA ‼️",
-  "ultimo_dia": true,
-  "selo": "",
-  "resumo": "Transfira seus pontos da Livelo para o Azul Fidelidade com até 100% de bônus mais 1.000 pontos extras na primeira transferência.",
-  "detalhes": [
-   "40% a 100% de bônus conforme o tempo de Clube Azul.",
-   "+ 1.000 pontos extras na primeira transferência."
-  ],
-  "parceiros": "Livelo e Azul Fidelidade",
-  "validade": "04/12/2026",
-  "links": [
-   "https://www.voeazul.com.br/br/pt/ofertas/livelo"
-  ],
-  "ate": "2026-12-04T23:59:59-03:00"
- },
- {
   "id": "2361370250-7369",
   "data": "2026-12-03T12:10:46Z",
   "origem": "São Paulo",
@@ -12300,24 +12281,6 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "25.000 milhas + R$ 63,59 de taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "seats-smiles-GIG-EZE-eco",
-  "data": "2026-12-03T01:23:34.003199Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "American / Air Canada / Avianca",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "38.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "meses": [
