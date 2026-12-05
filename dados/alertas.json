@@ -13726,24 +13726,6 @@
   ]
  },
  {
-  "id": "3996014557-2778",
-  "data": "2026-12-02T20:16:56Z",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Navegantes",
-  "destino_iata": "NVT",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul",
-  "ida": "18.000 pontos milhas + taxas, ida e volta",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "1290836068-8181",
   "data": "2026-12-02T20:02:49Z",
   "tipo": "promocao",
