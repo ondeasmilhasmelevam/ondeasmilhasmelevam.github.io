@@ -1,5 +1,23 @@
 [
  {
+  "id": "3761373661-11138",
+  "data": "2026-12-05T00:04:48Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "9.200 milhas + R$ 35,90 de taxas",
+  "volta": "9.200 milhas + R$ 62,14 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "1290836068-8224",
   "data": "2026-12-04T23:55:56Z",
   "tipo": "promocao",
