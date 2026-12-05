@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-05T15:16:55.833993Z",
+ "atualizado": "2026-12-05T15:23:04.551148Z",
  "dias": 30,
- "passagens": 5450,
+ "passagens": 5452,
  "promocoes": 315,
  "destinos": 189,
- "executiva": 1125,
+ "executiva": 1124,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1438,
+  "passagens": 1441,
   "destaques": [
    {
     "id": "3761373661-10719",
@@ -213,6 +213,19 @@
     "regiao": "america-do-norte"
    },
    {
+    "id": "2008590742-17345",
+    "origem": "Belém",
+    "origem_iata": "BEL",
+    "destino": "Curaçao",
+    "destino_iata": "CUR",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-05T15:22:54Z",
+    "milhas": 45200,
+    "nivel": "espetacular",
+    "regiao": "caribe"
+   },
+   {
     "id": "2008590742-16895",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -248,19 +261,6 @@
     "programa": "Smiles",
     "data": "2026-12-02T19:24:59Z",
     "milhas": 59200,
-    "nivel": "espetacular",
-    "regiao": "caribe"
-   },
-   {
-    "id": "2008590742-17267",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Curaçao",
-    "destino_iata": "CUR",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-04T13:03:20Z",
-    "milhas": 59700,
     "nivel": "espetacular",
     "regiao": "caribe"
    },
