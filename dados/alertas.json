@@ -1,5 +1,160 @@
 [
  {
+  "id": "2008590742-17336",
+  "data": "2026-12-05T13:40:21Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Cidade do Panamá",
+  "destino_iata": "PTY",
+  "companhia": "Copa Airlines",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "56.600 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
+  "id": "2008590742-17335",
+  "data": "2026-12-05T13:40:17Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Barcelona",
+  "destino_iata": "BCN",
+  "companhia": "Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "132.300 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-08"
+  ]
+ },
+ {
+  "id": "3761373661-11148",
+  "data": "2026-12-05T13:40:13Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "28.500 milhas",
+  "volta": "25.800 milhas + R$ 96,78",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11147",
+  "data": "2026-12-05T13:40:09Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "LATAM Airlines",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "6.247 milhas + R$ 55,62",
+  "volta": "6.247 milhas + R$ 62,62",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "3761373661-11146",
+  "data": "2026-12-05T13:37:18Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "6.400 milhas + R$ 56,99 de taxas",
+  "volta": "7.500 milhas + R$ 62,69 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
+  "id": "3761373661-11145",
+  "data": "2026-12-05T13:36:50Z",
+  "origem": "Maceió",
+  "origem_iata": "MCZ",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "19.000 pontos + R$ 121,34",
+  "volta": "19.000 pontos + R$ 103,34",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2008590742-17334",
+  "data": "2026-12-05T13:36:41Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Lisboa",
+  "destino_iata": "LIS",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "60.492 milhas + R$ 111,74",
+  "volta": "59.306 milhas + R$ 240,74",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3761373661-11144",
+  "data": "2026-12-05T13:36:36Z",
+  "origem": "Natal",
+  "origem_iata": "NAT",
+  "destino": "Florianópolis",
+  "destino_iata": "FLN",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "13.988 milhas + R$ 48,26",
+  "volta": "13.988 milhas + R$ 56,99",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
+  "id": "3761373661-11143",
+  "data": "2026-12-05T13:36:31Z",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "10.416 milhas + R$ 49,73",
+  "volta": "10.416 milhas + R$ 35,75",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
   "id": "3761373661-11142",
   "data": "2026-12-05T13:20:14Z",
   "origem": "Belo Horizonte",
@@ -15766,25 +15921,6 @@
   "meses": [
    "2027-02",
    "2027-03"
-  ]
- },
- {
-  "id": "2008590742-17036",
-  "data": "2026-12-02T13:34:41Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "A partir de 37.000 milhas",
-  "volta": "A partir de 37.000 milhas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-08",
-   "2027-09",
-   "2027-10"
   ]
  },
  {
