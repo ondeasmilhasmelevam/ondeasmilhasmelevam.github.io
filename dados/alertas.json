@@ -14646,54 +14646,6 @@
   ]
  },
  {
-  "id": "3761373661-10926",
-  "data": "2026-12-02T17:41:39Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "8.000 milhas + R$ 35,75 de taxas",
-  "volta": "8.000 milhas + R$ 62,69 de taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2361370250-7352",
-  "data": "2026-12-02T17:41:31Z",
-  "origem": "Doha",
-  "origem_iata": "DOH",
-  "destino": "Bangkok",
-  "destino_iata": "BKK",
-  "companhia": "Qatar Airways",
-  "cabine": "Executiva",
-  "programa": "Privilege Club Qatar",
-  "ida": "50.000 AVIOS + QAR600",
-  "volta": "50.000 AVIOS + THB 5000",
-  "link_nome": "Privilege Club",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
   "id": "1290836068-8170",
   "data": "2026-12-02T14:00:34Z",
   "tipo": "promocao",
