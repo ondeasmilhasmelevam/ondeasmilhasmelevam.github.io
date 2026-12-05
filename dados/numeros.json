@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-05T18:49:28.301225Z",
+ "atualizado": "2026-12-05T18:55:38.105473Z",
  "dias": 30,
- "passagens": 5424,
+ "passagens": 5420,
  "promocoes": 313,
  "destinos": 189,
- "executiva": 1119,
+ "executiva": 1120,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -31,19 +31,6 @@
    "milhas": 16000,
    "nivel": "espetacular",
    "foto": "img/rotas/REC-MAD.jpg"
-  },
-  {
-   "id": "2008590742-14805",
-   "origem": "São Paulo",
-   "origem_iata": "GRU",
-   "destino": "Lima",
-   "destino_iata": "LIM",
-   "cabine": "Econômica",
-   "programa": "LATAM Pass",
-   "data": "2026-11-05T18:53:30Z",
-   "milhas": 20920,
-   "nivel": "espetacular",
-   "foto": "img/rotas/GRU-LIM.jpg"
   },
   {
    "id": "2008590742-14922",
@@ -83,10 +70,23 @@
    "milhas": 36600,
    "nivel": "espetacular",
    "foto": "img/rotas/MAO-SJU.jpg"
+  },
+  {
+   "id": "2008590742-17184",
+   "origem": "Fortaleza",
+   "origem_iata": "FOR",
+   "destino": "Miami",
+   "destino_iata": "MIA",
+   "cabine": "Econômica",
+   "programa": "LATAM Pass",
+   "data": "2026-12-03T19:30:00Z",
+   "milhas": 38517,
+   "nivel": "espetacular",
+   "foto": "img/rotas/FOR-MIA.jpg"
   }
  ],
  "semana": {
-  "passagens": 1427,
+  "passagens": 1428,
   "destaques": [
    {
     "id": "3761373661-10719",
