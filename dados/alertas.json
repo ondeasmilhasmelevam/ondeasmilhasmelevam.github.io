@@ -1,5 +1,23 @@
 [
  {
+  "id": "2361370250-7501",
+  "data": "2026-12-05T12:08:40Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Londres",
+  "destino_iata": "LHR",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 milhas + USD 30,70 de taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-02"
+  ]
+ },
+ {
   "id": "2361370250-7500",
   "data": "2026-12-05T11:15:49Z",
   "origem": "Manaus",
@@ -16155,204 +16173,6 @@
   "link_nome": "Flying Blue",
   "meses": [
    "2026-12"
-  ]
- },
- {
-  "id": "2008590742-17032",
-  "data": "2026-12-02T12:10:53Z",
-  "origem": "Goiânia",
-  "origem_iata": "GYN",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "37.800 milhas + Taxas",
-  "volta": "37.800 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2008590742-17031",
-  "data": "2026-12-02T12:10:43Z",
-  "origem": "Goiânia",
-  "origem_iata": "GYN",
-  "destino": "Lisboa",
-  "destino_iata": "LIS",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "77.100 milhas + Taxas",
-  "volta": "77.100 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "2008590742-17030",
-  "data": "2026-12-02T12:10:33Z",
-  "origem": "Goiânia",
-  "origem_iata": "GYN",
-  "destino": "San José",
-  "destino_iata": "SJO",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "54.100 milhas + Taxas",
-  "volta": "54.100 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2008590742-17029",
-  "data": "2026-12-02T12:10:22Z",
-  "origem": "Goiânia",
-  "origem_iata": "GYN",
-  "destino": "Santiago",
-  "destino_iata": "SCL",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "39.600 milhas + Taxas",
-  "volta": "39.600 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-10874",
-  "data": "2026-12-02T12:07:22Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Tabatinga",
-  "destino_iata": "TBT",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "24.000 milhas + Taxas",
-  "volta": "24.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17028",
-  "data": "2026-12-02T12:07:15Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "47.700 milhas + Taxas",
-  "volta": "47.700 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "3761373661-10873",
-  "data": "2026-12-02T12:07:10Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "25.900 milhas + Taxas",
-  "volta": "25.900 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-10872",
-  "data": "2026-12-02T12:07:01Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Belém",
-  "destino_iata": "BEL",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "9.000 milhas + Taxas",
-  "volta": "9.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-10"
-  ]
- },
- {
-  "id": "2361370250-7332",
-  "data": "2026-12-02T12:05:07Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Roma",
-  "destino_iata": "FCO",
-  "companhia": "LATAM",
-  "cabine": "Executiva",
-  "programa": "LATAM Pass",
-  "ida": "198.190 milhas + R$ 68,61",
-  "volta": "198.190 milhas + R$ 240,85",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03"
   ]
  },
  {
