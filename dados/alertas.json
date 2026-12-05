@@ -1,5 +1,108 @@
 [
  {
+  "id": "robo-REC-MAD-british-business",
+  "data": "2026-12-05T00:18:29.216530Z",
+  "fonte": "robo-alertas",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "British Airways",
+  "cabine": "Executiva",
+  "programa": "Executive Club",
+  "ida": "40.500 Avios + taxas",
+  "volta": "40.500 Avios + taxas",
+  "link_nome": "Executive Club",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "robo-GIG-MDZ-smiles-economy",
+  "data": "2026-12-05T00:18:29.216530Z",
+  "fonte": "robo-alertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Mendoza",
+  "destino_iata": "MDZ",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "45.000 milhas + taxas",
+  "volta": "42.000 milhas + taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "robo-LIM-MAD-american-business",
+  "data": "2026-12-05T00:18:29.216530Z",
+  "fonte": "robo-alertas",
+  "origem": "Lima",
+  "origem_iata": "LIM",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "AAdvantage",
+  "ida": "67.500 milhas + taxas",
+  "volta": "67.500 milhas + taxas",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-08"
+  ]
+ },
+ {
+  "id": "robo-GIG-FRA-aeroplan-business",
+  "data": "2026-12-05T00:18:29.216530Z",
+  "fonte": "robo-alertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Frankfurt",
+  "destino_iata": "FRA",
+  "companhia": "Air Canada",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "80.000 milhas + taxas",
+  "volta": "80.000 milhas + taxas",
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "robo-GIG-MIA-smiles-business",
+  "data": "2026-12-05T00:18:29.216530Z",
+  "fonte": "robo-alertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "GOL",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "194.000 milhas + taxas",
+  "volta": "261.000 milhas + taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
   "id": "3761373661-11138",
   "data": "2026-12-05T00:04:48Z",
   "origem": "Rio de Janeiro",
@@ -6931,27 +7034,6 @@
   ]
  },
  {
-  "id": "robo-REC-MAD-british-business",
-  "data": "2026-12-04T00:18:30.095872Z",
-  "fonte": "robo-alertas",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "British Airways",
-  "cabine": "Executiva",
-  "programa": "Executive Club",
-  "ida": "59.000 Avios + taxas",
-  "volta": "59.000 Avios + taxas",
-  "link_nome": "Executive Club",
-  "meses": [
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09"
-  ]
- },
- {
   "id": "robo-GIG-OPO-aeroplan-business",
   "data": "2026-12-04T00:18:30.095872Z",
   "fonte": "robo-alertas",
@@ -12091,11 +12173,12 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "38.000 milhas + taxas",
-  "volta": "26.000 milhas + taxas",
+  "volta": "25.000 milhas + taxas",
   "link_nome": "Smiles",
   "meses": [
    "2026-12",
    "2027-02",
+   "2027-03",
    "2027-04",
    "2027-05"
   ]
@@ -12202,6 +12285,7 @@
    "2026-12",
    "2027-02",
    "2027-03",
+   "2027-04",
    "2027-05"
   ]
  },
@@ -19360,221 +19444,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "1290836068-8166",
-  "data": "2026-12-02T00:17:44Z",
-  "tipo": "promocao",
-  "titulo": "ASSINATURA SAM'S CLUB COM BÔNUS LIVELO",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Assine o Sam’s Club por R$37/ano (Plano Club) ou R$70/ano (Plano Plus) e ganhe até 150 pontos Livelo por real gasto na anuidade, além de 1.000 pontos extras ao incluir um sócio adicional. Inclui 60% OFF na anuidade do primeiro ano.",
-  "detalhes": [
-   "Plano Club: 150 pontos Livelo por R$1 gasto na anuidade (R$37) → 5.550 pontos garantidos.",
-   "Plano Plus: 14 pontos Livelo por R$1 gasto na anuidade (R$70).",
-   "Inclusão gratuita de 1 sócio adicional → +1.000 pontos Livelo.",
-   "60% OFF na anuidade do primeiro ano (pagamento único).",
-   "Primeira compra mínima: R$300 (Plano Club) ou R$100 (Plano Plus) em até 30 dias após assinatura.",
-   "Pontos creditados em até 45 dias após cumprimento das condições."
-  ],
-  "parceiros": "Sam’s Club, Livelo",
-  "validade": "Até durar o estoque",
-  "links": [
-   "https://sejasocio.samsclub.com.br/index.php/parceria-livelo"
-  ],
-  "ate": ""
- },
- {
-  "id": "robo-EZE-BCN-smiles-economy",
-  "data": "2026-12-02T00:16:03.350965Z",
-  "fonte": "robo-alertas",
-  "origem": "Buenos Aires",
-  "origem_iata": "EZE",
-  "destino": "Barcelona",
-  "destino_iata": "BCN",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "52.000 milhas + taxas",
-  "volta": "131.000 milhas + taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "robo-GRU-CDG-flyingblue-business",
-  "data": "2026-12-02T00:16:03.350965Z",
-  "fonte": "robo-alertas",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "Air France/KLM",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "63.750 milhas + taxas",
-  "volta": "63.750 milhas + taxas",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "robo-GRU-MAD-british-business",
-  "data": "2026-12-02T00:16:03.350965Z",
-  "fonte": "robo-alertas",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "British Airways",
-  "cabine": "Executiva",
-  "programa": "Executive Club",
-  "ida": "74.000 Avios + taxas",
-  "volta": "50.500 Avios + taxas",
-  "link_nome": "Executive Club",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "robo-BOG-BCN-aeroplan-business",
-  "data": "2026-12-02T00:16:03.350965Z",
-  "fonte": "robo-alertas",
-  "origem": "Bogotá",
-  "origem_iata": "BOG",
-  "destino": "Barcelona",
-  "destino_iata": "BCN",
-  "companhia": "Air Canada",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "80.000 milhas + taxas",
-  "volta": "80.000 milhas + taxas",
-  "link_nome": "Aeroplan",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "robo-BOG-ZRH-aeroplan-business",
-  "data": "2026-12-02T00:16:03.350965Z",
-  "fonte": "robo-alertas",
-  "origem": "Bogotá",
-  "origem_iata": "BOG",
-  "destino": "Zurique",
-  "destino_iata": "ZRH",
-  "companhia": "Air Canada",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "80.000 milhas + taxas",
-  "volta": "80.000 milhas + taxas",
-  "link_nome": "Aeroplan",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09"
-  ]
- },
- {
-  "id": "robo-BOG-MAD-smiles-business",
-  "data": "2026-12-02T00:16:03.350965Z",
-  "fonte": "robo-alertas",
-  "origem": "Bogotá",
-  "origem_iata": "BOG",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "GOL",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "316.000 milhas + taxas",
-  "volta": "594.000 milhas + taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09"
-  ]
- },
- {
-  "id": "robo-BOG-BCN-smiles-economy",
-  "data": "2026-12-02T00:16:03.350965Z",
-  "fonte": "robo-alertas",
-  "origem": "Bogotá",
-  "origem_iata": "BOG",
-  "destino": "Barcelona",
-  "destino_iata": "BCN",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "74.000 milhas + taxas",
-  "volta": "125.000 milhas + taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-08",
-   "2027-09"
-  ]
- },
- {
-  "id": "robo-GIG-VCP-american-economy",
-  "data": "2026-12-02T00:16:03.350965Z",
-  "fonte": "robo-alertas",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "American Airlines",
-  "cabine": "Econômica",
-  "programa": "AAdvantage",
-  "ida": "7.500 milhas + taxas",
-  "volta": "7.500 milhas + taxas",
-  "link_nome": "AAdvantage",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
   ]
  },
  {
