@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T16:49:33.450119Z",
+ "atualizado": "2026-12-05T16:55:42.259783Z",
  "dias": 30,
  "passagens": 5452,
  "promocoes": 313,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1437,
+  "passagens": 1436,
   "destaques": [
    {
     "id": "3761373661-10719",
@@ -1136,19 +1136,6 @@
     "regiao": "outros"
    },
    {
-    "id": "2361370250-7142",
-    "origem": "Joanesburgo",
-    "origem_iata": "JNB",
-    "destino": "Doha",
-    "destino_iata": "DOH",
-    "cabine": "Executiva",
-    "programa": "Privilege Club Qatar",
-    "data": "2026-11-28T16:53:47Z",
-    "milhas": 45000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
     "id": "2361370250-7144",
     "origem": "Manaus",
     "origem_iata": "MAO",
@@ -1199,6 +1186,19 @@
     "milhas": 55000,
     "nivel": "",
     "regiao": "outros"
+   },
+   {
+    "id": "2361370250-7221",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Buenos Aires",
+    "destino_iata": "EZE",
+    "cabine": "Executiva",
+    "programa": "Azul pelo Mundo",
+    "data": "2026-11-30T12:10:08Z",
+    "milhas": 56000,
+    "nivel": "",
+    "regiao": "america-do-sul"
    }
   ]
  }
