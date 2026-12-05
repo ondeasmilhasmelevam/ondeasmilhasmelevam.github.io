@@ -1,5 +1,22 @@
 [
  {
+  "id": "3761373661-11149",
+  "data": "2026-12-05T14:12:18Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Maceió",
+  "destino_iata": "MCZ",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "29.000 milhas + Taxas",
+  "volta": "29.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-06"
+  ]
+ },
+ {
   "id": "2008590742-17337",
   "data": "2026-12-05T14:03:32Z",
   "origem": "Belém",
@@ -15399,44 +15416,6 @@
   "link_nome": "LATAM Pass",
   "meses": [
    "2027-04"
-  ]
- },
- {
-  "id": "3761373661-10900",
-  "data": "2026-12-02T14:11:21Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "23.100 milhas + Taxas",
-  "volta": "23.100 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-10899",
-  "data": "2026-12-02T14:11:18Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "37.400 milhas + Taxas",
-  "volta": "37.400 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-06"
   ]
  },
  {
