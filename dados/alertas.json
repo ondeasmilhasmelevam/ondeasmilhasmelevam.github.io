@@ -13594,23 +13594,6 @@
   ]
  },
  {
-  "id": "2008590742-17099",
-  "data": "2026-12-02T21:21:40Z",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Milão",
-  "destino_iata": "MXP",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "69.100 milhas + Taxas",
-  "volta": "70.460 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
   "id": "1290836068-8181",
   "data": "2026-12-02T20:02:49Z",
   "tipo": "promocao",
