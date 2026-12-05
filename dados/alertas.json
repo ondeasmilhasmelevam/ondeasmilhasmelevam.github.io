@@ -14721,43 +14721,6 @@
   ]
  },
  {
-  "id": "2361370250-7351",
-  "data": "2026-12-02T17:32:53Z",
-  "origem": "Toronto",
-  "origem_iata": "YYZ",
-  "destino": "Abu Dhabi",
-  "destino_iata": "AUH",
-  "companhia": "Etihad Airways",
-  "cabine": "Primeira Classe",
-  "programa": "AAdvantage",
-  "ida": "115.000 milhas + R$ 317,20",
-  "volta": "115.000 milhas + R$ 204,02",
-  "link_nome": "AAdvantage",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "3761373661-10925",
-  "data": "2026-12-02T17:28:45Z",
-  "origem": "Campina Grande",
-  "origem_iata": "CPV",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "A partir de 23.783 milhas",
-  "volta": "A partir de 23.783 milhas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-05",
-   "2027-06",
-   "2027-09"
-  ]
- },
- {
   "id": "1290836068-8170",
   "data": "2026-12-02T14:00:34Z",
   "tipo": "promocao",
