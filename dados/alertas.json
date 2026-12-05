@@ -13549,23 +13549,6 @@
   ]
  },
  {
-  "id": "3761373661-10940",
-  "data": "2026-12-02T22:01:04Z",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "7.000 milhas + R$ 62,14 de taxas",
-  "volta": "7.000 milhas + R$ 62,69 de taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "1290836068-8181",
   "data": "2026-12-02T20:02:49Z",
   "tipo": "promocao",
