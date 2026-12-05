@@ -1,5 +1,191 @@
 [
  {
+  "id": "3761373661-11173",
+  "data": "2026-12-05T23:25:52Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "5.000 milhas + R$ 132,04 Taxas",
+  "volta": "5.000 milhas + R$ 118,53 Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2008590742-17362",
+  "data": "2026-12-05T23:25:42Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Orlando",
+  "destino_iata": "MCO",
+  "companhia": "Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "89.000 milhas + Taxas",
+  "volta": "78.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3761373661-11172",
+  "data": "2026-12-05T23:25:34Z",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "10.754 milhas + BRL 54,45 Taxas",
+  "volta": "9.580 milhas + BRL 35,75 Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "3761373661-11171",
+  "data": "2026-12-05T23:25:32Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "Campo Grande",
+  "destino_iata": "CGR",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "21.400 milhas + Taxas",
+  "volta": "21.400 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11170",
+  "data": "2026-12-05T23:25:25Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Belém",
+  "destino_iata": "BEL",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "16.000 milhas + R$ 130,44 Taxas",
+  "volta": "16.000 milhas + R$ 124,35 Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11169",
+  "data": "2026-12-05T23:25:22Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "29.000 milhas + R$ 59,96 Taxas",
+  "volta": "29.000 milhas + R$ 62,69 Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11168",
+  "data": "2026-12-05T23:25:18Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "16.000 milhas + R$ 60,54 Taxas",
+  "volta": "16.000 milhas + R$ 48,63 Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11167",
+  "data": "2026-12-05T23:25:16Z",
+  "origem": "Aracaju",
+  "origem_iata": "AJU",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "8.000 pontos + R$ 60,54 Taxas",
+  "volta": "8.000 pontos + R$ 52,04 Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11166",
+  "data": "2026-12-05T23:25:14Z",
+  "origem": "Maceió",
+  "origem_iata": "MCZ",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "12.000 milhas + R$ 121,34 Taxas",
+  "volta": "12.000 milhas + R$ 105,05 Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3761373661-11165",
+  "data": "2026-12-05T23:25:12Z",
+  "origem": "Imperatriz",
+  "origem_iata": "IMP",
+  "destino": "São Luís",
+  "destino_iata": "SLZ",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "12.000 milhas + R$ 119,63 Taxas",
+  "volta": "12.000 milhas + R$ 119,63 Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "1290836068-8237",
   "data": "2026-12-05T22:26:00Z",
   "tipo": "promocao",
