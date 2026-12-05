@@ -13649,25 +13649,6 @@
   ]
  },
  {
-  "id": "2008590742-17094",
-  "data": "2026-12-02T20:38:36Z",
-  "origem": "Aracaju",
-  "origem_iata": "AJU",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "A partir de 89.700 milhas",
-  "volta": "A partir de 89.700 milhas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
   "id": "1290836068-8181",
   "data": "2026-12-02T20:02:49Z",
   "tipo": "promocao",
