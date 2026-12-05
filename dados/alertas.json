@@ -15046,49 +15046,6 @@
   ]
  },
  {
-  "id": "2008590742-17063",
-  "data": "2026-12-02T16:42:40Z",
-  "origem": "Aracaju",
-  "origem_iata": "AJU",
-  "destino": "Boston",
-  "destino_iata": "BOS",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "78.000 milhas + Taxas",
-  "volta": "78.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2008590742-17062",
-  "data": "2026-12-02T16:38:49Z",
-  "origem": "Aracaju",
-  "origem_iata": "AJU",
-  "destino": "San José",
-  "destino_iata": "SJO",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "63.000 milhas + Taxas",
-  "volta": "63.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "1290836068-8170",
   "data": "2026-12-02T14:00:34Z",
   "tipo": "promocao",
