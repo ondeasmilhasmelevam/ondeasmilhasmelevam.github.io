@@ -15323,65 +15323,6 @@
   ]
  },
  {
-  "id": "3761373661-10916",
-  "data": "2026-12-02T15:56:47Z",
-  "origem": "Belém",
-  "origem_iata": "BEL",
-  "destino": "Macapá",
-  "destino_iata": "MCP",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "3.270 milhas + Taxas",
-  "volta": "3.270 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
-  "id": "3761373661-10915",
-  "data": "2026-12-02T15:56:22Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "Navegantes",
-  "destino_iata": "NVT",
-  "companhia": "Gol Linhas Aéreas",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "A partir de 20.300 milhas",
-  "volta": "A partir de 20.300 milhas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09"
-  ]
- },
- {
-  "id": "3761373661-10914",
-  "data": "2026-12-02T15:55:01Z",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Santo Ângelo",
-  "destino_iata": "GEL",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "A partir de 5.000 milhas",
-  "volta": "A partir de 5.000 milhas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
   "id": "1290836068-8170",
   "data": "2026-12-02T14:00:34Z",
   "tipo": "promocao",
