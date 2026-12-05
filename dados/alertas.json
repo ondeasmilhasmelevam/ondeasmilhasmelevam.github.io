@@ -13668,47 +13668,6 @@
   ]
  },
  {
-  "id": "2361370250-7364",
-  "data": "2026-12-02T20:28:44Z",
-  "origem": "Seul",
-  "origem_iata": "ICN",
-  "destino": "Bangkok",
-  "destino_iata": "BKK",
-  "companhia": "Korean Air",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "66.700 milhas + R$ 150,13",
-  "volta": "66.700 milhas + R$ 233,30",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2008590742-17093",
-  "data": "2026-12-02T20:28:23Z",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "22.000 milhas + R$ 108,17 de taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "1290836068-8181",
   "data": "2026-12-02T20:02:49Z",
   "tipo": "promocao",
