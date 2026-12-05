@@ -15311,24 +15311,6 @@
   ]
  },
  {
-  "id": "2008590742-17049",
-  "data": "2026-12-02T15:28:28Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "16.900 Milhas Smiles + Taxas",
-  "volta": "33.400 Milhas Smiles + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
   "id": "1290836068-8170",
   "data": "2026-12-02T14:00:34Z",
   "tipo": "promocao",
