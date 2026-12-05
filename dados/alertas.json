@@ -1,5 +1,22 @@
 [
  {
+  "id": "2361370250-7499",
+  "data": "2026-12-05T10:39:50Z",
+  "origem": "Bangkok",
+  "origem_iata": "BKK",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Qatar Airways",
+  "cabine": "Executiva",
+  "programa": "Privilege Club Qatar",
+  "ida": "95.000 AVIOS + Taxas",
+  "volta": "95.000 AVIOS + Taxas",
+  "link_nome": "Privilege Club",
+  "meses": [
+   "2027-10"
+  ]
+ },
+ {
   "id": "2361370250-7498",
   "data": "2026-12-05T10:34:50Z",
   "origem": "Xangai",
@@ -17630,138 +17647,6 @@
   ]
  },
  {
-  "id": "2361370250-7307",
-  "data": "2026-12-02T10:43:28Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Viena",
-  "destino_iata": "VIE",
-  "companhia": "TAP Air Portugal",
-  "cabine": "Executiva",
-  "programa": "TAP Miles&Go",
-  "ida": "135.000 milhas",
-  "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2008590742-17009",
-  "data": "2026-12-02T10:43:00Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Viena",
-  "destino_iata": "VIE",
-  "companhia": "TAP Air Portugal",
-  "cabine": "Econômica",
-  "programa": "TAP Miles&Go",
-  "ida": "38.000 milhas",
-  "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2361370250-7306",
-  "data": "2026-12-02T10:40:41Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Munique",
-  "destino_iata": "MUC",
-  "companhia": "TAP Air Portugal",
-  "cabine": "Executiva",
-  "programa": "TAP Miles&Go",
-  "ida": "135.000 milhas",
-  "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2008590742-17008",
-  "data": "2026-12-02T10:40:12Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Munique",
-  "destino_iata": "MUC",
-  "companhia": "TAP Air Portugal",
-  "cabine": "Econômica",
-  "programa": "TAP Miles&Go",
-  "ida": "38.000 milhas",
-  "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2361370250-7305",
-  "data": "2026-12-02T10:37:58Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Munique",
-  "destino_iata": "MUC",
-  "companhia": "TAP Air Portugal",
-  "cabine": "Executiva",
-  "programa": "TAP Miles&Go",
-  "ida": "135.000 milhas",
-  "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-11"
-  ]
- },
- {
   "id": "seats-smiles-BSB-MIA-eco",
   "data": "2026-12-01T09:05:49.005118Z",
   "fonte": "seats.aero",
@@ -18074,24 +17959,6 @@
   ]
  },
  {
-  "id": "seats-smiles-GIG-CDG-eco",
-  "data": "2026-11-26T05:23:27.636161Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "American / Air France / Aerolíneas Argentinas",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "136.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-smiles-GRU-LHR-eco",
   "data": "2026-11-26T05:23:27.636161Z",
   "fonte": "seats.aero",
@@ -18103,6 +17970,24 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "139.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "seats-smiles-GIG-CDG-eco",
+  "data": "2026-11-26T05:23:27.636161Z",
+  "fonte": "seats.aero",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "American / Air France / Aerolíneas Argentinas",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "143.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "meses": [
@@ -18226,17 +18111,17 @@
   ]
  },
  {
-  "id": "seats-smiles-SSA-PTY-eco",
+  "id": "seats-smiles-SSA-CDG-eco",
   "data": "2026-11-24T00:18:59.188401Z",
   "fonte": "seats.aero",
   "origem": "Salvador",
   "origem_iata": "SSA",
-  "destino": "Cidade do Panamá",
-  "destino_iata": "PTY",
-  "companhia": "Avianca / Copa / GOL",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "Air France / GOL / Air Europa",
   "cabine": "Econômica",
   "programa": "Smiles",
-  "ida": "68.000 milhas + taxas",
+  "ida": "118.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "meses": [
@@ -18254,25 +18139,7 @@
   "companhia": "American / Avianca",
   "cabine": "Executiva",
   "programa": "Smiles",
-  "ida": "223.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "seats-smiles-SSA-CDG-eco",
-  "data": "2026-11-24T00:18:59.188401Z",
-  "fonte": "seats.aero",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "Air France / GOL / Air Europa",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "118.000 milhas + taxas",
+  "ida": "252.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "meses": [
@@ -18527,6 +18394,7 @@
    "2026-12",
    "2027-01",
    "2027-02",
+   "2027-03",
    "2027-05"
   ]
  },
