@@ -1,5 +1,26 @@
 [
  {
+  "id": "2361370250-7500",
+  "data": "2026-12-05T11:15:49Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Fort Lauderdale",
+  "destino_iata": "FLL",
+  "companhia": "Avianca",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "50.000 milhas + CAD 124,00 de taxas",
+  "volta": "",
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-11"
+  ]
+ },
+ {
   "id": "2361370250-7499",
   "data": "2026-12-05T10:39:50Z",
   "origem": "Bangkok",
@@ -16955,24 +16976,6 @@
   "meses": [
    "2027-03",
    "2027-04"
-  ]
- },
- {
-  "id": "2361370250-7317",
-  "data": "2026-12-02T11:16:03Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "American Airlines",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "231.500 milhas (219.800 no Clube Smiles)",
-  "volta": "",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03"
   ]
  },
  {
