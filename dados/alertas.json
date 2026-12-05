@@ -1,5 +1,22 @@
 [
  {
+  "id": "2008590742-17337",
+  "data": "2026-12-05T14:03:32Z",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Macapá",
+  "destino_iata": "MCP",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "5.300 milhas + Taxas",
+  "volta": "5.300 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
   "id": "2008590742-17336",
   "data": "2026-12-05T13:40:21Z",
   "origem": "Belo Horizonte",
@@ -15421,63 +15438,6 @@
   "meses": [
    "2027-06"
   ]
- },
- {
-  "id": "3761373661-10898",
-  "data": "2026-12-02T14:04:58Z",
-  "origem": "Uberlândia",
-  "origem_iata": "UDI",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "23.700 Milhas Smiles + Taxas",
-  "volta": "23.700 Milhas Smiles + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "3761373661-10897",
-  "data": "2026-12-02T14:04:54Z",
-  "origem": "Uberlândia",
-  "origem_iata": "UDI",
-  "destino": "Campo Grande",
-  "destino_iata": "CGR",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "21.600 Milhas Smiles + Taxas",
-  "volta": "21.600 Milhas Smiles + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "1290836068-8171",
-  "data": "2026-12-02T14:00:37Z",
-  "tipo": "promocao",
-  "titulo": "MASTERCARD SURPREENDA: GANHE PONTOS EXTRAS COM CUPOM",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Resgate pontos extras no programa Mastercard Surpreenda utilizando o código promocional.",
-  "detalhes": [
-   "Ganhe 15 pontos com o cupom DEZ26."
-  ],
-  "parceiros": "Mastercard",
-  "validade": "Até durar o estoque",
-  "links": [
-   "https://surpreenda.naotempreco.com.br/codigo-promocional"
-  ],
-  "ate": ""
  },
  {
   "id": "1290836068-8170",
