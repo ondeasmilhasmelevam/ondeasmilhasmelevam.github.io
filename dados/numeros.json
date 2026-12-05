@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-05T21:01:30.270750Z",
+ "atualizado": "2026-12-05T21:07:40.355283Z",
  "dias": 30,
- "passagens": 5401,
+ "passagens": 5404,
  "promocoes": 313,
  "destinos": 188,
  "executiva": 1116,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1423,
+  "passagens": 1425,
   "destaques": [
    {
     "id": "3761373661-10719",
@@ -603,6 +603,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "3761373661-11163",
+    "origem": "Ribeirão Preto",
+    "origem_iata": "RAO",
+    "destino": "Brasília",
+    "destino_iata": "BSB",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-05T21:05:40Z",
+    "milhas": 3781,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-10718",
     "origem": "Foz do Iguaçu",
     "origem_iata": "IGU",
@@ -640,19 +653,6 @@
     "milhas": 5000,
     "nivel": "",
     "regiao": "outros"
-   },
-   {
-    "id": "3761373661-10861",
-    "origem": "Ribeirão Preto",
-    "origem_iata": "RAO",
-    "destino": "Brasília",
-    "destino_iata": "BSB",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-02T11:23:12Z",
-    "milhas": 5310,
-    "nivel": "",
-    "regiao": "brasil"
    },
    {
     "id": "3761373661-10860",
