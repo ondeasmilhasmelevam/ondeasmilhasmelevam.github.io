@@ -1,5 +1,141 @@
 [
  {
+  "id": "2008590742-17331",
+  "data": "2026-12-05T12:24:01Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Barcelona",
+  "destino_iata": "BCN",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "68.880 milhas + Taxas",
+  "volta": "71.170 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "1290836068-8230",
+  "data": "2026-12-05T12:23:24Z",
+  "tipo": "promocao",
+  "titulo": "IHG ONE REWARDS: COMPRE PONTOS COM ATÉ 100% DE BÔNUS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Compre pontos IHG One Rewards e ganhe até 100% de bônus promocional, atingindo um custo de milheiro a partir de US$ 5,00 (~ R$ 27,72).",
+  "detalhes": [
+   "80% de bônus na compra a partir de 5.000 pontos",
+   "90% de bônus na compra a partir de 10.000 pontos",
+   "100% de bônus na compra a partir de 30.000 pontos"
+  ],
+  "parceiros": "IHG One Rewards",
+  "validade": "11/12/2026",
+  "links": [
+   "https://storefront.points.com/IHG-rewards-club/en-US/buy"
+  ],
+  "ate": "2026-12-11T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8229",
+  "data": "2026-12-05T12:23:21Z",
+  "tipo": "promocao",
+  "titulo": "CLUBE SMILES: UPGRADE DE PLANO COM 30% OFF POR 12 MESES",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Faça upgrade de plano no Clube Smiles e receba 30% de desconto no valor da mensalidade durante 12 meses.",
+  "detalhes": [
+   "30% OFF por 12 meses nos upgrades para os planos 2.000, 5.000, 7.000 e 10.000"
+  ],
+  "parceiros": "Smiles",
+  "validade": "07/12/2026",
+  "links": [
+   "https://www.smiles.com.br/portal/campanhas/upgrade-20261121"
+  ],
+  "ate": "2026-12-07T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8228",
+  "data": "2026-12-05T12:23:18Z",
+  "tipo": "promocao",
+  "titulo": "TRANSFIRA PONTOS C6 BANK PARA O AZUL FIDELIDADE COM ATÉ 100% DE BÔNUS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Transfira seus pontos Átomos do C6 Bank para o Azul Fidelidade e receba de 40% a 100% de bônus de acordo com seu plano e tempo de clube.",
+  "detalhes": [
+   "40% de bônus: Demais clientes Azul Fidelidade",
+   "70% de bônus: Assinantes do Clube Azul",
+   "75% a 100% de bônus: Conforme tempo de permanência no Clube Azul"
+  ],
+  "parceiros": "C6 Bank, Azul Fidelidade",
+  "validade": "07/12/2026",
+  "links": [
+   "https://www.voeazul.com.br/br/pt/ofertas/c6"
+  ],
+  "ate": "2026-12-07T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8227",
+  "data": "2026-12-05T12:23:15Z",
+  "tipo": "promocao",
+  "titulo": "COMPRA DE PONTOS LIVELO: ATÉ 56% OFF + 3% ADICIONAL NO PIX",
+  "ultimo_dia": true,
+  "selo": "Milheiro Normal",
+  "resumo": "Assinantes do Clube Livelo compram pontos para si ou para amigos com 56% de desconto e 3% off adicional no pagamento via Pix.",
+  "detalhes": [
+   "56% OFF na compra de pontos para você ou para um amigo",
+   "3% OFF adicional sobre o valor com desconto para pagamentos via Pix",
+   "Limite de compra de até 300.000 pontos em um período de 30 dias"
+  ],
+  "parceiros": "Livelo",
+  "validade": "06/12/2026",
+  "links": [
+   "https://www.livelo.com.br/compra-de-pontos/produto/LIVCompraDePontos"
+  ],
+  "ate": "2026-12-06T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8226",
+  "data": "2026-12-05T12:23:11Z",
+  "tipo": "promocao",
+  "titulo": "ADESÃO CLUBE LIVELO ESPECIAL: ACUMULE 100.000 PONTOS EM 12 MESES",
+  "ultimo_dia": true,
+  "selo": "",
+  "resumo": "Assine o Clube Livelo Especial 5.000 nas modalidades mensal ou anual e receba até 100.000 pontos em 12 meses .",
+  "detalhes": [
+   "100.000 pontos em 12 meses",
+   "Crédito de 3.337 pontos extras por mês durante 12 meses",
+   "Válido nas modalidades mensal, anual parcelado e anual à vista"
+  ],
+  "parceiros": "Livelo",
+  "validade": "06/12/2026",
+  "links": [
+   "https://www.livelo.com.br/adesao-promo-CDC16773"
+  ],
+  "ate": "2026-12-06T23:59:59-03:00"
+ },
+ {
+  "id": "2361370250-7502",
+  "data": "2026-12-05T12:20:40Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 milhas + USD 12,20 de taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "2361370250-7501",
   "data": "2026-12-05T12:08:40Z",
   "origem": "São Paulo",
@@ -2834,26 +2970,6 @@
   ]
  },
  {
-  "id": "1290836068-8210",
-  "data": "2026-12-04T14:01:06Z",
-  "tipo": "promocao",
-  "titulo": "COMPRA DE PONTOS LIVELO COM 56% DE DESCONTO",
-  "ultimo_dia": false,
-  "selo": "Milheiro Normal",
-  "resumo": "Assinantes do Clube Livelo podem comprar pontos com até 56% de desconto, mais 3% adicional ao pagar via Pix. O milheiro sai por R$ 29,88 com os descontos aplicados.",
-  "detalhes": [
-   "Desconto de 56% para assinantes do Clube Livelo na compra de pontos.",
-   "Desconto adicional de 3% ao pagar via Pix.",
-   "Milheiro por R$ 29,88 (com descontos)."
-  ],
-  "parceiros": "Livelo",
-  "validade": "06/12/2026",
-  "links": [
-   "https://www.livelo.com.br/compra-de-pontos/produto/LIVCompraDePontos"
-  ],
-  "ate": "2026-12-06T23:59:59-03:00"
- },
- {
   "id": "3761373661-11090",
   "data": "2026-12-04T13:59:06Z",
   "origem": "Aracaju",
@@ -3203,28 +3319,6 @@
    "2027-03",
    "2027-04"
   ]
- },
- {
-  "id": "1290836068-8209",
-  "data": "2026-12-04T13:18:22Z",
-  "tipo": "promocao",
-  "titulo": "TRANSFIRA PONTOS C6 BANK PARA AZUL FIDELIDADE COM BÔNUS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Transfira pontos do programa Átomos (C6 Bank) para Azul Fidelidade com bônus de até 100% para assinantes do Clube Azul há mais de 5 anos. Bônus de 70% para assinantes do Clube Azul e 40% para não assinantes.",
-  "detalhes": [
-   "Bônus de até 100% para assinantes do Clube Azul há mais de 5 anos (com limite de 100.000 pontos/ano).",
-   "Bônus de 70% para assinantes do Clube Azul Fidelidade.",
-   "Bônus de 40% para não assinantes dos Clubes.",
-   "Bônus adicional por tempo de adesão ao Clube Azul: +5% (6 a 35 meses), +10% (36 a 59 meses), +20% .",
-   "Bônus adicional limitado a 100.000 pontos por ano."
-  ],
-  "parceiros": "C6 Bank, Azul Fidelidade",
-  "validade": "07/12/2026",
-  "links": [
-   "https://www.voeazul.com.br/br/pt/ofertas/c6"
-  ],
-  "ate": "2026-12-07T23:59:59-03:00"
  },
  {
   "id": "2008590742-17268",
