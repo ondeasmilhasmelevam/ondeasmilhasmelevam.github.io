@@ -7260,24 +7260,6 @@
   ]
  },
  {
-  "id": "seats-smiles-FOR-MVD-eco",
-  "data": "2026-12-04T00:13:55.091369Z",
-  "fonte": "seats.aero",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Montevidéu",
-  "destino_iata": "MVD",
-  "companhia": "Avianca / GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "37.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "3761373661-11043",
   "data": "2026-12-04T00:00:44Z",
   "origem": "Belo Horizonte",
