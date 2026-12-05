@@ -13615,40 +13615,6 @@
   ]
  },
  {
-  "id": "2008590742-17096",
-  "data": "2026-12-02T20:54:12Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Zaventem",
-  "destino_iata": "BRU",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "56.490 milhas + Taxas",
-  "volta": "67.820 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
-  "id": "2008590742-17095",
-  "data": "2026-12-02T20:50:24Z",
-  "origem": "Goiânia",
-  "origem_iata": "GYN",
-  "destino": "Montevidéu",
-  "destino_iata": "MVD",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "48.000 Milhas + Taxas",
-  "volta": "48.000 Milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "1290836068-8181",
   "data": "2026-12-02T20:02:49Z",
   "tipo": "promocao",
