@@ -13744,33 +13744,6 @@
   ]
  },
  {
-  "id": "2361370250-7363",
-  "data": "2026-12-02T20:03:13Z",
-  "origem": "Joanesburgo",
-  "origem_iata": "JNB",
-  "destino": "Perth",
-  "destino_iata": "PER",
-  "companhia": "South African Airways",
-  "cabine": "Executiva",
-  "programa": "TAP Miles&Go",
-  "ida": "115.000 milhas + R$ 1984,58",
-  "volta": "115.000 milhas + R$ 2056,80",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
   "id": "1290836068-8181",
   "data": "2026-12-02T20:02:49Z",
   "tipo": "promocao",
