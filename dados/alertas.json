@@ -1,5 +1,26 @@
 [
  {
+  "id": "3761373661-11140",
+  "data": "2026-12-05T06:49:54Z",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "São José do Rio Preto",
+  "destino_iata": "SJP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "7.000 milhas + R$ 33,44 de taxas",
+  "volta": "7.000 milhas + R$ 37,13 de taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "2008590742-17330",
   "data": "2026-12-05T05:32:40Z",
   "origem": "Rio de Janeiro",
