@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T18:24:31.857434Z",
+ "atualizado": "2026-12-05T18:30:50.460445Z",
  "dias": 30,
  "passagens": 5425,
  "promocoes": 313,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1433,
+  "passagens": 1427,
   "destaques": [
    {
     "id": "3761373661-10719",
@@ -291,19 +291,6 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-16767",
-    "origem": "Florianópolis",
-    "origem_iata": "FLN",
-    "destino": "Buenos Aires",
-    "destino_iata": "EZE",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-11-28T18:27:38Z",
-    "milhas": 14435,
-    "nivel": "muito bom",
-    "regiao": "america-do-sul"
-   },
-   {
     "id": "2008590742-16917",
     "origem": "Manaus",
     "origem_iata": "MAO",
@@ -325,6 +312,19 @@
     "cabine": "Econômica",
     "programa": "Smiles",
     "data": "2026-11-29T20:32:01Z",
+    "milhas": 22000,
+    "nivel": "muito bom",
+    "regiao": "america-do-sul"
+   },
+   {
+    "id": "2008590742-16796",
+    "origem": "Florianópolis",
+    "origem_iata": "FLN",
+    "destino": "Buenos Aires",
+    "destino_iata": "EZE",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-11-29T20:31:59Z",
     "milhas": 22000,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
@@ -603,19 +603,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-10657",
-    "origem": "São José dos Campos",
-    "origem_iata": "SJK",
-    "destino": "Rio de Janeiro",
-    "destino_iata": "GIG",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-11-28T18:29:02Z",
-    "milhas": 4400,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
     "id": "3761373661-10718",
     "origem": "Foz do Iguaçu",
     "origem_iata": "IGU",
@@ -716,6 +703,19 @@
     "programa": "Azul Fidelidade",
     "data": "2026-12-03T17:46:16Z",
     "milhas": 6000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11147",
+    "origem": "Salvador",
+    "origem_iata": "SSA",
+    "destino": "Rio de Janeiro",
+    "destino_iata": "GIG",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-05T13:40:09Z",
+    "milhas": 6247,
     "nivel": "",
     "regiao": "brasil"
    },
