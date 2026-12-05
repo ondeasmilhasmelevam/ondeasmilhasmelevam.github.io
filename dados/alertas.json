@@ -16538,68 +16538,6 @@
   ]
  },
  {
-  "id": "2361370250-7328",
-  "data": "2026-12-02T11:49:12Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Cidade do Cabo",
-  "destino_iata": "CPT",
-  "companhia": "South African Airways",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "188.100 milhas + R$ 108,61",
-  "volta": "188.100 milhas + R$ 225,00",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-03",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2361370250-7327",
-  "data": "2026-12-02T11:49:03Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Cidade do Panamá",
-  "destino_iata": "PTY",
-  "companhia": "Copa Airlines",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "66.500 milhas (63.200 no Clube Smiles)",
-  "volta": "",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2361370250-7326",
-  "data": "2026-12-02T11:46:05Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Bogotá",
-  "destino_iata": "BOG",
-  "companhia": "GOL + Avianca",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "219.200 milhas (208.200 no Clube Smiles)",
-  "volta": "",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-smiles-BSB-MIA-eco",
   "data": "2026-12-01T09:05:49.005118Z",
   "fonte": "seats.aero",
