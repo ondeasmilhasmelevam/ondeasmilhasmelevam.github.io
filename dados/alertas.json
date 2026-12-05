@@ -16479,65 +16479,6 @@
   ]
  },
  {
-  "id": "2008590742-17024",
-  "data": "2026-12-02T11:52:06Z",
-  "origem": "Vitória",
-  "origem_iata": "VIX",
-  "destino": "Santiago",
-  "destino_iata": "SCL",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "39.400 milhas + Taxas",
-  "volta": "39.400 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-10869",
-  "data": "2026-12-02T11:52:04Z",
-  "origem": "Vitória",
-  "origem_iata": "VIX",
-  "destino": "Navegantes",
-  "destino_iata": "NVT",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "14.200 milhas + Taxas",
-  "volta": "14.200 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "3761373661-10868",
-  "data": "2026-12-02T11:52:00Z",
-  "origem": "Vitória",
-  "origem_iata": "VIX",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "14.000 milhas + Taxas",
-  "volta": "14.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
   "id": "seats-smiles-BSB-MIA-eco",
   "data": "2026-12-01T09:05:49.005118Z",
   "fonte": "seats.aero",
