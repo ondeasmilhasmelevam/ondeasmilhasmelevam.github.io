@@ -16704,60 +16704,6 @@
   ]
  },
  {
-  "id": "2361370250-7323",
-  "data": "2026-12-02T11:37:49Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Amsterdã",
-  "destino_iata": "AMS",
-  "companhia": "Air France + KLM",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "589.200 milhas (559.700 no Clube Smiles)",
-  "volta": "651.300 milhas (618.700 no Clube Smiles)",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2026-12",
-   "2027-02"
-  ]
- },
- {
-  "id": "2361370250-7322",
-  "data": "2026-12-02T11:35:10Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "Copa Airlines",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "142.000 milhas (134.800 no Clube Smiles)",
-  "volta": "122.000 milhas (116.000 no Clube Smiles)",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2026-12",
-   "2027-05"
-  ]
- },
- {
-  "id": "3761373661-10865",
-  "data": "2026-12-02T11:34:57Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "São Luís",
-  "destino_iata": "SLZ",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "A partir de 11.200 milhas",
-  "volta": "A partir de 11.200 milhas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "seats-smiles-BSB-MIA-eco",
   "data": "2026-12-01T09:05:49.005118Z",
   "fonte": "seats.aero",

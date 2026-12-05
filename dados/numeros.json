@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-05T11:32:56.902108Z",
+ "atualizado": "2026-12-05T11:39:16.907769Z",
  "dias": 30,
- "passagens": 5484,
+ "passagens": 5482,
  "promocoes": 310,
  "destinos": 189,
  "executiva": 1125,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1448,
+  "passagens": 1447,
   "destaques": [
    {
     "id": "3761373661-10719",
@@ -1149,14 +1149,14 @@
     "regiao": "outros"
    },
    {
-    "id": "2361370250-7137",
-    "origem": "Belo Horizonte",
-    "origem_iata": "CNF",
+    "id": "2361370250-7144",
+    "origem": "Manaus",
+    "origem_iata": "MAO",
     "destino": "Fort Lauderdale",
     "destino_iata": "FLL",
     "cabine": "Executiva",
     "programa": "Aeroplan",
-    "data": "2026-11-28T11:35:02Z",
+    "data": "2026-11-28T19:27:58Z",
     "milhas": 50000,
     "nivel": "",
     "regiao": "outros"
