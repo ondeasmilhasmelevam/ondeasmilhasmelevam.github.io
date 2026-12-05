@@ -7220,7 +7220,9 @@
   "volta": "",
   "link_nome": "Azul Fidelidade",
   "meses": [
-   "2027-08"
+   "2027-03",
+   "2027-08",
+   "2027-09"
   ]
  },
  {
@@ -7249,7 +7251,7 @@
   "origem_iata": "FLN",
   "destino": "Buenos Aires",
   "destino_iata": "EZE",
-  "companhia": "GOL",
+  "companhia": "Avianca / GOL",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "32.000 milhas + taxas",
@@ -19703,26 +19705,6 @@
   ]
  },
  {
-  "id": "seats-azul-VCP-MAD-eco",
-  "data": "2026-11-28T00:50:48.716838Z",
-  "fonte": "seats.aero",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "90.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2026-12",
-   "2027-03",
-   "2027-07"
-  ]
- },
- {
   "id": "seats-smiles-BEL-MIA-exe",
   "data": "2026-11-28T00:50:48.716838Z",
   "fonte": "seats.aero",
@@ -19738,6 +19720,25 @@
   "link_nome": "Smiles",
   "meses": [
    "2026-12"
+  ]
+ },
+ {
+  "id": "seats-azul-VCP-MAD-eco",
+  "data": "2026-11-28T00:50:48.716838Z",
+  "fonte": "seats.aero",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "145.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-03",
+   "2027-07"
   ]
  },
  {
@@ -19766,7 +19767,7 @@
   "origem_iata": "GRU",
   "destino": "Barcelona",
   "destino_iata": "BCN",
-  "companhia": "Air France / Royal Air Maroc / Avianca",
+  "companhia": "Air France / Aerolíneas Argentinas / Royal Air Maroc",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "140.000 milhas + taxas",
@@ -20116,7 +20117,7 @@
   "origem_iata": "FOR",
   "destino": "Paris",
   "destino_iata": "CDG",
-  "companhia": "Air France / Iberia",
+  "companhia": "Air France / GOL / Iberia",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "105.000 milhas + taxas",
@@ -20306,6 +20307,7 @@
    "2027-02",
    "2027-03",
    "2027-04",
+   "2027-05",
    "2027-06"
   ]
  },
