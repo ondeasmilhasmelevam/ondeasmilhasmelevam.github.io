@@ -1,5 +1,42 @@
 [
  {
+  "id": "3761373661-11157",
+  "data": "2026-12-05T15:00:53Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "7.600 milhas + Taxas",
+  "volta": "9.300 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
+  "id": "3761373661-11156",
+  "data": "2026-12-05T15:00:26Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "15.300 milhas + Taxas",
+  "volta": "15.300 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "3761373661-11155",
   "data": "2026-12-05T14:50:02Z",
   "origem": "Palmas",
@@ -15311,26 +15348,6 @@
   "link_nome": "Azul Fidelidade",
   "meses": [
    "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17046",
-  "data": "2026-12-02T15:02:12Z",
-  "origem": "Maceió",
-  "origem_iata": "MCZ",
-  "destino": "Cuiabá",
-  "destino_iata": "CGB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "24.300 milhas + Taxas",
-  "volta": "24.300 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
    "2027-03",
    "2027-04",
    "2027-05",
