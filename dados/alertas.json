@@ -14888,23 +14888,6 @@
   "ate": ""
  },
  {
-  "id": "2361370250-7350",
-  "data": "2026-12-02T17:20:40Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Amsterdã",
-  "destino_iata": "AMS",
-  "companhia": "KLM",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "63.750 milhas + USD 12,30 de taxas",
-  "volta": "",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "1290836068-8170",
   "data": "2026-12-02T14:00:34Z",
   "tipo": "promocao",
