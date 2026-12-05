@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-05T15:29:26.580201Z",
+ "atualizado": "2026-12-05T15:35:42.870866Z",
  "dias": 30,
- "passagens": 5451,
+ "passagens": 5453,
  "promocoes": 315,
  "destinos": 189,
  "executiva": 1124,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1439,
+  "passagens": 1440,
   "destaques": [
    {
     "id": "3761373661-10719",
@@ -486,15 +486,15 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-16773",
-    "origem": "Porto Alegre",
-    "origem_iata": "POA",
+    "id": "2008590742-17347",
+    "origem": "Curitiba",
+    "origem_iata": "CWB",
     "destino": "Santa Cruz de La Sierra",
     "destino_iata": "VVI",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-11-29T14:34:14Z",
-    "milhas": 36000,
+    "data": "2026-12-05T15:32:47Z",
+    "milhas": 33500,
     "nivel": "bom",
     "regiao": "america-do-sul"
    },

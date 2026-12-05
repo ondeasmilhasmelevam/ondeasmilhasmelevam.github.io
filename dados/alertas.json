@@ -1,5 +1,40 @@
 [
  {
+  "id": "2008590742-17347",
+  "data": "2026-12-05T15:32:47Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Santa Cruz de La Sierra",
+  "destino_iata": "VVI",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "33.500 milhas + Taxas",
+  "volta": "36.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2008590742-17346",
+  "data": "2026-12-05T15:29:49Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "37.000 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
   "id": "2008590742-17345",
   "data": "2026-12-05T15:22:54Z",
   "origem": "Belém",
@@ -15288,26 +15323,6 @@
   "link_nome": "Smiles",
   "meses": [
    "2027-04"
-  ]
- },
- {
-  "id": "2008590742-17050",
-  "data": "2026-12-02T15:35:09Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Juazeiro do Norte",
-  "destino_iata": "JDO",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "3.330 milhas + Taxas",
-  "volta": "3.330 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
   ]
  },
  {
