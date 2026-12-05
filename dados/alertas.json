@@ -1,5 +1,41 @@
 [
  {
+  "id": "seats-smiles-GRU-JFK-exe",
+  "data": "2026-12-05T15:53:20.153802Z",
+  "fonte": "seats.aero",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Nova York",
+  "destino_iata": "JFK",
+  "companhia": "American / Avianca",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "248.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "2008590742-17350",
+  "data": "2026-12-05T15:48:48Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Goiânia",
+  "destino_iata": "GYN",
+  "companhia": "GOL + parceira",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "16.200 milhas + Taxas",
+  "volta": "16.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "2008590742-17349",
   "data": "2026-12-05T15:38:09Z",
   "origem": "Manaus",
@@ -15838,24 +15874,6 @@
   "cabine": "Executiva",
   "programa": "Smiles",
   "ida": "194.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "seats-smiles-GRU-JFK-exe",
-  "data": "2026-11-21T15:39:52.976192Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Nova York",
-  "destino_iata": "JFK",
-  "companhia": "American / Avianca",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "248.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "meses": [
