@@ -13709,23 +13709,6 @@
   ]
  },
  {
-  "id": "3996014557-2782",
-  "data": "2026-12-02T20:18:14Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "San José",
-  "destino_iata": "SJO",
-  "companhia": "LatamPass",
-  "cabine": "Econômica",
-  "programa": "LatamPass",
-  "ida": "44.000 pontos milhas o trecho + taxas",
-  "volta": "",
-  "link_nome": "LatamPass",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
   "id": "1290836068-8181",
   "data": "2026-12-02T20:02:49Z",
   "tipo": "promocao",
