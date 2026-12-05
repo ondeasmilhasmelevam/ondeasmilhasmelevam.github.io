@@ -13922,25 +13922,6 @@
   ]
  },
  {
-  "id": "2008590742-17089",
-  "data": "2026-12-02T19:24:59Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Aruba",
-  "destino_iata": "AUA",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "59.200 milhas + Taxas",
-  "volta": "59.200 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
   "id": "1290836068-8180",
   "data": "2026-12-02T18:38:40Z",
   "tipo": "promocao",
