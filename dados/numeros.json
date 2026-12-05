@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-05T14:31:18.602341Z",
+ "atualizado": "2026-12-05T14:37:38.294304Z",
  "dias": 30,
- "passagens": 5442,
+ "passagens": 5444,
  "promocoes": 315,
  "destinos": 189,
  "executiva": 1126,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1443,
+  "passagens": 1444,
   "destaques": [
    {
     "id": "3761373661-10719",
@@ -759,14 +759,14 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-10639",
+    "id": "3761373661-10810",
     "origem": "São Paulo",
     "origem_iata": "GRU",
     "destino": "Florianópolis",
     "destino_iata": "FLN",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-11-28T14:37:01Z",
+    "data": "2026-11-30T20:21:00Z",
     "milhas": 6800,
     "nivel": "",
     "regiao": "brasil"
