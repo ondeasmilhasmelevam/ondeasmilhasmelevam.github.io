@@ -1,5 +1,42 @@
 [
  {
+  "id": "2008590742-17349",
+  "data": "2026-12-05T15:38:09Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Orlando",
+  "destino_iata": "MCO",
+  "companhia": "Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "46.700 milhas + Taxas",
+  "volta": "46.700 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-09"
+  ]
+ },
+ {
+  "id": "2008590742-17348",
+  "data": "2026-12-05T15:35:49Z",
+  "origem": "Maceió",
+  "origem_iata": "MCZ",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "40.500 milhas + Taxas",
+  "volta": "41.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08"
+  ]
+ },
+ {
   "id": "2008590742-17347",
   "data": "2026-12-05T15:32:47Z",
   "origem": "Curitiba",
@@ -15306,23 +15343,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17051",
-  "data": "2026-12-02T15:36:11Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "San Andrés",
-  "destino_iata": "ADZ",
-  "companhia": "Copa Airlines + Avianca",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "41.900 milhas + Taxas",
-  "volta": "36.400 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04"
   ]
  },
  {
