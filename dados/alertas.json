@@ -19556,23 +19556,6 @@
   ]
  },
  {
-  "id": "2361370250-7263",
-  "data": "2026-12-02T01:08:38Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Orlando",
-  "destino_iata": "MCO",
-  "companhia": "Azul",
-  "cabine": "Executiva",
-  "programa": "Azul Fidelidade",
-  "ida": "300.000 milhas + R$ 301,30 de taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-smiles-BSB-MIA-eco",
   "data": "2026-12-01T09:05:49.005118Z",
   "fonte": "seats.aero",
