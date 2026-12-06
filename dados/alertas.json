@@ -1,5 +1,22 @@
 [
  {
+  "id": "3761373661-11184",
+  "data": "2026-12-06T14:52:44Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "13.410 milhas + Taxas",
+  "volta": "11.220 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
   "id": "2008590742-17422",
   "data": "2026-12-06T14:51:46Z",
   "origem": "Campo Grande",
@@ -14666,7 +14683,7 @@
   "companhia": "American / Avianca / GOL",
   "cabine": "Econômica",
   "programa": "Smiles",
-  "ida": "33.000 milhas + taxas",
+  "ida": "34.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "meses": [
