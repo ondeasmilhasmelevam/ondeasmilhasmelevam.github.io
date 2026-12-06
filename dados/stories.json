@@ -506,8 +506,10 @@
   "2008590742-17344"
  ],
  "ultimo_em": "2026-12-05T22:30:37.888141+00:00",
- "ultimo_tipo": "passagem",
- "lotes_stories": [],
+ "ultimo_tipo": "promocao",
+ "lotes_stories": [
+  "08:00"
+ ],
  "horarios_feed": [],
  "feed_usados": [],
  "reel_promo_dia": "2026-12-05",
