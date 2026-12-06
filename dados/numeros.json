@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-06T14:07:31.617805Z",
+ "atualizado": "2026-12-06T14:13:52.262495Z",
  "dias": 30,
- "passagens": 5297,
+ "passagens": 5295,
  "promocoes": 313,
  "destinos": 188,
  "executiva": 1107,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1488,
+  "passagens": 1489,
   "destaques": [
    {
     "id": "3761373661-10719",
@@ -707,6 +707,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "3761373661-11180",
+    "origem": "Curitiba",
+    "origem_iata": "CWB",
+    "destino": "Foz do Iguaçu",
+    "destino_iata": "IGU",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-06T14:12:33Z",
+    "milhas": 6000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-11147",
     "origem": "Salvador",
     "origem_iata": "SSA",
@@ -926,19 +939,6 @@
     "milhas": 8000,
     "nivel": "",
     "regiao": "outros"
-   },
-   {
-    "id": "3761373661-11109",
-    "origem": "Salvador",
-    "origem_iata": "SSA",
-    "destino": "Barreiras",
-    "destino_iata": "BRA",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-04T15:28:40Z",
-    "milhas": 8000,
-    "nivel": "",
-    "regiao": "brasil"
    },
    {
     "id": "2361370250-7218",
