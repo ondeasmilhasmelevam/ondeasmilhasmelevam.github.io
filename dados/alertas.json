@@ -13334,68 +13334,6 @@
   ]
  },
  {
-  "id": "2008590742-17160",
-  "data": "2026-12-03T18:06:22Z",
-  "origem": "São Luís",
-  "origem_iata": "SLZ",
-  "destino": "Punta Cana",
-  "destino_iata": "PUJ",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "75.000 milhas + Taxas",
-  "volta": "75.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-08",
-   "2027-09"
-  ]
- },
- {
-  "id": "2008590742-17159",
-  "data": "2026-12-03T18:04:29Z",
-  "origem": "São Luís",
-  "origem_iata": "SLZ",
-  "destino": "Cidade do Cabo",
-  "destino_iata": "CPT",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "90.000 milhas LATAM Pass + Taxas",
-  "volta": "90.000 milhas LATAM Pass + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "2008590742-17158",
-  "data": "2026-12-03T18:04:24Z",
-  "origem": "São Luís",
-  "origem_iata": "SLZ",
-  "destino": "Bogotá",
-  "destino_iata": "BOG",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "81.000 milhas LATAM Pass + Taxas",
-  "volta": "81.000 milhas LATAM Pass + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "1290836068-8195",
   "data": "2026-12-03T13:29:12Z",
   "tipo": "promocao",
