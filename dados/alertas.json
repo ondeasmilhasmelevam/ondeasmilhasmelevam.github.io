@@ -15157,51 +15157,6 @@
   "ate": ""
  },
  {
-  "id": "3761373661-10973",
-  "data": "2026-12-03T13:28:44Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "A partir de 9.000 milhas",
-  "volta": "A partir de 9.000 milhas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
-  "id": "2361370250-7374",
-  "data": "2026-12-03T13:23:53Z",
-  "origem": "Belém",
-  "origem_iata": "BEL",
-  "destino": "Fort Lauderdale",
-  "destino_iata": "FLL",
-  "companhia": "Avianca",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "50.000 milhas + CAD 123,70 de taxas",
-  "volta": "",
-  "link_nome": "Aeroplan",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
   "id": "1290836068-8189",
   "data": "2026-12-03T12:17:41Z",
   "tipo": "promocao",
