@@ -1,5 +1,41 @@
 [
  {
+  "id": "2361370250-7556",
+  "data": "2026-12-06T11:33:50Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "569.700 milhas (541.200 no Clube Smiles)",
+  "volta": "593.700 milhas (564.000 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-02",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "2008590742-17417",
+  "data": "2026-12-06T11:31:31Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "Air France",
+  "cabine": "Econômica",
+  "programa": "GOL Smiles",
+  "ida": "112.500 milhas (107.000 no Clube Smiles)",
+  "volta": "",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-07"
+  ]
+ },
+ {
   "id": "2361370250-7555",
   "data": "2026-12-06T11:28:10Z",
   "origem": "Brasília",
