@@ -1,5 +1,28 @@
 [
  {
+  "id": "2008590742-17442",
+  "data": "2026-12-06T16:59:47Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Bogotá",
+  "destino_iata": "BOG",
+  "companhia": "Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "18.400 milhas + Taxas",
+  "volta": "18.400 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
   "id": "2008590742-17441",
   "data": "2026-12-06T16:45:02Z",
   "origem": "Manaus",
