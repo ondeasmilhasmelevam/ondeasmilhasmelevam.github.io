@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-06T16:08:07.223700Z",
+ "atualizado": "2026-12-06T16:14:24.249857Z",
  "dias": 30,
- "passagens": 5317,
+ "passagens": 5320,
  "promocoes": 311,
  "destinos": 187,
  "executiva": 1108,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1494,
+  "passagens": 1496,
   "destaques": [
    {
     "id": "3761373661-10719",
@@ -551,6 +551,19 @@
     "regiao": "europa"
    },
    {
+    "id": "2008590742-17434",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Washington",
+    "destino_iata": "IAD",
+    "cabine": "Econômica",
+    "programa": "Azul pelo Mundo",
+    "data": "2026-12-06T16:10:44Z",
+    "milhas": 88500,
+    "nivel": "bom",
+    "regiao": "america-do-norte"
+   },
+   {
     "id": "3761373661-10719",
     "origem": "Curitiba",
     "origem_iata": "CWB",
@@ -926,19 +939,6 @@
     "milhas": 7500,
     "nivel": "",
     "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-10795",
-    "origem": "Recife",
-    "origem_iata": "REC",
-    "destino": "Mossoró",
-    "destino_iata": "MVF",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-11-30T17:03:47Z",
-    "milhas": 8000,
-    "nivel": "",
-    "regiao": "outros"
    },
    {
     "id": "2361370250-7218",
