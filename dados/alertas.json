@@ -13293,47 +13293,6 @@
   ]
  },
  {
-  "id": "3761373661-11026",
-  "data": "2026-12-03T18:15:21Z",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "7.080 milhas + Taxas",
-  "volta": "5.140 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "2008590742-17161",
-  "data": "2026-12-03T18:15:16Z",
-  "origem": "Aracaju",
-  "origem_iata": "AJU",
-  "destino": "Punta Cana",
-  "destino_iata": "PUJ",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "75.000 milhas + Taxas",
-  "volta": "75.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
   "id": "1290836068-8195",
   "data": "2026-12-03T13:29:12Z",
   "tipo": "promocao",
