@@ -15202,24 +15202,6 @@
   ]
  },
  {
-  "id": "3761373661-10972",
-  "data": "2026-12-03T13:18:44Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Fernando de Noronha",
-  "destino_iata": "FEN",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "20.215 milhas + R$ 35,75",
-  "volta": "20.215 milhas + R$ 56,20",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "1290836068-8189",
   "data": "2026-12-03T12:17:41Z",
   "tipo": "promocao",
