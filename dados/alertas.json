@@ -15643,51 +15643,6 @@
   ]
  },
  {
-  "id": "3761373661-10955",
-  "data": "2026-12-03T12:32:09Z",
-  "origem": "Goiânia",
-  "origem_iata": "GYN",
-  "destino": "João Pessoa",
-  "destino_iata": "JPA",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "24.000 milhas + Taxas",
-  "volta": "24.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-10954",
-  "data": "2026-12-03T12:32:04Z",
-  "origem": "Goiânia",
-  "origem_iata": "GYN",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "15.600 milhas + Taxas",
-  "volta": "15.600 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
   "id": "1290836068-8189",
   "data": "2026-12-03T12:17:41Z",
   "tipo": "promocao",
