@@ -1,5 +1,22 @@
 [
  {
+  "id": "3761373661-11177",
+  "data": "2026-12-06T13:32:36Z",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "7.000 milhas + R$ 62,14 de taxas",
+  "volta": "7.000 milhas + R$ 62,69 de taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "2361370250-7563",
   "data": "2026-12-06T11:57:36Z",
   "origem": "São Paulo",
@@ -14950,142 +14967,6 @@
   ]
  },
  {
-  "id": "2008590742-17110",
-  "data": "2026-12-03T13:32:01Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "San José",
-  "destino_iata": "SJO",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "62.000 milhas + Taxas",
-  "volta": "62.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17109",
-  "data": "2026-12-03T13:30:54Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "54.000 milhas + Taxas",
-  "volta": "54.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "3761373661-10976",
-  "data": "2026-12-03T13:30:52Z",
-  "origem": "Aracaju",
-  "origem_iata": "AJU",
-  "destino": "Florianópolis",
-  "destino_iata": "FLN",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "37.800 milhas + Taxas",
-  "volta": "37.800 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "3761373661-10975",
-  "data": "2026-12-03T13:30:49Z",
-  "origem": "Aracaju",
-  "origem_iata": "AJU",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "32.700 milhas + Taxas",
-  "volta": "32.700 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-10"
-  ]
- },
- {
-  "id": "3761373661-10974",
-  "data": "2026-12-03T13:30:47Z",
-  "origem": "Aracaju",
-  "origem_iata": "AJU",
-  "destino": "Manaus",
-  "destino_iata": "MAO",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "57.200 milhas + Taxas",
-  "volta": "57.200 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09"
-  ]
- },
- {
-  "id": "2008590742-17108",
-  "data": "2026-12-03T13:30:44Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "39.500 milhas + Taxas",
-  "volta": "39.500 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09"
-  ]
- },
- {
   "id": "1290836068-8195",
   "data": "2026-12-03T13:29:12Z",
   "tipo": "promocao",
@@ -15109,52 +14990,6 @@
    "https://link.dia23.com.br/r/RuEugO5"
   ],
   "ate": "2026-12-07T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8194",
-  "data": "2026-12-03T13:29:09Z",
-  "tipo": "promocao",
-  "titulo": "VOOS SÃO PAULO-FORTALEZA A PARTIR DE 16.900 MILHAS SMILES",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "A Smiles oferece passagens da Gol de São Paulo para Fortaleza a partir de 16.900 milhas por trecho, com taxas aeroportuárias adicionais. A promoção é válida para viagens entre março e outubro de 2027. Assinantes do Clube Smiles e/ou Smiles Diamante garantem a tarifa mais baixa.",
-  "detalhes": [
-   "valor: 16.900 milhas por trecho",
-   "taxas aeroportuárias adicionais",
-   "válido para viagens entre março e outubro de 2027",
-   "assinantes do Clube Smiles e/ou Smiles Diamante garantem tarifa mais baixa",
-   "São Paulo x Fortaleza (FOR) a partir de 16.900 milhas o trecho",
-   "Períodos de viagem: março e outubro de 2027"
-  ],
-  "parceiros": "Smiles, GOL",
-  "validade": "março e outubro de 2027",
-  "links": [
-   "https://link.dia23.com.br/r/sGPH4Ht"
-  ],
-  "ate": ""
- },
- {
-  "id": "1290836068-8193",
-  "data": "2026-12-03T13:29:05Z",
-  "tipo": "promocao",
-  "titulo": "LATAM Pass: VOOS DIRETOS FORTALEZA-LISBOA POR 58.242 MILHAS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Promoção oferece voos diretos de Fortaleza para Lisboa por 58.242 milhas LATAM Pass por trecho. As datas disponíveis são entre fevereiro e março de 2027. É necessário pesquisar no site da Latam para obter o menor preço e a passagem pode incluir taxas aeroportuárias.",
-  "detalhes": [
-   "58.242 milhas por trecho",
-   "taxas aeroportuárias incluídas",
-   "datas entre fevereiro e março de 2027",
-   "pesquisa de ida e volta obrigatória no site da Latam",
-   "Fortaleza (FOR) x Lisboa (LIS) a partir de 58.242 milhas o trecho",
-   "Períodos de viagem: fevereiro e março de 2027"
-  ],
-  "parceiros": "LATAM Pass",
-  "validade": "",
-  "links": [
-   "https://link.dia23.com.br/r/Askzqcj"
-  ],
-  "ate": ""
  },
  {
   "id": "1290836068-8189",
