@@ -1,5 +1,39 @@
 [
  {
+  "id": "2008590742-17439",
+  "data": "2026-12-06T16:28:04Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Cancún",
+  "destino_iata": "CUN",
+  "companhia": "Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "40.400 milhas + Taxas",
+  "volta": "42.100 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
+  "id": "2008590742-17438",
+  "data": "2026-12-06T16:27:44Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Cartagena",
+  "destino_iata": "CTG",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "27.610 milhas + Taxas",
+  "volta": "27.610 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
   "id": "2008590742-17437",
   "data": "2026-12-06T16:26:45Z",
   "origem": "São Paulo",

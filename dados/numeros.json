@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-06T16:27:05.439728Z",
+ "atualizado": "2026-12-06T16:33:28.504444Z",
  "dias": 30,
- "passagens": 5319,
+ "passagens": 5321,
  "promocoes": 311,
  "destinos": 187,
  "executiva": 1108,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1496,
+  "passagens": 1494,
   "destaques": [
    {
     "id": "3761373661-10719",
@@ -213,6 +213,19 @@
     "regiao": "america-do-norte"
    },
    {
+    "id": "2008590742-17439",
+    "origem": "Manaus",
+    "origem_iata": "MAO",
+    "destino": "Cancún",
+    "destino_iata": "CUN",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-06T16:28:04Z",
+    "milhas": 40400,
+    "nivel": "espetacular",
+    "regiao": "caribe"
+   },
+   {
     "id": "2008590742-17345",
     "origem": "Belém",
     "origem_iata": "BEL",
@@ -261,19 +274,6 @@
     "programa": "Smiles",
     "data": "2026-12-02T19:24:59Z",
     "milhas": 59200,
-    "nivel": "espetacular",
-    "regiao": "caribe"
-   },
-   {
-    "id": "2008590742-17269",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Cancún",
-    "destino_iata": "CUN",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-04T13:28:25Z",
-    "milhas": 69900,
     "nivel": "espetacular",
     "regiao": "caribe"
    },
