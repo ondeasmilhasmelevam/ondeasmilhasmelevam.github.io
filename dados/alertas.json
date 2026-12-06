@@ -14506,26 +14506,6 @@
   ]
  },
  {
-  "id": "3761373661-10998",
-  "data": "2026-12-03T14:44:58Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "7.700 milhas + R$ 35,75 de taxas",
-  "volta": "9.200 milhas + R$ 35,15 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-06",
-   "2027-07"
-  ]
- },
- {
   "id": "1290836068-8195",
   "data": "2026-12-03T13:29:12Z",
   "tipo": "promocao",
