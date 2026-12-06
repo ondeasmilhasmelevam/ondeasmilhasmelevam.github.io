@@ -12337,47 +12337,6 @@
   ]
  },
  {
-  "id": "2008590742-17193",
-  "data": "2026-12-03T21:16:58Z",
-  "origem": "São Luís",
-  "origem_iata": "SLZ",
-  "destino": "Santa Cruz de La Sierra",
-  "destino_iata": "VVI",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "41.500 milhas + Taxas",
-  "volta": "51.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
-  "id": "2008590742-17192",
-  "data": "2026-12-03T21:13:04Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Santa Cruz de La Sierra",
-  "destino_iata": "VVI",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "48.000 milhas + Taxas",
-  "volta": "49.500 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
   "id": "1290836068-8195",
   "data": "2026-12-03T13:29:12Z",
   "tipo": "promocao",
