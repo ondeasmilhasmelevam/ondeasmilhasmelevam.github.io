@@ -1,5 +1,65 @@
 [
  {
+  "id": "2361370250-7555",
+  "data": "2026-12-06T11:28:10Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Orlando",
+  "destino_iata": "MCO",
+  "companhia": "GOL + American Airlines",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "233.700 milhas (222.000 no Clube Smiles)",
+  "volta": "272.500 milhas (259.000 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2026-12",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2008590742-17416",
+  "data": "2026-12-06T11:25:38Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "Air Canada",
+  "cabine": "Econômica",
+  "programa": "GOL Smiles",
+  "ida": "70.000 milhas (66.500 no Clube Smiles)",
+  "volta": "70.000 milhas (66.500 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2361370250-7554",
+  "data": "2026-12-06T11:23:16Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "GOL + American Airlines",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "195.800 milhas (186.000 no Clube Smiles)",
+  "volta": "",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "2361370250-7553",
   "data": "2026-12-06T11:20:48Z",
   "origem": "Fortaleza",
@@ -15871,23 +15931,6 @@
   "meses": [
    "2027-04",
    "2027-05"
-  ]
- },
- {
-  "id": "3761373661-10945",
-  "data": "2026-12-03T11:23:44Z",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "5.000 milhas + R$ 62,14 de taxas",
-  "volta": "5.000 milhas + R$ 48,63 de taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02"
   ]
  },
  {
