@@ -1,5 +1,22 @@
 [
  {
+  "id": "2008590742-17422",
+  "data": "2026-12-06T14:51:46Z",
+  "origem": "Campo Grande",
+  "origem_iata": "CGR",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "10.000 milhas + Taxas",
+  "volta": "10.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "3761373661-11183",
   "data": "2026-12-06T14:37:44Z",
   "origem": "Florianópolis",
@@ -14398,111 +14415,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17114",
-  "data": "2026-12-03T14:48:25Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Lisboa",
-  "destino_iata": "LIS",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "58.242 milhas + R$ 111,74",
-  "volta": "58.242 milhas + R$ 240,55",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "3761373661-11001",
-  "data": "2026-12-03T14:48:17Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "18.600 milhas + R$ 0,00",
-  "volta": "18.600 milhas + R$ 115,58",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-05"
-  ]
- },
- {
-  "id": "2008590742-17113",
-  "data": "2026-12-03T14:48:11Z",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "43.500 milhas + R$ 0,00",
-  "volta": "43.000 milhas + R$ 577,58",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "3761373661-11000",
-  "data": "2026-12-03T14:47:58Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "18.000 milhas + R$ 0,00",
-  "volta": "18.000 milhas + R$ 97,17",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "2008590742-17112",
-  "data": "2026-12-03T14:47:52Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "44.500 milhas + R$ 0,00",
-  "volta": "38.000 milhas + R$ 501,35",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "3761373661-10999",
-  "data": "2026-12-03T14:47:49Z",
-  "origem": "Navegantes",
-  "origem_iata": "NVT",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "7.000 milhas + R$ 0,00",
-  "volta": "7.000 milhas + R$ 112,71",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03"
   ]
  },
  {
