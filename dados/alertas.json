@@ -15912,102 +15912,6 @@
   ]
  },
  {
-  "id": "2361370250-7368",
-  "data": "2026-12-03T12:05:02Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Orlando",
-  "destino_iata": "MCO",
-  "companhia": "American Airlines",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "172.900 milhas + R$ 400,00",
-  "volta": "185.200 milhas + R$ 252,00",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02"
-  ]
- },
- {
-  "id": "2008590742-17103",
-  "data": "2026-12-03T12:03:30Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Orlando",
-  "destino_iata": "MCO",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "A partir de 42.711 milhas",
-  "volta": "A partir de 42.711 milhas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
-  "id": "2008590742-17102",
-  "data": "2026-12-03T12:01:43Z",
-  "origem": "Vitória",
-  "origem_iata": "VIX",
-  "destino": "Lisboa",
-  "destino_iata": "LIS",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "77.000 milhas + Taxas",
-  "volta": "77.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "3761373661-10950",
-  "data": "2026-12-03T12:01:41Z",
-  "origem": "Vitória",
-  "origem_iata": "VIX",
-  "destino": "Foz do Iguaçu",
-  "destino_iata": "IGU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "24.500 milhas + Taxas",
-  "volta": "24.500 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "2008590742-17101",
-  "data": "2026-12-03T12:01:25Z",
-  "origem": "Vitória",
-  "origem_iata": "VIX",
-  "destino": "Orlando",
-  "destino_iata": "MCO",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "53.800 milhas + Taxas",
-  "volta": "53.800 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "1290836068-8181",
   "data": "2026-12-02T20:02:49Z",
   "tipo": "promocao",
@@ -16213,24 +16117,6 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "33.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "seats-smiles-GRU-AEP-eco",
-  "data": "2026-11-28T06:33:26.710498Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "Avianca / GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "40.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "meses": [

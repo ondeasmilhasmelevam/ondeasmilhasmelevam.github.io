@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-06T12:00:08.001567Z",
+ "atualizado": "2026-12-06T12:07:42.931692Z",
  "dias": 30,
- "passagens": 5357,
+ "passagens": 5352,
  "promocoes": 314,
  "destinos": 188,
- "executiva": 1112,
+ "executiva": 1111,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -33,15 +33,15 @@
    "foto": "img/rotas/REC-MAD.jpg"
   },
   {
-   "id": "2008590742-14922",
+   "id": "2008590742-15100",
    "origem": "Manaus",
    "origem_iata": "MAO",
    "destino": "Cidade do Panamá",
    "destino_iata": "PTY",
    "cabine": "Econômica",
    "programa": "Smiles",
-   "data": "2026-11-06T12:02:54Z",
-   "milhas": 25400,
+   "data": "2026-11-08T14:19:46Z",
+   "milhas": 26100,
    "nivel": "espetacular",
    "foto": "img/rotas/MAO-PTY.jpg"
   },
