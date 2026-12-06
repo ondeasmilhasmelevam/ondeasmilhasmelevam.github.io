@@ -12303,40 +12303,6 @@
   ]
  },
  {
-  "id": "2008590742-17195",
-  "data": "2026-12-03T21:29:00Z",
-  "origem": "Goiânia",
-  "origem_iata": "GYN",
-  "destino": "Assunção",
-  "destino_iata": "ASU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "42.000 milhas + Taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01"
-  ]
- },
- {
-  "id": "2008590742-17194",
-  "data": "2026-12-03T21:25:58Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "51.500 milhas + Taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01"
-  ]
- },
- {
   "id": "1290836068-8195",
   "data": "2026-12-03T13:29:12Z",
   "tipo": "promocao",
