@@ -1,5 +1,106 @@
 [
  {
+  "id": "2008590742-17428",
+  "data": "2026-12-06T15:25:55Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Roma",
+  "destino_iata": "FCO",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "69.210 milhas + Taxas",
+  "volta": "71.160 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3761373661-11191",
+  "data": "2026-12-06T15:25:53Z",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Manaus",
+  "destino_iata": "MAO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "12.000 milhas + Taxas",
+  "volta": "12.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3761373661-11190",
+  "data": "2026-12-06T15:24:22Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Londrina",
+  "destino_iata": "LDB",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "11.660 milhas + Taxas",
+  "volta": "11.600 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17427",
+  "data": "2026-12-06T15:23:46Z",
+  "origem": "Vitória",
+  "origem_iata": "VIX",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "11.400 milhas + Taxas",
+  "volta": "10.600 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "2361370250-7571",
+  "data": "2026-12-06T15:22:41Z",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Fort Lauderdale",
+  "destino_iata": "FLL",
+  "companhia": "Avianca",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "50.000 milhas + CAD 123,40 de taxas",
+  "volta": "",
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-04",
+   "2027-05",
+   "2027-07",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
   "id": "3761373661-11189",
   "data": "2026-12-06T15:12:53Z",
   "origem": "Salvador",
