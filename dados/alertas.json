@@ -1,5 +1,23 @@
 [
  {
+  "id": "2008590742-17445",
+  "data": "2026-12-06T19:41:36Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Buenos Aires",
+  "destino_iata": "AEP",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "32.000 milhas + R$ 108,17 de taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-08"
+  ]
+ },
+ {
   "id": "3761373661-11200",
   "data": "2026-12-06T18:51:47Z",
   "origem": "Rio de Janeiro",
@@ -12581,27 +12599,6 @@
    "2027-06",
    "2027-08",
    "2027-09"
-  ]
- },
- {
-  "id": "2008590742-17185",
-  "data": "2026-12-03T19:37:47Z",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "Cidade do Cabo",
-  "destino_iata": "CPT",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "80.500 milhas + Taxas",
-  "volta": "80.500 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
   ]
  },
  {
