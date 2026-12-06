@@ -1,5 +1,59 @@
 [
  {
+  "id": "2361370250-7574",
+  "data": "2026-12-06T17:17:28Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Milão",
+  "destino_iata": "MXP",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 milhas + USD 30,00 de taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2008590742-17443",
+  "data": "2026-12-06T17:15:53Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "53.000 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3761373661-11199",
+  "data": "2026-12-06T17:15:28Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "13.500 milhas + R$ 35,75 de taxas",
+  "volta": "13.500 milhas + R$ 55,62 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "2008590742-17442",
   "data": "2026-12-06T16:59:47Z",
   "origem": "Manaus",
@@ -14147,58 +14201,6 @@
   "link_nome": "Smiles",
   "meses": [
    "2027-03"
-  ]
- },
- {
-  "id": "3761373661-11015",
-  "data": "2026-12-03T17:18:31Z",
-  "origem": "Natal",
-  "origem_iata": "NAT",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "8.900 milhas + Taxas",
-  "volta": "8.900 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17136",
-  "data": "2026-12-03T17:15:21Z",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "Cartagena",
-  "destino_iata": "CTG",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "A partir de 45.428 milhas",
-  "volta": "A partir de 45.428 milhas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17135",
-  "data": "2026-12-03T17:13:20Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Toronto",
-  "destino_iata": "YYZ",
-  "companhia": "Avianca",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "A partir de 103.000 milhas",
-  "volta": "A partir de 103.000 milhas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-09"
   ]
  },
  {
