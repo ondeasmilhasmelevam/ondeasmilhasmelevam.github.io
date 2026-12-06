@@ -1,5 +1,22 @@
 [
  {
+  "id": "3761373661-11201",
+  "data": "2026-12-06T19:58:33Z",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Caxias do Sul",
+  "destino_iata": "CXJ",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "10.100 milhas + R$ 64,25 de taxas",
+  "volta": "10.100 milhas + R$ 32,90 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
   "id": "2008590742-17445",
   "data": "2026-12-06T19:41:36Z",
   "origem": "Florianópolis",
