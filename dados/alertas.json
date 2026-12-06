@@ -1,5 +1,57 @@
 [
  {
+  "id": "2361370250-7553",
+  "data": "2026-12-06T11:20:48Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "486.300 milhas (462.000 no Clube Smiles)",
+  "volta": "375.300 milhas (356.500 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2026-12",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2361370250-7552",
+  "data": "2026-12-06T11:18:00Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Dallas",
+  "destino_iata": "DFW",
+  "companhia": "Avianca",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "366.800 milhas (348.500 no Clube Smiles)",
+  "volta": "",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "2361370250-7551",
+  "data": "2026-12-06T11:15:10Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Bogotá",
+  "destino_iata": "BOG",
+  "companhia": "Avianca",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "192.500 milhas (182.800 no Clube Smiles)",
+  "volta": "",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "2008590742-17415",
   "data": "2026-12-06T11:12:32Z",
   "origem": "São Paulo",
