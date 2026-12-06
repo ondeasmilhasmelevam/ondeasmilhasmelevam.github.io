@@ -1,5 +1,63 @@
 [
  {
+  "id": "seats-smiles-GIG-MIA-exe",
+  "data": "2026-12-06T03:59:07.271889Z",
+  "fonte": "seats.aero",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "American / Avianca",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "194.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "seats-smiles-GIG-DFW-exe",
+  "data": "2026-12-06T03:59:07.271889Z",
+  "fonte": "seats.aero",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Dallas",
+  "destino_iata": "DFW",
+  "companhia": "American / Avianca",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "254.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "seats-iberia-REC-MAD-eco",
+  "data": "2026-12-06T03:59:07.271889Z",
+  "fonte": "seats.aero",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "Iberia / LATAM",
+  "cabine": "Econômica",
+  "programa": "Iberia Plus",
+  "ida": "25.000 Avios + taxas",
+  "volta": "",
+  "link_nome": "Iberia Plus",
+  "meses": [
+   "2026-12",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "3761373661-11175",
   "data": "2026-12-06T00:52:48Z",
   "origem": "Curitiba",
@@ -14501,64 +14559,6 @@
   "cabine": "Executiva",
   "programa": "Smiles",
   "ida": "250.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "seats-smiles-GIG-DFW-exe",
-  "data": "2026-11-22T03:40:28.927110Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Dallas",
-  "destino_iata": "DFW",
-  "companhia": "American / Avianca",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "254.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "seats-iberia-REC-MAD-eco",
-  "data": "2026-11-22T03:40:28.927110Z",
-  "fonte": "seats.aero",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "Iberia / LATAM",
-  "cabine": "Econômica",
-  "programa": "Iberia Plus",
-  "ida": "25.000 Avios + taxas",
-  "volta": "",
-  "link_nome": "Iberia Plus",
-  "meses": [
-   "2026-12",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "seats-smiles-GIG-MIA-exe",
-  "data": "2026-11-22T01:23:04.676964Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "American / Avianca",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "194.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "meses": [
