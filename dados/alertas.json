@@ -1,5 +1,22 @@
 [
  {
+  "id": "3761373661-11174",
+  "data": "2026-12-06T00:20:43Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "9.600 milhas + R$ 34,54 de taxas",
+  "volta": "9.600 milhas + R$ 64,25 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
   "id": "3761373661-11173",
   "data": "2026-12-05T23:25:52Z",
   "origem": "São Paulo",
@@ -13582,204 +13599,6 @@
   "link_nome": "Smiles",
   "meses": [
    "2026-12"
-  ]
- },
- {
-  "id": "robo-GIG-AEP-smiles-economy",
-  "data": "2026-12-03T00:17:04.476782Z",
-  "fonte": "robo-alertas",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "38.000 milhas + taxas",
-  "volta": "25.000 milhas + taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "robo-GRU-FCO-flyingblue-business",
-  "data": "2026-12-03T00:17:04.476782Z",
-  "fonte": "robo-alertas",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Roma",
-  "destino_iata": "FCO",
-  "companhia": "Air France/KLM",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "63.750 milhas + taxas",
-  "volta": "63.750 milhas + taxas",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
-  "id": "robo-GRU-LHR-flyingblue-business",
-  "data": "2026-12-03T00:17:04.476782Z",
-  "fonte": "robo-alertas",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Londres",
-  "destino_iata": "LHR",
-  "companhia": "Air France/KLM",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "63.750 milhas + taxas",
-  "volta": "63.750 milhas + taxas",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "robo-GRU-AMS-flyingblue-business",
-  "data": "2026-12-03T00:17:04.476782Z",
-  "fonte": "robo-alertas",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Amsterdã",
-  "destino_iata": "AMS",
-  "companhia": "Air France/KLM",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "63.750 milhas + taxas",
-  "volta": "63.750 milhas + taxas",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "robo-GRU-MAD-flyingblue-business",
-  "data": "2026-12-03T00:17:04.476782Z",
-  "fonte": "robo-alertas",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "Air France/KLM",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "63.750 milhas + taxas",
-  "volta": "63.750 milhas + taxas",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "robo-GRU-BCN-flyingblue-business",
-  "data": "2026-12-03T00:17:04.476782Z",
-  "fonte": "robo-alertas",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Barcelona",
-  "destino_iata": "BCN",
-  "companhia": "Air France/KLM",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "63.750 milhas + taxas",
-  "volta": "63.750 milhas + taxas",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "robo-GRU-LIS-flyingblue-business",
-  "data": "2026-12-03T00:17:04.476782Z",
-  "fonte": "robo-alertas",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Lisboa",
-  "destino_iata": "LIS",
-  "companhia": "Air France/KLM",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "63.750 milhas + taxas",
-  "volta": "63.750 milhas + taxas",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
-  "id": "robo-GRU-FRA-flyingblue-business",
-  "data": "2026-12-03T00:17:04.476782Z",
-  "fonte": "robo-alertas",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Frankfurt",
-  "destino_iata": "FRA",
-  "companhia": "Air France/KLM",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "63.750 milhas + taxas",
-  "volta": "63.750 milhas + taxas",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "robo-MVD-MAD-smiles-economy",
-  "data": "2026-12-03T00:17:04.476782Z",
-  "fonte": "robo-alertas",
-  "origem": "Montevidéu",
-  "origem_iata": "MVD",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "95.000 milhas + taxas",
-  "volta": "127.000 milhas + taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
   ]
  },
  {
