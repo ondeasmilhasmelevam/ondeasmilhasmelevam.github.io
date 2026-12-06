@@ -1,5 +1,22 @@
 [
  {
+  "id": "2361370250-7575",
+  "data": "2026-12-06T22:15:32Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "171.000 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
   "id": "3761373661-11202",
   "data": "2026-12-06T21:05:38Z",
   "origem": "Recife",
@@ -12229,57 +12246,6 @@
    "https://link.dia23.com.br/r/6HPOApz"
   ],
   "ate": ""
- },
- {
-  "id": "2008590742-17196",
-  "data": "2026-12-03T22:15:14Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Porto",
-  "destino_iata": "OPO",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "105.000 pontos + R$ 100,62",
-  "volta": "105.000 pontos + R$ 179,24",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-11"
-  ]
- },
- {
-  "id": "3761373661-11042",
-  "data": "2026-12-03T22:15:03Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "LATAM Airlines",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "11.455 milhas + R$ 60,54",
-  "volta": "14.756 milhas + R$ 62,14",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-04"
-  ]
- },
- {
-  "id": "3761373661-11041",
-  "data": "2026-12-03T22:13:13Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Vitória",
-  "destino_iata": "VIX",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "16.000 pontos + R$ 60,54",
-  "volta": "16.000 pontos + R$ 54,09",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-06"
-  ]
  },
  {
   "id": "1290836068-8195",
