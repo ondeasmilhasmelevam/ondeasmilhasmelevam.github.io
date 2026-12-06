@@ -13584,41 +13584,6 @@
   ]
  },
  {
-  "id": "3761373661-10941",
-  "data": "2026-12-03T01:40:12Z",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Florianópolis",
-  "destino_iata": "FLN",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "8.000 milhas + R$ 62,14 de taxas",
-  "volta": "8.000 milhas + R$ 56,99 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
-  "id": "2008590742-17100",
-  "data": "2026-12-03T01:38:40Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "25.000 milhas + R$ 63,59 de taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "1290836068-8181",
   "data": "2026-12-02T20:02:49Z",
   "tipo": "promocao",
