@@ -12605,67 +12605,6 @@
   ]
  },
  {
-  "id": "2008590742-17184",
-  "data": "2026-12-03T19:30:00Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "A partir de 38.517 milhas",
-  "volta": "A partir de 38.517 milhas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "3761373661-11034",
-  "data": "2026-12-03T19:28:17Z",
-  "origem": "Foz do Iguaçu",
-  "origem_iata": "IGU",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "18.300 milhas + Taxas",
-  "volta": "18.300 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2008590742-17183",
-  "data": "2026-12-03T19:28:12Z",
-  "origem": "Foz do Iguaçu",
-  "origem_iata": "IGU",
-  "destino": "San José",
-  "destino_iata": "SJO",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "44.600 milhas + Taxas",
-  "volta": "44.600 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
   "id": "1290836068-8195",
   "data": "2026-12-03T13:29:12Z",
   "tipo": "promocao",
