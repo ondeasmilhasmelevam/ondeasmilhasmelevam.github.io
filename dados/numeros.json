@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-06T20:26:50.337279Z",
+ "atualizado": "2026-12-06T20:33:37.012537Z",
  "dias": 30,
- "passagens": 5267,
+ "passagens": 5265,
  "promocoes": 310,
  "destinos": 187,
  "executiva": 1102,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1489,
+  "passagens": 1487,
   "destaques": [
    {
     "id": "3761373661-10719",
@@ -304,28 +304,28 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-16797",
+    "id": "2008590742-16945",
     "origem": "Florianópolis",
     "origem_iata": "FLN",
     "destino": "Buenos Aires",
     "destino_iata": "AEP",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-11-29T20:32:01Z",
+    "data": "2026-12-01T01:26:20Z",
     "milhas": 22000,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-16796",
-    "origem": "Florianópolis",
-    "origem_iata": "FLN",
+    "id": "2008590742-17271",
+    "origem": "Rio de Janeiro",
+    "origem_iata": "GIG",
     "destino": "Buenos Aires",
     "destino_iata": "EZE",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-11-29T20:31:59Z",
-    "milhas": 22000,
+    "data": "2026-12-04T13:42:34Z",
+    "milhas": 23500,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
    },
