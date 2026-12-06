@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-06T14:20:14.393512Z",
+ "atualizado": "2026-12-06T14:27:03.115734Z",
  "dias": 30,
- "passagens": 5293,
+ "passagens": 5295,
  "promocoes": 313,
- "destinos": 188,
+ "destinos": 187,
  "executiva": 1107,
  "destaques": [
   {
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1489,
+  "passagens": 1491,
   "destaques": [
    {
     "id": "3761373661-10719",
@@ -356,19 +356,6 @@
     "regiao": "caribe"
    },
    {
-    "id": "2008590742-16772",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Lisboa",
-    "destino_iata": "LIS",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-11-29T14:22:19Z",
-    "milhas": 52350,
-    "nivel": "muito bom",
-    "regiao": "europa"
-   },
-   {
     "id": "2008590742-16897",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -393,6 +380,19 @@
     "milhas": 58000,
     "nivel": "muito bom",
     "regiao": "caribe"
+   },
+   {
+    "id": "2008590742-17114",
+    "origem": "Fortaleza",
+    "origem_iata": "FOR",
+    "destino": "Lisboa",
+    "destino_iata": "LIS",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-03T14:48:25Z",
+    "milhas": 58242,
+    "nivel": "muito bom",
+    "regiao": "europa"
    },
    {
     "id": "2008590742-16785",
