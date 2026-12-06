@@ -1,5 +1,22 @@
 [
  {
+  "id": "3761373661-11185",
+  "data": "2026-12-06T15:00:38Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "8.800 milhas + R$ 35,75 de taxas",
+  "volta": "8.800 milhas + R$ 35,15 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
   "id": "3761373661-11184",
   "data": "2026-12-06T14:52:44Z",
   "origem": "Palmas",
@@ -14411,27 +14428,6 @@
   "meses": [
    "2026-12",
    "2027-02"
-  ]
- },
- {
-  "id": "2361370250-7379",
-  "data": "2026-12-03T15:03:37Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Porto",
-  "destino_iata": "OPO",
-  "companhia": "Azul",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "80.000 milhas + CAD 67,30",
-  "volta": "80.000 milhas + CAD 85,50",
-  "link_nome": "Aeroplan",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
   ]
  },
  {
