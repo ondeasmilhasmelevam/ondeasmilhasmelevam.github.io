@@ -12525,57 +12525,6 @@
   ]
  },
  {
-  "id": "2361370250-7391",
-  "data": "2026-12-03T20:36:35Z",
-  "origem": "Maiquetía",
-  "origem_iata": "CCS",
-  "destino": "Doha",
-  "destino_iata": "DOH",
-  "companhia": "Qatar Airways",
-  "cabine": "Executiva",
-  "programa": "Qatar Privilege Club",
-  "ida": "70.000 AVIOS + Taxas",
-  "volta": "70.000 AVIOS + Taxas",
-  "link_nome": "Privilege Club",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "2361370250-7390",
-  "data": "2026-12-03T20:36:32Z",
-  "origem": "Bogotá",
-  "origem_iata": "BOG",
-  "destino": "Doha",
-  "destino_iata": "DOH",
-  "companhia": "Qatar Airways",
-  "cabine": "Executiva",
-  "programa": "Qatar Privilege Club",
-  "ida": "70.000 AVIOS + Taxas",
-  "volta": "70.000 AVIOS + Taxas",
-  "link_nome": "Privilege Club",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
   "id": "1290836068-8195",
   "data": "2026-12-03T13:29:12Z",
   "tipo": "promocao",
