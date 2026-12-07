@@ -10237,40 +10237,6 @@
   ]
  },
  {
-  "id": "2361370250-7457",
-  "data": "2026-12-04T11:44:54Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "GOL + American Airlines",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "197.500 milhas (187.600 no Clube Smiles)",
-  "volta": "",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2027-01"
-  ]
- },
- {
-  "id": "2361370250-7456",
-  "data": "2026-12-04T11:41:45Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Orlando",
-  "destino_iata": "MCO",
-  "companhia": "GOL + Avianca",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "270.200 milhas (256.700 no Clube Smiles)",
-  "volta": "",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2027-09"
-  ]
- },
- {
   "id": "seats-iberia-GIG-MAD-eco",
   "data": "2026-12-04T00:13:55.091369Z",
   "fonte": "seats.aero",

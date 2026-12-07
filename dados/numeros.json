@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T11:38:17.588917Z",
+ "atualizado": "2026-12-07T11:45:20.038726Z",
  "dias": 30,
  "passagens": 5296,
  "promocoes": 310,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1396,
+  "passagens": 1393,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -967,14 +967,14 @@
     "regiao": "america-do-norte"
    },
    {
-    "id": "2361370250-7213",
+    "id": "2361370250-7316",
     "origem": "São Paulo",
     "origem_iata": "GRU",
     "destino": "Dallas",
     "destino_iata": "DFW",
     "cabine": "Executiva",
     "programa": "GOL Smiles",
-    "data": "2026-11-30T11:45:15Z",
+    "data": "2026-12-02T11:10:57Z",
     "milhas": 198000,
     "nivel": "espetacular",
     "regiao": "america-do-norte"
