@@ -1,5 +1,22 @@
 [
  {
+  "id": "2008590742-17522",
+  "data": "2026-12-07T23:53:22Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "107.400 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-09"
+  ]
+ },
+ {
   "id": "2008590742-17521",
   "data": "2026-12-07T23:45:24Z",
   "origem": "São Paulo",
@@ -9385,31 +9402,6 @@
    "2027-05",
    "2027-06"
   ]
- },
- {
-  "id": "1290836068-8224",
-  "data": "2026-12-04T23:55:56Z",
-  "tipo": "promocao",
-  "titulo": "PASSAGENS LATAM A PARTIR DE R$ 129",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "A LATAM oferece passagens nacionais a partir de R$ 129. A promoção inclui diversas rotas com preços indicados. Os valores são por passageiro e incluem taxa de embarque.",
-  "detalhes": [
-   "valor por trecho a partir de R$ 129",
-   "taxa de embarque inclusa",
-   "parcelamento em até 4 vezes sem juros com parcela mínima de R$ 70",
-   "parcelamento em até 10 vezes sem juros válido apenas para cartão LATAM Pass Itaú",
-   "parcelamento não inclui taxa de embarque nem adicional de emissão",
-   "promoção válida apenas para cartões de crédito aceitos pela LATAM, pessoa física, emitidos no Brasil",
-   "São Paulo (GRU) x Ribeirão Preto (RAO) a partir de R$ 130",
-   "Ribeirão Preto (RAO) x São Paulo (GRU) a partir de R$ 130"
-  ],
-  "parceiros": "LATAM",
-  "validade": "",
-  "links": [
-   "https://link.dia23.com.br/r/koWMJEx"
-  ],
-  "ate": ""
  },
  {
   "id": "1290836068-8195",
