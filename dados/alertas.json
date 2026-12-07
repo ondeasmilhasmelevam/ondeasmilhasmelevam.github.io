@@ -1,5 +1,87 @@
 [
  {
+  "id": "3761373661-11268",
+  "data": "2026-12-07T13:48:05Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "18.000 milhas + Taxas",
+  "volta": "18.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11267",
+  "data": "2026-12-07T13:48:03Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "14.500 milhas + Taxas",
+  "volta": "14.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11266",
+  "data": "2026-12-07T13:48:00Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "SDU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "18.000 milhas + Taxas",
+  "volta": "18.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11265",
+  "data": "2026-12-07T13:47:58Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "9.000 milhas + Taxas",
+  "volta": "9.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "2361370250-7587",
   "data": "2026-12-07T13:32:59Z",
   "origem": "São Paulo",
@@ -9862,24 +9944,6 @@
    "2027-02",
    "2027-03",
    "2027-04"
-  ]
- },
- {
-  "id": "2008590742-17276",
-  "data": "2026-12-04T13:52:57Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "A partir de 43.500 milhas",
-  "volta": "A partir de 43.500 milhas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01"
   ]
  },
  {

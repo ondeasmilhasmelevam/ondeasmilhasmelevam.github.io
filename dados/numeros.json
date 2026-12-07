@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-07T13:47:38.568116Z",
+ "atualizado": "2026-12-07T13:53:55.275118Z",
  "dias": 30,
- "passagens": 5341,
+ "passagens": 5345,
  "promocoes": 310,
  "destinos": 187,
  "executiva": 1113,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1379,
+  "passagens": 1381,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -341,19 +341,6 @@
     "milhas": 44000,
     "nivel": "muito bom",
     "regiao": "caribe"
-   },
-   {
-    "id": "2008590742-16879",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Los Angeles",
-    "destino_iata": "LAX",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-11-30T13:50:26Z",
-    "milhas": 50040,
-    "nivel": "muito bom",
-    "regiao": "america-do-norte"
    },
    {
     "id": "2008590742-16897",
@@ -937,6 +924,19 @@
     "programa": "Azul Fidelidade",
     "data": "2026-12-04T15:28:40Z",
     "milhas": 8000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-10840",
+    "origem": "São Paulo",
+    "origem_iata": "CGH",
+    "destino": "Uberlândia",
+    "destino_iata": "UDI",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-01T21:10:13Z",
+    "milhas": 8100,
     "nivel": "",
     "regiao": "brasil"
    },
