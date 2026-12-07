@@ -11991,23 +11991,6 @@
   ]
  },
  {
-  "id": "2361370250-7395",
-  "data": "2026-12-04T02:25:08Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "Avianca",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "50.000 milhas + CAD 124,00 de taxas",
-  "volta": "",
-  "link_nome": "Aeroplan",
-  "meses": [
-   "2027-05"
-  ]
- },
- {
   "id": "1290836068-8195",
   "data": "2026-12-03T13:29:12Z",
   "tipo": "promocao",
