@@ -819,26 +819,6 @@
   "ate": "2027-09-15T23:59:59-03:00"
  },
  {
-  "id": "1290836068-8242",
-  "data": "2026-12-06T16:07:40Z",
-  "tipo": "promocao",
-  "titulo": "LIVELO: COMPRA DE PONTOS COM ATÉ 56% OFF + 3% ADICIONAL NO PIX",
-  "ultimo_dia": true,
-  "selo": "Milheiro Normal",
-  "resumo": "Compre pontos Livelo para você ou para um amigo com até 56% de desconto direto, além de 3% OFF adicional ao realizar o pagamento via Pix.",
-  "detalhes": [
-   "56% OFF aplicado diretamente nas conveniências de compra de pontos",
-   "+3% OFF adicional para pagamentos no Pix",
-   "Limite de acúmulo: até 300.000 pontos a cada 30 dias"
-  ],
-  "parceiros": "Livelo",
-  "validade": "06/12/2026",
-  "links": [
-   "https://www.livelo.com.br/compra-de-pontos/produto/LIVCompraDePontos"
-  ],
-  "ate": "2026-12-06T23:59:59-03:00"
- },
- {
   "id": "2008590742-17433",
   "data": "2026-12-06T16:00:47Z",
   "origem": "Fortaleza",
@@ -5301,26 +5281,6 @@
   "ate": "2026-12-07T23:59:59-03:00"
  },
  {
-  "id": "1290836068-8226",
-  "data": "2026-12-05T12:23:11Z",
-  "tipo": "promocao",
-  "titulo": "ADESÃO CLUBE LIVELO ESPECIAL: ACUMULE 100.000 PONTOS EM 12 MESES",
-  "ultimo_dia": true,
-  "selo": "",
-  "resumo": "Assine o Clube Livelo Especial 5.000 nas modalidades mensal ou anual e receba até 100.000 pontos em 12 meses .",
-  "detalhes": [
-   "100.000 pontos em 12 meses",
-   "Crédito de 3.337 pontos extras por mês durante 12 meses",
-   "Válido nas modalidades mensal, anual parcelado e anual à vista"
-  ],
-  "parceiros": "Livelo",
-  "validade": "06/12/2026",
-  "links": [
-   "https://www.livelo.com.br/adesao-promo-CDC16773"
-  ],
-  "ate": "2026-12-06T23:59:59-03:00"
- },
- {
   "id": "2361370250-7502",
   "data": "2026-12-05T12:20:40Z",
   "origem": "São Paulo",
@@ -7518,28 +7478,6 @@
   ]
  },
  {
-  "id": "1290836068-8213",
-  "data": "2026-12-04T15:32:19Z",
-  "tipo": "promocao",
-  "titulo": "CLUBE LIVELO ESPECIAL COM ATÉ 40.000 PONTOS BÔNUS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Assine o Clube Livelo Especial e receba até 40.000 pontos bônus em 12 meses, com opções de pagamento mensal, anual parcelado ou à vista. Ideal para novos assinantes ou quem cancelou há mais de 1 ano.",
-  "detalhes": [
-   "5.000 pontos mensais pela assinatura do Clube Especial 5.000.",
-   "3.337 pontos extras creditados por mês durante 12 meses.",
-   "Total acumulado em 12 meses: 100.000 pontos Livelo.",
-   "Modalidades: Mensal (R$ 210/mês), Anual parcelado (R$ 199,50/mês) ou Anual à vista (R$ 2.268).",
-   "Custo do milheiro: R$ 25,20 (mensal), R$ 23,94 (anual parcelado) ou R$ 22,68 (anual à vista)."
-  ],
-  "parceiros": "Livelo",
-  "validade": "06/12/2026",
-  "links": [
-   "https://www.livelo.com.br/clube"
-  ],
-  "ate": "2026-12-06T23:59:59-03:00"
- },
- {
   "id": "3761373661-11109",
   "data": "2026-12-04T15:28:40Z",
   "origem": "Salvador",
@@ -7706,44 +7644,6 @@
   "meses": [
    "2027-05"
   ]
- },
- {
-  "id": "1290836068-8212",
-  "data": "2026-12-04T15:00:15Z",
-  "tipo": "promocao",
-  "titulo": "CLUBE AZUL: ASSINE COM 50% OFF + ATÉ 40.000 PONTOS BÔNUS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Assine qualquer plano do Clube Azul com 50% de desconto por 12 meses e receba até 40.000 pontos bônus para titulares do Cartão Azul Itaú.",
-  "detalhes": [
-   "50% OFF por 12 meses na modalidade mensal ou anual",
-   "+10% OFF adicional pagando com o Cartão Azul Itaú",
-   "100% de bônus no 1º e 12º mês para titulares de Cartão Azul Itaú na modalidade anual"
-  ],
-  "parceiros": "Azul Fidelidade e Itaú",
-  "validade": "06/12/2026",
-  "links": [
-   "https://www.voeazul.com.br/br/pt/ofertas/adesao-clube"
-  ],
-  "ate": "2026-12-06T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8211",
-  "data": "2026-12-04T15:00:11Z",
-  "tipo": "promocao",
-  "titulo": "PICPAY & LATAM Pass: TRANSFIRA PONTOS COM 25% DE BÔNUS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Transfira seus pontos PicPay para o LATAM Pass e garanta 25% de milhas extras com validade de 36 meses.",
-  "detalhes": [
-   "25% de bônus para todos os clientes elegíveis, assinantes do Clube LATAM Pass ou não."
-  ],
-  "parceiros": "PicPay e LATAM Pass",
-  "validade": "06/12/2026",
-  "links": [
-   "https://latampass.latam.com/br/pt/promocoes/picpay-milhas-extras"
-  ],
-  "ate": "2026-12-06T23:59:59-03:00"
  },
  {
   "id": "3761373661-11105",
@@ -12385,26 +12285,6 @@
    "https://www.smiles.com.br/portal/campanha/clubesmiles/assineja/"
   ],
   "ate": "2026-12-31T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8170",
-  "data": "2026-12-02T14:00:34Z",
-  "tipo": "promocao",
-  "titulo": "AZUL FIDELIDADE: ATÉ 25% OFF EM PONTOS + REAIS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Aproveite até 25% de desconto no valor em dinheiro ao resgatar passagens nacionais na modalidade Pontos + Reais.",
-  "detalhes": [
-   "25% OFF para clientes Diamante Unique na classe tarifária promocional.",
-   "20% OFF para Diamante, 15% para Safira, 10% para Topázio e 5% para demais clientes.",
-   "10% de desconto adicional para pagamentos com Cartão Azul Itaú."
-  ],
-  "parceiros": "Azul Fidelidade",
-  "validade": "Até 06/12",
-  "links": [
-   "https://www.voeazul.com.br/br/pt/ofertas/pontos-e-reais"
-  ],
-  "ate": "2026-12-06T23:59:59-03:00"
  },
  {
   "id": "seats-smiles-BSB-MIA-eco",
