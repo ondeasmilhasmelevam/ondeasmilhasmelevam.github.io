@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-07T14:52:18.894966Z",
+ "atualizado": "2026-12-07T14:58:44.442726Z",
  "dias": 30,
  "passagens": 5355,
- "promocoes": 306,
+ "promocoes": 305,
  "destinos": 187,
  "executiva": 1112,
  "destaques": [
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1375,
+  "passagens": 1361,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -239,19 +239,6 @@
     "regiao": "caribe"
    },
    {
-    "id": "2008590742-16895",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Nova York",
-    "destino_iata": "JFK",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-11-30T14:56:38Z",
-    "milhas": 46192,
-    "nivel": "espetacular",
-    "regiao": "america-do-norte"
-   },
-   {
     "id": "2008590742-17089",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -313,19 +300,6 @@
     "programa": "Smiles",
     "data": "2026-12-04T13:42:34Z",
     "milhas": 23500,
-    "nivel": "muito bom",
-    "regiao": "america-do-sul"
-   },
-   {
-    "id": "2008590742-16891",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Lima",
-    "destino_iata": "LIM",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-11-30T14:56:04Z",
-    "milhas": 27330,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
    },
@@ -497,6 +471,32 @@
     "milhas": 36000,
     "nivel": "bom",
     "regiao": "america-do-sul"
+   },
+   {
+    "id": "2008590742-16927",
+    "origem": "Goiânia",
+    "origem_iata": "GYN",
+    "destino": "Lima",
+    "destino_iata": "LIM",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-11-30T18:40:50Z",
+    "milhas": 43000,
+    "nivel": "bom",
+    "regiao": "america-do-sul"
+   },
+   {
+    "id": "2008590742-17466",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Nova York",
+    "destino_iata": "JFK",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-07T13:31:40Z",
+    "milhas": 63500,
+    "nivel": "bom",
+    "regiao": "america-do-norte"
    },
    {
     "id": "2008590742-17127",
