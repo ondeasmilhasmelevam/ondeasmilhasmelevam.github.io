@@ -1,5 +1,24 @@
 [
  {
+  "id": "3761373661-11278",
+  "data": "2026-12-07T14:33:24Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Belém",
+  "destino_iata": "BEL",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "A partir de 12.031 milhas",
+  "volta": "A partir de 12.031 milhas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "3761373661-11277",
   "data": "2026-12-07T14:31:28Z",
   "origem": "Belém",
@@ -9658,103 +9677,6 @@
    "2027-08",
    "2027-09",
    "2027-10"
-  ]
- },
- {
-  "id": "3761373661-11101",
-  "data": "2026-12-04T14:36:52Z",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "6.800 milhas + R$ 56,99 de taxas",
-  "volta": "6.800 milhas + R$ 35,75 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07"
-  ]
- },
- {
-  "id": "3761373661-11100",
-  "data": "2026-12-04T14:32:57Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "Campo Grande",
-  "destino_iata": "CGR",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "22.500 milhas + Taxas",
-  "volta": "22.500 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11099",
-  "data": "2026-12-04T14:32:55Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "Cuiabá",
-  "destino_iata": "CGB",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "16.000 milhas + Taxas",
-  "volta": "16.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "3761373661-11098",
-  "data": "2026-12-04T14:32:52Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "29.300 milhas + Taxas",
-  "volta": "29.300 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-08"
-  ]
- },
- {
-  "id": "3761373661-11097",
-  "data": "2026-12-04T14:32:50Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "18.000 milhas + Taxas",
-  "volta": "18.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02"
   ]
  },
  {

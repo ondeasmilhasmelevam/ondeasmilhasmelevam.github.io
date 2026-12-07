@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-07T14:32:30.407375Z",
+ "atualizado": "2026-12-07T14:38:58.388233Z",
  "dias": 30,
  "passagens": 5354,
  "promocoes": 306,
  "destinos": 187,
- "executiva": 1113,
+ "executiva": 1112,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1380,
+  "passagens": 1378,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -1058,19 +1058,6 @@
     "regiao": "america-do-norte"
    },
    {
-    "id": "2361370250-7243",
-    "origem": "Foz do Iguaçu",
-    "origem_iata": "IGU",
-    "destino": "Curitiba",
-    "destino_iata": "CWB",
-    "cabine": "Executiva",
-    "programa": "Azul Fidelidade",
-    "data": "2026-11-30T14:35:24Z",
-    "milhas": 5000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "2361370250-7340",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -1197,6 +1184,19 @@
     "programa": "AAdvantage",
     "data": "2026-12-04T20:03:18Z",
     "milhas": 57500,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
+    "id": "2361370250-7486",
+    "origem": "Doha",
+    "origem_iata": "DOH",
+    "destino": "Seul",
+    "destino_iata": "ICN",
+    "cabine": "Executiva",
+    "programa": "Privilege Club Qatar",
+    "data": "2026-12-04T19:36:42Z",
+    "milhas": 60000,
     "nivel": "",
     "regiao": "outros"
    }
