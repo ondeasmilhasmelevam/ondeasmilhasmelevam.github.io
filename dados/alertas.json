@@ -1,5 +1,25 @@
 [
  {
+  "id": "2361370250-7579",
+  "data": "2026-12-07T04:39:29Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 milhas + USD 12,10 de taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "seats-iberia-FOR-MAD-eco",
   "data": "2026-12-07T02:56:19.092735Z",
   "fonte": "seats.aero",
