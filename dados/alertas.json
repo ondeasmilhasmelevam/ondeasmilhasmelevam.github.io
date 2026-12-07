@@ -1,5 +1,42 @@
 [
  {
+  "id": "2008590742-17469",
+  "data": "2026-12-07T14:18:54Z",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "Santa Cruz de la Sierra",
+  "destino_iata": "VVI",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "51.500 milhas + Taxas",
+  "volta": "51.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "2008590742-17468",
+  "data": "2026-12-07T14:13:47Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Roma",
+  "destino_iata": "FCO",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "A partir de 72.354 milhas",
+  "volta": "A partir de 72.354 milhas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
   "id": "2008590742-17467",
   "data": "2026-12-07T14:10:59Z",
   "origem": "São Luís",
@@ -9797,26 +9834,6 @@
   "meses": [
    "2026-12",
    "2027-01"
-  ]
- },
- {
-  "id": "3761373661-11091",
-  "data": "2026-12-04T14:16:56Z",
-  "origem": "Belém",
-  "origem_iata": "BEL",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "18.000 milhas + Taxas",
-  "volta": "13.460 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
   ]
  },
  {
