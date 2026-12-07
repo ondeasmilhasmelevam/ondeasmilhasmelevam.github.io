@@ -1,5 +1,23 @@
 [
  {
+  "id": "2008590742-17520",
+  "data": "2026-12-07T23:30:22Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Fort Lauderdale",
+  "destino_iata": "FLL",
+  "companhia": "Copa Airlines",
+  "cabine": "Econômica",
+  "programa": "Azul pelo Mundo",
+  "ida": "80.000 milhas + Taxas",
+  "volta": "75.500 milhas + Taxas",
+  "link_nome": "Azul pelo Mundo",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "2008590742-17519",
   "data": "2026-12-07T23:23:19Z",
   "origem": "Brasília",
