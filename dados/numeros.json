@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-07T15:41:22.778704Z",
+ "atualizado": "2026-12-07T21:45:38.543228Z",
  "dias": 30,
- "passagens": 5361,
- "promocoes": 311,
+ "passagens": 5399,
+ "promocoes": 317,
  "destinos": 187,
  "executiva": 1117,
  "destaques": [
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1356,
+  "passagens": 1347,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -252,27 +252,27 @@
     "regiao": "caribe"
    },
    {
-    "id": "2008590742-16902",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Punta del Este",
+    "id": "2008590742-17098",
+    "origem": "Porto Alegre",
+    "origem_iata": "POA",
+    "destino": "Punta Del Este",
     "destino_iata": "PDP",
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
-    "data": "2026-11-30T16:42:52Z",
-    "milhas": 13500,
+    "data": "2026-12-02T21:06:20Z",
+    "milhas": 15000,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-16917",
+    "id": "2008590742-17125",
     "origem": "Manaus",
     "origem_iata": "MAO",
     "destino": "Bogotá",
     "destino_iata": "BOG",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-11-30T18:00:40Z",
+    "data": "2026-12-03T16:22:29Z",
     "milhas": 18400,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
@@ -317,19 +317,6 @@
     "regiao": "caribe"
    },
    {
-    "id": "2008590742-16897",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Frankfurt",
-    "destino_iata": "FRA",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-11-30T16:03:42Z",
-    "milhas": 54808,
-    "nivel": "muito bom",
-    "regiao": "europa"
-   },
-   {
     "id": "2008590742-17301",
     "origem": "Uberlândia",
     "origem_iata": "UDI",
@@ -356,19 +343,6 @@
     "regiao": "europa"
    },
    {
-    "id": "2008590742-16899",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Roma",
-    "destino_iata": "FCO",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-11-30T16:04:03Z",
-    "milhas": 59553,
-    "nivel": "muito bom",
-    "regiao": "europa"
-   },
-   {
     "id": "2008590742-17249",
     "origem": "Curitiba",
     "origem_iata": "CWB",
@@ -378,6 +352,19 @@
     "programa": "LATAM Pass",
     "data": "2026-12-04T11:37:40Z",
     "milhas": 63400,
+    "nivel": "muito bom",
+    "regiao": "europa"
+   },
+   {
+    "id": "robo-GRU-FRA-latam-economy",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Frankfurt",
+    "destino_iata": "FRA",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-01T00:20:10.516997Z",
+    "milhas": 65053,
     "nivel": "muito bom",
     "regiao": "europa"
    },
@@ -421,6 +408,19 @@
     "regiao": "europa"
    },
    {
+    "id": "2008590742-17437",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Roma",
+    "destino_iata": "FCO",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-06T16:26:45Z",
+    "milhas": 69010,
+    "nivel": "muito bom",
+    "regiao": "europa"
+   },
+   {
     "id": "2008590742-17196",
     "origem": "Recife",
     "origem_iata": "REC",
@@ -432,19 +432,6 @@
     "milhas": 105000,
     "nivel": "muito bom",
     "regiao": "europa"
-   },
-   {
-    "id": "2008590742-16912",
-    "origem": "Curitiba",
-    "origem_iata": "CWB",
-    "destino": "Santiago",
-    "destino_iata": "SCL",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-11-30T17:26:19Z",
-    "milhas": 22300,
-    "nivel": "bom",
-    "regiao": "america-do-sul"
    },
    {
     "id": "2008590742-17347",
@@ -473,15 +460,15 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-16927",
+    "id": "2008590742-17463",
     "origem": "Goiânia",
     "origem_iata": "GYN",
     "destino": "Lima",
     "destino_iata": "LIM",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-11-30T18:40:50Z",
-    "milhas": 43000,
+    "data": "2026-12-07T12:57:52Z",
+    "milhas": 44400,
     "nivel": "bom",
     "regiao": "america-do-sul"
    },
@@ -612,6 +599,19 @@
     "programa": "Azul Fidelidade",
     "data": "2026-12-07T14:26:32Z",
     "milhas": 4000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11281",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Florianópolis",
+    "destino_iata": "FLN",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-07T16:04:24Z",
+    "milhas": 4152,
     "nivel": "",
     "regiao": "brasil"
    },
@@ -759,19 +759,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-10786",
-    "origem": "Salvador",
-    "origem_iata": "SSA",
-    "destino": "Fortaleza",
-    "destino_iata": "FOR",
-    "cabine": "Econômica",
-    "programa": "LATAM",
-    "data": "2026-11-30T16:14:31Z",
-    "milhas": 6395,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11212",
     "origem": "Recife",
     "origem_iata": "REC",
@@ -783,45 +770,6 @@
     "milhas": 6400,
     "nivel": "",
     "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-11186",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Florianópolis",
-    "destino_iata": "FLN",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-06T15:08:33Z",
-    "milhas": 6700,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-10792",
-    "origem": "Fortaleza",
-    "origem_iata": "FOR",
-    "destino": "Recife",
-    "destino_iata": "REC",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-11-30T16:42:31Z",
-    "milhas": 7000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-10797",
-    "origem": "Porto Alegre",
-    "origem_iata": "POA",
-    "destino": "Uruguaiana",
-    "destino_iata": "URG",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-11-30T17:28:53Z",
-    "milhas": 7000,
-    "nivel": "",
-    "regiao": "outros"
    },
    {
     "id": "3761373661-10888",
@@ -863,6 +811,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "3761373661-11086",
+    "origem": "Porto Alegre",
+    "origem_iata": "POA",
+    "destino": "Uruguaiana",
+    "destino_iata": "URG",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-04T13:42:39Z",
+    "milhas": 7000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
     "id": "3761373661-11114",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -902,6 +863,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "robo-GIG-REC-american-economy",
+    "origem": "Rio de Janeiro",
+    "origem_iata": "GIG",
+    "destino": "Recife",
+    "destino_iata": "REC",
+    "cabine": "Econômica",
+    "programa": "AAdvantage",
+    "data": "2026-12-01T00:20:10.516997Z",
+    "milhas": 7500,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "robo-GIG-CGB-american-economy",
     "origem": "Rio de Janeiro",
     "origem_iata": "GIG",
@@ -915,19 +889,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-10795",
-    "origem": "Recife",
-    "origem_iata": "REC",
-    "destino": "Mossoró",
-    "destino_iata": "MVF",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-11-30T17:03:47Z",
-    "milhas": 8000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
     "id": "3761373661-11109",
     "origem": "Salvador",
     "origem_iata": "SSA",
@@ -937,6 +898,45 @@
     "programa": "Azul Fidelidade",
     "data": "2026-12-04T15:28:40Z",
     "milhas": 8000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11283",
+    "origem": "Belém",
+    "origem_iata": "BEL",
+    "destino": "Marabá",
+    "destino_iata": "MAB",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-07T16:06:08Z",
+    "milhas": 8000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
+    "id": "3761373661-10840",
+    "origem": "São Paulo",
+    "origem_iata": "CGH",
+    "destino": "Uberlândia",
+    "destino_iata": "UDI",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-01T21:10:13Z",
+    "milhas": 8100,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11133",
+    "origem": "Belo Horizonte",
+    "origem_iata": "CNF",
+    "destino": "Teresina",
+    "destino_iata": "THE",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-04T19:42:12Z",
+    "milhas": 8400,
     "nivel": "",
     "regiao": "brasil"
    },
@@ -1032,19 +1032,6 @@
     "regiao": "europa"
    },
    {
-    "id": "2361370250-7248",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Barcelona",
-    "destino_iata": "BCN",
-    "cabine": "Executiva",
-    "programa": "LATAM Pass",
-    "data": "2026-11-30T18:12:56Z",
-    "milhas": 202666,
-    "nivel": "muito bom",
-    "regiao": "europa"
-   },
-   {
     "id": "2361370250-7584",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -1082,6 +1069,19 @@
     "milhas": 20000,
     "nivel": "",
     "regiao": "america-do-sul"
+   },
+   {
+    "id": "2361370250-7594",
+    "origem": "Hong Kong",
+    "origem_iata": "HKG",
+    "destino": "Seul",
+    "destino_iata": "ICN",
+    "cabine": "Executiva",
+    "programa": "Smiles",
+    "data": "2026-12-07T15:58:15Z",
+    "milhas": 37600,
+    "nivel": "",
+    "regiao": "outros"
    },
    {
     "id": "2361370250-7259",
@@ -1188,17 +1188,17 @@
     "regiao": "outros"
    },
    {
-    "id": "2361370250-7486",
-    "origem": "Doha",
-    "origem_iata": "DOH",
-    "destino": "Seul",
-    "destino_iata": "ICN",
+    "id": "2361370250-7349",
+    "origem": "Manaus",
+    "origem_iata": "MAO",
+    "destino": "Cidade do Panamá",
+    "destino_iata": "PTY",
     "cabine": "Executiva",
-    "programa": "Privilege Club Qatar",
-    "data": "2026-12-04T19:36:42Z",
-    "milhas": 60000,
+    "programa": "Smiles",
+    "data": "2026-12-02T16:28:55Z",
+    "milhas": 63200,
     "nivel": "",
-    "regiao": "outros"
+    "regiao": "caribe"
    }
   ]
  }
