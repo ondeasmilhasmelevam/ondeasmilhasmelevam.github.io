@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-07T14:26:04.572215Z",
+ "atualizado": "2026-12-07T14:32:30.407375Z",
  "dias": 30,
- "passagens": 5351,
+ "passagens": 5354,
  "promocoes": 306,
  "destinos": 187,
  "executiva": 1113,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1382,
+  "passagens": 1380,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -603,6 +603,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "2008590742-17471",
+    "origem": "Porto Alegre",
+    "origem_iata": "POA",
+    "destino": "Pelotas",
+    "destino_iata": "PET",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-07T14:26:32Z",
+    "milhas": 4000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-11220",
     "origem": "Vitória",
     "origem_iata": "VIX",
@@ -924,19 +937,6 @@
     "programa": "Azul Fidelidade",
     "data": "2026-12-04T15:28:40Z",
     "milhas": 8000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-10840",
-    "origem": "São Paulo",
-    "origem_iata": "CGH",
-    "destino": "Uberlândia",
-    "destino_iata": "UDI",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-01T21:10:13Z",
-    "milhas": 8100,
     "nivel": "",
     "regiao": "brasil"
    },
