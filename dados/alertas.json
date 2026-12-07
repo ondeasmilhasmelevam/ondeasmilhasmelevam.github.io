@@ -1,5 +1,23 @@
 [
  {
+  "id": "2008590742-17458",
+  "data": "2026-12-07T12:38:47Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Joanesburgo",
+  "destino_iata": "JNB",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "54.300 milhas + Taxas",
+  "volta": "54.300 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "3761373661-11248",
   "data": "2026-12-07T12:33:56Z",
   "origem": "Florianópolis",
@@ -9958,62 +9976,6 @@
   "programa": "Smiles",
   "ida": "40.200 milhas + Taxas",
   "volta": "30.200 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "2008590742-17263",
-  "data": "2026-12-04T12:43:59Z",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "GOL Linhas Aéreas",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "55.000 milhas + Taxas",
-  "volta": "33.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02"
-  ]
- },
- {
-  "id": "2361370250-7471",
-  "data": "2026-12-04T12:42:08Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Orlando",
-  "destino_iata": "MCO",
-  "companhia": "Azul",
-  "cabine": "Executiva",
-  "programa": "Azul Fidelidade",
-  "ida": "305.000 milhas + R$ 303,94 de taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-03",
-   "2027-06",
-   "2027-07",
-   "2027-08"
-  ]
- },
- {
-  "id": "3761373661-11068",
-  "data": "2026-12-04T12:38:06Z",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "6.800 milhas + R$ 48,63 de taxas",
-  "volta": "9.300 milhas + R$ 62,14 de taxas",
   "link_nome": "Smiles",
   "meses": [
    "2027-02",
