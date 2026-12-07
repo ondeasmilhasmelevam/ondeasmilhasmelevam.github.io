@@ -1,5 +1,25 @@
 [
  {
+  "id": "3761373661-11280",
+  "data": "2026-12-07T15:00:24Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Marabá",
+  "destino_iata": "MAB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "A partir de 26.700 milhas",
+  "volta": "A partir de 26.700 milhas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "3761373661-11279",
   "data": "2026-12-07T14:46:42Z",
   "origem": "Cuiabá",
