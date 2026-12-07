@@ -1,5 +1,23 @@
 [
  {
+  "id": "3761373661-11248",
+  "data": "2026-12-07T12:33:56Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "SDU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "16.500 milhas + Taxas",
+  "volta": "16.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
   "id": "3761373661-11247",
   "data": "2026-12-07T12:25:06Z",
   "origem": "João Pessoa",
@@ -10000,68 +10018,6 @@
   "meses": [
    "2027-02",
    "2027-03"
-  ]
- },
- {
-  "id": "2361370250-7470",
-  "data": "2026-12-04T12:36:42Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Cidade do Panamá",
-  "destino_iata": "PTY",
-  "companhia": "Copa Airlines",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "63.200 milhas + Taxas",
-  "volta": "63.200 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2008590742-17262",
-  "data": "2026-12-04T12:36:25Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Orlando",
-  "destino_iata": "MCO",
-  "companhia": "Avianca",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "92.200 milhas + Taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-05"
-  ]
- },
- {
-  "id": "2008590742-17261",
-  "data": "2026-12-04T12:32:30Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "American Airlines",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "A partir de 66.400 milhas",
-  "volta": "A partir de 66.400 milhas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-08",
-   "2027-09",
-   "2027-10"
   ]
  },
  {
