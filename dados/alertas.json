@@ -1,5 +1,22 @@
 [
  {
+  "id": "3761373661-11206",
+  "data": "2026-12-07T01:28:42Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "9.300 milhas + R$ 48,63 de taxas",
+  "volta": "8.400 milhas + R$ 35,75 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
   "id": "robo-REC-MAD-iberia-business",
   "data": "2026-12-07T00:13:20.497893Z",
   "fonte": "robo-alertas",
@@ -12013,23 +12030,6 @@
   "meses": [
    "2027-02",
    "2027-03"
-  ]
- },
- {
-  "id": "3761373661-11046",
-  "data": "2026-12-04T01:29:10Z",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "6.000 milhas + R$ 62,14 de taxas",
-  "volta": "6.000 milhas + R$ 34,54 de taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02"
   ]
  },
  {
