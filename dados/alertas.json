@@ -12180,26 +12180,6 @@
   ]
  },
  {
-  "id": "3761373661-11051",
-  "data": "2026-12-04T05:39:17Z",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "13.000 milhas + R$ 33,44 de taxas",
-  "volta": "13.000 milhas + R$ 55,62 de taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "seats-iberia-GIG-MAD-eco",
   "data": "2026-12-04T00:13:55.091369Z",
   "fonte": "seats.aero",
