@@ -1,5 +1,46 @@
 [
  {
+  "id": "3761373661-11230",
+  "data": "2026-12-07T11:50:26Z",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "SDU",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "A partir de 11.715 milhas",
+  "volta": "A partir de 11.715 milhas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11229",
+  "data": "2026-12-07T11:48:35Z",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "São Luís",
+  "destino_iata": "SLZ",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "13.300 milhas",
+  "volta": "13.300 milhas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "2008590742-17456",
   "data": "2026-12-07T11:35:54Z",
   "origem": "Belo Horizonte",
@@ -10176,64 +10217,6 @@
   "link_nome": "GOL Smiles",
   "meses": [
    "2027-08"
-  ]
- },
- {
-  "id": "3761373661-11057",
-  "data": "2026-12-04T11:51:38Z",
-  "origem": "São Paulo",
-  "origem_iata": "SAO",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "9.000 milhas + Taxas",
-  "volta": "9.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "3761373661-11056",
-  "data": "2026-12-04T11:51:33Z",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Caldas Novas",
-  "destino_iata": "CLV",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "10.300 milhas + Taxas",
-  "volta": "10.300 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "2361370250-7458",
-  "data": "2026-12-04T11:47:49Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Cidade do Panamá",
-  "destino_iata": "PTY",
-  "companhia": "Copa Airlines",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "66.500 milhas (63.200 no Clube Smiles)",
-  "volta": "",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
   ]
  },
  {
