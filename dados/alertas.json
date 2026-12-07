@@ -1,5 +1,25 @@
 [
  {
+  "id": "3761373661-11247",
+  "data": "2026-12-07T12:25:06Z",
+  "origem": "João Pessoa",
+  "origem_iata": "JPA",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "A partir de 11.314 milhas",
+  "volta": "A partir de 11.314 milhas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "3761373661-11246",
   "data": "2026-12-07T12:15:35Z",
   "origem": "Goiânia",
@@ -10042,86 +10062,6 @@
    "2027-08",
    "2027-09",
    "2027-10"
-  ]
- },
- {
-  "id": "2008590742-17260",
-  "data": "2026-12-04T12:30:35Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "Maiquetía",
-  "destino_iata": "CCS",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "61.500 milhas + Taxas",
-  "volta": "61.500 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17259",
-  "data": "2026-12-04T12:30:30Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "Cidade do Cabo",
-  "destino_iata": "CPT",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "80.000 milhas + Taxas",
-  "volta": "80.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17258",
-  "data": "2026-12-04T12:29:36Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Milão",
-  "destino_iata": "MXP",
-  "companhia": "Iberia",
-  "cabine": "Econômica",
-  "programa": "Iberia Plus",
-  "ida": "26.500 AVIOS",
-  "volta": "26.500 AVIOS",
-  "link_nome": "Iberia Plus",
-  "meses": [
-   "2027-02",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08"
-  ]
- },
- {
-  "id": "3761373661-11067",
-  "data": "2026-12-04T12:28:26Z",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "9.000 milhas + R$ 48,63 de taxas",
-  "volta": "9.200 milhas + R$ 35,75 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-06",
-   "2027-07"
   ]
  },
  {
