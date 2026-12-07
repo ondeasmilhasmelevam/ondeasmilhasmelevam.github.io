@@ -12200,23 +12200,6 @@
   ]
  },
  {
-  "id": "2361370250-7396",
-  "data": "2026-12-04T05:36:09Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Lisboa",
-  "destino_iata": "LIS",
-  "companhia": "Air France",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "63.750 milhas + USD 30,10 de taxas",
-  "volta": "",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-iberia-GIG-MAD-eco",
   "data": "2026-12-04T00:13:55.091369Z",
   "fonte": "seats.aero",
