@@ -1,5 +1,22 @@
 [
  {
+  "id": "2361370250-7597",
+  "data": "2026-12-07T21:48:27Z",
+  "origem": "Buenos Aires",
+  "origem_iata": "EZE",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "194.600 milhas + R$ 719,70",
+  "volta": "187.600 milhas + R$ 230,72",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "2361370250-7596",
   "data": "2026-12-07T20:46:07Z",
   "origem": "Campinas",
