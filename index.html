@@ -49,7 +49,7 @@
 .sem-entrada #entrada{display:none}
 @media (prefers-reduced-motion:reduce){#entrada{display:none}}
 </style>
-<link rel="stylesheet" href="estilo.css?v=188">
+<link rel="stylesheet" href="estilo.css?v=189">
 </head>
 <body>
 <div id="entrada" aria-hidden="true"><div><img src="img/logo-entrada.webp" alt="" width="148" height="148" fetchpriority="high"></div></div>
@@ -1705,7 +1705,7 @@
         <button type="button" data-sub="geral" aria-current="true">Visão geral</button>
         <button type="button" data-sub="assinantes">Assinantes</button>
         <button type="button" data-sub="cortesias">Cortesias<span></span></button>
-        <button type="button" data-sub="links">Convidados por link</button>
+        <button type="button" data-sub="parceiros">Parceiros</button>
         <button type="button" data-sub="comentarios">Comentários<span></span></button>
       </nav>
       <div class="atalhos" id="painel-dias" role="group" aria-label="Período" data-painel-sub="geral">
@@ -1714,9 +1714,9 @@
         <button type="button" data-dias="90" aria-pressed="false">90 dias</button>
       </div>
       <div id="painel-campanha" data-painel-sub="cortesias"></div>
-      <div class="painel-caixa" id="painel-acessos" data-painel-sub="cortesias links" hidden>
+      <div class="painel-caixa" id="painel-acessos" data-painel-sub="cortesias parceiros" hidden>
         <div id="painel-cortesias" data-aba-painel="dadas" data-painel-sub="cortesias"></div>
-        <div id="painel-grupos" data-aba-painel="links" data-painel-sub="links"></div>
+        <div id="painel-grupos" data-aba-painel="links" data-painel-sub="parceiros"></div>
       </div>
       <div id="painel-assinantes" data-aba-painel="assinantes" data-painel-sub="assinantes"></div>
       <div id="painel-depos" data-painel-sub="comentarios"></div>
@@ -1879,7 +1879,7 @@
 <script src="funil.js?v=9"></script>
 <script src="conta.js?v=7" defer></script>
 <script src="gestao.js?v=3" defer></script>
-<script type="module" src="assinatura.js?v=80"></script>
+<script type="module" src="assinatura.js?v=81"></script>
 <script src="mapa.js?v=14" defer></script>
 <script src="rotas-aereas.js?v=10" defer></script>
 <script src="instalar.js?v=2" defer></script>

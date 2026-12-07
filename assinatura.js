@@ -506,32 +506,100 @@ function renovarCortesiaHtml(c) {
   const ativa = new Date(c.ate).getTime() > Date.now();
   return `<button type="button" class="cta cta-b" data-renovar="${escR(c.email)}" data-nome="${escR(c.nome || '')}" data-telefone="${escR(c.telefone || '')}" data-prazo="${escR(c.dias)}">${ativa ? 'Dar mais dias' : 'Renovar cortesia'}</button>`;
 }
+// Dados da aba: cortesias dadas (por você ou pela campanha), links e quem entrou por link.
+async function lerAcessos() {
+  const cab = { authorization: `Bearer ${await auth.currentUser.getIdToken()}` };
+  const pegar = async u => { try { const r = await fetch(`${SERVIDOR}${u}`, { headers: cab }); return r.ok ? r.json() : null; } catch (e) { return null; } };
+  const [c, g, cad, camp] = await Promise.all([pegar('/cortesias'), pegar('/grupos'), pegar('/grupos/cadastros'), pegar('/campanha/pedidos')]);
+  return { cortesias: c?.cortesias || null, links: g?.links || [], convidados: cad?.cadastros || [],
+    daCampanha: new Set((camp?.pedidos || []).filter(p => p.status === 'aprovado').map(p => p.email)) };
+}
+const nBR = x => Number(x).toLocaleString('pt-BR');
+const dataBR = x => (x ? new Date(x).toLocaleDateString('pt-BR') : '');
+const situLink = l => (!l.ativo ? '<span class="ass-sit cancelado">Encerrado</span>' : l.usos >= l.limite ? '<span class="ass-sit vencido">Esgotado</span>' : '<span class="ass-sit ativo">Aberto</span>');
+// Link de parceiro: % e o que ele tem a receber (aguardando a garantia, liberado para pagar, já pago).
+function parceiroHtml(l) {
+  const r = l.resumo || {};
+  if (!l.parceiro) return r.pagantes ? `<p class="grupo-conv"><b>${nBR(r.pagantes)}</b> ${r.pagantes === 1 ? 'convidado assinou' : 'convidados assinaram'} · ${reais(r.receita)}</p>` : '';
+  return `<div class="grupo-comissao"><p><b>Parceiro: ${escR(l.parceiro)}</b>${l.parceiroEmail ? ` <small>(${escR(l.parceiroEmail)})</small>` : ' <small>(sem e-mail: ele não vê o painel)</small>'} · 1º pagamento: ${l.comissao}% no mensal, ${l.comissaoAnual}% no anual · <b>${nBR(r.pagantes || 0)}</b> ${r.pagantes === 1 ? 'assinou' : 'assinaram'}${r.receita ? ` (${reais(r.receita)})` : ''}</p>
+    <dl><div><dt>Na garantia</dt><dd>${reais(r.aguardando || 0)}</dd></div><div><dt>Liberado para pagar</dt><dd class="lib">${reais(r.liberado || 0)}</dd></div><div><dt>Já pago</dt><dd>${reais(r.pago || 0)}</dd></div></dl>
+    ${l.pix ? `<p class="grupo-pix">Pix do parceiro: <b>${escR(l.pix)}</b></p>` : ''}
+    ${r.liberado ? `<button type="button" class="cta cta-a" data-pagar-comissao="${reais(r.liberado)}">Marquei como pago (${reais(r.liberado)})</button>` : ''}</div>`;
+}
+const linkLi = l => `<li data-codigo="${escR(l.codigo)}">
+    <p><b>${escR(l.nome)}</b> · ${prazoCortesia(l.dias)} · <b>${nBR(l.usos)}</b> de ${nBR(l.limite)} cadastros ${situLink(l)} <small>criado em ${dataBR(l.criadoEm)}</small></p>
+    ${parceiroHtml(l)}
+    <input class="grupo-url" readonly value="${escR(l.url)}" aria-label="Link para enviar">
+    <div class="cort-reenviar"><button type="button" class="cta cta-a" data-copiar-link>Copiar link</button><button type="button" class="cta cta-b" data-ver-link>Ver convidados</button><button type="button" class="cta cta-b" data-dias-link="${l.dias}">Mudar dias</button><button type="button" class="cta cta-b" data-limite="${l.limite}">Mudar limite</button><button type="button" class="cta cta-b" data-parceiro="${escR(l.parceiro || '')}" data-email-parceiro="${escR(l.parceiroEmail || '')}" data-comissao="${l.parceiro ? l.comissao : 20}" data-comissao-anual="${l.parceiro ? l.comissaoAnual : 30}">${l.parceiro ? 'Mudar parceiro' : 'Tornar de parceiro'}</button><button type="button" class="cta cta-b" data-ativo="${l.ativo ? '0' : '1'}">${l.ativo ? 'Encerrar' : 'Reabrir'}</button></div></li>`;
+const OPCOES_DIAS = '<option value="7">7 dias</option><option value="15" selected>15 dias</option><option value="30">30 dias</option><option value="90">90 dias</option><option value="180">6 meses</option><option value="365">1 ano</option><option value="outro">Outro…</option>';
+const camposDias = `<select name="dias" aria-label="Dias de cortesia">${OPCOES_DIAS}</select><input name="diasOutro" type="number" min="1" max="730" step="1" inputmode="numeric" placeholder="Dias" aria-label="Quantos dias" class="dias-outro" hidden>`;
+let modoCortesia = 'pessoa';
+
+// Cortesias: dar para uma pessoa (e-mail) ou por link (grupo), os links de convite e UMA lista de quem ganhou.
 async function desenharCortesiasPainel() {
   const el = $('#painel-cortesias');
   if (!auth.currentUser) return;
-  let lista;
-  try {
-    const r = await fetch(`${SERVIDOR}/cortesias`, { headers: { authorization: `Bearer ${await auth.currentUser.getIdToken()}` } });
-    if (!r.ok) { el.innerHTML = ''; return; }
-    lista = (await r.json()).cortesias;
-  } catch (e) { return; }
-  const data = t => (t ? new Date(t).toLocaleDateString('pt-BR') : '');
-  el.innerHTML = `<h4 class="painel-sub painel-sub-1">Dar nova cortesia</h4>
-    <form class="cortesia-nova" id="cortesia-nova">
+  const { cortesias, links, convidados, daCampanha } = await lerAcessos();
+  if (!cortesias) { el.innerHTML = ''; return; }
+  const nomeLink = Object.fromEntries(links.map(l => [l.codigo, l.nome]));
+  const agora = Date.now();
+  const linhas = [
+    ...cortesias.map(c => ({ ...c, tipo: 'direta', origem: daCampanha.has(c.email) ? 'campanha' : 'voce', estado: estadoCortesia(c) })),
+    ...convidados.map(c => ({ ...c, dias: c.dias || (links.find(l => l.codigo === c.link) || {}).dias || 0, tipo: 'link', origem: c.link, estado: c.pagou && c.pagou.status !== 'cancelada' ? 'assinou' : c.ate && new Date(c.ate).getTime() > agora ? 'ativa' : 'encerrada' }))
+  ];
+  const veioPor = o => (o === 'voce' ? 'Dada por você' : o === 'campanha' ? 'Campanha' : `Link: ${nomeLink[o] || 'removido'}`);
+  const linhaHtml = c => {
+    const contato = [c.nome && escR(c.nome), escR(c.email), c.telefone && `<a href="https://wa.me/${escR(c.telefone)}" target="_blank" rel="noopener">WhatsApp</a>`,
+      c.instagram && `<a href="https://instagram.com/${escR(c.instagram)}" target="_blank" rel="noopener">@${escR(c.instagram)}</a>`, c.cpfFim && `CPF •••-${escR(c.cpfFim)}`].filter(Boolean).join(' · ');
+    const quando = c.tipo === 'direta'
+      ? `dada em ${dataBR(c.criadoEm)} · ${c.pendente ? `<em class="cort-espera">ainda não ativou</em>${c.reenviadoEm ? ` · e-mail reenviado em ${dataBR(c.reenviadoEm)}` : ''}` : `${c.ativadaEm ? `ativou em ${dataBR(c.ativadaEm)}, ` : ''}até ${dataBR(c.ate)}`}`
+      : `entrou em ${dataBR(c.criadoEm)} · até ${dataBR(c.ate)}`;
+    const pagou = c.pagou ? (c.pagou.status !== 'cancelada' ? ` <span class="ass-sit ativo">Assinou ${c.pagou.plano === 'anual' ? 'anual' : 'mensal'}</span>` : ' <span class="ass-sit cancelado">Estornou</span>') : '';
+    const botoes = c.tipo === 'direta'
+      ? `${c.pendente ? `<button type="button" class="cta cta-b" data-reenviar="${escR(c.email)}">Reenviar e-mail</button>` : ''}<button type="button" class="cta cta-b cort-excluir" data-excluir="${escR(c.id)}" data-email="${escR(c.email)}" data-dias="${escR(c.dias)}" data-estado="${c.pendente ? 'pendente' : c.ate && new Date(c.ate).getTime() > agora ? 'ativa' : 'encerrada'}">Excluir</button>${renovarCortesiaHtml(c)}`
+      : `<button type="button" class="cta cta-b" data-renovar="${escR(c.email)}" data-nome="${escR(c.nome || '')}" data-telefone="${escR(c.telefone || '')}" data-prazo="15">Dar mais dias</button>`;
+    return `<li data-situacao="${c.estado}" data-link="${escR(c.origem)}" ${attrsLinha(c.nome || c.email, c.criadoEm, c.ate)} data-busca="${escR(`${c.nome || ''} ${c.email} ${c.telefone || ''} ${c.instagram || ''}`.toLowerCase())}">
+      <p>${c.dias ? `<b>${prazoCortesia(c.dias)}</b> · ` : ''}${contato}${pagou} <small><span class="cort-origem">${escR(veioPor(c.origem))}</span>${quando}</small></p><div class="cort-reenviar">${botoes}<span role="status"></span></div></li>`;
+  };
+  const comuns = links.filter(l => !l.parceiro);
+  const origens = `<select data-filtro-link aria-label="Filtrar por origem"><option value="">Todas as origens</option><option value="voce">Dadas por você</option><option value="campanha">Campanha</option>${links.map(l => `<option value="${escR(l.codigo)}">Link: ${escR(l.nome)}</option>`).join('')}</select>`;
+  el.innerHTML = `<h4 class="painel-sub painel-sub-1">Dar cortesia</h4>
+    <div class="atalhos cort-modo" role="group" aria-label="Como dar a cortesia"><button type="button" data-modo="pessoa" aria-pressed="${modoCortesia === 'pessoa'}">Para uma pessoa</button><button type="button" data-modo="link" aria-pressed="${modoCortesia === 'link'}">Por link (grupo)</button></div>
+    <form class="cortesia-nova" id="cortesia-nova"${modoCortesia === 'pessoa' ? '' : ' hidden'}>
       <input name="nome" maxlength="60" placeholder="Nome da pessoa" aria-label="Nome da pessoa">
       <input name="email" type="email" placeholder="E-mail da pessoa" aria-label="E-mail da pessoa" required>
       <input name="telefone" type="tel" maxlength="20" placeholder="WhatsApp (opcional)" aria-label="WhatsApp da pessoa (opcional)">
-      <select name="dias" aria-label="Dias de cortesia"><option value="7">7 dias</option><option value="15" selected>15 dias</option><option value="30">30 dias</option><option value="90">90 dias</option><option value="180">6 meses</option><option value="365">1 ano</option><option value="outro">Outro…</option></select><input name="diasOutro" type="number" min="1" max="730" step="1" inputmode="numeric" placeholder="Dias" aria-label="Quantos dias" class="dias-outro" hidden>
+      ${camposDias}
       <button class="cta cta-a" type="submit">Dar cortesia</button>
       <p class="lead-msg" role="status" hidden></p>
     </form>
-    ${lista.length ? `${filtrosHtml('dadas', [['todas', 'Todas'], ['ativa', 'Ativas'], ['espera', 'Não ativaram'], ['encerrada', 'Encerradas']], lista.map(estadoCortesia))}<div class="painel-lista"><ul class="cortesias">${lista.map(c => `<li data-situacao="${estadoCortesia(c)}" ${attrsLinha(c.nome || c.email, c.criadoEm, c.ate)} data-busca="${escR(`${c.nome || ''} ${c.email} ${c.telefone || ''}`.toLowerCase())}"><p><b>${prazoCortesia(c.dias)}</b> · ${c.nome ? `${escR(c.nome)} · ` : ''}${escR(c.email)}${c.telefone ? ` · <a href="https://wa.me/${escR(c.telefone)}" target="_blank" rel="noopener">WhatsApp</a>` : ''} <small>dada em ${data(c.criadoEm)} · ${c.pendente ? `<em class="cort-espera">ainda não ativou</em>${c.reenviadoEm ? ` · e-mail reenviado em ${data(c.reenviadoEm)}` : ''}` : `${c.ativadaEm ? `ativou em ${data(c.ativadaEm)}, ` : ''}até ${data(c.ate)}`}</small></p><div class="cort-reenviar">${c.pendente ? `<button type="button" class="cta cta-b" data-reenviar="${escR(c.email)}">Reenviar e-mail</button>` : ''}<button type="button" class="cta cta-b cort-excluir" data-excluir="${escR(c.id)}" data-email="${escR(c.email)}" data-dias="${escR(c.dias)}" data-estado="${c.pendente ? 'pendente' : c.ate && new Date(c.ate).getTime() > Date.now() ? 'ativa' : 'encerrada'}">Excluir</button>${renovarCortesiaHtml(c)}<span role="status"></span></div></li>`).join('')}</ul></div>` : ''}`;
+    <form class="cortesia-nova" id="grupo-novo"${modoCortesia === 'link' ? '' : ' hidden'}>
+      <input name="nome" maxlength="60" placeholder="Nome do grupo (só você vê)" aria-label="Nome do grupo" required>
+      ${camposDias}
+      <input name="limite" type="number" min="1" max="100000" step="1" inputmode="numeric" placeholder="Máximo de cadastros (ex.: 3500)" aria-label="Máximo de cadastros" required>
+      <button class="cta cta-a" type="submit">Gerar link</button>
+    </form>
+    ${comuns.length ? `<h4 class="painel-sub">Seus links de convite</h4><div class="painel-lista curta"><ul class="cortesias grupos">${comuns.map(linkLi).join('')}</ul></div>` : ''}
+    <h4 class="painel-sub" id="convidados-titulo">Quem ganhou cortesia</h4>
+    ${linhas.length ? `${filtrosHtml('dadas', [['todas', 'Todas'], ['ativa', 'Ativas'], ['espera', 'Não ativaram'], ['encerrada', 'Encerradas'], ['assinou', 'Assinaram']], linhas.map(c => c.estado), origens)}
+      <div class="painel-lista"><ul class="cortesias">${linhas.map(linhaHtml).join('')}</ul></div>`
+    : '<p class="sugestoes-vazio">Ninguém ganhou cortesia ainda.</p>'}`;
   $('#painel-acessos').hidden = false;
   aplicarFiltro('dadas');
 }
+// "Para uma pessoa" / "Por link": mostra só o formulário escolhido.
+$('#painel-cortesias').addEventListener('click', e => {
+  const b = e.target.closest('[data-modo]');
+  if (!b) return;
+  modoCortesia = b.dataset.modo;
+  b.parentElement.querySelectorAll('[data-modo]').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  $('#cortesia-nova').hidden = modoCortesia !== 'pessoa';
+  $('#grupo-novo').hidden = modoCortesia !== 'link';
+});
 $('#painel-cortesias').addEventListener('click', e => {
   const b = e.target.closest('[data-renovar]');
   if (!b) return;
+  $('#painel-cortesias [data-modo="pessoa"]')?.click();
   const f = $('#cortesia-nova');
   f.elements.email.value = b.dataset.renovar;
   f.elements.nome.value = b.dataset.nome || '';
@@ -1708,74 +1776,54 @@ if ($('#grupo')) {
 }
 // Painel: criar link (nome do grupo, dias e limite de cadastros), copiar, encerrar, mudar limite; abaixo, todos os
 // convidados numa lista só, com filtro por situação, por link e busca.
+// Parceiros: links com comissão, o que cada parceiro tem a receber e o botão de marcar como pago.
 async function desenharGruposPainel() {
   const el = $('#painel-grupos');
   if (!el || !auth.currentUser) return;
-  let links = [], convidados = [];
+  let links = [];
   try {
-    const cab = { authorization: `Bearer ${await auth.currentUser.getIdToken()}` };
-    const [r, rc] = await Promise.all([fetch(`${SERVIDOR}/grupos`, { headers: cab }), fetch(`${SERVIDOR}/grupos/cadastros`, { headers: cab })]);
+    const r = await fetch(`${SERVIDOR}/grupos`, { headers: { authorization: `Bearer ${await auth.currentUser.getIdToken()}` } });
     if (!r.ok) { el.innerHTML = ''; return; }
-    links = (await r.json()).links;
-    if (rc.ok) convidados = (await rc.json()).cadastros;
+    links = (await r.json()).links.filter(l => l.parceiro);
   } catch (e) { el.innerHTML = ''; return; }
-  const n = x => Number(x).toLocaleString('pt-BR');
-  const dt = x => (x ? new Date(x).toLocaleDateString('pt-BR') : '');
-  const nomeLink = Object.fromEntries(links.map(l => [l.codigo, l.nome]));
-  const situ = l => (!l.ativo ? '<span class="ass-sit cancelado">Encerrado</span>' : l.usos >= l.limite ? '<span class="ass-sit vencido">Esgotado</span>' : '<span class="ass-sit ativo">Aberto</span>');
-  const estadoConv = c => (c.pagou && c.pagou.status !== 'cancelada' ? 'assinou' : c.ate && new Date(c.ate).getTime() > Date.now() ? 'ativo' : 'vencido');
-  // Link de parceiro: % e o que ele tem a receber (aguardando a garantia de 7 dias, liberado para pagar, já pago).
-  const parceiroHtml = l => {
-    const r = l.resumo || {};
-    if (!l.parceiro) return r.pagantes ? `<p class="grupo-conv"><b>${n(r.pagantes)}</b> ${r.pagantes === 1 ? 'convidado assinou' : 'convidados assinaram'} · ${reais(r.receita)}</p>` : '';
-    return `<div class="grupo-comissao"><p><b>Parceiro: ${escR(l.parceiro)}</b>${l.parceiroEmail ? ` <small>(${escR(l.parceiroEmail)})</small>` : ' <small>(sem e-mail: ele não vê o painel)</small>'} · 1º pagamento: ${l.comissao}% no mensal, ${l.comissaoAnual}% no anual · <b>${n(r.pagantes || 0)}</b> ${r.pagantes === 1 ? 'assinou' : 'assinaram'}${r.receita ? ` (${reais(r.receita)})` : ''}</p>
-      <dl><div><dt>Na garantia</dt><dd>${reais(r.aguardando || 0)}</dd></div><div><dt>Liberado para pagar</dt><dd class="lib">${reais(r.liberado || 0)}</dd></div><div><dt>Já pago</dt><dd>${reais(r.pago || 0)}</dd></div></dl>
-      ${l.pix ? `<p class="grupo-pix">Pix do parceiro: <b>${escR(l.pix)}</b></p>` : ''}
-      ${r.liberado ? `<button type="button" class="cta cta-a" data-pagar-comissao="${reais(r.liberado)}">Marquei como pago (${reais(r.liberado)})</button>` : ''}</div>`;
-  };
-  el.innerHTML = `<form class="cortesia-nova" id="grupo-novo">
-      <input name="nome" maxlength="60" placeholder="Nome do grupo (só você vê)" aria-label="Nome do grupo" required>
-      <select name="dias" aria-label="Dias de cortesia"><option value="7">7 dias</option><option value="15" selected>15 dias</option><option value="30">30 dias</option><option value="90">90 dias</option><option value="180">6 meses</option><option value="365">1 ano</option><option value="outro">Outro…</option></select><input name="diasOutro" type="number" min="1" max="730" step="1" inputmode="numeric" placeholder="Dias" aria-label="Quantos dias" class="dias-outro" hidden>
+  const soma = k => links.reduce((t, l) => t + ((l.resumo || {})[k] || 0), 0);
+  el.innerHTML = `<h4 class="painel-sub painel-sub-1">Novo link de parceiro</h4>
+    <form class="cortesia-nova" id="grupo-novo-parceiro" data-parceiro="1">
+      <input name="parceiro" maxlength="60" placeholder="Nome do parceiro (ex.: @criador)" aria-label="Nome do parceiro" required>
+      <input name="parceiroEmail" type="email" placeholder="E-mail do parceiro (para o painel dele)" aria-label="E-mail do parceiro">
+      ${camposDias}
       <input name="limite" type="number" min="1" max="100000" step="1" inputmode="numeric" placeholder="Máximo de cadastros (ex.: 3500)" aria-label="Máximo de cadastros" required>
-      <label class="grupo-parceiro-chk"><input type="checkbox" name="ehParceiro"> Link de parceiro (paga comissão)</label>
-      <span class="grupo-parceiro" hidden><input name="parceiro" maxlength="60" placeholder="Nome do parceiro (ex.: @criador)" aria-label="Nome do parceiro"><input name="parceiroEmail" type="email" placeholder="E-mail do parceiro (para o painel dele)" aria-label="E-mail do parceiro"><label class="grupo-pct"><input name="comissao" type="number" min="1" max="90" step="1" value="20" inputmode="numeric" aria-label="Comissão no mensal, em %"> % no mensal</label><label class="grupo-pct"><input name="comissaoAnual" type="number" min="1" max="90" step="1" value="30" inputmode="numeric" aria-label="Comissão no anual, em %"> % no anual</label></span>
+      <label class="grupo-pct"><input name="comissao" type="number" min="1" max="90" step="1" value="20" inputmode="numeric" aria-label="Comissão no mensal, em %"> % no mensal</label><label class="grupo-pct"><input name="comissaoAnual" type="number" min="1" max="90" step="1" value="30" inputmode="numeric" aria-label="Comissão no anual, em %"> % no anual</label>
       <button class="cta cta-a" type="submit">Gerar link</button>
     </form>
-    ${links.length ? `<h4 class="painel-sub">Seus links</h4><div class="painel-lista curta"><ul class="cortesias grupos">${links.map(l => `<li data-codigo="${escR(l.codigo)}">
-      <p><b>${escR(l.nome)}</b> · ${prazoCortesia(l.dias)} · <b>${n(l.usos)}</b> de ${n(l.limite)} cadastros ${situ(l)} <small>criado em ${dt(l.criadoEm)}</small></p>
-      ${parceiroHtml(l)}
-      <input class="grupo-url" readonly value="${escR(l.url)}" aria-label="Link para enviar">
-      <div class="cort-reenviar"><button type="button" class="cta cta-a" data-copiar-link>Copiar link</button><button type="button" class="cta cta-b" data-ver-link>Ver convidados</button><button type="button" class="cta cta-b" data-dias-link="${l.dias}">Mudar dias</button><button type="button" class="cta cta-b" data-limite="${l.limite}">Mudar limite</button><button type="button" class="cta cta-b" data-parceiro="${escR(l.parceiro || '')}" data-email-parceiro="${escR(l.parceiroEmail || '')}" data-comissao="${l.parceiro ? l.comissao : 20}" data-comissao-anual="${l.parceiro ? l.comissaoAnual : 30}">${l.parceiro ? 'Mudar parceiro' : 'Tornar de parceiro'}</button><button type="button" class="cta cta-b" data-ativo="${l.ativo ? '0' : '1'}">${l.ativo ? 'Encerrar' : 'Reabrir'}</button></div></li>`).join('')}</ul></div>` : ''}
-    <h4 class="painel-sub" id="convidados-titulo">Convidados</h4>
-    ${convidados.length ? `${filtrosHtml('links', [['todas', 'Todos'], ['ativo', 'Em cortesia'], ['vencido', 'Vencidos'], ['assinou', 'Assinaram']], convidados.map(estadoConv),
-      `<select data-filtro-link aria-label="Filtrar por link"><option value="">Todos os links</option>${links.map(l => `<option value="${escR(l.codigo)}">${escR(l.nome)}</option>`).join('')}</select>`)}
-      <div class="painel-lista"><div class="grupo-tabela"><table><thead><tr><th>Nome</th><th>E-mail</th><th>WhatsApp</th><th>Instagram</th><th>CPF</th><th>Link</th><th>Cadastro</th><th>Até</th><th>Assinou?</th><th></th></tr></thead><tbody>${convidados.map(c => `<tr data-situacao="${estadoConv(c)}" data-link="${escR(c.link)}" ${attrsLinha(c.nome, c.criadoEm, c.ate)} data-busca="${escR(`${c.nome} ${c.email} ${c.instagram} ${c.telefone || ''}`.toLowerCase())}"><td>${escR(c.nome)}</td><td>${escR(c.email)}</td><td>${c.telefone ? `<a href="https://wa.me/${escR(c.telefone)}" target="_blank" rel="noopener">${escR(c.telefone.replace(/^55/, ''))}</a>` : ''}</td><td>${c.instagram ? `<a href="https://instagram.com/${escR(c.instagram)}" target="_blank" rel="noopener">@${escR(c.instagram)}</a>` : ''}</td><td>•••-${escR(c.cpfFim)}</td><td>${escR(nomeLink[c.link] || '')}</td><td>${dt(c.criadoEm)}</td><td>${dt(c.ate)}</td><td>${c.pagou && c.pagou.status !== 'cancelada' ? `<span class="ass-sit ativo">${c.pagou.plano === 'anual' ? 'Anual' : 'Mensal'}</span>` : c.pagou ? '<span class="ass-sit cancelado">Estornou</span>' : '—'}</td><td><button type="button" class="cta cta-b grupo-dar" data-dar="${escR(c.email)}" data-nome="${escR(c.nome)}" data-telefone="${escR(c.telefone)}">Dar mais dias</button></td></tr>`).join('')}</tbody></table></div></div>`
-    : '<p class="sugestoes-vazio">Ninguém entrou por link ainda.</p>'}`;
+    ${links.length ? `<div class="grupo-comissao"><p><b>Todos os parceiros</b></p><dl><div><dt>Na garantia</dt><dd>${reais(soma('aguardando'))}</dd></div><div><dt>Liberado para pagar</dt><dd class="lib">${reais(soma('liberado'))}</dd></div><div><dt>Já pago</dt><dd>${reais(soma('pago'))}</dd></div></dl></div>
+      <h4 class="painel-sub">Links de parceiro</h4><div class="painel-lista curta"><ul class="cortesias grupos">${links.map(linkLi).join('')}</ul></div>`
+    : '<p class="sugestoes-vazio parc-vazio">Nenhum parceiro ainda. Um link de convite comum também pode virar de parceiro em Cortesias → "Tornar de parceiro".</p>'}`;
   $('#painel-acessos').hidden = false;
-  aplicarFiltro('links');
 }
+const redesenharAcessos = () => { desenharCortesiasPainel(); desenharGruposPainel(); };
 async function editarGrupo(codigo, dados) {
   const r = await fetch(`${SERVIDOR}/grupos/editar`, { method: 'POST', headers: { authorization: `Bearer ${await auth.currentUser.getIdToken()}`, 'content-type': 'application/json' }, body: JSON.stringify({ codigo, ...dados }) });
   const d = await r.json().catch(() => ({}));
   if (!r.ok) alert(d.erro || 'Não deu agora.');
-  desenharGruposPainel();
+  redesenharAcessos();
 }
-$('#painel-grupos')?.addEventListener('submit', async e => {
-  if (e.target.id !== 'grupo-novo') return;
+['#painel-cortesias', '#painel-grupos'].forEach(s => $(s)?.addEventListener('submit', async e => {
+  if (e.target.id !== 'grupo-novo' && e.target.id !== 'grupo-novo-parceiro') return;
   e.preventDefault();
   const f = e.target, b = f.querySelector('button');
   b.disabled = true;
   try {
     const r = await fetch(`${SERVIDOR}/grupos/criar`, { method: 'POST', headers: { authorization: `Bearer ${await auth.currentUser.getIdToken()}`, 'content-type': 'application/json' },
-      body: JSON.stringify({ nome: f.elements.nome.value, dias: diasDoForm(f), limite: Number(f.elements.limite.value),
-        ...(f.elements.ehParceiro.checked ? { parceiro: f.elements.parceiro.value || f.elements.nome.value, comissao: Number(f.elements.comissao.value), comissaoAnual: Number(f.elements.comissaoAnual.value), parceiroEmail: f.elements.parceiroEmail.value.trim() } : {}) }) });
+      body: JSON.stringify({ nome: f.dataset.parceiro ? f.elements.parceiro.value.trim() : f.elements.nome.value, dias: diasDoForm(f), limite: Number(f.elements.limite.value),
+        ...(f.dataset.parceiro ? { parceiro: f.elements.parceiro.value.trim(), comissao: Number(f.elements.comissao.value), comissaoAnual: Number(f.elements.comissaoAnual.value), parceiroEmail: f.elements.parceiroEmail.value.trim() } : {}) }) });
     const d = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(d.erro || 'Não deu agora.');
     try { await navigator.clipboard.writeText(d.url); alert(`Link criado e copiado:\n${d.url}`); } catch (er) { alert(`Link criado:\n${d.url}`); }
-    desenharGruposPainel();
+    redesenharAcessos();
   } catch (er) { alert(er.message); b.disabled = false; }
-});
-$('#painel-grupos')?.addEventListener('click', async e => {
+}));
+['#painel-cortesias', '#painel-grupos'].forEach(s => $(s)?.addEventListener('click', async e => {
   const li = e.target.closest('li[data-codigo]');
   const b = e.target.closest('button');
   if (!li || !b) return;
@@ -1786,9 +1834,9 @@ $('#painel-grupos')?.addEventListener('click', async e => {
     catch (er) { campo.select(); try { if (document.execCommand('copy')) b.textContent = 'Copiado!'; } catch (er2) { /* fica selecionado para copiar à mão */ } }
     setTimeout(() => { b.textContent = 'Copiar link'; }, 1800);
   } else if (b.hasAttribute('data-ver-link')) {
-    const sel = $('#painel-grupos [data-filtro-link]');
-    if (sel) { sel.value = codigo; filtros.links.link = codigo; aplicarFiltro('links'); }
-    $('#convidados-titulo').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if ($('#painel').dataset.sub !== 'cortesias') document.querySelector('#painel-nav [data-sub="cortesias"]')?.click();
+    filtros.dadas.link = codigo; aplicarFiltro('dadas');
+    $('#convidados-titulo')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   } else if (b.dataset.diasLink) {
     const novo = prompt('Quantos dias de cortesia este link dá? (de 1 a 730)\nVale para quem se cadastrar daqui em diante. Quem já entrou continua com o prazo que recebeu; para essas pessoas use "Dar mais dias" na lista de convidados.', b.dataset.diasLink);
     if (novo === null) return;
@@ -1817,18 +1865,18 @@ $('#painel-grupos')?.addEventListener('click', async e => {
       const r = await fetch(`${SERVIDOR}/grupos/comissao/pagar`, { method: 'POST', headers: { authorization: `Bearer ${await auth.currentUser.getIdToken()}`, 'content-type': 'application/json' }, body: JSON.stringify({ codigo }) });
       const d = await r.json().catch(() => ({}));
       if (!r.ok) throw new Error(d.erro || 'Não deu agora.');
-      desenharGruposPainel();
+      redesenharAcessos();
     } catch (er) { alert(er.message); b.disabled = false; }
   } else if (b.dataset.ativo) {
     const abrir = b.dataset.ativo === '1';
     if (confirm(abrir ? 'Reabrir este link? Quem tiver o link volta a conseguir se cadastrar.' : 'Encerrar este link? Ninguém mais consegue se cadastrar por ele. Quem já se cadastrou continua com a cortesia.')) editarGrupo(codigo, { ativo: abrir });
   }
-});
+}));
 
 /* ---------- Painel: abas e filtros da caixa de acessos grátis ---------- */
 // Cada lista guarda o filtro escolhido (situação, link e busca); ele continua igual quando a lista é redesenhada.
 const FILTRO_BASE = { estado: 'todas', busca: '', ordem: 'nome', cad: '', ven: '', cadDe: '', cadAte: '', venDe: '', venAte: '' };
-const filtros = { dadas: { ...FILTRO_BASE }, links: { ...FILTRO_BASE, link: '' }, assinantes: { ...FILTRO_BASE } };
+const filtros = { dadas: { ...FILTRO_BASE, link: '' }, links: { ...FILTRO_BASE, link: '' }, assinantes: { ...FILTRO_BASE } };
 const estadoCortesia = c => (c.pendente ? 'espera' : c.ate && new Date(c.ate).getTime() > Date.now() ? 'ativa' : 'encerrada');
 // Atributos de cada linha para ordenar e filtrar por data: nome, cadastro (ISO) e vencimento (ISO).
 const attrsLinha = (nome, cad, ate) => `data-nome="${escR(String(nome || '').trim())}" data-cad="${escR(cad || '')}" data-ate="${escR(ate || '')}"`;
@@ -1914,7 +1962,7 @@ function aplicarFiltro(chave) {
     if (!box) return;
     const chave = box.dataset.filtros;
     if (e.target.closest('[data-limpar]')) {
-      filtros[chave] = { ...FILTRO_BASE, ...(chave === 'links' ? { link: '' } : {}) };
+      filtros[chave] = { ...FILTRO_BASE, ...(chave === 'links' || chave === 'dadas' ? { link: '' } : {}) };
       box.querySelectorAll('[data-filtro]').forEach(x => { x.value = filtros[chave][x.dataset.filtro] ?? ''; });
       box.querySelector('[data-busca-campo]').value = '';
       box.querySelectorAll('[data-f]').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.f === 'todas')));
@@ -1951,6 +1999,7 @@ function marcarPainel(sub, n) {
   const nav = $('#painel-nav');
   if (!nav) return;
   const ir = sub => {
+    if (sub === 'links') sub = 'cortesias';
     if (!nav.querySelector(`[data-sub="${sub}"]`)) sub = 'geral';
     $('#painel').dataset.sub = sub;
     nav.querySelectorAll('[data-sub]').forEach(b => b.setAttribute('aria-current', String(b.dataset.sub === sub)));
@@ -1966,23 +2015,6 @@ function marcarPainel(sub, n) {
     $('#painel').scrollIntoView({ block: 'start' });
   });
 })();
-
-// Convidado por link: "Dar mais dias" abre a subpágina Cortesias com o formulário já preenchido (os dias somam ao acesso).
-$('#painel-grupos')?.addEventListener('click', e => {
-  const b = e.target.closest('[data-dar]');
-  if (!b) return;
-  document.querySelector('#painel-nav [data-sub="cortesias"]')?.click();
-  const f = $('#cortesia-nova');
-  if (!f) return;
-  f.elements.email.value = b.dataset.dar;
-  f.elements.nome.value = b.dataset.nome || '';
-  f.elements.telefone.value = b.dataset.telefone || '';
-  const m = f.querySelector('.lead-msg');
-  m.textContent = 'Escolha quantos dias quer dar e confirme em Dar cortesia. Se o acesso ainda estiver ativo, os dias são somados ao fim dele.';
-  m.className = 'lead-msg'; m.hidden = false;
-  f.scrollIntoView({ block: 'center' });
-  f.elements.dias.focus({ preventScroll: true });
-});
 
 // "Outro…" nos dias de cortesia: mostra o campo para digitar qualquer número de dias (1 a 730).
 function diasDoForm(f) {

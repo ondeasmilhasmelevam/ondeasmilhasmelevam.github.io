@@ -3000,7 +3000,7 @@ details.menu-grupo[open]>summary::after{transform:rotate(45deg)}
 #painel[data-sub="geral"] [data-painel-sub]:not([data-painel-sub~="geral"]),
 #painel[data-sub="assinantes"] [data-painel-sub]:not([data-painel-sub~="assinantes"]),
 #painel[data-sub="cortesias"] [data-painel-sub]:not([data-painel-sub~="cortesias"]),
-#painel[data-sub="links"] [data-painel-sub]:not([data-painel-sub~="links"]),
+#painel[data-sub="parceiros"] [data-painel-sub]:not([data-painel-sub~="parceiros"]),
 #painel[data-sub="comentarios"] [data-painel-sub]:not([data-painel-sub~="comentarios"]){display:none!important}
 #painel-dias{justify-content:flex-start;margin:0 0 18px}
 @media (max-width:600px){.painel-nav{flex-wrap:wrap;width:auto;border:0;padding:2px;gap:6px;overflow:visible}.painel-nav button{padding:8px 13px;font-size:13px;border:1px solid var(--line)}.painel-nav button[aria-current="true"]{border-color:var(--ouro)}}
@@ -3064,3 +3064,8 @@ details.menu-grupo[open]>summary::after{transform:rotate(45deg)}
   .parc-tab td:nth-child(1)::after{content:' · '}
   .parc-tab td:nth-child(3){font-weight:700;font-size:16px;margin-top:4px}
 }
+
+/* Cortesias: escolher entre dar para uma pessoa ou gerar link; origem e dados na lista única */
+.cort-modo{margin:0 0 12px}
+.cort-origem{display:inline-block;margin-right:4px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);font-size:12px;color:var(--ash);white-space:nowrap}
+.parc-vazio{margin:6px 0 0}
