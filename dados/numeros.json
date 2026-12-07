@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-07T11:31:52.423880Z",
+ "atualizado": "2026-12-07T11:38:17.588917Z",
  "dias": 30,
- "passagens": 5291,
+ "passagens": 5296,
  "promocoes": 310,
  "destinos": 187,
- "executiva": 1110,
+ "executiva": 1111,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1397,
+  "passagens": 1396,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -707,15 +707,15 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11010",
+    "id": "3761373661-11227",
     "origem": "Belo Horizonte",
     "origem_iata": "CNF",
     "destino": "Joinville",
     "destino_iata": "JOI",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-12-03T16:38:50Z",
-    "milhas": 5500,
+    "data": "2026-12-07T11:32:48Z",
+    "milhas": 5400,
     "nivel": "",
     "regiao": "brasil"
    },
