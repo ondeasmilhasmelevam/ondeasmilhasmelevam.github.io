@@ -1,5 +1,224 @@
 [
  {
+  "id": "2361370250-7593",
+  "data": "2026-12-07T15:29:05Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Cidade do Panamá",
+  "destino_iata": "PTY",
+  "companhia": "Copa Airlines",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "63.200 milhas + Taxas",
+  "volta": "63.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2361370250-7592",
+  "data": "2026-12-07T15:29:02Z",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Roma",
+  "destino_iata": "FCO",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "135.000 milhas + Taxas",
+  "volta": "135.000 milhas + Taxas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2361370250-7591",
+  "data": "2026-12-07T15:28:58Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Bogotá",
+  "destino_iata": "BOG",
+  "companhia": "Air Canada",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "35.000 milhas + Taxas",
+  "volta": "35.000 milhas + Taxas",
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "2361370250-7590",
+  "data": "2026-12-07T15:28:53Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "GOL",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "70.500 milhas + Taxas",
+  "volta": "70.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "2361370250-7589",
+  "data": "2026-12-07T15:28:46Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Frankfurt",
+  "destino_iata": "FRA",
+  "companhia": "Air Canada",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "80.000 milhas + Taxas",
+  "volta": "80.000 milhas + Taxas",
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "1290836068-8258",
+  "data": "2026-12-07T15:19:06Z",
+  "tipo": "promocao",
+  "titulo": "MASTERCARD SURPREENDA: RESGATE PONTOS EXTRAS COM CÓDIGOS PROMOCIONAIS!",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Insira os códigos promocionais no programa Mastercard Surpreenda e resgate pontos extras gratuitamente.",
+  "detalhes": [
+   "Cupons PICPAY50, PICPAY100, INTERDEBITO30, 200BBMASTERCARD e DEZ26."
+  ],
+  "parceiros": "Mastercard Surpreenda",
+  "validade": "Até durar o estoque",
+  "links": [
+   "https://surpreenda.naotempreco.com.br/codigo-promocional"
+  ],
+  "ate": ""
+ },
+ {
+  "id": "1290836068-8257",
+  "data": "2026-12-07T15:19:02Z",
+  "tipo": "promocao",
+  "titulo": "TAP MILES&GO: ATÉ 170.000 MILHAS EM 12 MESES NA ASSINATURA OU RENOVAÇÃO!",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Assine ou renove os planos Club do TAP Miles&Go e acumule até 170.000 milhas em 12 meses até 16/12/2026.",
+  "detalhes": [
+   "Club Top, Platinum e Platinum+ com bônus promocionais."
+  ],
+  "parceiros": "TAP Miles&Go",
+  "validade": "16/12/2026",
+  "links": [
+   "https://www.flytap.com/pt-br/miles-and-go/club"
+  ],
+  "ate": "2026-12-16T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8256",
+  "data": "2026-12-07T15:18:58Z",
+  "tipo": "promocao",
+  "titulo": "SICREDI & SMILES: ATÉ 70% DE BÔNUS NA TRANSFERÊNCIA!",
+  "ultimo_dia": true,
+  "selo": "",
+  "resumo": "Transfira pontos do Sicredi para a Smiles e garanta até 70% de bônus até 08/12/2026.",
+  "detalhes": [
+   "70% de bônus para assinantes do Clube Smiles e/ou clientes Diamante ou Magno.",
+   "40% de bônus para demais clientes Smiles."
+  ],
+  "parceiros": "Sicredi, Smiles",
+  "validade": "08/12/2026",
+  "links": [
+   "https://www.smiles.com.br/portal/campanhas/bancos-sicredi-12-2026"
+  ],
+  "ate": "2026-12-08T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8255",
+  "data": "2026-12-07T15:18:53Z",
+  "tipo": "promocao",
+  "titulo": "ITAÚ & AZUL FIDELIDADE: ATÉ 100% DE BÔNUS NA TRANSFERÊNCIA!",
+  "ultimo_dia": true,
+  "selo": "",
+  "resumo": "Transfira seus pontos do Itaú para o Azul Fidelidade com até 100% de bônus até 08/12/2026.",
+  "detalhes": [
+   "40% de bônus para demais clientes Azul Fidelidade.",
+   "70% de bônus para assinantes do Clube Azul.",
+   "Bônus por tempo de clube de até 100%."
+  ],
+  "parceiros": "Itaú, Azul Fidelidade",
+  "validade": "08/12/2026",
+  "links": [
+   "https://www.voeazul.com.br/br/pt/ofertas/itau"
+  ],
+  "ate": "2026-12-08T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8254",
+  "data": "2026-12-07T15:18:49Z",
+  "tipo": "promocao",
+  "titulo": "INTER LOOP & AZUL FIDELIDADE: ATÉ 100% DE BÔNUS + 1.000 PONTOS EXTRAS!",
+  "ultimo_dia": false,
+  "selo": "Milheiro Normal",
+  "resumo": "Transfira pontos do Inter Loop para o Azul Fidelidade com até 100% de bônus e ganhe 1.000 pontos extras na primeira transferência até 09/12/2026.",
+  "detalhes": [
+   "40% de bônus para demais clientes.",
+   "70% de bônus para assinantes do Clube Azul.",
+   "Bônus progressivo por tempo de clube de até 100%."
+  ],
+  "parceiros": "Inter Loop, Azul Fidelidade",
+  "validade": "09/12/2026",
+  "links": [
+   "https://www.voeazul.com.br/br/pt/ofertas/inter"
+  ],
+  "ate": "2026-12-09T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8253",
+  "data": "2026-12-07T15:18:43Z",
+  "tipo": "promocao",
+  "titulo": "C6 BANK & AZUL FIDELIDADE: ATÉ 100% DE BÔNUS NA TRANSFERÊNCIA!",
+  "ultimo_dia": true,
+  "selo": "",
+  "resumo": "Transfira seus pontos C6 Átomos para o Azul Fidelidade e garanta até 100% de bônus conforme seu tempo de Clube Azul.",
+  "detalhes": [
+   "40% de bônus para demais clientes Azul Fidelidade.",
+   "70% de bônus para assinantes do Clube Azul.",
+   "Bônus adicional por tempo de Clube: 75% (6 a 11 meses), 80% (12 a 35 meses), 90% (36 a 59 meses) e 100% (60 meses ou mais)."
+  ],
+  "parceiros": "C6 Bank, Azul Fidelidade",
+  "validade": "07/12/2026",
+  "links": [
+   "https://www.voeazul.com.br/br/pt/ofertas/c6"
+  ],
+  "ate": "2026-12-07T23:59:59-03:00"
+ },
+ {
   "id": "3761373661-11280",
   "data": "2026-12-07T15:00:24Z",
   "origem": "Rio de Janeiro",
@@ -7211,26 +7430,6 @@
   "ate": "2026-12-07T23:59:59-03:00"
  },
  {
-  "id": "1290836068-8228",
-  "data": "2026-12-05T12:23:18Z",
-  "tipo": "promocao",
-  "titulo": "TRANSFIRA PONTOS C6 BANK PARA O AZUL FIDELIDADE COM ATÉ 100% DE BÔNUS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Transfira seus pontos Átomos do C6 Bank para o Azul Fidelidade e receba de 40% a 100% de bônus de acordo com seu plano e tempo de clube.",
-  "detalhes": [
-   "40% de bônus: Demais clientes Azul Fidelidade",
-   "70% de bônus: Assinantes do Clube Azul",
-   "75% a 100% de bônus: Conforme tempo de permanência no Clube Azul"
-  ],
-  "parceiros": "C6 Bank, Azul Fidelidade",
-  "validade": "07/12/2026",
-  "links": [
-   "https://www.voeazul.com.br/br/pt/ofertas/c6"
-  ],
-  "ate": "2026-12-07T23:59:59-03:00"
- },
- {
   "id": "2361370250-7502",
   "data": "2026-12-05T12:20:40Z",
   "origem": "São Paulo",
@@ -9428,157 +9627,6 @@
   ]
  },
  {
-  "id": "3761373661-11109",
-  "data": "2026-12-04T15:28:40Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Barreiras",
-  "destino_iata": "BRA",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "8.000 milhas + Taxas",
-  "volta": "8.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17286",
-  "data": "2026-12-04T15:28:38Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Santa Cruz de La Sierra",
-  "destino_iata": "VVI",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "54.500 milhas + Taxas",
-  "volta": "54.500 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-05",
-   "2027-06",
-   "2027-09"
-  ]
- },
- {
-  "id": "2008590742-17285",
-  "data": "2026-12-04T15:28:33Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Barcelona",
-  "destino_iata": "BCN",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "92.000 milhas + Taxas",
-  "volta": "92.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-05"
-  ]
- },
- {
-  "id": "2008590742-17284",
-  "data": "2026-12-04T15:27:34Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Bruxelas",
-  "destino_iata": "BRU",
-  "companhia": "LATAM Airlines Brasil",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "58.401 milhas + BRL 130,90",
-  "volta": "71.833 milhas + BRL 306,51",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
-  "id": "3761373661-11108",
-  "data": "2026-12-04T15:26:31Z",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Uberlândia",
-  "destino_iata": "UDI",
-  "companhia": "LATAM Airlines Brasil",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "11.154 milhas + BRL 62,69",
-  "volta": "11.154 milhas + BRL 42,88",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "2008590742-17283",
-  "data": "2026-12-04T15:22:03Z",
-  "origem": "Goiânia",
-  "origem_iata": "GYN",
-  "destino": "Tóquio",
-  "destino_iata": "NRT",
-  "companhia": "LATAM + parceira",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "123.000 milhas + Taxas",
-  "volta": "123.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2008590742-17282",
-  "data": "2026-12-04T15:21:56Z",
-  "origem": "Goiânia",
-  "origem_iata": "GYN",
-  "destino": "Mendoza",
-  "destino_iata": "MDZ",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "48.000 milhas + Taxas",
-  "volta": "48.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-04"
-  ]
- },
- {
-  "id": "3761373661-11107",
-  "data": "2026-12-04T15:21:50Z",
-  "origem": "Goiânia",
-  "origem_iata": "GYN",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "SDU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "17.200 milhas + Taxas",
-  "volta": "17.200 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
   "id": "1290836068-8195",
   "data": "2026-12-03T13:29:12Z",
   "tipo": "promocao",
@@ -9621,28 +9669,6 @@
    "https://sejasocio.samsclub.com.br/index.php/parceria-azul-dez/"
   ],
   "ate": "2026-12-31T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8181",
-  "data": "2026-12-02T20:02:49Z",
-  "tipo": "promocao",
-  "titulo": "CLUBE TAP MILES&GO: ACUMULE ATÉ 170.000 MILHAS BÔNUS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Adira ou renove os planos Club TAP Miles&Go e acumule até 170.000 milhas em 12 meses, com bônus de adesão, milhas mensais e promoção exclusiva. Validade até 16/12/2026.",
-  "detalhes": [
-   "Club Top: 4.000 milhas/mês + 8.000 milhas de adesão/renovação + 4.000 milhas bônus promocionais (Total: 60.000 milhas/ano).",
-   "Club Platinum: 8.000 milhas/mês + 16.000 milhas de adesão/renovação + 8.000 milhas bônus promocionais (Total: 120.000 milhas/ano).",
-   "Club Platinum+: 10.000 milhas/mês + 38.000 milhas de adesão/renovação + 12.000 milhas bônus promocionais (Total: 170.000 milhas/ano).",
-   "Milhas mensais creditadas no dia 20 de cada mês.",
-   "Bônus promocional creditado na ativação do Clube."
-  ],
-  "parceiros": "TAP Miles&Go",
-  "validade": "16/12/2026",
-  "links": [
-   "https://www.flytap.com/pt-br/miles-and-go/club"
-  ],
-  "ate": "2026-12-16T23:59:59-03:00"
  },
  {
   "id": "1290836068-8180",
