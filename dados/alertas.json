@@ -1,5 +1,22 @@
 [
  {
+  "id": "3761373661-11279",
+  "data": "2026-12-07T14:46:42Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "7.810 milhas + Taxas",
+  "volta": "7.810 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "3761373661-11278",
   "data": "2026-12-07T14:33:24Z",
   "origem": "Curitiba",
@@ -9574,85 +9591,6 @@
   "meses": [
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17281",
-  "data": "2026-12-04T14:49:29Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Auckland",
-  "destino_iata": "AKL",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "151.000 milhas + Taxas",
-  "volta": "151.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09"
-  ]
- },
- {
-  "id": "2008590742-17280",
-  "data": "2026-12-04T14:49:20Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Zurique",
-  "destino_iata": "ZRH",
-  "companhia": "LATAM + parceira",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "82.000 milhas + Taxas",
-  "volta": "82.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "3761373661-11104",
-  "data": "2026-12-04T14:49:15Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Belém",
-  "destino_iata": "BEL",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "27.600 milhas + Taxas",
-  "volta": "27.600 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
-  "id": "3761373661-11103",
-  "data": "2026-12-04T14:47:16Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Londrina",
-  "destino_iata": "LDB",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "13.500 milhas + Taxas",
-  "volta": "13.500 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03"
   ]
  },
  {
