@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T00:19:14.731891Z",
+ "atualizado": "2026-12-07T00:25:41.416884Z",
  "dias": 30,
  "passagens": 5259,
  "promocoes": 310,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1479,
+  "passagens": 1465,
   "destaques": [
    {
     "id": "3761373661-10719",
@@ -131,18 +131,18 @@
     "foto": "img/rotas/POA-MVD.jpg"
    },
    {
-    "id": "robo-REC-MAD-iberia-economy",
-    "origem": "Recife",
-    "origem_iata": "REC",
+    "id": "robo-FOR-MAD-iberia-economy",
+    "origem": "Fortaleza",
+    "origem_iata": "FOR",
     "destino": "Madrid",
     "destino_iata": "MAD",
     "cabine": "Econômica",
     "programa": "Avios",
-    "data": "2026-11-30T00:19:32.703212Z",
-    "milhas": 16000,
+    "data": "2026-12-04T00:18:30.095872Z",
+    "milhas": 19500,
     "nivel": "espetacular",
     "grupo": "Internacional",
-    "foto": "img/rotas/REC-MAD.jpg"
+    "foto": "img/rotas/FOR-MAD.jpg"
    },
    {
     "id": "2361370250-7218",
@@ -174,15 +174,15 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "robo-REC-MAD-iberia-economy",
-    "origem": "Recife",
-    "origem_iata": "REC",
+    "id": "robo-FOR-MAD-iberia-economy",
+    "origem": "Fortaleza",
+    "origem_iata": "FOR",
     "destino": "Madrid",
     "destino_iata": "MAD",
     "cabine": "Econômica",
     "programa": "Avios",
-    "data": "2026-11-30T00:19:32.703212Z",
-    "milhas": 16000,
+    "data": "2026-12-04T00:18:30.095872Z",
+    "milhas": 19500,
     "nivel": "espetacular",
     "regiao": "europa"
    },
@@ -889,45 +889,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "robo-GIG-MAO-american-economy",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Manaus",
-    "destino_iata": "MAO",
-    "cabine": "Econômica",
-    "programa": "AAdvantage",
-    "data": "2026-11-30T00:19:32.703212Z",
-    "milhas": 7500,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "robo-GIG-MCZ-american-economy",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Maceió",
-    "destino_iata": "MCZ",
-    "cabine": "Econômica",
-    "programa": "AAdvantage",
-    "data": "2026-11-30T00:19:32.703212Z",
-    "milhas": 7500,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "robo-GIG-GYN-american-economy",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Goiânia",
-    "destino_iata": "GYN",
-    "cabine": "Econômica",
-    "programa": "AAdvantage",
-    "data": "2026-11-30T00:19:32.703212Z",
-    "milhas": 7500,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "robo-GIG-CGB-american-economy",
     "origem": "Rio de Janeiro",
     "origem_iata": "GIG",
@@ -937,6 +898,45 @@
     "programa": "AAdvantage",
     "data": "2026-12-01T00:20:10.516997Z",
     "milhas": 7500,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-10795",
+    "origem": "Recife",
+    "origem_iata": "REC",
+    "destino": "Mossoró",
+    "destino_iata": "MVF",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-11-30T17:03:47Z",
+    "milhas": 8000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
+    "id": "3761373661-11109",
+    "origem": "Salvador",
+    "origem_iata": "SSA",
+    "destino": "Barreiras",
+    "destino_iata": "BRA",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-04T15:28:40Z",
+    "milhas": 8000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-10840",
+    "origem": "São Paulo",
+    "origem_iata": "CGH",
+    "destino": "Uberlândia",
+    "destino_iata": "UDI",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-01T21:10:13Z",
+    "milhas": 8100,
     "nivel": "",
     "regiao": "brasil"
    },
