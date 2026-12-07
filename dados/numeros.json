@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-07T10:56:44.955062Z",
+ "atualizado": "2026-12-07T11:03:03.861922Z",
  "dias": 30,
- "passagens": 5276,
+ "passagens": 5279,
  "promocoes": 310,
  "destinos": 187,
  "executiva": 1110,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1409,
+  "passagens": 1408,
   "destaques": [
    {
     "id": "3761373661-10719",
@@ -616,6 +616,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "3761373661-11216",
+    "origem": "Curitiba",
+    "origem_iata": "CWB",
+    "destino": "Londrina",
+    "destino_iata": "LDB",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-07T11:01:12Z",
+    "milhas": 3800,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-10718",
     "origem": "Foz do Iguaçu",
     "origem_iata": "IGU",
@@ -625,19 +638,6 @@
     "programa": "Azul Fidelidade",
     "data": "2026-11-30T11:21:04Z",
     "milhas": 4700,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-10726",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Londrina",
-    "destino_iata": "LDB",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-11-30T11:43:33Z",
-    "milhas": 4800,
     "nivel": "",
     "regiao": "brasil"
    },
@@ -668,6 +668,19 @@
     "regiao": "outros"
    },
    {
+    "id": "3761373661-11217",
+    "origem": "Curitiba",
+    "origem_iata": "CWB",
+    "destino": "São Paulo",
+    "destino_iata": "CGH",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-07T11:01:28Z",
+    "milhas": 5000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-10860",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -690,19 +703,6 @@
     "programa": "LATAM Pass",
     "data": "2026-12-03T16:38:50Z",
     "milhas": 5500,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-10825",
-    "origem": "Belo Horizonte",
-    "origem_iata": "CNF",
-    "destino": "São Paulo",
-    "destino_iata": "CGH",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-01T12:19:44Z",
-    "milhas": 5600,
     "nivel": "",
     "regiao": "brasil"
    },
