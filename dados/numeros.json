@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-07T11:58:06.284574Z",
+ "atualizado": "2026-12-07T12:04:32.061018Z",
  "dias": 30,
- "passagens": 5302,
+ "passagens": 5308,
  "promocoes": 310,
  "destinos": 187,
  "executiva": 1111,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1387,
+  "passagens": 1391,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -145,15 +145,15 @@
     "foto": "img/rotas/FOR-MAD.jpg"
    },
    {
-    "id": "2361370250-7218",
+    "id": "2361370250-7322",
     "origem": "Manaus",
     "origem_iata": "MAO",
     "destino": "Miami",
     "destino_iata": "MIA",
     "cabine": "Executiva",
     "programa": "GOL Smiles",
-    "data": "2026-11-30T12:01:27Z",
-    "milhas": 124800,
+    "data": "2026-12-02T11:35:10Z",
+    "milhas": 142000,
     "nivel": "espetacular",
     "grupo": "Executiva",
     "foto": "img/rotas/MAO-MIA.jpg"
@@ -941,15 +941,15 @@
     "regiao": "brasil"
    },
    {
-    "id": "2361370250-7218",
+    "id": "2361370250-7322",
     "origem": "Manaus",
     "origem_iata": "MAO",
     "destino": "Miami",
     "destino_iata": "MIA",
     "cabine": "Executiva",
     "programa": "GOL Smiles",
-    "data": "2026-11-30T12:01:27Z",
-    "milhas": 124800,
+    "data": "2026-12-02T11:35:10Z",
+    "milhas": 142000,
     "nivel": "espetacular",
     "regiao": "america-do-norte"
    },
