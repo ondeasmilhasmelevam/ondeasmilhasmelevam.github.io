@@ -1,5 +1,141 @@
 [
  {
+  "id": "3761373661-11275",
+  "data": "2026-12-07T14:04:13Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "6.000 pontos + R$ 104,45",
+  "volta": "6.000 pontos + R$ 132,04",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3761373661-11274",
+  "data": "2026-12-07T14:01:51Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "29.000 milhas + Taxas",
+  "volta": "29.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08"
+  ]
+ },
+ {
+  "id": "3761373661-11273",
+  "data": "2026-12-07T14:01:48Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "27.800 milhas + Taxas",
+  "volta": "27.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11272",
+  "data": "2026-12-07T14:01:46Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "SDU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "25.000 milhas + Taxas",
+  "volta": "25.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "3761373661-11271",
+  "data": "2026-12-07T14:01:44Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "22.000 milhas + Taxas",
+  "volta": "22.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3761373661-11270",
+  "data": "2026-12-07T14:01:40Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "13.200 milhas + Taxas",
+  "volta": "13.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11269",
+  "data": "2026-12-07T14:01:36Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "SDU",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "7.000 milhas + Taxas",
+  "volta": "7.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "3761373661-11268",
   "data": "2026-12-07T13:48:05Z",
   "origem": "Uberlândia",
@@ -9845,25 +9981,6 @@
   ]
  },
  {
-  "id": "2361370250-7474",
-  "data": "2026-12-04T14:02:53Z",
-  "origem": "Perth",
-  "origem_iata": "PER",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "South African Airways",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "466.300 milhas + R$ 521,00",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-07",
-   "2027-09"
-  ]
- },
- {
   "id": "seats-iberia-GIG-MAD-eco",
   "data": "2026-12-04T00:13:55.091369Z",
   "fonte": "seats.aero",
@@ -10172,24 +10289,6 @@
   "meses": [
    "2027-03",
    "2027-07"
-  ]
- },
- {
-  "id": "seats-smiles-MAO-PTY-eco",
-  "data": "2026-11-27T13:24:49.819462Z",
-  "fonte": "seats.aero",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Cidade do Panamá",
-  "destino_iata": "PTY",
-  "companhia": "Avianca / Copa / GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "34.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
   ]
  },
  {
