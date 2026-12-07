@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-07T10:37:35.921184Z",
+ "atualizado": "2026-12-07T10:43:53.291092Z",
  "dias": 30,
- "passagens": 5268,
+ "passagens": 5271,
  "promocoes": 310,
  "destinos": 187,
  "executiva": 1109,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1413,
+  "passagens": 1412,
   "destaques": [
    {
     "id": "3761373661-10719",
@@ -772,6 +772,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "3761373661-11212",
+    "origem": "Recife",
+    "origem_iata": "REC",
+    "destino": "Petrolina",
+    "destino_iata": "PNZ",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-07T10:38:13Z",
+    "milhas": 6400,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-11186",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -924,19 +937,6 @@
     "programa": "Azul Fidelidade",
     "data": "2026-12-04T15:28:40Z",
     "milhas": 8000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-10840",
-    "origem": "São Paulo",
-    "origem_iata": "CGH",
-    "destino": "Uberlândia",
-    "destino_iata": "UDI",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-01T21:10:13Z",
-    "milhas": 8100,
     "nivel": "",
     "regiao": "brasil"
    },
