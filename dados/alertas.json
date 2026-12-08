@@ -1,5 +1,158 @@
 [
  {
+  "id": "3761373661-11357",
+  "data": "2026-12-08T13:34:23Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "30.900 milhas + Taxas",
+  "volta": "19.600 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11356",
+  "data": "2026-12-08T13:34:21Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "14.900 milhas + Taxas",
+  "volta": "14.900 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11355",
+  "data": "2026-12-08T13:34:18Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Florianópolis",
+  "destino_iata": "FLN",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "18.200 milhas + Taxas",
+  "volta": "18.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "3761373661-11354",
+  "data": "2026-12-08T13:34:15Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "8.000 milhas + Taxas",
+  "volta": "8.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2361370250-7671",
+  "data": "2026-12-08T13:33:41Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Genebra",
+  "destino_iata": "GVA",
+  "companhia": "TAP",
+  "cabine": "Executiva",
+  "programa": "TAP Miles & Go",
+  "ida": "135.000 milhas + Taxas",
+  "volta": "135.000 milhas + Taxas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-04",
+   "2027-05",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2361370250-7670",
+  "data": "2026-12-08T13:33:34Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Toronto",
+  "destino_iata": "YYZ",
+  "companhia": "GOL",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "240.900 milhas + Taxas",
+  "volta": "240.900 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "2361370250-7669",
+  "data": "2026-12-08T13:33:31Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Munique",
+  "destino_iata": "MUC",
+  "companhia": "Air Canada",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "80.000 milhas + Taxas",
+  "volta": "80.000 milhas + Taxas",
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "2008590742-17591",
+  "data": "2026-12-08T13:30:20Z",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Fort Lauderdale",
+  "destino_iata": "FLL",
+  "companhia": "Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "55.600 milhas + Taxas",
+  "volta": "55.600 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "3761373661-11353",
   "data": "2026-12-08T13:14:31Z",
   "origem": "Aracaju",
