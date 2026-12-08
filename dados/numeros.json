@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-08T10:56:11.330349Z",
+ "atualizado": "2026-12-08T11:02:39.576320Z",
  "dias": 30,
- "passagens": 5394,
+ "passagens": 5400,
  "promocoes": 323,
  "destinos": 188,
- "executiva": 1116,
+ "executiva": 1118,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1400,
+  "passagens": 1408,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -343,6 +343,19 @@
     "regiao": "europa"
    },
    {
+    "id": "2008590742-17574",
+    "origem": "Recife",
+    "origem_iata": "REC",
+    "destino": "Milão",
+    "destino_iata": "MXP",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-08T10:57:29Z",
+    "milhas": 63200,
+    "nivel": "muito bom",
+    "regiao": "europa"
+   },
+   {
     "id": "2008590742-17249",
     "origem": "Curitiba",
     "origem_iata": "CWB",
@@ -352,19 +365,6 @@
     "programa": "LATAM Pass",
     "data": "2026-12-04T11:37:40Z",
     "milhas": 63400,
-    "nivel": "muito bom",
-    "regiao": "europa"
-   },
-   {
-    "id": "2008590742-17014",
-    "origem": "Recife",
-    "origem_iata": "REC",
-    "destino": "Milão",
-    "destino_iata": "MXP",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-02T10:51:58Z",
-    "milhas": 65900,
     "nivel": "muito bom",
     "regiao": "europa"
    },
