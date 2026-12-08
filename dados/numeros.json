@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-08T20:16:09.359246Z",
+ "atualizado": "2026-12-08T20:22:19.250334Z",
  "dias": 30,
- "passagens": 5565,
+ "passagens": 5574,
  "promocoes": 322,
  "destinos": 188,
- "executiva": 1131,
+ "executiva": 1132,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -72,21 +72,21 @@
    "foto": "img/rotas/CNF-SJO.jpg"
   },
   {
-   "id": "2008590742-16045",
+   "id": "2008590742-17652",
    "origem": "Manaus",
    "origem_iata": "MAO",
-   "destino": "San Juan",
-   "destino_iata": "SJU",
+   "destino": "Punta Cana",
+   "destino_iata": "PUJ",
    "cabine": "Econômica",
    "programa": "Smiles",
-   "data": "2026-11-18T20:31:34Z",
-   "milhas": 36600,
+   "data": "2026-12-08T20:20:27Z",
+   "milhas": 35600,
    "nivel": "espetacular",
-   "foto": "img/rotas/MAO-SJU.jpg"
+   "foto": "img/rotas/MAO-PUJ.jpg"
   }
  ],
  "semana": {
-  "passagens": 1614,
+  "passagens": 1623,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -213,6 +213,19 @@
     "regiao": "caribe"
    },
    {
+    "id": "2008590742-17652",
+    "origem": "Manaus",
+    "origem_iata": "MAO",
+    "destino": "Punta Cana",
+    "destino_iata": "PUJ",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-08T20:20:27Z",
+    "milhas": 35600,
+    "nivel": "espetacular",
+    "regiao": "caribe"
+   },
+   {
     "id": "2008590742-17184",
     "origem": "Fortaleza",
     "origem_iata": "FOR",
@@ -222,6 +235,19 @@
     "programa": "LATAM Pass",
     "data": "2026-12-03T19:30:00Z",
     "milhas": 38517,
+    "nivel": "espetacular",
+    "regiao": "america-do-norte"
+   },
+   {
+    "id": "2008590742-17653",
+    "origem": "Rio de Janeiro",
+    "origem_iata": "GIG",
+    "destino": "Nova York",
+    "destino_iata": "JFK",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-08T20:20:42Z",
+    "milhas": 39379,
     "nivel": "espetacular",
     "regiao": "america-do-norte"
    },
@@ -326,19 +352,6 @@
     "programa": "LATAM Pass",
     "data": "2026-12-02T17:47:37Z",
     "milhas": 44000,
-    "nivel": "muito bom",
-    "regiao": "caribe"
-   },
-   {
-    "id": "2008590742-17301",
-    "origem": "Uberlândia",
-    "origem_iata": "UDI",
-    "destino": "Punta Cana",
-    "destino_iata": "PUJ",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-04T17:05:28Z",
-    "milhas": 58000,
     "nivel": "muito bom",
     "regiao": "caribe"
    },
@@ -458,19 +471,6 @@
     "milhas": 44400,
     "nivel": "bom",
     "regiao": "america-do-sul"
-   },
-   {
-    "id": "2008590742-17466",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Nova York",
-    "destino_iata": "JFK",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-07T13:31:40Z",
-    "milhas": 63500,
-    "nivel": "bom",
-    "regiao": "america-do-norte"
    },
    {
     "id": "2008590742-17127",
