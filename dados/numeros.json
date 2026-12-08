@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-08T22:42:35.289506Z",
+ "atualizado": "2026-12-08T22:49:03.864452Z",
  "dias": 30,
- "passagens": 5588,
+ "passagens": 5589,
  "promocoes": 323,
  "destinos": 188,
  "executiva": 1134,
@@ -577,15 +577,15 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11281",
+    "id": "3761373661-11438",
     "origem": "São Paulo",
     "origem_iata": "GRU",
     "destino": "Florianópolis",
     "destino_iata": "FLN",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-12-07T16:04:24Z",
-    "milhas": 4152,
+    "data": "2026-12-08T22:44:57Z",
+    "milhas": 4150,
     "nivel": "",
     "regiao": "brasil"
    },

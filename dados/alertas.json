@@ -1,5 +1,23 @@
 [
  {
+  "id": "3761373661-11438",
+  "data": "2026-12-08T22:44:57Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Florianópolis",
+  "destino_iata": "FLN",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "4.150 milhas + Taxas",
+  "volta": "3.940 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "3761373661-11437",
   "data": "2026-12-08T22:38:21Z",
   "origem": "Belém",
