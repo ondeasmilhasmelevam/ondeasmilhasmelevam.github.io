@@ -9682,23 +9682,6 @@
   ]
  },
  {
-  "id": "3761373661-11139",
-  "data": "2026-12-05T02:01:02Z",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "SDU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "9.200 milhas + R$ 62,14 de taxas",
-  "volta": "12.200 milhas + R$ 62,62 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
   "id": "seats-iberia-GIG-MAD-eco",
   "data": "2026-12-04T00:13:55.091369Z",
   "fonte": "seats.aero",
