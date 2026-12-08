@@ -1,5 +1,40 @@
 [
  {
+  "id": "2361370250-7655",
+  "data": "2026-12-08T11:31:03Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Dallas",
+  "destino_iata": "DFW",
+  "companhia": "Avianca",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "386.300 milhas (367.000 no Clube Smiles)",
+  "volta": "216.800 milhas (206.000 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "2361370250-7654",
+  "data": "2026-12-08T11:28:25Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "204.200 milhas (194.000 no Clube Smiles)",
+  "volta": "274.700 milhas (261.000 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
   "id": "2361370250-7653",
   "data": "2026-12-08T11:24:30Z",
   "origem": "Rio de Janeiro",
