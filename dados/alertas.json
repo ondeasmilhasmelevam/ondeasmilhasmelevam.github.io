@@ -1,5 +1,29 @@
 [
  {
+  "id": "3761373661-11365",
+  "data": "2026-12-08T14:43:05Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "23.600 milhas + Taxas",
+  "volta": "25.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
   "id": "2008590742-17594",
   "data": "2026-12-08T14:32:03Z",
   "origem": "São Luís",
@@ -12642,23 +12666,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17342",
-  "data": "2026-12-05T14:44:37Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "American Airlines + GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "74.600 milhas + Taxas",
-  "volta": "79.100 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03"
   ]
  },
  {
