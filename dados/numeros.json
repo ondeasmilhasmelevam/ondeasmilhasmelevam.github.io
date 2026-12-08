@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T00:18:09.657287Z",
+ "atualizado": "2026-12-08T00:24:18.816853Z",
  "dias": 30,
  "passagens": 5399,
  "promocoes": 322,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1346,
+  "passagens": 1336,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -352,19 +352,6 @@
     "programa": "LATAM Pass",
     "data": "2026-12-04T11:37:40Z",
     "milhas": 63400,
-    "nivel": "muito bom",
-    "regiao": "europa"
-   },
-   {
-    "id": "robo-GRU-FRA-latam-economy",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Frankfurt",
-    "destino_iata": "FRA",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-01T00:20:10.516997Z",
-    "milhas": 65053,
     "nivel": "muito bom",
     "regiao": "europa"
    },
@@ -863,32 +850,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "robo-GIG-REC-american-economy",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Recife",
-    "destino_iata": "REC",
-    "cabine": "Econômica",
-    "programa": "AAdvantage",
-    "data": "2026-12-01T00:20:10.516997Z",
-    "milhas": 7500,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "robo-GIG-CGB-american-economy",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Cuiabá",
-    "destino_iata": "CGB",
-    "cabine": "Econômica",
-    "programa": "AAdvantage",
-    "data": "2026-12-01T00:20:10.516997Z",
-    "milhas": 7500,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11109",
     "origem": "Salvador",
     "origem_iata": "SSA",
@@ -897,6 +858,19 @@
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
     "data": "2026-12-04T15:28:40Z",
+    "milhas": 8000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11167",
+    "origem": "Aracaju",
+    "origem_iata": "AJU",
+    "destino": "Recife",
+    "destino_iata": "REC",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-05T23:25:16Z",
     "milhas": 8000,
     "nivel": "",
     "regiao": "brasil"
@@ -937,6 +911,32 @@
     "programa": "Smiles",
     "data": "2026-12-04T19:42:12Z",
     "milhas": 8400,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-10830",
+    "origem": "Campinas",
+    "origem_iata": "VCP",
+    "destino": "João Pessoa",
+    "destino_iata": "JPA",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-01T19:41:13Z",
+    "milhas": 9000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11181",
+    "origem": "Rio de Janeiro",
+    "origem_iata": "GIG",
+    "destino": "Salvador",
+    "destino_iata": "SSA",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-06T14:22:45Z",
+    "milhas": 9040,
     "nivel": "",
     "regiao": "brasil"
    },
