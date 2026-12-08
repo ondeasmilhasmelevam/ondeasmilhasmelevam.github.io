@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-08T19:50:35.142832Z",
+ "atualizado": "2026-12-08T19:56:57.418063Z",
  "dias": 30,
- "passagens": 5556,
+ "passagens": 5559,
  "promocoes": 322,
  "destinos": 188,
  "executiva": 1130,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1607,
+  "passagens": 1610,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -863,6 +863,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "3761373661-11425",
+    "origem": "Porto Alegre",
+    "origem_iata": "POA",
+    "destino": "Vitória",
+    "destino_iata": "VIX",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-08T19:54:15Z",
+    "milhas": 7990,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-11109",
     "origem": "Salvador",
     "origem_iata": "SSA",
@@ -924,19 +937,6 @@
     "programa": "Smiles",
     "data": "2026-12-04T19:42:12Z",
     "milhas": 8400,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-11181",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Salvador",
-    "destino_iata": "SSA",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-06T14:22:45Z",
-    "milhas": 9040,
     "nivel": "",
     "regiao": "brasil"
    },
