@@ -1,5 +1,25 @@
 [
  {
+  "id": "2008590742-17603",
+  "data": "2026-12-08T15:21:23Z",
+  "origem": "Aracaju",
+  "origem_iata": "AJU",
+  "destino": "Lima",
+  "destino_iata": "LIM",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "69.000 milhas + Taxas",
+  "volta": "69.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "2008590742-17602",
   "data": "2026-12-08T15:17:36Z",
   "origem": "Aracaju",
@@ -12728,27 +12748,6 @@
   "meses": [
    "2026-12",
    "2027-01"
-  ]
- },
- {
-  "id": "2008590742-17345",
-  "data": "2026-12-05T15:22:54Z",
-  "origem": "Belém",
-  "origem_iata": "BEL",
-  "destino": "Curaçao",
-  "destino_iata": "CUR",
-  "companhia": "Avianca",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "45.200 milhas + Taxas",
-  "volta": "45.200 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
   ]
  },
  {
