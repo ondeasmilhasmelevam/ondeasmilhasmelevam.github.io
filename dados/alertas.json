@@ -5255,25 +5255,6 @@
   ]
  },
  {
-  "id": "3761373661-11306",
-  "data": "2026-12-08T10:51:14Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "7.600 milhas + Taxas",
-  "volta": "7.600 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "2361370250-7643",
   "data": "2026-12-08T10:51:14Z",
   "origem": "Recife",
@@ -5298,6 +5279,25 @@
    "2027-08",
    "2027-09",
    "2027-10"
+  ]
+ },
+ {
+  "id": "3761373661-11306",
+  "data": "2026-12-08T10:51:14Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "7.600 milhas + Taxas",
+  "volta": "7.600 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05"
   ]
  },
  {
@@ -15216,58 +15216,6 @@
    "https://link.dia23.com.br/r/ALctPiW"
   ],
   "ate": ""
- },
- {
-  "id": "2008590742-17356",
-  "data": "2026-12-05T21:05:59Z",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "Rosario",
-  "destino_iata": "ROS",
-  "companhia": "GOL Linhas Aéreas",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "32.500 milhas + Taxas",
-  "volta": "28.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01"
-  ]
- },
- {
-  "id": "2008590742-17355",
-  "data": "2026-12-05T21:05:45Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "Avianca",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "69.800 milhas + Taxas",
-  "volta": "69.800 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "3761373661-11163",
-  "data": "2026-12-05T21:05:40Z",
-  "origem": "Ribeirão Preto",
-  "origem_iata": "RAO",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "LATAM Airlines",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "3.781 milhas + Taxas",
-  "volta": "4.602 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03"
-  ]
  },
  {
   "id": "1290836068-8230",
