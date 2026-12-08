@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-08T19:44:11.783821Z",
+ "atualizado": "2026-12-08T19:50:35.142832Z",
  "dias": 30,
- "passagens": 5541,
+ "passagens": 5556,
  "promocoes": 322,
  "destinos": 188,
  "executiva": 1130,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1592,
+  "passagens": 1607,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -304,6 +304,19 @@
     "regiao": "america-do-sul"
    },
    {
+    "id": "2008590742-17647",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Santa Cruz de La Sierra",
+    "destino_iata": "VVI",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-08T19:49:03Z",
+    "milhas": 27500,
+    "nivel": "muito bom",
+    "regiao": "america-do-sul"
+   },
+   {
     "id": "2008590742-17075",
     "origem": "Vitória",
     "origem_iata": "VIX",
@@ -419,19 +432,6 @@
     "milhas": 105000,
     "nivel": "muito bom",
     "regiao": "europa"
-   },
-   {
-    "id": "2008590742-17347",
-    "origem": "Curitiba",
-    "origem_iata": "CWB",
-    "destino": "Santa Cruz de La Sierra",
-    "destino_iata": "VVI",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-05T15:32:47Z",
-    "milhas": 33500,
-    "nivel": "bom",
-    "regiao": "america-do-sul"
    },
    {
     "id": "2008590742-17287",
