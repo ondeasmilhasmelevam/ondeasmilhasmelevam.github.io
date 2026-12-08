@@ -1,5 +1,82 @@
 [
  {
+  "id": "2008590742-17597",
+  "data": "2026-12-08T14:48:54Z",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "Lima",
+  "destino_iata": "LIM",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "68.000 milhas + Taxas",
+  "volta": "68.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2008590742-17596",
+  "data": "2026-12-08T14:48:44Z",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "61.000 milhas + Taxas",
+  "volta": "61.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2008590742-17595",
+  "data": "2026-12-08T14:47:40Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Lisboa",
+  "destino_iata": "LIS",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "59.069 milhas",
+  "volta": "59.069 milhas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "3761373661-11366",
+  "data": "2026-12-08T14:47:33Z",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "10.564 milhas",
+  "volta": "10.564 milhas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-06"
+  ]
+ },
+ {
   "id": "3761373661-11365",
   "data": "2026-12-08T14:43:05Z",
   "origem": "Palmas",
@@ -12607,62 +12684,6 @@
   "link_nome": "Smiles",
   "meses": [
    "2027-02",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11155",
-  "data": "2026-12-05T14:50:02Z",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "Campo Grande",
-  "destino_iata": "CGR",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "16.820 milhas + Taxas",
-  "volta": "16.820 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "3761373661-11154",
-  "data": "2026-12-05T14:48:14Z",
-  "origem": "São Luís",
-  "origem_iata": "SLZ",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "22.000 milhas + Taxas",
-  "volta": "21.900 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
-  "id": "3761373661-11153",
-  "data": "2026-12-05T14:45:33Z",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "8.000 milhas + R$ 33,44 de taxas",
-  "volta": "8.000 milhas + R$ 35,15 de taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03",
    "2027-04",
    "2027-05",
    "2027-06"
