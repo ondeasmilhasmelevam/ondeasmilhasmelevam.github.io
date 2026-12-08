@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-08T20:35:09.876553Z",
+ "atualizado": "2026-12-08T20:56:12.807660Z",
  "dias": 30,
- "passagens": 5577,
- "promocoes": 322,
+ "passagens": 5582,
+ "promocoes": 323,
  "destinos": 188,
  "executiva": 1132,
  "destaques": [
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1627,
+  "passagens": 1626,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -482,19 +482,6 @@
     "programa": "LATAM Pass",
     "data": "2026-12-03T16:38:34Z",
     "milhas": 65000,
-    "nivel": "bom",
-    "regiao": "america-do-norte"
-   },
-   {
-    "id": "2008590742-16950",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Dallas",
-    "destino_iata": "DFW",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-01T20:39:06Z",
-    "milhas": 77200,
     "nivel": "bom",
     "regiao": "america-do-norte"
    },
@@ -937,6 +924,19 @@
     "programa": "Smiles",
     "data": "2026-12-04T19:42:12Z",
     "milhas": 8400,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11181",
+    "origem": "Rio de Janeiro",
+    "origem_iata": "GIG",
+    "destino": "Salvador",
+    "destino_iata": "SSA",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-06T14:22:45Z",
+    "milhas": 9040,
     "nivel": "",
     "regiao": "brasil"
    },
