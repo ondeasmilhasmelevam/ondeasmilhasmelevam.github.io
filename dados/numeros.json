@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T01:20:31.044416Z",
+ "atualizado": "2026-12-08T01:26:39.920399Z",
  "dias": 30,
  "passagens": 5384,
  "promocoes": 322,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1333,
+  "passagens": 1332,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -278,14 +278,14 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-16945",
+    "id": "2008590742-17093",
     "origem": "Florianópolis",
     "origem_iata": "FLN",
     "destino": "Buenos Aires",
     "destino_iata": "AEP",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-12-01T01:26:20Z",
+    "data": "2026-12-02T20:28:23Z",
     "milhas": 22000,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
