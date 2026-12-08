@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-08T18:34:17.391253Z",
+ "atualizado": "2026-12-08T18:40:26.870801Z",
  "dias": 30,
- "passagens": 5496,
+ "passagens": 5499,
  "promocoes": 322,
  "destinos": 188,
- "executiva": 1130,
+ "executiva": 1131,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -46,6 +46,19 @@
    "foto": "img/rotas/MAO-PTY.jpg"
   },
   {
+   "id": "2008590742-17634",
+   "origem": "Manaus",
+   "origem_iata": "MAO",
+   "destino": "Curaçao",
+   "destino_iata": "CUR",
+   "cabine": "Econômica",
+   "programa": "Smiles",
+   "data": "2026-12-08T18:34:33Z",
+   "milhas": 33400,
+   "nivel": "espetacular",
+   "foto": "img/rotas/MAO-CUR.jpg"
+  },
+  {
    "id": "2008590742-15363",
    "origem": "Belo Horizonte",
    "origem_iata": "CNF",
@@ -70,23 +83,10 @@
    "milhas": 36600,
    "nivel": "espetacular",
    "foto": "img/rotas/MAO-SJU.jpg"
-  },
-  {
-   "id": "2008590742-17184",
-   "origem": "Fortaleza",
-   "origem_iata": "FOR",
-   "destino": "Miami",
-   "destino_iata": "MIA",
-   "cabine": "Econômica",
-   "programa": "LATAM Pass",
-   "data": "2026-12-03T19:30:00Z",
-   "milhas": 38517,
-   "nivel": "espetacular",
-   "foto": "img/rotas/FOR-MIA.jpg"
   }
  ],
  "semana": {
-  "passagens": 1552,
+  "passagens": 1554,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -200,6 +200,19 @@
     "regiao": "caribe"
    },
    {
+    "id": "2008590742-17634",
+    "origem": "Manaus",
+    "origem_iata": "MAO",
+    "destino": "Curaçao",
+    "destino_iata": "CUR",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-08T18:34:33Z",
+    "milhas": 33400,
+    "nivel": "espetacular",
+    "regiao": "caribe"
+   },
+   {
     "id": "2008590742-17184",
     "origem": "Fortaleza",
     "origem_iata": "FOR",
@@ -222,19 +235,6 @@
     "programa": "Smiles",
     "data": "2026-12-06T16:28:04Z",
     "milhas": 40400,
-    "nivel": "espetacular",
-    "regiao": "caribe"
-   },
-   {
-    "id": "2008590742-17345",
-    "origem": "Belém",
-    "origem_iata": "BEL",
-    "destino": "Curaçao",
-    "destino_iata": "CUR",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-05T15:22:54Z",
-    "milhas": 45200,
     "nivel": "espetacular",
     "regiao": "caribe"
    },
