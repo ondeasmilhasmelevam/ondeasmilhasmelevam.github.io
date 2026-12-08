@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T06:55:18.997025Z",
+ "atualizado": "2026-12-08T07:01:55.689366Z",
  "dias": 30,
  "passagens": 5381,
  "promocoes": 322,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1324,
+  "passagens": 1323,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -1032,19 +1032,6 @@
     "regiao": "america-do-norte"
    },
    {
-    "id": "2361370250-7256",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Lisboa",
-    "destino_iata": "LIS",
-    "cabine": "Executiva",
-    "programa": "Smiles",
-    "data": "2026-12-01T07:01:20Z",
-    "milhas": 372000,
-    "nivel": "bom",
-    "regiao": "europa"
-   },
-   {
     "id": "2361370250-7340",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -1199,6 +1186,19 @@
     "milhas": 63200,
     "nivel": "",
     "regiao": "caribe"
+   },
+   {
+    "id": "robo-GRU-CDG-flyingblue-business",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Paris",
+    "destino_iata": "CDG",
+    "cabine": "Executiva",
+    "programa": "Flying Blue",
+    "data": "2026-12-02T00:16:03.350965Z",
+    "milhas": 63750,
+    "nivel": "",
+    "regiao": "europa"
    }
   ]
  }
