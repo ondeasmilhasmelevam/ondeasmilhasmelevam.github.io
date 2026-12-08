@@ -12662,43 +12662,6 @@
   ]
  },
  {
-  "id": "2008590742-17341",
-  "data": "2026-12-05T14:33:49Z",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "29.900 milhas + Taxas",
-  "volta": "20.800 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "3761373661-11152",
-  "data": "2026-12-05T14:32:50Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Belém",
-  "destino_iata": "BEL",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "8.960 milhas + Taxas",
-  "volta": "8.940 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
   "id": "1290836068-8230",
   "data": "2026-12-05T12:23:24Z",
   "tipo": "promocao",
