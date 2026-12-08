@@ -1,5 +1,49 @@
 [
  {
+  "id": "2008590742-17632",
+  "data": "2026-12-08T18:12:39Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "A partir de 43.317 milhas",
+  "volta": "A partir de 43.317 milhas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2008590742-17631",
+  "data": "2026-12-08T18:09:23Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Munique",
+  "destino_iata": "MUC",
+  "companhia": "TAP",
+  "cabine": "Econômica",
+  "programa": "TAP Miles&Go",
+  "ida": "38.000 milhas",
+  "volta": "38.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "2361370250-7676",
   "data": "2026-12-08T18:03:40Z",
   "origem": "São Paulo",
@@ -3311,33 +3355,6 @@
    "2027-03",
    "2027-04",
    "2027-05",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "2008590742-17573",
-  "data": "2026-12-08T10:56:14Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Munique",
-  "destino_iata": "MUC",
-  "companhia": "TAP Air Portugal",
-  "cabine": "Econômica",
-  "programa": "TAP Miles&Go",
-  "ida": "38.000 milhas",
-  "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
    "2027-08",
    "2027-09",
    "2027-10",
