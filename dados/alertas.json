@@ -1,5 +1,40 @@
 [
  {
+  "id": "3761373661-11432",
+  "data": "2026-12-08T20:32:22Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "14.200 milhas + Taxas",
+  "volta": "11.100 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "2008590742-17659",
+  "data": "2026-12-08T20:29:28Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "San Andrés",
+  "destino_iata": "ADZ",
+  "companhia": "Copa Airlines",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "41.900 milhas + Taxas",
+  "volta": "36.400 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
   "id": "2008590742-17658",
   "data": "2026-12-08T20:28:18Z",
   "origem": "Vitória",
