@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-08T19:25:01.160960Z",
+ "atualizado": "2026-12-08T19:31:23.993591Z",
  "dias": 30,
- "passagens": 5517,
+ "passagens": 5524,
  "promocoes": 322,
  "destinos": 188,
  "executiva": 1130,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1572,
+  "passagens": 1579,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -915,6 +915,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "3761373661-11399",
+    "origem": "São Paulo",
+    "origem_iata": "SAO",
+    "destino": "Porto Seguro",
+    "destino_iata": "BPS",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-08T19:31:23Z",
+    "milhas": 8550,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
     "id": "3761373661-10830",
     "origem": "Campinas",
     "origem_iata": "VCP",
@@ -924,19 +937,6 @@
     "programa": "Azul Fidelidade",
     "data": "2026-12-01T19:41:13Z",
     "milhas": 9000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-11181",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Salvador",
-    "destino_iata": "SSA",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-06T14:22:45Z",
-    "milhas": 9040,
     "nivel": "",
     "regiao": "brasil"
    },
