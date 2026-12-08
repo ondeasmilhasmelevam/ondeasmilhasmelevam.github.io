@@ -1,5 +1,89 @@
 [
  {
+  "id": "2008590742-17639",
+  "data": "2026-12-08T18:58:36Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "São Francisco",
+  "destino_iata": "SFO",
+  "companhia": "American Airlines",
+  "cabine": "Econômica",
+  "programa": "AAdvantage",
+  "ida": "A partir de 18.000 milhas",
+  "volta": "A partir de 18.000 milhas",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2008590742-17638",
+  "data": "2026-12-08T18:57:34Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "San José",
+  "destino_iata": "SJO",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "66.000 milhas + Taxas",
+  "volta": "66.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17637",
+  "data": "2026-12-08T18:57:29Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "Bogotá",
+  "destino_iata": "BOG",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "62.000 milhas + Taxas",
+  "volta": "62.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "2008590742-17636",
+  "data": "2026-12-08T18:57:23Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "Lima",
+  "destino_iata": "LIM",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "49.000 milhas + Taxas",
+  "volta": "49.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "2008590742-17635",
   "data": "2026-12-08T18:40:15Z",
   "origem": "Sinop",
@@ -13586,32 +13670,6 @@
   "link_nome": "LATAM Pass",
   "meses": [
    "2027-03"
-  ]
- },
- {
-  "id": "2361370250-7505",
-  "data": "2026-12-05T18:55:36Z",
-  "origem": "Cidade do Panamá",
-  "origem_iata": "PTY",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "Copa Airlines",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "56.500 milhas + R$574",
-  "volta": "55.400 milhas + R$235",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
   ]
  },
  {
