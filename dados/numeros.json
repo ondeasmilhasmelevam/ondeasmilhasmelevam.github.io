@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T03:18:29.055342Z",
+ "atualizado": "2026-12-08T03:24:38.248804Z",
  "dias": 30,
  "passagens": 5384,
  "promocoes": 322,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1328,
+  "passagens": 1325,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -1006,19 +1006,6 @@
     "regiao": "europa"
    },
    {
-    "id": "seats-qatar-GRU-LIS-exe",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Lisboa",
-    "destino_iata": "LIS",
-    "cabine": "Executiva",
-    "programa": "Qatar Privilege Club",
-    "data": "2026-12-01T03:24:20.092827Z",
-    "milhas": 77250,
-    "nivel": "muito bom",
-    "regiao": "europa"
-   },
-   {
     "id": "2361370250-7332",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -1043,6 +1030,19 @@
     "milhas": 222500,
     "nivel": "bom",
     "regiao": "america-do-norte"
+   },
+   {
+    "id": "2361370250-7256",
+    "origem": "Rio de Janeiro",
+    "origem_iata": "GIG",
+    "destino": "Lisboa",
+    "destino_iata": "LIS",
+    "cabine": "Executiva",
+    "programa": "Smiles",
+    "data": "2026-12-01T07:01:20Z",
+    "milhas": 372000,
+    "nivel": "bom",
+    "regiao": "europa"
    },
    {
     "id": "2361370250-7340",
