@@ -1,5 +1,74 @@
 [
  {
+  "id": "2361370250-7614",
+  "data": "2026-12-08T09:37:23Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Lisboa",
+  "destino_iata": "LIS",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "135.000 milhas",
+  "volta": "135.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2008590742-17536",
+  "data": "2026-12-08T09:36:51Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Lisboa",
+  "destino_iata": "LIS",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Econômica",
+  "programa": "TAP Miles&Go",
+  "ida": "44.900 milhas",
+  "volta": "44.900 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2361370250-7613",
+  "data": "2026-12-08T09:34:12Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Lisboa",
+  "destino_iata": "LIS",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "135.000 milhas",
+  "volta": "135.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "2361370250-7612",
   "data": "2026-12-08T09:31:55Z",
   "origem": "Recife",
