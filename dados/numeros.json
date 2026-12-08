@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-08T00:42:54.306464Z",
+ "atualizado": "2026-12-08T00:49:03.296681Z",
  "dias": 30,
- "passagens": 5399,
+ "passagens": 5384,
  "promocoes": 322,
  "destinos": 187,
- "executiva": 1117,
+ "executiva": 1109,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -20,14 +20,14 @@
    "foto": "img/rotas/POA-MVD.jpg"
   },
   {
-   "id": "seats-iberia-REC-MAD-eco",
+   "id": "robo-REC-MAD-iberia-economy",
    "origem": "Recife",
    "origem_iata": "REC",
    "destino": "Madrid",
    "destino_iata": "MAD",
    "cabine": "Econômica",
-   "programa": "Iberia Plus",
-   "data": "2026-11-08T00:47:54.833463Z",
+   "programa": "Avios",
+   "data": "2026-11-30T00:19:32.703212Z",
    "milhas": 16000,
    "nivel": "espetacular",
    "foto": "img/rotas/REC-MAD.jpg"
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1334,
+  "passagens": 1333,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -1123,14 +1123,14 @@
     "regiao": "outros"
    },
    {
-    "id": "2361370250-7254",
-    "origem": "Belém",
-    "origem_iata": "BEL",
+    "id": "2361370250-7262",
+    "origem": "Belo Horizonte",
+    "origem_iata": "CNF",
     "destino": "Fort Lauderdale",
     "destino_iata": "FLL",
     "cabine": "Executiva",
     "programa": "Aeroplan",
-    "data": "2026-12-01T00:44:27Z",
+    "data": "2026-12-01T23:42:07Z",
     "milhas": 50000,
     "nivel": "",
     "regiao": "outros"
