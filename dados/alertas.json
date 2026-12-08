@@ -1,5 +1,24 @@
 [
  {
+  "id": "3964615418-2030",
+  "data": "2026-12-08T15:30:47Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Madri",
+  "destino_iata": "MAD",
+  "companhia": "Iberia",
+  "cabine": "Executiva",
+  "programa": "Avios Iberia",
+  "ida": "50.500 pontos a 74k + taxas",
+  "volta": "",
+  "link_nome": "Avios Iberia",
+  "meses": [
+   "2026-12",
+   "2027-08",
+   "2027-11"
+  ]
+ },
+ {
   "id": "2008590742-17603",
   "data": "2026-12-08T15:21:23Z",
   "origem": "Aracaju",
@@ -12713,41 +12732,6 @@
    "2027-05",
    "2027-06",
    "2027-08"
-  ]
- },
- {
-  "id": "2008590742-17347",
-  "data": "2026-12-05T15:32:47Z",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Santa Cruz de La Sierra",
-  "destino_iata": "VVI",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "33.500 milhas + Taxas",
-  "volta": "36.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "2008590742-17346",
-  "data": "2026-12-05T15:29:49Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "37.000 milhas + Taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01"
   ]
  },
  {

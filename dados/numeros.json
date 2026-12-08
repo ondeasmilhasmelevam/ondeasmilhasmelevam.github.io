@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-08T15:26:47.341206Z",
+ "atualizado": "2026-12-08T15:33:13.626708Z",
  "dias": 30,
- "passagens": 5453,
+ "passagens": 5454,
  "promocoes": 324,
  "destinos": 188,
- "executiva": 1125,
+ "executiva": 1126,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1512,
+  "passagens": 1513,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -980,6 +980,19 @@
     "regiao": "america-do-norte"
    },
    {
+    "id": "3964615418-2030",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Madri",
+    "destino_iata": "MAD",
+    "cabine": "Executiva",
+    "programa": "Avios Iberia",
+    "data": "2026-12-08T15:30:47Z",
+    "milhas": 50500,
+    "nivel": "muito bom",
+    "regiao": "europa"
+   },
+   {
     "id": "2361370250-7478",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -989,19 +1002,6 @@
     "programa": "SUMA",
     "data": "2026-12-04T17:58:22Z",
     "milhas": 58000,
-    "nivel": "muito bom",
-    "regiao": "europa"
-   },
-   {
-    "id": "robo-REC-MAD-iberia-business",
-    "origem": "Recife",
-    "origem_iata": "REC",
-    "destino": "Madrid",
-    "destino_iata": "MAD",
-    "cabine": "Executiva",
-    "programa": "Avios",
-    "data": "2026-12-04T00:18:30.095872Z",
-    "milhas": 59000,
     "nivel": "muito bom",
     "regiao": "europa"
    },
