@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-08T08:16:00.919860Z",
+ "atualizado": "2026-12-08T08:22:08.468954Z",
  "dias": 30,
- "passagens": 5381,
+ "passagens": 5382,
  "promocoes": 322,
  "destinos": 187,
- "executiva": 1107,
+ "executiva": 1108,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1323,
+  "passagens": 1324,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -1058,6 +1058,19 @@
     "regiao": "america-do-sul"
    },
    {
+    "id": "3964615418-2029",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Santiago",
+    "destino_iata": "SCL",
+    "cabine": "Executiva",
+    "programa": "Avios Finnair",
+    "data": "2026-12-08T08:16:17Z",
+    "milhas": 20000,
+    "nivel": "",
+    "regiao": "america-do-sul"
+   },
+   {
     "id": "2361370250-7594",
     "origem": "Hong Kong",
     "origem_iata": "HKG",
@@ -1186,19 +1199,6 @@
     "milhas": 63200,
     "nivel": "",
     "regiao": "caribe"
-   },
-   {
-    "id": "robo-GRU-CDG-flyingblue-business",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Paris",
-    "destino_iata": "CDG",
-    "cabine": "Executiva",
-    "programa": "Flying Blue",
-    "data": "2026-12-02T00:16:03.350965Z",
-    "milhas": 63750,
-    "nivel": "",
-    "regiao": "europa"
    }
   ]
  }

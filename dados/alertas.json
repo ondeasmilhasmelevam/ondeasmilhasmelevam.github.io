@@ -1,5 +1,32 @@
 [
  {
+  "id": "3964615418-2029",
+  "data": "2026-12-08T08:16:17Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Santiago",
+  "destino_iata": "SCL",
+  "companhia": "LATAM",
+  "cabine": "Executiva",
+  "programa": "Avios Finnair",
+  "ida": "20.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Avios Finnair",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
   "id": "seats-smiles-GRU-PTY-eco",
   "data": "2026-12-08T05:23:08.383597Z",
   "fonte": "seats.aero",
