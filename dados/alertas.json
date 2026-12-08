@@ -9644,24 +9644,6 @@
   ]
  },
  {
-  "id": "2008590742-17330",
-  "data": "2026-12-05T05:32:40Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "25.000 milhas + R$ 63,59 de taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
-   "2027-05"
-  ]
- },
- {
   "id": "seats-azul-REC-OPO-eco",
   "data": "2026-12-04T00:13:55.091369Z",
   "fonte": "seats.aero",
