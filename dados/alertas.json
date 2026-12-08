@@ -1,5 +1,165 @@
 [
  {
+  "id": "2361370250-7664",
+  "data": "2026-12-08T12:09:16Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Orlando",
+  "destino_iata": "MCO",
+  "companhia": "Azul",
+  "cabine": "Executiva",
+  "programa": "Azul Fidelidade",
+  "ida": "310.000 milhas + R$ 308,00",
+  "volta": "310.000 milhas + R$ 191,00",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "3761373661-11326",
+  "data": "2026-12-08T12:05:10Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "27.800 milhas + Taxas",
+  "volta": "27.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "3761373661-11325",
+  "data": "2026-12-08T12:05:08Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Campo Grande",
+  "destino_iata": "CGR",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "22.100 milhas + Taxas",
+  "volta": "22.100 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11324",
+  "data": "2026-12-08T12:05:04Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Belém",
+  "destino_iata": "BEL",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "9.700 milhas + Taxas",
+  "volta": "9.700 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "3761373661-11323",
+  "data": "2026-12-08T12:04:56Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "20.900 milhas + Taxas",
+  "volta": "20.900 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11322",
+  "data": "2026-12-08T12:04:49Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Palmas",
+  "destino_iata": "PMW",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "18.900 milhas + Taxas",
+  "volta": "18.900 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3761373661-11321",
+  "data": "2026-12-08T12:04:40Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Vitória",
+  "destino_iata": "VIX",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "20.600 milhas + Taxas",
+  "volta": "20.600 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "2008590742-17586",
+  "data": "2026-12-08T12:04:31Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Joanesburgo",
+  "destino_iata": "JNB",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "83.600 milhas + Taxas",
+  "volta": "83.600 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "2361370250-7661",
   "data": "2026-12-08T11:55:55Z",
   "origem": "Manaus",
@@ -12425,24 +12585,6 @@
    "2026-12",
    "2027-02",
    "2027-03"
-  ]
- },
- {
-  "id": "2361370250-7501",
-  "data": "2026-12-05T12:08:40Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Londres",
-  "destino_iata": "LHR",
-  "companhia": "Air France",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "63.750 milhas + USD 30,70 de taxas",
-  "volta": "",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-12",
-   "2027-02"
   ]
  },
  {
