@@ -530,7 +530,7 @@ const linkLi = l => `<li data-codigo="${escR(l.codigo)}">
     <p><b>${escR(l.nome)}</b> · ${prazoCortesia(l.dias)} · <b>${nBR(l.usos)}</b> de ${nBR(l.limite)} cadastros ${situLink(l)} <small>criado em ${dataBR(l.criadoEm)}</small></p>
     ${parceiroHtml(l)}
     <input class="grupo-url" readonly value="${escR(l.url)}" aria-label="Link para enviar">
-    <div class="cort-reenviar"><button type="button" class="cta cta-a" data-copiar-link>Copiar link</button><button type="button" class="cta cta-b" data-ver-link>Ver convidados</button><button type="button" class="cta cta-b" data-dias-link="${l.dias}">Mudar dias</button><button type="button" class="cta cta-b" data-limite="${l.limite}">Mudar limite</button><button type="button" class="cta cta-b" data-parceiro="${escR(l.parceiro || '')}" data-email-parceiro="${escR(l.parceiroEmail || '')}" data-comissao="${l.parceiro ? l.comissao : 20}" data-comissao-anual="${l.parceiro ? l.comissaoAnual : 30}">${l.parceiro ? 'Mudar parceiro' : 'Tornar de parceiro'}</button><button type="button" class="cta cta-b" data-ativo="${l.ativo ? '0' : '1'}">${l.ativo ? 'Encerrar' : 'Reabrir'}</button></div></li>`;
+    <div class="cort-reenviar"><button type="button" class="cta cta-a" data-copiar-link>Copiar link</button><button type="button" class="cta cta-b" data-ver-link>Ver convidados</button><button type="button" class="cta cta-b" data-dias-link="${l.dias}">Mudar dias</button><button type="button" class="cta cta-b" data-limite="${l.limite}">Mudar limite</button><button type="button" class="cta cta-b" data-parceiro="${escR(l.parceiro || '')}" data-email-parceiro="${escR(l.parceiroEmail || '')}" data-comissao="${l.parceiro ? l.comissao : 30}" data-comissao-anual="${l.parceiro ? l.comissaoAnual : 40}">${l.parceiro ? 'Mudar parceiro' : 'Tornar de parceiro'}</button><button type="button" class="cta cta-b" data-ativo="${l.ativo ? '0' : '1'}">${l.ativo ? 'Encerrar' : 'Reabrir'}</button></div></li>`;
 const OPCOES_DIAS = '<option value="7">7 dias</option><option value="15" selected>15 dias</option><option value="30">30 dias</option><option value="90">90 dias</option><option value="180">6 meses</option><option value="365">1 ano</option><option value="outro">Outro…</option>';
 const camposDias = `<select name="dias" aria-label="Dias de cortesia">${OPCOES_DIAS}</select><input name="diasOutro" type="number" min="1" max="730" step="1" inputmode="numeric" placeholder="Dias" aria-label="Quantos dias" class="dias-outro" hidden>`;
 let modoCortesia = 'pessoa';
@@ -1139,6 +1139,7 @@ async function mostrarPrecos(email) {
       : `Pix ou cartão · ${reais(cheio * 12)} em 12 meses`;
     $('#ass-preco-anual').textContent = reais(p.anual);
     $('#ass-mes-anual').textContent = reais(Math.round(p.anual / 12));
+    $('#ass-de-anual').textContent = reais(p.anualCheio);
     $('#ass-de-anual').hidden = p.anual >= p.anualCheio;
     const economia = cheio * 12 - p.anual;
     $('#ass-economia').textContent = `Você economiza ${reais(economia)} em relação a 12 meses do mensal`;
@@ -1148,12 +1149,12 @@ async function mostrarPrecos(email) {
     const dm = d => d.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', timeZone: 'America/Sao_Paulo' });
     // Assinante anual perto de vencer: renovação com 10% off (o servidor diz até quando).
     $('#ass-selo-anual').textContent = p.renovacao ? `Sua renovação · ${p.renovacao}% off até ${dm(new Date(p.renovaAte))}`
-      : ate && p.anual < p.anualCheio ? `Melhor preço · 50% off até ${dm(ate)}` : 'Melhor preço';
+      : ate && p.anual < p.anualCheio ? `Preço de fundador até ${dm(ate)}` : 'Melhor preço';
     // Os planos do Início usam os mesmos preços.
     const valores = { mensal: p.mensal, anual: p.anual, 'anual-mes': Math.round(p.anual / 12) };
     document.querySelectorAll('[data-preco]').forEach(el => { if (valores[el.dataset.preco]) el.textContent = reais(valores[el.dataset.preco]); });
     document.querySelectorAll('[data-preco-selo]').forEach(el => {
-      el.textContent = ate && p.anual < p.anualCheio ? `Anual · 50% off até ${ate.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', timeZone: 'America/Sao_Paulo' })}` : 'Anual';
+      el.textContent = ate && p.anual < p.anualCheio ? `Anual · fundador até ${ate.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', timeZone: 'America/Sao_Paulo' })}` : 'Anual';
     });
   } catch (e) { /* fica o preço escrito na página */ }
 }
@@ -1793,7 +1794,7 @@ async function desenharGruposPainel() {
       <input name="parceiroEmail" type="email" placeholder="E-mail do parceiro (para o painel dele)" aria-label="E-mail do parceiro">
       ${camposDias}
       <input name="limite" type="number" min="1" max="100000" step="1" inputmode="numeric" placeholder="Máximo de cadastros (ex.: 3500)" aria-label="Máximo de cadastros" required>
-      <label class="grupo-pct"><input name="comissao" type="number" min="1" max="90" step="1" value="20" inputmode="numeric" aria-label="Comissão no mensal, em %"> % no mensal</label><label class="grupo-pct"><input name="comissaoAnual" type="number" min="1" max="90" step="1" value="30" inputmode="numeric" aria-label="Comissão no anual, em %"> % no anual</label>
+      <label class="grupo-pct"><input name="comissao" type="number" min="1" max="90" step="1" value="30" inputmode="numeric" aria-label="Comissão no mensal, em %"> % no mensal</label><label class="grupo-pct"><input name="comissaoAnual" type="number" min="1" max="90" step="1" value="40" inputmode="numeric" aria-label="Comissão no anual, em %"> % no anual</label>
       <button class="cta cta-a" type="submit">Gerar link</button>
     </form>
     ${links.length ? `<div class="grupo-comissao"><p><b>Todos os parceiros</b></p><dl><div><dt>Na garantia</dt><dd>${reais(soma('aguardando'))}</dd></div><div><dt>Liberado para pagar</dt><dd class="lib">${reais(soma('liberado'))}</dd></div><div><dt>Já pago</dt><dd>${reais(soma('pago'))}</dd></div></dl></div>
@@ -1850,9 +1851,9 @@ async function editarGrupo(codigo, dados) {
     if (nome === null) return;
     if (!nome.trim()) { editarGrupo(codigo, { parceiro: '', comissao: 0, comissaoAnual: 0 }); return; }
     const num = t => Math.round(Number(String(t).replace(/[^\d.]/g, '')));
-    const pct = prompt('Comissão em % no PLANO MENSAL (sobre o 1º pagamento do convidado, de 1 a 90). Vale para os próximos pagamentos.', b.dataset.comissao || '20');
+    const pct = prompt('Comissão em % no PLANO MENSAL (sobre o 1º pagamento do convidado, de 1 a 90). Vale para os próximos pagamentos.', b.dataset.comissao || '30');
     if (pct === null) return;
-    const pctA = prompt('Comissão em % no PLANO ANUAL (de 1 a 90).', b.dataset.comissaoAnual || '30');
+    const pctA = prompt('Comissão em % no PLANO ANUAL (de 1 a 90).', b.dataset.comissaoAnual || '40');
     if (pctA === null) return;
     const em = prompt('E-mail do parceiro (é com ele que o parceiro entra para ver o painel dele). Pode deixar vazio.', b.dataset.emailParceiro || '');
     if (em === null) return;
