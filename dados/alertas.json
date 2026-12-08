@@ -1,5 +1,114 @@
 [
  {
+  "id": "3761373661-11392",
+  "data": "2026-12-08T19:24:59Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "17.300 milhas + Taxas",
+  "volta": "17.300 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3761373661-11391",
+  "data": "2026-12-08T19:24:54Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Sinop",
+  "destino_iata": "OPS",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "27.400 milhas + Taxas",
+  "volta": "27.400 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
+  "id": "3761373661-11390",
+  "data": "2026-12-08T19:23:32Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "12.700 milhas + Taxas",
+  "volta": "12.700 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3761373661-11389",
+  "data": "2026-12-08T19:22:19Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "19.500 milhas + Taxas",
+  "volta": "19.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3761373661-11388",
+  "data": "2026-12-08T19:21:37Z",
+  "origem": "Maceió",
+  "origem_iata": "MCZ",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "Gol",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "A partir de 23.300 milhas",
+  "volta": "A partir de 23.300 milhas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "3761373661-11387",
+  "data": "2026-12-08T19:20:40Z",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "15.910 milhas + Taxas",
+  "volta": "15.910 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
   "id": "3761373661-11386",
   "data": "2026-12-08T19:16:33Z",
   "origem": "Cuiabá",
