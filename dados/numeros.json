@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T20:56:12.807660Z",
+ "atualizado": "2026-12-08T21:02:58.968425Z",
  "dias": 30,
  "passagens": 5582,
  "promocoes": 323,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1626,
+  "passagens": 1617,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -395,19 +395,6 @@
     "regiao": "europa"
    },
    {
-    "id": "2008590742-16955",
-    "origem": "Recife",
-    "origem_iata": "REC",
-    "destino": "Amsterdã",
-    "destino_iata": "AMS",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-01T20:56:39Z",
-    "milhas": 67834,
-    "nivel": "muito bom",
-    "regiao": "europa"
-   },
-   {
     "id": "2008590742-17331",
     "origem": "Porto Alegre",
     "origem_iata": "POA",
@@ -430,6 +417,19 @@
     "programa": "LATAM Pass",
     "data": "2026-12-06T16:26:45Z",
     "milhas": 69010,
+    "nivel": "muito bom",
+    "regiao": "europa"
+   },
+   {
+    "id": "2008590742-17429",
+    "origem": "Porto Alegre",
+    "origem_iata": "POA",
+    "destino": "Amsterdã",
+    "destino_iata": "AMS",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-06T15:41:39Z",
+    "milhas": 71630,
     "nivel": "muito bom",
     "regiao": "europa"
    },
