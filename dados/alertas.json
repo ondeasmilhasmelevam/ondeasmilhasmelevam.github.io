@@ -1,5 +1,23 @@
 [
  {
+  "id": "2008590742-17588",
+  "data": "2026-12-08T12:23:45Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Mendoza",
+  "destino_iata": "MDZ",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "40.000 milhas + Taxas",
+  "volta": "40.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-05"
+  ]
+ },
+ {
   "id": "3761373661-11328",
   "data": "2026-12-08T12:13:55Z",
   "origem": "Maceió",
@@ -12586,25 +12604,6 @@
   ]
  },
  {
-  "id": "2008590742-17331",
-  "data": "2026-12-05T12:24:01Z",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Barcelona",
-  "destino_iata": "BCN",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "68.880 milhas + Taxas",
-  "volta": "71.170 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "1290836068-8230",
   "data": "2026-12-05T12:23:24Z",
   "tipo": "promocao",
@@ -12623,25 +12622,6 @@
    "https://storefront.points.com/IHG-rewards-club/en-US/buy"
   ],
   "ate": "2026-12-11T23:59:59-03:00"
- },
- {
-  "id": "2361370250-7502",
-  "data": "2026-12-05T12:20:40Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "Air France",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "63.750 milhas + USD 12,20 de taxas",
-  "volta": "",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03"
-  ]
  },
  {
   "id": "seats-azul-REC-OPO-eco",
