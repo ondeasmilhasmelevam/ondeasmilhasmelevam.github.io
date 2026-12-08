@@ -1,5 +1,106 @@
 [
  {
+  "id": "2361370250-7653",
+  "data": "2026-12-08T11:24:30Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "593.700 milhas (564.000 no Clube Smiles)",
+  "volta": "593.700 milhas (564.000 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-07",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "3761373661-11313",
+  "data": "2026-12-08T11:23:58Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "6.600 milhas + Taxas",
+  "volta": "6.600 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11312",
+  "data": "2026-12-08T11:23:54Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "16.500 milhas + Taxas",
+  "volta": "16.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17580",
+  "data": "2026-12-08T11:23:45Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Joanesburgo",
+  "destino_iata": "JNB",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "65.500 milhas + Taxas",
+  "volta": "65.500 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "2361370250-7652",
+  "data": "2026-12-08T11:21:45Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "515.800 milhas (490.000 no Clube Smiles)",
+  "volta": "",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
   "id": "2361370250-7651",
   "data": "2026-12-08T11:18:32Z",
   "origem": "São Paulo",
