@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-08T19:56:57.418063Z",
+ "atualizado": "2026-12-08T20:03:20.968105Z",
  "dias": 30,
- "passagens": 5559,
+ "passagens": 5563,
  "promocoes": 322,
  "destinos": 188,
  "executiva": 1130,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1610,
+  "passagens": 1613,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -187,15 +187,15 @@
     "regiao": "europa"
    },
    {
-    "id": "2008590742-17072",
+    "id": "2008590742-17648",
     "origem": "Manaus",
     "origem_iata": "MAO",
     "destino": "Cidade do Panamá",
     "destino_iata": "PTY",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-12-02T17:47:23Z",
-    "milhas": 27800,
+    "data": "2026-12-08T20:01:12Z",
+    "milhas": 27600,
     "nivel": "espetacular",
     "regiao": "caribe"
    },
