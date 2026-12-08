@@ -2105,26 +2105,6 @@
   "ate": "2026-12-09T23:59:59-03:00"
  },
  {
-  "id": "1290836068-8253",
-  "data": "2026-12-07T15:18:43Z",
-  "tipo": "promocao",
-  "titulo": "C6 BANK & AZUL FIDELIDADE: ATÉ 100% DE BÔNUS NA TRANSFERÊNCIA!",
-  "ultimo_dia": true,
-  "selo": "",
-  "resumo": "Transfira seus pontos C6 Átomos para o Azul Fidelidade e garanta até 100% de bônus conforme seu tempo de Clube Azul.",
-  "detalhes": [
-   "40% de bônus para demais clientes Azul Fidelidade.",
-   "70% de bônus para assinantes do Clube Azul.",
-   "Bônus adicional por tempo de Clube: 75% (6 a 11 meses), 80% (12 a 35 meses), 90% (36 a 59 meses) e 100% (60 meses ou mais)."
-  ],
-  "parceiros": "C6 Bank, Azul Fidelidade",
-  "validade": "07/12/2026",
-  "links": [
-   "https://www.voeazul.com.br/br/pt/ofertas/c6"
-  ],
-  "ate": "2026-12-07T23:59:59-03:00"
- },
- {
   "id": "3761373661-11280",
   "data": "2026-12-07T15:00:24Z",
   "origem": "Rio de Janeiro",
@@ -9499,24 +9479,6 @@
   "ate": "2026-12-11T23:59:59-03:00"
  },
  {
-  "id": "1290836068-8229",
-  "data": "2026-12-05T12:23:21Z",
-  "tipo": "promocao",
-  "titulo": "CLUBE SMILES: UPGRADE DE PLANO COM 30% OFF POR 12 MESES",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Faça upgrade de plano no Clube Smiles e receba 30% de desconto no valor da mensalidade durante 12 meses.",
-  "detalhes": [
-   "30% OFF por 12 meses nos upgrades para os planos 2.000, 5.000, 7.000 e 10.000"
-  ],
-  "parceiros": "Smiles",
-  "validade": "07/12/2026",
-  "links": [
-   "https://www.smiles.com.br/portal/campanhas/upgrade-20261121"
-  ],
-  "ate": "2026-12-07T23:59:59-03:00"
- },
- {
   "id": "2361370250-7502",
   "data": "2026-12-05T12:20:40Z",
   "origem": "São Paulo",
@@ -9682,26 +9644,6 @@
   ]
  },
  {
-  "id": "seats-iberia-GIG-MAD-eco",
-  "data": "2026-12-04T00:13:55.091369Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "Iberia / LATAM",
-  "cabine": "Econômica",
-  "programa": "Iberia Plus",
-  "ida": "20.000 Avios + taxas",
-  "volta": "",
-  "link_nome": "Iberia Plus",
-  "meses": [
-   "2027-02",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "seats-azul-REC-OPO-eco",
   "data": "2026-12-04T00:13:55.091369Z",
   "fonte": "seats.aero",
@@ -9720,29 +9662,23 @@
   ]
  },
  {
-  "id": "1290836068-8195",
-  "data": "2026-12-03T13:29:12Z",
-  "tipo": "promocao",
-  "titulo": "MARRIOTT BONVOY: COMPRA DE PONTOS COM ATÉ 45% DE BÔNUS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Marriott Bonvoy permite comprar pontos com bônus de até 45%. O mínimo é 2.000 pontos e o máximo 200.000. O custo por mil pontos é US$ 8,62.",
-  "detalhes": [
-   "bônus de 45% para compras a partir de 2.000 pontos",
-   "custo por mil pontos US$ 8,62",
-   "compra mínima 2.000 pontos",
-   "conta aberta há pelo menos 90 dias (30 dias se houve atividade)",
-   "pontos não contam para status Elite",
-   "pontos não podem ser cancelados",
-   "pontos creditados em até 72 horas",
-   "pontos não expiram se houver movimento em 24 meses"
-  ],
-  "parceiros": "Marriott Bonvoy",
-  "validade": "até 07/12/2026",
-  "links": [
-   "https://link.dia23.com.br/r/RuEugO5"
-  ],
-  "ate": "2026-12-07T23:59:59-03:00"
+  "id": "seats-iberia-GIG-MAD-eco",
+  "data": "2026-12-04T00:13:55.091369Z",
+  "fonte": "seats.aero",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "Iberia / LATAM",
+  "cabine": "Econômica",
+  "programa": "Iberia Plus",
+  "ida": "31.250 Avios + taxas",
+  "volta": "",
+  "link_nome": "Iberia Plus",
+  "meses": [
+   "2027-02",
+   "2027-04"
+  ]
  },
  {
   "id": "1290836068-8189",
