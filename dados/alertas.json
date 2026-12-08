@@ -1,5 +1,22 @@
 [
  {
+  "id": "2361370250-7651",
+  "data": "2026-12-08T11:18:32Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Amsterdã",
+  "destino_iata": "AMS",
+  "companhia": "Air France + KLM",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "635.800 milhas (604.000 no Clube Smiles)",
+  "volta": "",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "2361370250-7650",
   "data": "2026-12-08T11:10:35Z",
   "origem": "Brasília",
@@ -11937,27 +11954,6 @@
   ]
  },
  {
-  "id": "2361370250-7500",
-  "data": "2026-12-05T11:15:49Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Fort Lauderdale",
-  "destino_iata": "FLL",
-  "companhia": "Avianca",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "50.000 milhas + CAD 124,00 de taxas",
-  "volta": "",
-  "link_nome": "Aeroplan",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-11"
-  ]
- },
- {
   "id": "seats-azul-REC-OPO-eco",
   "data": "2026-12-04T00:13:55.091369Z",
   "fonte": "seats.aero",
@@ -12157,24 +12153,6 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "34.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "seats-smiles-GRU-AEP-eco",
-  "data": "2026-11-28T06:33:26.710498Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "Avianca / GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "41.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "meses": [
