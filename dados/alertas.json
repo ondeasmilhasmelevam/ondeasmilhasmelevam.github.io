@@ -1,5 +1,32 @@
 [
  {
+  "id": "3964615418-2033",
+  "data": "2026-12-08T21:46:58Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Lima",
+  "destino_iata": "LIM",
+  "companhia": "LATAM",
+  "cabine": "Executiva",
+  "programa": "Avios Finnair",
+  "ida": "50.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Avios Finnair",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
   "id": "3964615418-2032",
   "data": "2026-12-08T21:31:43Z",
   "origem": "Paris",

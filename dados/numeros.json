@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-08T21:40:57.654388Z",
+ "atualizado": "2026-12-08T21:47:09.581320Z",
  "dias": 30,
- "passagens": 5586,
+ "passagens": 5587,
  "promocoes": 323,
  "destinos": 188,
- "executiva": 1134,
+ "executiva": 1135,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -1084,19 +1084,6 @@
     "regiao": "outros"
    },
    {
-    "id": "2361370250-7259",
-    "origem": "Tóquio",
-    "origem_iata": "HND",
-    "destino": "Singapura",
-    "destino_iata": "SIN",
-    "cabine": "Primeira Classe",
-    "programa": "AAdvantage",
-    "data": "2026-12-01T21:43:43Z",
-    "milhas": 40000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
     "id": "2361370250-7381",
     "origem": "Singapura",
     "origem_iata": "SIN",
@@ -1199,6 +1186,19 @@
     "milhas": 63200,
     "nivel": "",
     "regiao": "caribe"
+   },
+   {
+    "id": "robo-GRU-CDG-flyingblue-business",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Paris",
+    "destino_iata": "CDG",
+    "cabine": "Executiva",
+    "programa": "Flying Blue",
+    "data": "2026-12-02T00:16:03.350965Z",
+    "milhas": 63750,
+    "nivel": "",
+    "regiao": "europa"
    }
   ]
  }
