@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-08T19:37:48.555057Z",
+ "atualizado": "2026-12-08T19:44:11.783821Z",
  "dias": 30,
- "passagens": 5528,
+ "passagens": 5541,
  "promocoes": 322,
  "destinos": 188,
  "executiva": 1130,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1583,
+  "passagens": 1592,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -616,6 +616,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "3761373661-11406",
+    "origem": "Salvador",
+    "origem_iata": "SSA",
+    "destino": "Porto Seguro",
+    "destino_iata": "BPS",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-08T19:38:11Z",
+    "milhas": 4750,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-10930",
     "origem": "Fortaleza",
     "origem_iata": "FOR",
@@ -915,28 +928,15 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11399",
-    "origem": "São Paulo",
-    "origem_iata": "SAO",
-    "destino": "Porto Seguro",
-    "destino_iata": "BPS",
+    "id": "3761373661-11181",
+    "origem": "Rio de Janeiro",
+    "origem_iata": "GIG",
+    "destino": "Salvador",
+    "destino_iata": "SSA",
     "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-08T19:31:23Z",
-    "milhas": 8550,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
-    "id": "3761373661-10830",
-    "origem": "Campinas",
-    "origem_iata": "VCP",
-    "destino": "João Pessoa",
-    "destino_iata": "JPA",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-01T19:41:13Z",
-    "milhas": 9000,
+    "programa": "LATAM Pass",
+    "data": "2026-12-06T14:22:45Z",
+    "milhas": 9040,
     "nivel": "",
     "regiao": "brasil"
    },
