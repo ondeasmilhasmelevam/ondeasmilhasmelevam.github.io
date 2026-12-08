@@ -1,5 +1,22 @@
 [
  {
+  "id": "2008590742-17601",
+  "data": "2026-12-08T15:02:27Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "55.000 milhas + Taxas",
+  "volta": "55.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "2008590742-17600",
   "data": "2026-12-08T14:58:26Z",
   "origem": "Cuiabá",
@@ -12736,43 +12753,6 @@
    "2027-06",
    "2027-08",
    "2027-09"
-  ]
- },
- {
-  "id": "3761373661-11157",
-  "data": "2026-12-05T15:00:53Z",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "7.600 milhas + Taxas",
-  "volta": "9.300 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04"
-  ]
- },
- {
-  "id": "3761373661-11156",
-  "data": "2026-12-05T15:00:26Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "15.300 milhas + Taxas",
-  "volta": "15.300 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-04",
-   "2027-05",
-   "2027-06"
   ]
  },
  {
