@@ -1,5 +1,50 @@
 [
  {
+  "id": "1290836068-8281",
+  "data": "2026-12-08T15:12:03Z",
+  "tipo": "promocao",
+  "titulo": "LATAM Pass: VOOS SÃO PAULO-BELÉM A PARTIR DE 8 MIL MILHAS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "LATAM Pass oferece voos diretos de São Paulo para Belém a partir de 8 mil milhas por trecho. A tarifa inclui taxas aeroportuárias e está disponível nos meses de fevereiro, março, abril, maio, junho e outubro de 2027. Resgate no site da Latam.",
+  "detalhes": [
+   "milhas_por_trecho: 8000",
+   "taxas aeroportuárias: adicionais",
+   "voo direto: sim",
+   "disponibilidade: meses de fevereiro, março, abril, maio, junho e outubro de 2027",
+   "São Paulo x Belém (BEL) a partir de 8.000 milhas o trecho",
+   "Períodos de viagem: fevereiro, março, abril, maio, junho e outubro de 2027"
+  ],
+  "parceiros": "LATAM Pass",
+  "validade": "",
+  "links": [
+   "https://link.dia23.com.br/r/Askzqcj"
+  ],
+  "ate": ""
+ },
+ {
+  "id": "1290836068-8278",
+  "data": "2026-12-08T15:11:52Z",
+  "tipo": "promocao",
+  "titulo": "ATÉ 80 MIL PONTOS DE BÔNUS AO PEDIR CARTÃO AZUL ITAÚ",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "A promoção oferece até 80 mil pontos de bônus ao solicitar o cartão Azul Itaú. Para atingir o valor máximo, é preciso cumprir três requisitos: ativar o cartão e fazer a primeira compra, atingir a meta de gastos nos três primeiros meses e assinar ou fazer upgrade do Clube Azul. Os pontos são creditados em até 60 dias após o pagamento integral da terceira fatura.",
+  "detalhes": [
+   "Solicitar cartão até 12/12/2026",
+   "Ativar cartão e fazer primeira compra até 31/12/2026",
+   "Alcançar meta de gastos nos 3 primeiros meses",
+   "Assinar ou fazer upgrade de plano do Clube Azul até 15/01/2027",
+   "Pontos creditados em até 60 dias após pagamento integral da terceira fatura"
+  ],
+  "parceiros": "Azul Fidelidade",
+  "validade": "até 12/12/2026",
+  "links": [
+   "https://link.dia23.com.br/r/KXAogPc"
+  ],
+  "ate": "2026-12-12T23:59:59-03:00"
+ },
+ {
   "id": "2008590742-17601",
   "data": "2026-12-08T15:02:27Z",
   "origem": "Cuiabá",
@@ -12728,31 +12773,6 @@
    "2027-02",
    "2027-03",
    "2027-04"
-  ]
- },
- {
-  "id": "2008590742-17343",
-  "data": "2026-12-05T15:05:49Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "45.500 milhas + Taxas",
-  "volta": "45.500 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09"
   ]
  },
  {
