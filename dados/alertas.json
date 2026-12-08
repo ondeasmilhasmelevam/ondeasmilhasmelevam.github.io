@@ -1,5 +1,58 @@
 [
  {
+  "id": "2008590742-17624",
+  "data": "2026-12-08T17:16:28Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Montevidéu",
+  "destino_iata": "MVD",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "39.000 milhas + Taxas",
+  "volta": "39.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2008590742-17623",
+  "data": "2026-12-08T17:13:25Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "36.000 milhas + Taxas",
+  "volta": "36.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "2008590742-17622",
   "data": "2026-12-08T17:10:35Z",
   "origem": "Natal",
