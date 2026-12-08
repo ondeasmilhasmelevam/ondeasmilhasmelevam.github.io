@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T00:24:18.816853Z",
+ "atualizado": "2026-12-08T00:30:35.779217Z",
  "dias": 30,
  "passagens": 5399,
  "promocoes": 322,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1336,
+  "passagens": 1334,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -1123,19 +1123,6 @@
     "regiao": "outros"
    },
    {
-    "id": "2361370250-7253",
-    "origem": "Belo Horizonte",
-    "origem_iata": "CNF",
-    "destino": "Orlando",
-    "destino_iata": "MCO",
-    "cabine": "Executiva",
-    "programa": "Aeroplan",
-    "data": "2026-12-01T00:27:14Z",
-    "milhas": 50000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
     "id": "2361370250-7254",
     "origem": "Belém",
     "origem_iata": "BEL",
@@ -1157,6 +1144,19 @@
     "cabine": "Executiva",
     "programa": "Privilege Club Qatar",
     "data": "2026-12-02T17:41:31Z",
+    "milhas": 50000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
+    "id": "2361370250-7531",
+    "origem": "Belo Horizonte",
+    "origem_iata": "CNF",
+    "destino": "Orlando",
+    "destino_iata": "MCO",
+    "cabine": "Executiva",
+    "programa": "Aeroplan",
+    "data": "2026-12-06T10:06:31Z",
     "milhas": 50000,
     "nivel": "",
     "regiao": "outros"
