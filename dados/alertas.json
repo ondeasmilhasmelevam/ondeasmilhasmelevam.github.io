@@ -9660,7 +9660,7 @@
   "companhia": "Azul",
   "cabine": "Econômica",
   "programa": "Azul Fidelidade",
-  "ida": "90.000 pontos + taxas",
+  "ida": "105.000 pontos + taxas",
   "volta": "",
   "link_nome": "Azul Fidelidade",
   "meses": [
@@ -9874,24 +9874,6 @@
   ]
  },
  {
-  "id": "seats-smiles-GRU-MVD-eco",
-  "data": "2026-11-28T06:33:26.710498Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Montevidéu",
-  "destino_iata": "MVD",
-  "companhia": "American / Avianca / GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "44.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-smiles-GRU-PUJ-eco",
   "data": "2026-11-28T00:50:48.716838Z",
   "fonte": "seats.aero",
@@ -9959,6 +9941,24 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "140.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "seats-smiles-GIG-CDG-eco",
+  "data": "2026-11-26T05:23:27.636161Z",
+  "fonte": "seats.aero",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "Air France / Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "136.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "meses": [
