@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T21:09:11.931431Z",
+ "atualizado": "2026-12-08T21:15:35.118791Z",
  "dias": 30,
  "passagens": 5582,
  "promocoes": 323,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1614,
+  "passagens": 1613,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -902,19 +902,6 @@
     "regiao": "outros"
    },
    {
-    "id": "3761373661-10840",
-    "origem": "São Paulo",
-    "origem_iata": "CGH",
-    "destino": "Uberlândia",
-    "destino_iata": "UDI",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-01T21:10:13Z",
-    "milhas": 8100,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11133",
     "origem": "Belo Horizonte",
     "origem_iata": "CNF",
@@ -937,6 +924,19 @@
     "programa": "LATAM Pass",
     "data": "2026-12-06T14:22:45Z",
     "milhas": 9040,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-10967",
+    "origem": "São Luís",
+    "origem_iata": "SLZ",
+    "destino": "Fortaleza",
+    "destino_iata": "FOR",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-03T13:14:04Z",
+    "milhas": 9400,
     "nivel": "",
     "regiao": "brasil"
    },
