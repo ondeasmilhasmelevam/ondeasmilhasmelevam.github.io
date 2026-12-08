@@ -958,8 +958,25 @@ async function desenharParceiro(user) {
   menu.hidden = false;
   const dt = x => (x ? new Date(x).toLocaleDateString('pt-BR') : '');
   const t = d.totais;
-  const SIT = { garantia: c => `🕒 Na garantia · libera em ${dt(c.liberaEm)}`, liberada: () => '✅ Liberada · a receber', paga: c => `💸 Paga em ${dt(c.pagaEm)}`, cancelada: () => '❌ Cancelada (o cliente pediu reembolso)' };
+  const SIT = { garantia: c => `<span class="parc-selo garantia">Na garantia</span> libera em ${dt(c.liberaEm)}`, liberada: () => '<span class="parc-selo liberada">Liberada</span> a receber',
+    paga: c => `<span class="parc-selo paga">Paga</span> em ${dt(c.pagaEm)}`, cancelada: () => '<span class="parc-selo cancelada">Cancelada</span> o cliente pediu reembolso' };
+  // Quanto o parceiro ganha por venda, em reais, com os preços de hoje (os mesmos que o visitante vê).
+  let pr = null;
+  try { pr = await (await fetch(`${SERVIDOR}/precos`)).json(); } catch (e) { /* mostra só a % */ }
+  const ganho = l => pr ? `<div class="parc-ganho"><div><small>Por assinatura anual</small><b>${reais(Math.round(pr.anual * l.comissaoAnual / 100))}</b>${pr.lancamentoAte && pr.anual < pr.anualCheio ? `<span>preço de fundador até ${dt(Date.parse(pr.lancamentoAte) - 1)}; depois ${reais(Math.round(pr.anualCheio * l.comissaoAnual / 100))}</span>` : ''}</div><div><small>Por assinatura mensal</small><b>${reais(Math.round(pr.mensal * l.comissao / 100))}</b></div></div>` : '';
+  // Kit para divulgar: texto pronto com o link do parceiro.
+  const kitTexto = l => `Achei um site que avisa na hora quando aparece passagem barata com milhas: rota, programa, quantas milhas e as datas disponíveis. Ainda tem termômetro de preço, calculadoras e comparador de cartões. ✈️
+
+Pelo meu link você testa ${l.dias} dias grátis, com tudo liberado:
+${l.url}`;
+  const kit = l => `<details class="parc-kit"><summary>Kit para divulgar</summary>
+      <p class="parc-regra">Texto pronto para story, WhatsApp ou bio. Pode mudar do seu jeito.</p>
+      <textarea readonly rows="6" aria-label="Texto para divulgar">${escR(kitTexto(l))}</textarea>
+      <div class="parc-kit-bt"><button type="button" class="cta cta-a" data-parc-kit>Copiar texto</button>
+      <a class="cta cta-b" href="https://wa.me/?text=${encodeURIComponent(kitTexto(l))}" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+      ${navigator.share ? '<button type="button" class="cta cta-b" data-parc-share>Compartilhar</button>' : ''}</div></details>`;
   el.innerHTML = `${d.nome ? `<p class="parc-ola">Olá, <b>${escR(d.nome)}</b>! Obrigado pela parceria.</p>` : ''}
+    ${d.pix ? '' : '<div class="parc-aviso" id="parc-aviso"><p><b>Cadastre sua chave Pix</b> para receber as comissões. Sem ela não temos como pagar você.</p><a class="cta cta-a" href="#parc-pix" data-parc-ir-pix>Cadastrar agora</a></div>'}
     <div class="parc-cards">
       <div><small>Assinaram pelo seu link</small><b>${t.assinaram}</b></div>
       <div class="lib"><small>A receber</small><b>${reais(t.liberada)}</b></div>
@@ -970,6 +987,7 @@ async function desenharParceiro(user) {
       <p><b>Seu link</b>${d.links.length > 1 ? ` · ${escR(l.nome)}` : ''}${l.ativo ? '' : ' <span class="ass-sit cancelado">Encerrado</span>'}</p>
       <div class="indica-link"><input type="text" readonly value="${escR(l.url)}" aria-label="Seu link"><button type="button" class="cta cta-a" data-parc-copiar>Copiar link</button></div>
       <p class="parc-regra">Quem entra ganha <b>${l.dias} dias</b> de acesso completo, grátis. <b>${l.cadastros}</b> ${l.cadastros === 1 ? 'pessoa já entrou' : 'pessoas já entraram'}. Você ganha <b>${l.comissao}% no mensal</b> e <b>${l.comissaoAnual}% no anual</b>, sobre o primeiro pagamento de cada uma.</p>
+      ${ganho(l)}${l.ativo ? kit(l) : ''}
     </div>`).join('')}
     <h3 class="parc-tit">Assinaturas pelo seu link</h3>
     ${d.assinaturas.length ? `<div class="quanto-rolar"><table class="quanto-tab parc-tab"><thead><tr><th>Data</th><th>Plano</th><th>Sua comissão</th><th>Situação</th></tr></thead><tbody>
@@ -985,6 +1003,16 @@ async function desenharParceiro(user) {
     </ul></details>`;
 }
 $('#parceiro-conteudo').addEventListener('click', async e => {
+  const ir = e.target.closest('[data-parc-ir-pix]');
+  if (ir) { e.preventDefault(); const f = $('#parc-pix'); f.scrollIntoView({ behavior: 'smooth', block: 'center' }); f.elements.pix.focus({ preventScroll: true }); return; }
+  const k = e.target.closest('[data-parc-kit],[data-parc-share]');
+  if (k) {
+    const caixa = k.closest('.parc-kit').querySelector('textarea');
+    if (k.hasAttribute('data-parc-share')) { navigator.share({ text: caixa.value }).catch(() => {}); return; }
+    try { await navigator.clipboard.writeText(caixa.value); k.textContent = 'Copiado!'; } catch (er) { caixa.select(); }
+    setTimeout(() => { k.textContent = 'Copiar texto'; }, 1800);
+    return;
+  }
   const b = e.target.closest('[data-parc-copiar]'); if (!b) return;
   const campo = b.parentElement.querySelector('input');
   try { await navigator.clipboard.writeText(campo.value); b.textContent = 'Copiado!'; } catch (er) { campo.select(); }
@@ -1000,6 +1028,7 @@ $('#parceiro-conteudo').addEventListener('submit', async e => {
     const d = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(d.erro || 'Não deu agora.');
     st.textContent = 'Chave salva.';
+    const av = $('#parc-aviso'); if (av && f.elements.pix.value.trim()) av.remove();
   } catch (er) { st.textContent = er.message; } finally { b.disabled = false; }
 });
 

@@ -3069,3 +3069,32 @@ details.menu-grupo[open]>summary::after{transform:rotate(45deg)}
 .cort-modo{margin:0 0 12px}
 .cort-origem{display:inline-block;margin-right:4px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);font-size:12px;color:var(--ash);white-space:nowrap}
 .parc-vazio{margin:6px 0 0}
+
+/* Painel do parceiro: aviso de Pix, ganho por venda, kit para divulgar e selos de situação */
+.parc-aviso{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:14px 16px;margin:0 0 16px;border:1px solid rgba(226,180,88,.6);border-radius:14px;background:rgba(226,180,88,.1)}
+.parc-aviso p{margin:0;flex:1 1 220px;font-size:14px;line-height:1.5}
+.parc-aviso b{color:var(--ouro)}
+.parc-ganho{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 0}
+.parc-ganho div{display:grid;gap:3px;padding:12px 14px;border-radius:12px;background:var(--ink);border:1px solid var(--line)}
+.parc-ganho small{font-size:12px;color:var(--ash-dim)}
+.parc-ganho b{font-size:20px;color:var(--ouro)}
+.parc-ganho span{font-size:12px;color:var(--ash-dim);line-height:1.4}
+.parc-kit{margin:12px 0 0;border-top:1px solid var(--line);padding-top:12px}
+.parc-kit summary{cursor:pointer;font-weight:700;color:var(--rice);font-size:14.5px}
+.parc-kit textarea{width:100%;box-sizing:border-box;margin:4px 0 10px;background:var(--ink);border:1px solid var(--line);border-radius:12px;padding:10px 12px;color:var(--rice);font:inherit;font-size:14px;line-height:1.5;resize:vertical}
+.parc-kit-bt{display:flex;flex-wrap:wrap;gap:8px}
+.parc-selo{display:inline-block;margin-right:6px;padding:2px 9px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;vertical-align:1px}
+.parc-selo.garantia{background:rgba(120,140,170,.2);color:#a9b8d0}
+.parc-selo.liberada{background:rgba(226,180,88,.2);color:#e2b458}
+.parc-selo.paga{background:rgba(31,157,104,.18);color:#3fcf8e}
+.parc-selo.cancelada{background:rgba(122,46,42,.22);color:#ff8a80}
+.parc-tab td:last-child{color:var(--ash);font-size:13.5px}
+@media (max-width:560px){
+  .quanto-rolar:has(.parc-tab){overflow:visible}
+  .parc-ganho{grid-template-columns:1fr}
+  .parc-tab td:last-child{margin-top:4px}
+}
+:root[data-theme="light"] .parc-selo.garantia{color:#4a5a75}
+:root[data-theme="light"] .parc-selo.liberada,:root[data-theme="light"] .parc-ganho b,:root[data-theme="light"] .parc-aviso b{color:#8a6414}
+:root[data-theme="light"] .parc-selo.paga{color:#14583b}
+:root[data-theme="light"] .parc-selo.cancelada{color:#a33a32}
