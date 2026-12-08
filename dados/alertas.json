@@ -1,5 +1,45 @@
 [
  {
+  "id": "3964615418-2032",
+  "data": "2026-12-08T21:31:43Z",
+  "origem": "Paris",
+  "origem_iata": "CDG",
+  "destino": "Tóquio",
+  "destino_iata": "HND",
+  "companhia": "Japan Airlines (JAL)",
+  "cabine": "Executiva",
+  "programa": "AAdvantage",
+  "ida": "90.000 pontos + taxas, ida e volta",
+  "volta": "",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "3964615418-2031",
+  "data": "2026-12-08T21:31:41Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "Finnair Plus",
+  "ida": "50.000 pontos + taxas, ida e volta",
+  "volta": "",
+  "link_nome": "Finnair Plus",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "3761373661-11435",
   "data": "2026-12-08T21:18:21Z",
   "origem": "Manaus",
