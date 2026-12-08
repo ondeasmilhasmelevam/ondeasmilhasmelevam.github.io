@@ -1,5 +1,61 @@
 [
  {
+  "id": "3761373661-11328",
+  "data": "2026-12-08T12:13:55Z",
+  "origem": "Maceió",
+  "origem_iata": "MCZ",
+  "destino": "São José do Rio Preto",
+  "destino_iata": "SJP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "23.000 milhas + Taxas",
+  "volta": "23.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11327",
+  "data": "2026-12-08T12:13:50Z",
+  "origem": "Maceió",
+  "origem_iata": "MCZ",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "SDU",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "13.000 milhas + Taxas",
+  "volta": "13.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17587",
+  "data": "2026-12-08T12:13:45Z",
+  "origem": "Maceió",
+  "origem_iata": "MCZ",
+  "destino": "Joanesburgo",
+  "destino_iata": "JNB",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "73.800 milhas + Taxas",
+  "volta": "73.800 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
   "id": "2361370250-7664",
   "data": "2026-12-08T12:09:16Z",
   "origem": "Belo Horizonte",
