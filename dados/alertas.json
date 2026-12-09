@@ -1,5 +1,129 @@
 [
  {
+  "id": "3761373661-11517",
+  "data": "2026-12-09T18:09:45Z",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "18.200 milhas + Taxas",
+  "volta": "18.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11516",
+  "data": "2026-12-09T18:09:43Z",
+  "origem": "Maceió",
+  "origem_iata": "MCZ",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "15.000 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "2008590742-17737",
+  "data": "2026-12-09T18:09:38Z",
+  "origem": "Aracaju",
+  "origem_iata": "AJU",
+  "destino": "Lisboa",
+  "destino_iata": "LIS",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "94.000 milhas + Taxas",
+  "volta": "94.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "3761373661-11515",
+  "data": "2026-12-09T18:08:19Z",
+  "origem": "Natal",
+  "origem_iata": "NAT",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "23.000 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3761373661-11514",
+  "data": "2026-12-09T18:06:31Z",
+  "origem": "Foz do Iguaçu",
+  "origem_iata": "IGU",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "SDU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "27.200 milhas + Taxas",
+  "volta": "27.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2361370250-7695",
+  "data": "2026-12-09T18:03:52Z",
+  "origem": "Seul",
+  "origem_iata": "ICN",
+  "destino": "New Delhi",
+  "destino_iata": "DEL",
+  "companhia": "Korean Air",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "84.600 milhas + R$ 168,52",
+  "volta": "84.600 milhas + R$ 180,17",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "3761373661-11513",
   "data": "2026-12-09T18:01:38Z",
   "origem": "Navegantes",
