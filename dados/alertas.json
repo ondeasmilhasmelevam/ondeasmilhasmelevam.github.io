@@ -15546,23 +15546,6 @@
   ]
  },
  {
-  "id": "3761373661-11176",
-  "data": "2026-12-06T07:41:39Z",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "11.600 milhas + R$ 62,69 de taxas",
-  "volta": "12.500 milhas + R$ 35,75 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-06"
-  ]
- },
- {
   "id": "seats-smiles-GIG-DFW-exe",
   "data": "2026-12-06T03:59:07.271889Z",
   "fonte": "seats.aero",
