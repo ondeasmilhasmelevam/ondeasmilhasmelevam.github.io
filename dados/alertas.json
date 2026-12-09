@@ -1,5 +1,107 @@
 [
  {
+  "id": "3964615418-2067",
+  "data": "2026-12-09T22:16:01Z",
+  "origem": "Buenos Aires",
+  "origem_iata": "EZE",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Turkish Airlines",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "45.500 pontos + R$ 458,90 taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "3964615418-2066",
+  "data": "2026-12-09T22:15:25Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "42.000 pontos + R$ 68,61 taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
+  "id": "1290836068-8304",
+  "data": "2026-12-09T22:11:55Z",
+  "tipo": "promocao",
+  "titulo": "CLUBE LIVELO ESPECIAL: 98.000 PONTOS EM 12 MESES",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Assine o Clube Livelo Especial com cupom promocional e acumule 98.000 pontos em 12 meses, incluindo 38.000 pontos extras e 45% OFF na compra de pontos.",
+  "detalhes": [
+   "98.000 pontos em 12 meses: 60.000 pontos do Clube + 38.000 pontos extras.",
+   "Cupom promocional obrigatório: CLUBE38.",
+   "45% OFF na compra de pontos (R$ 38,50 por milheiro).",
+   "Milheiro mensal: R$ 25,70.",
+   "Milheiro anual parcelado: R$ 24,43.",
+   "Milheiro anual à vista: R$ 23,10."
+  ],
+  "parceiros": "Livelo",
+  "validade": "04/01/2027",
+  "links": [
+   "https://www.livelo.com.br/clube"
+  ],
+  "ate": "2027-01-04T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8303",
+  "data": "2026-12-09T22:11:52Z",
+  "tipo": "promocao",
+  "titulo": "TORONTO A PARTIR DE 74.100 MILHAS SMILES",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Disponibilidade de bilhetes de ida e volta entre São Paulo (GRU) e Toronto (YYZ) a partir de 74.100 milhas Smiles. Emissão também possível por R$ 1.210,79 + taxas usando Livelo + dinheiro. Transferência de Livelo para Smiles oferece até 80% de bônus para assinantes do Clube Smiles.",
+  "detalhes": [
+   "bilhete de ida e volta entre São Paulo (GRU) e Toronto (YYZ) a partir de 74.100 milhas Smiles + taxas",
+   "emissão por R$ 1.210,79 + taxas usando Livelo + dinheiro",
+   "transferência de Livelo para Smiles com até 80% de bônus para assinantes do Clube Smiles",
+   "custo por milha Smiles pode ser reduzido a R$ 16,34 no melhor cenário com pagamento via Pix",
+   "possibilidade de parcelar em até 6x sem juros",
+   "São Paulo (GRU) x Toronto (YYZ) economica a partir de 37.050 milhas o trecho a partir de R$ 1.211"
+  ],
+  "parceiros": "Smiles, American Airlines",
+  "validade": "",
+  "links": [
+   "https://link.dia23.com.br/r/aQkvxx1"
+  ],
+  "ate": ""
+ },
+ {
+  "id": "1290836068-8302",
+  "data": "2026-12-09T22:11:48Z",
+  "tipo": "promocao",
+  "titulo": "LATAM Pass VOOS COM ATÉ 30% OFF",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "LATAM Pass oferece voos com até 30% de desconto usando milhas. Os trechos começam a partir de 3.332 milhas mais taxas. O trecho mais barato é Fortaleza - Juazeiro do Norte.",
+  "detalhes": [
+   "até 30% de desconto",
+   "trechos a partir de 3.332 milhas",
+   "mais taxas aeroportuárias",
+   "Fortaleza (FOR) x Juazeiro do Norte (JZN) a partir de 3.332 milhas o trecho"
+  ],
+  "parceiros": "LATAM Pass",
+  "validade": "Só hoje!",
+  "links": [
+   "https://link.dia23.com.br/r/Askzqcj"
+  ],
+  "ate": ""
+ },
+ {
   "id": "3761373661-11582",
   "data": "2026-12-09T22:07:34Z",
   "origem": "Rio de Janeiro",
@@ -17287,23 +17389,6 @@
   "link_nome": "Smiles",
   "meses": [
    "2027-02"
-  ]
- },
- {
-  "id": "2361370250-7575",
-  "data": "2026-12-06T22:15:32Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "American Airlines",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "171.000 milhas + Taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03"
   ]
  },
  {
