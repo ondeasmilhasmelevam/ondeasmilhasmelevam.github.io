@@ -1,5 +1,95 @@
 [
  {
+  "id": "3761373661-11545",
+  "data": "2026-12-09T19:32:44Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "7.000 pontos + R$ 118,53",
+  "volta": "7.000 pontos + R$ 118,53",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-12",
+   "2028-01"
+  ]
+ },
+ {
+  "id": "3761373661-11544",
+  "data": "2026-12-09T19:28:32Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "7.701 milhas + Taxas",
+  "volta": "7.701 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3761373661-11543",
+  "data": "2026-12-09T19:28:19Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "6.000 milhas + Taxas",
+  "volta": "6.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3761373661-11542",
+  "data": "2026-12-09T19:28:15Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "Joinville",
+  "destino_iata": "JOI",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "20.274 milhas + Taxas",
+  "volta": "9.933 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3761373661-11541",
+  "data": "2026-12-09T19:28:07Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "16.900 milhas + Taxas",
+  "volta": "16.900 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "3761373661-11540",
   "data": "2026-12-09T19:24:38Z",
   "origem": "Natal",
