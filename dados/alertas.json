@@ -1,5 +1,23 @@
 [
  {
+  "id": "2008590742-17749",
+  "data": "2026-12-09T20:29:35Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Foz do Iguaçu",
+  "destino_iata": "IGU",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "17.180 milhas + Taxas",
+  "volta": "17.180 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "2008590742-17748",
   "data": "2026-12-09T20:17:35Z",
   "origem": "Salvador",
