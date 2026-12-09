@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-09T17:24:32.831740Z",
+ "atualizado": "2026-12-09T17:31:01.318204Z",
  "dias": 30,
- "passagens": 5614,
+ "passagens": 5616,
  "promocoes": 320,
  "destinos": 188,
  "executiva": 1131,
@@ -772,19 +772,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-10924",
-    "origem": "Campinas",
-    "origem_iata": "VCP",
-    "destino": "São José do Rio Preto",
-    "destino_iata": "SJP",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-02T17:27:05Z",
-    "milhas": 7000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11050",
     "origem": "São José do Rio Preto",
     "origem_iata": "SJP",
@@ -832,6 +819,19 @@
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
     "data": "2026-12-04T19:03:57Z",
+    "milhas": 7000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11140",
+    "origem": "Campinas",
+    "origem_iata": "VCP",
+    "destino": "São José do Rio Preto",
+    "destino_iata": "SJP",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-05T06:49:54Z",
     "milhas": 7000,
     "nivel": "",
     "regiao": "brasil"
