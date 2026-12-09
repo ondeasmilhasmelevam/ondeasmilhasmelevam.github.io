@@ -1,5 +1,80 @@
 [
  {
+  "id": "2361370250-7697",
+  "data": "2026-12-09T20:04:16Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Genebra",
+  "destino_iata": "GVA",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "135.000 milhas + R$ 278,19",
+  "volta": "135.000 milhas + R$ 592,75",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3964615418-2058",
+  "data": "2026-12-09T20:01:13Z",
+  "origem": "Genebra",
+  "origem_iata": "GVA",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "TAP Air Portugal (conexão em Lisboa LIS)",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "135.000 pontos + R$ 592,75 taxas",
+  "volta": "",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3964615418-2057",
+  "data": "2026-12-09T20:00:31Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Genebra",
+  "destino_iata": "GVA",
+  "companhia": "TAP Air Portugal (conexão em Lisboa LIS)",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "135.000 pontos + R$ 278,19 taxas",
+  "volta": "",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "2008590742-17747",
   "data": "2026-12-09T19:48:01Z",
   "origem": "Curitiba",
@@ -9874,25 +9949,6 @@
   ]
  },
  {
-  "id": "3761373661-11306",
-  "data": "2026-12-08T10:51:14Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "7.600 milhas + Taxas",
-  "volta": "7.600 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "2361370250-7643",
   "data": "2026-12-08T10:51:14Z",
   "origem": "Recife",
@@ -9917,6 +9973,25 @@
    "2027-08",
    "2027-09",
    "2027-10"
+  ]
+ },
+ {
+  "id": "3761373661-11306",
+  "data": "2026-12-08T10:51:14Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "7.600 milhas + Taxas",
+  "volta": "7.600 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05"
   ]
  },
  {
@@ -15981,54 +16056,6 @@
    "2027-05",
    "2027-06"
   ]
- },
- {
-  "id": "1290836068-8248",
-  "data": "2026-12-06T20:04:02Z",
-  "tipo": "promocao",
-  "titulo": "SMILES: VOOS DIRETOS SÃO PAULO-JOANESBURGO A PARTIR DE 92 MIL MILHAS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "A Smiles oferece voos diretos de São Paulo para Joanesburgo com bagagem incluída a partir de 92 mil milhas por trecho. Os voos são operados pela South African Airways e incluem duas bagagens despachadas de até 23 kg. A tarifa está disponível para viagens entre março e agosto de 2027, inclusive julho, e pode mudar conforme a disponibilidade.",
-  "detalhes": [
-   "92 mil milhas por trecho",
-   "duas bagagens despachadas de até 23 kg incluídas",
-   "mais taxas aeroportuárias",
-   "tarifa válida para viagens entre março e agosto de 2027 – inclusive julho",
-   "menores valores para clientes Clube Smiles, Smiles Diamante ou Magno",
-   "preços podem mudar conforme disponibilidade",
-   "São Paulo x Joanesburgo a partir de 92.000 milhas o trecho",
-   "Períodos de viagem: março e agosto de 2027 – inclusive julho"
-  ],
-  "parceiros": "Smiles, South African Airways",
-  "validade": "",
-  "links": [
-   "https://link.dia23.com.br/r/sGPH4Ht"
-  ],
-  "ate": ""
- },
- {
-  "id": "1290836068-8247",
-  "data": "2026-12-06T20:03:58Z",
-  "tipo": "promocao",
-  "titulo": "VOOS PARA NAVEGANTES A PARTIR DE 6.200 MILHAS SMILES",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "A Smiles oferece voos de São Paulo a Navegantes a partir de 6.200 milhas por trecho. A tarifa está disponível para viajar entre janeiro e fevereiro de 2027. Os menores valores são para clientes Clube Smiles, Smiles Diamante ou Magno.",
-  "detalhes": [
-   "6.200 milhas por trecho",
-   "tarifa disponível entre janeiro e fevereiro de 2027",
-   "menores valores para clientes Clube Smiles, Smiles Diamante ou Magno",
-   "mais taxas aeroportuárias",
-   "São Paulo x Navegantes a partir de 6.200 milhas o trecho",
-   "Períodos de viagem: janeiro e fevereiro de 2027"
-  ],
-  "parceiros": "Smiles",
-  "validade": "",
-  "links": [
-   "https://link.dia23.com.br/r/sGPH4Ht"
-  ],
-  "ate": ""
  },
  {
   "id": "1290836068-8243",
