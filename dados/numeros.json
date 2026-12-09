@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-09T14:51:18.730721Z",
+ "atualizado": "2026-12-09T14:58:00.304384Z",
  "dias": 30,
- "passagens": 5599,
+ "passagens": 5592,
  "promocoes": 321,
- "destinos": 189,
+ "destinos": 188,
  "executiva": 1132,
  "destaques": [
   {
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1487,
+  "passagens": 1484,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -1045,19 +1045,6 @@
     "regiao": "america-do-norte"
    },
    {
-    "id": "2361370250-7345",
-    "origem": "Manaus",
-    "origem_iata": "MAO",
-    "destino": "Bogotá",
-    "destino_iata": "BOG",
-    "cabine": "Executiva",
-    "programa": "Aeroplan",
-    "data": "2026-12-02T14:53:08Z",
-    "milhas": 20000,
-    "nivel": "",
-    "regiao": "america-do-sul"
-   },
-   {
     "id": "3964615418-2029",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -1080,6 +1067,19 @@
     "programa": "Qatar Airways Privilege Club",
     "data": "2026-12-02T19:07:33Z",
     "milhas": 22000,
+    "nivel": "",
+    "regiao": "america-do-sul"
+   },
+   {
+    "id": "2361370250-7482",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Bogotá",
+    "destino_iata": "BOG",
+    "cabine": "Executiva",
+    "programa": "Aeroplan",
+    "data": "2026-12-04T18:04:43Z",
+    "milhas": 35000,
     "nivel": "",
     "regiao": "america-do-sul"
    },
