@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-09T16:25:42.186070Z",
+ "atualizado": "2026-12-09T16:32:07.176189Z",
  "dias": 30,
- "passagens": 5608,
+ "passagens": 5606,
  "promocoes": 318,
  "destinos": 188,
  "executiva": 1132,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1491,
+  "passagens": 1486,
   "destaques": [
    {
     "id": "3761373661-11363",
@@ -1188,14 +1188,14 @@
     "regiao": "outros"
    },
    {
-    "id": "2361370250-7349",
+    "id": "2361370250-7387",
     "origem": "Manaus",
     "origem_iata": "MAO",
     "destino": "Cidade do Panamá",
     "destino_iata": "PTY",
     "cabine": "Executiva",
     "programa": "Smiles",
-    "data": "2026-12-02T16:28:55Z",
+    "data": "2026-12-03T19:11:43Z",
     "milhas": 63200,
     "nivel": "",
     "regiao": "caribe"
