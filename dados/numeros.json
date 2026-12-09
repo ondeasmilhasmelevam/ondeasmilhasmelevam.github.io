@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-09T13:41:30.091784Z",
+ "atualizado": "2026-12-09T13:47:50.244497Z",
  "dias": 30,
- "passagens": 5579,
- "promocoes": 322,
+ "passagens": 5580,
+ "promocoes": 321,
  "destinos": 189,
- "executiva": 1128,
+ "executiva": 1129,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1485,
+  "passagens": 1477,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -1032,6 +1032,19 @@
     "regiao": "america-do-norte"
    },
    {
+    "id": "2361370250-7683",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Newark",
+    "destino_iata": "EWR",
+    "cabine": "Executiva",
+    "programa": "Azul pelo Mundo",
+    "data": "2026-12-09T13:45:21Z",
+    "milhas": 224500,
+    "nivel": "bom",
+    "regiao": "america-do-norte"
+   },
+   {
     "id": "2361370250-7345",
     "origem": "Manaus",
     "origem_iata": "MAO",
@@ -1186,19 +1199,6 @@
     "milhas": 63200,
     "nivel": "",
     "regiao": "caribe"
-   },
-   {
-    "id": "2361370250-7350",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Amsterdã",
-    "destino_iata": "AMS",
-    "cabine": "Executiva",
-    "programa": "Flying Blue",
-    "data": "2026-12-02T17:20:40Z",
-    "milhas": 63750,
-    "nivel": "",
-    "regiao": "europa"
    }
   ]
  }
