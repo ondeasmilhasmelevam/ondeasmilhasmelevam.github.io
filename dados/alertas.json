@@ -1,5 +1,39 @@
 [
  {
+  "id": "2008590742-17747",
+  "data": "2026-12-09T19:48:01Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Mendoza",
+  "destino_iata": "MDZ",
+  "companhia": "Gol Linhas Aéreas",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "40.500 milhas + Taxas",
+  "volta": "59.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2008590742-17746",
+  "data": "2026-12-09T19:47:56Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Montreal",
+  "destino_iata": "YUL",
+  "companhia": "American Airlines",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "90.800 milhas + Taxas",
+  "volta": "91.400 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
   "id": "2008590742-17745",
   "data": "2026-12-09T19:43:17Z",
   "origem": "Recife",
