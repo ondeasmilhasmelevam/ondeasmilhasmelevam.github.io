@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T00:11:12.095206Z",
+ "atualizado": "2026-12-09T00:17:23.366465Z",
  "dias": 30,
  "passagens": 5576,
  "promocoes": 323,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1614,
+  "passagens": 1607,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -1188,14 +1188,14 @@
     "regiao": "caribe"
    },
    {
-    "id": "robo-GRU-CDG-flyingblue-business",
+    "id": "2361370250-7265",
     "origem": "São Paulo",
     "origem_iata": "GRU",
     "destino": "Paris",
     "destino_iata": "CDG",
     "cabine": "Executiva",
     "programa": "Flying Blue",
-    "data": "2026-12-02T00:16:03.350965Z",
+    "data": "2026-12-02T08:19:39Z",
     "milhas": 63750,
     "nivel": "",
     "regiao": "europa"
