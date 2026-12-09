@@ -14539,23 +14539,6 @@
   ]
  },
  {
-  "id": "3761373661-11182",
-  "data": "2026-12-06T14:26:42Z",
-  "origem": "Maceió",
-  "origem_iata": "MCZ",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "19.000 milhas + Taxas",
-  "volta": "19.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
   "id": "seats-smiles-GIG-DFW-exe",
   "data": "2026-12-06T03:59:07.271889Z",
   "fonte": "seats.aero",
