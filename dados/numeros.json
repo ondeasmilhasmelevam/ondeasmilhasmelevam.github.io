@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T10:59:32.264993Z",
+ "atualizado": "2026-12-09T11:05:47.359113Z",
  "dias": 30,
  "passagens": 5569,
  "promocoes": 323,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1506,
+  "passagens": 1499,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -681,19 +681,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-10860",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Navegantes",
-    "destino_iata": "NVT",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-02T11:04:56Z",
-    "milhas": 5339,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11227",
     "origem": "Belo Horizonte",
     "origem_iata": "CNF",
@@ -729,6 +716,19 @@
     "programa": "Azul Fidelidade",
     "data": "2026-12-06T14:12:33Z",
     "milhas": 6000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11203",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Navegantes",
+    "destino_iata": "NVT",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-06T22:29:18Z",
+    "milhas": 6200,
     "nivel": "",
     "regiao": "brasil"
    },
