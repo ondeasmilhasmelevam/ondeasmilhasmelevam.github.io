@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-09T13:47:50.244497Z",
+ "atualizado": "2026-12-09T13:54:10.786553Z",
  "dias": 30,
- "passagens": 5580,
+ "passagens": 5584,
  "promocoes": 321,
  "destinos": 189,
  "executiva": 1129,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1477,
+  "passagens": 1473,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -720,6 +720,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "3761373661-11474",
+    "origem": "Curitiba",
+    "origem_iata": "CWB",
+    "destino": "Cascavel",
+    "destino_iata": "CAC",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-09T13:52:14Z",
+    "milhas": 6000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-11203",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -924,19 +937,6 @@
     "programa": "LATAM Pass",
     "data": "2026-12-06T14:22:45Z",
     "milhas": 9040,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-10967",
-    "origem": "São Luís",
-    "origem_iata": "SLZ",
-    "destino": "Fortaleza",
-    "destino_iata": "FOR",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-03T13:14:04Z",
-    "milhas": 9400,
     "nivel": "",
     "regiao": "brasil"
    },
