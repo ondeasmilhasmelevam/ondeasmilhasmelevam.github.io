@@ -1,5 +1,132 @@
 [
  {
+  "id": "2361370250-7691",
+  "data": "2026-12-09T16:38:21Z",
+  "origem": "Miami",
+  "origem_iata": "MIA",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "Iberia",
+  "cabine": "Executiva",
+  "programa": "Iberia AVIOS",
+  "ida": "50.500 ~ 74.000 AVIOS + R$ 131",
+  "volta": "50.500 ~ 74.000 AVIOS + R$ 167",
+  "link_nome": "Iberia Plus",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2008590742-17720",
+  "data": "2026-12-09T16:36:10Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Montevidéu",
+  "destino_iata": "MVD",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "36.000 milhas + Taxas",
+  "volta": "36.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2008590742-17719",
+  "data": "2026-12-09T16:36:06Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Cidade do Panamá",
+  "destino_iata": "PTY",
+  "companhia": "Copa Airlines",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "58.000 milhas + Taxas",
+  "volta": "58.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "3761373661-11501",
+  "data": "2026-12-09T16:36:03Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Santa Maria",
+  "destino_iata": "RIA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "6.000 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-04",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17718",
+  "data": "2026-12-09T16:34:11Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "LATAM Airlines",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "44.096 milhas + Taxas",
+  "volta": "55.120 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3761373661-11500",
+  "data": "2026-12-09T16:34:01Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Londrina",
+  "destino_iata": "LDB",
+  "companhia": "LATAM Airlines",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "5.467 milhas + Taxas",
+  "volta": "3.522 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
   "id": "3761373661-11499",
   "data": "2026-12-09T16:22:02Z",
   "origem": "Rio de Janeiro",
@@ -7954,25 +8081,6 @@
   ]
  },
  {
-  "id": "3761373661-11306",
-  "data": "2026-12-08T10:51:14Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "7.600 milhas + Taxas",
-  "volta": "7.600 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "2361370250-7643",
   "data": "2026-12-08T10:51:14Z",
   "origem": "Recife",
@@ -7997,6 +8105,25 @@
    "2027-08",
    "2027-09",
    "2027-10"
+  ]
+ },
+ {
+  "id": "3761373661-11306",
+  "data": "2026-12-08T10:51:14Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "7.600 milhas + Taxas",
+  "volta": "7.600 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05"
   ]
  },
  {

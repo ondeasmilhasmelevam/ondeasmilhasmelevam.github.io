@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-09T16:32:07.176189Z",
+ "atualizado": "2026-12-09T16:38:25.102395Z",
  "dias": 30,
- "passagens": 5606,
+ "passagens": 5612,
  "promocoes": 318,
  "destinos": 188,
- "executiva": 1132,
+ "executiva": 1133,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1486,
+  "passagens": 1490,
   "destaques": [
    {
     "id": "3761373661-11363",
@@ -733,6 +733,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "3761373661-11501",
+    "origem": "Porto Alegre",
+    "origem_iata": "POA",
+    "destino": "Santa Maria",
+    "destino_iata": "RIA",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-09T16:36:03Z",
+    "milhas": 6000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
     "id": "3761373661-11203",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -924,19 +937,6 @@
     "programa": "Smiles",
     "data": "2026-12-04T19:42:12Z",
     "milhas": 8400,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-11181",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Salvador",
-    "destino_iata": "SSA",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-06T14:22:45Z",
-    "milhas": 9040,
     "nivel": "",
     "regiao": "brasil"
    },
