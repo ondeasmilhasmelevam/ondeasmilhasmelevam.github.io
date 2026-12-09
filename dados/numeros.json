@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-09T12:12:50.432905Z",
+ "atualizado": "2026-12-09T12:19:09.715159Z",
  "dias": 30,
- "passagens": 5566,
+ "passagens": 5565,
  "promocoes": 323,
  "destinos": 188,
  "executiva": 1130,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1467,
+  "passagens": 1466,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -837,6 +837,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "3761373661-11449",
+    "origem": "Salvador",
+    "origem_iata": "SSA",
+    "destino": "Ilhéus",
+    "destino_iata": "IOS",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-09T12:19:07Z",
+    "milhas": 7000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-10978",
     "origem": "Rio de Janeiro",
     "origem_iata": "SDU",
@@ -924,19 +937,6 @@
     "programa": "LATAM Pass",
     "data": "2026-12-06T14:22:45Z",
     "milhas": 9040,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-10967",
-    "origem": "São Luís",
-    "origem_iata": "SLZ",
-    "destino": "Fortaleza",
-    "destino_iata": "FOR",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-03T13:14:04Z",
-    "milhas": 9400,
     "nivel": "",
     "regiao": "brasil"
    },
@@ -1188,14 +1188,14 @@
     "regiao": "caribe"
    },
    {
-    "id": "2361370250-7337",
+    "id": "2361370250-7339",
     "origem": "São Paulo",
     "origem_iata": "GRU",
-    "destino": "Barcelona",
-    "destino_iata": "BCN",
+    "destino": "Lisboa",
+    "destino_iata": "LIS",
     "cabine": "Executiva",
     "programa": "Flying Blue",
-    "data": "2026-12-02T12:17:49Z",
+    "data": "2026-12-02T12:47:34Z",
     "milhas": 63750,
     "nivel": "",
     "regiao": "europa"
