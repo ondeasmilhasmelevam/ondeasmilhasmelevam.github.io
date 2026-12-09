@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-09T21:03:50.146571Z",
+ "atualizado": "2026-12-09T21:10:18.263176Z",
  "dias": 30,
- "passagens": 5640,
+ "passagens": 5641,
  "promocoes": 318,
  "destinos": 187,
  "executiva": 1130,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1527,
+  "passagens": 1525,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -265,19 +265,6 @@
     "regiao": "caribe"
    },
    {
-    "id": "2008590742-17098",
-    "origem": "Porto Alegre",
-    "origem_iata": "POA",
-    "destino": "Punta Del Este",
-    "destino_iata": "PDP",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-02T21:06:20Z",
-    "milhas": 15000,
-    "nivel": "muito bom",
-    "regiao": "america-do-sul"
-   },
-   {
     "id": "2008590742-17125",
     "origem": "Manaus",
     "origem_iata": "MAO",
@@ -287,6 +274,19 @@
     "programa": "Smiles",
     "data": "2026-12-03T16:22:29Z",
     "milhas": 18400,
+    "nivel": "muito bom",
+    "regiao": "america-do-sul"
+   },
+   {
+    "id": "2008590742-17730",
+    "origem": "Campinas",
+    "origem_iata": "VCP",
+    "destino": "Punta del Este",
+    "destino_iata": "PDP",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-09T17:29:44Z",
+    "milhas": 22250,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
    },

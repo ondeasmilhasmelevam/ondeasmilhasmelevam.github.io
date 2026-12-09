@@ -1,5 +1,22 @@
 [
  {
+  "id": "3761373661-11553",
+  "data": "2026-12-09T21:05:36Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Navegantes",
+  "destino_iata": "NVT",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "8.020 milhas + Taxas",
+  "volta": "12.280 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
   "id": "2008590742-17756",
   "data": "2026-12-09T21:01:32Z",
   "origem": "Belém",
@@ -16363,27 +16380,6 @@
   "link_nome": "Smiles",
   "meses": [
    "2027-03"
-  ]
- },
- {
-  "id": "3761373661-11202",
-  "data": "2026-12-06T21:05:38Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Juazeiro do Norte",
-  "destino_iata": "JDO",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "6.000 milhas + R$ 60,54 de taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
   ]
  },
  {
