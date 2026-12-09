@@ -1,5 +1,109 @@
 [
  {
+  "id": "3964615418-2062",
+  "data": "2026-12-09T21:16:24Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Munique",
+  "destino_iata": "MUC",
+  "companhia": "TAP Miles&Go",
+  "cabine": "Econômica (conexão em Lisboa LIS)",
+  "programa": "TAP Miles&Go",
+  "ida": "38.000 pontos + R$ 314,85 taxas",
+  "volta": "",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07"
+  ]
+ },
+ {
+  "id": "3761373661-11555",
+  "data": "2026-12-09T21:16:10Z",
+  "origem": "São Paulo",
+  "origem_iata": "SAO",
+  "destino": "Campo Grande",
+  "destino_iata": "CGR",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "7.000 milhas + Taxas",
+  "volta": "7.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2008590742-17758",
+  "data": "2026-12-09T21:16:02Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Bogotá",
+  "destino_iata": "BOG",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "64.000 milhas + Taxas",
+  "volta": "64.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3761373661-11554",
+  "data": "2026-12-09T21:14:33Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "10.300 milhas + Taxas",
+  "volta": "10.300 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
+  "id": "2008590742-17757",
+  "data": "2026-12-09T21:11:44Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Aruba",
+  "destino_iata": "AUA",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "59.200 milhas + Taxas",
+  "volta": "59.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "3761373661-11553",
   "data": "2026-12-09T21:05:36Z",
   "origem": "Rio de Janeiro",
