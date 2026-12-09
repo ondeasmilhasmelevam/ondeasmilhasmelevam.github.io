@@ -1,5 +1,106 @@
 [
  {
+  "id": "3761373661-11465",
+  "data": "2026-12-09T13:25:46Z",
+  "origem": "Natal",
+  "origem_iata": "NAT",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "12.000 milhas TudoAzul + Taxas",
+  "volta": "12.000 milhas TudoAzul + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11464",
+  "data": "2026-12-09T13:25:09Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "23.000 milhas + Taxas",
+  "volta": "23.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "3761373661-11463",
+  "data": "2026-12-09T13:25:06Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "Goiânia",
+  "destino_iata": "GYN",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "14.800 milhas + Taxas",
+  "volta": "14.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "3761373661-11462",
+  "data": "2026-12-09T13:25:03Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "Campo Grande",
+  "destino_iata": "CGR",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "21.300 milhas + Taxas",
+  "volta": "21.300 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11461",
+  "data": "2026-12-09T13:25:00Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "Vilhena",
+  "destino_iata": "BVH",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "21.000 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "3761373661-11460",
   "data": "2026-12-09T13:21:54Z",
   "origem": "Natal",
