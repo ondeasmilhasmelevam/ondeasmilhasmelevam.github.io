@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-09T11:59:27.930068Z",
+ "atualizado": "2026-12-09T12:05:42.235670Z",
  "dias": 30,
- "passagens": 5567,
+ "passagens": 5563,
  "promocoes": 323,
  "destinos": 188,
- "executiva": 1131,
+ "executiva": 1130,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1477,
+  "passagens": 1472,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -1006,15 +1006,15 @@
     "regiao": "europa"
    },
    {
-    "id": "2361370250-7332",
+    "id": "2361370250-7490",
     "origem": "São Paulo",
     "origem_iata": "GRU",
     "destino": "Roma",
     "destino_iata": "FCO",
     "cabine": "Executiva",
     "programa": "LATAM Pass",
-    "data": "2026-12-02T12:05:07Z",
-    "milhas": 198190,
+    "data": "2026-12-04T20:48:41Z",
+    "milhas": 199537,
     "nivel": "muito bom",
     "regiao": "europa"
    },
