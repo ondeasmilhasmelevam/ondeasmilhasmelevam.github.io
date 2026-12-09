@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-09T15:31:47.866529Z",
+ "atualizado": "2026-12-09T15:40:52.696459Z",
  "dias": 30,
  "passagens": 5600,
  "promocoes": 317,
  "destinos": 188,
- "executiva": 1133,
+ "executiva": 1132,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1485,
+  "passagens": 1486,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -103,15 +103,15 @@
     "foto": "img/rotas/BEL-MCP.jpg"
    },
    {
-    "id": "2008590742-17050",
+    "id": "3761373661-11363",
     "origem": "Fortaleza",
     "origem_iata": "FOR",
     "destino": "Juazeiro do Norte",
     "destino_iata": "JDO",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-12-02T15:35:09Z",
-    "milhas": 3330,
+    "data": "2026-12-08T14:29:51Z",
+    "milhas": 3332,
     "nivel": "",
     "grupo": "Nacional",
     "foto": "img/rotas/FOR-JDO.jpg"
@@ -525,15 +525,15 @@
     "regiao": "brasil"
    },
    {
-    "id": "2008590742-17050",
+    "id": "3761373661-11363",
     "origem": "Fortaleza",
     "origem_iata": "FOR",
     "destino": "Juazeiro do Norte",
     "destino_iata": "JDO",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-12-02T15:35:09Z",
-    "milhas": 3330,
+    "data": "2026-12-08T14:29:51Z",
+    "milhas": 3332,
     "nivel": "",
     "regiao": "brasil"
    },
