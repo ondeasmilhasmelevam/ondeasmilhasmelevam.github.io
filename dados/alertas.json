@@ -1,5 +1,45 @@
 [
  {
+  "id": "2008590742-17674",
+  "data": "2026-12-09T12:39:46Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Punta Cana",
+  "destino_iata": "PUJ",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "77.600 milhas + Taxas",
+  "volta": "77.600 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2008590742-17673",
+  "data": "2026-12-09T12:39:37Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "63.000 milhas + Taxas",
+  "volta": "63.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "3761373661-11451",
   "data": "2026-12-09T12:37:10Z",
   "origem": "São Paulo",
