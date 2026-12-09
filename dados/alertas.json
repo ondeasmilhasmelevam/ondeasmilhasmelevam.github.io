@@ -1,5 +1,40 @@
 [
  {
+  "id": "2008590742-17676",
+  "data": "2026-12-09T12:53:47Z",
+  "origem": "Foz do Iguaçu",
+  "origem_iata": "IGU",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "64.900 milhas + Taxas",
+  "volta": "64.900 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2008590742-17675",
+  "data": "2026-12-09T12:53:42Z",
+  "origem": "Foz do Iguaçu",
+  "origem_iata": "IGU",
+  "destino": "Lisboa",
+  "destino_iata": "LIS",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "80.400 milhas + Taxas",
+  "volta": "80.400 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "3761373661-11452",
   "data": "2026-12-09T12:44:28Z",
   "origem": "Florianópolis",
