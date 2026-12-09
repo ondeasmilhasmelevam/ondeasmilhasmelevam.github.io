@@ -1,5 +1,94 @@
 [
  {
+  "id": "3761373661-11521",
+  "data": "2026-12-09T18:14:24Z",
+  "origem": "São Paulo",
+  "origem_iata": "SAO",
+  "destino": "Vitória",
+  "destino_iata": "VIX",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "10.000 milhas + Taxas",
+  "volta": "10.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11520",
+  "data": "2026-12-09T18:14:06Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "8.500 milhas + Taxas",
+  "volta": "8.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11519",
+  "data": "2026-12-09T18:11:34Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Aracaju",
+  "destino_iata": "AJU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "26.200 milhas + Taxas",
+  "volta": "26.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11518",
+  "data": "2026-12-09T18:10:16Z",
+  "origem": "Vitória",
+  "origem_iata": "VIX",
+  "destino": "Florianópolis",
+  "destino_iata": "FLN",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "16.000 milhas + Taxas",
+  "volta": "16.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "3761373661-11517",
   "data": "2026-12-09T18:09:45Z",
   "origem": "São Luís",
