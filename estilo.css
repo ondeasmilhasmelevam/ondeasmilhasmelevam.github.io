@@ -1825,6 +1825,10 @@ details.menu-grupo[open]>summary::after{transform:rotate(45deg)}
 .cort-reenviar span{font-size:12.5px;color:var(--ash)}
 .cort-reenviar span.erro{color:var(--alerta)}
 .cort-reenviar .cort-excluir{color:var(--alerta)}
+.cort-link{flex-basis:100%;display:grid;gap:6px;margin-top:8px;padding:10px;border:1px dashed var(--linha,rgba(255,255,255,.18));border-radius:10px}
+.cort-link .grupo-url{width:100%;min-width:0;font-size:12.5px}
+.cort-link small{font-size:12px;color:var(--ash)}
+.cort-link a.cta{text-decoration:none}
 .cort-reenviar .cort-excluir:hover{border-color:var(--alerta);color:var(--alerta)}
 
 /* Início (nov/2026): topo com foto e destaque ao vivo, faixa de números, como funciona, planos e depoimento compacto */

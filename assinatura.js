@@ -534,6 +534,16 @@ const linkLi = l => `<li data-codigo="${escR(l.codigo)}">
 const OPCOES_DIAS = '<option value="7">7 dias</option><option value="15" selected>15 dias</option><option value="30">30 dias</option><option value="90">90 dias</option><option value="180">6 meses</option><option value="365">1 ano</option><option value="outro">Outro…</option>';
 const camposDias = `<select name="dias" aria-label="Dias de cortesia">${OPCOES_DIAS}</select><input name="diasOutro" type="number" min="1" max="730" step="1" inputmode="numeric" placeholder="Dias" aria-label="Quantos dias" class="dias-outro" hidden>`;
 let modoCortesia = 'pessoa';
+// Link de acesso da cortesia para o dono copiar ou mandar pelo WhatsApp (pessoal, 1 entrada, 7 dias).
+const textoCortesia = (link, nome, dias) => `Oi${nome ? `, ${String(nome).split(' ')[0]}` : ''}! Você ganhou ${dias ? prazoCortesia(dias) : 'acesso'} grátis no Onde as Milhas Me Levam ✈️ Toque no link para ativar: ${link}
+
+O link é pessoal, vale por 7 dias e para uma entrada. Depois, é só entrar com o Google ou com o código no seu e-mail.`;
+function caixaLinkHtml(link, nome, dias, telefone) {
+  const txt = textoCortesia(link, nome, dias);
+  return `<div class="cort-link"><input class="grupo-url" readonly value="${escR(link)}" aria-label="Link de acesso da pessoa">
+    <div class="cort-reenviar"><button type="button" class="cta cta-a" data-copiar-acesso="${escR(txt)}">Copiar mensagem com o link</button><button type="button" class="cta cta-b" data-copiar-acesso="${escR(link)}">Copiar só o link</button>${telefone ? `<a class="cta cta-b" href="https://wa.me/${escR(telefone)}?text=${encodeURIComponent(txt)}" target="_blank" rel="noopener">Mandar no WhatsApp</a>` : ''}</div>
+    <small>Pessoal, vale por 7 dias e para uma entrada. Não altera os dias da cortesia.</small></div>`;
+}
 
 // Cortesias: dar para uma pessoa (e-mail) ou por link (grupo), os links de convite e UMA lista de quem ganhou.
 async function desenharCortesiasPainel() {
@@ -556,8 +566,8 @@ async function desenharCortesiasPainel() {
       : `entrou em ${dataBR(c.criadoEm)} · até ${dataBR(c.ate)}`;
     const pagou = c.pagou ? (c.pagou.status !== 'cancelada' ? ` <span class="ass-sit ativo">Assinou ${c.pagou.plano === 'anual' ? 'anual' : 'mensal'}</span>` : ' <span class="ass-sit cancelado">Estornou</span>') : '';
     const botoes = c.tipo === 'direta'
-      ? `${c.pendente ? `<button type="button" class="cta cta-b" data-reenviar="${escR(c.email)}">Reenviar e-mail</button>` : ''}<button type="button" class="cta cta-b cort-excluir" data-excluir="${escR(c.id)}" data-email="${escR(c.email)}" data-dias="${escR(c.dias)}" data-estado="${c.pendente ? 'pendente' : c.ate && new Date(c.ate).getTime() > agora ? 'ativa' : 'encerrada'}">Excluir</button>${renovarCortesiaHtml(c)}`
-      : `<button type="button" class="cta cta-b" data-renovar="${escR(c.email)}" data-nome="${escR(c.nome || '')}" data-telefone="${escR(c.telefone || '')}" data-prazo="15">Dar mais dias</button>`;
+      ? `<button type="button" class="cta cta-b" data-gerar-link="${escR(c.email)}" data-nome="${escR(c.nome || '')}" data-dias="${escR(c.dias || '')}" data-telefone="${escR(c.telefone || '')}">Link de acesso</button>${c.pendente ? `<button type="button" class="cta cta-b" data-reenviar="${escR(c.email)}">Reenviar e-mail</button>` : ''}<button type="button" class="cta cta-b cort-excluir" data-excluir="${escR(c.id)}" data-email="${escR(c.email)}" data-dias="${escR(c.dias)}" data-estado="${c.pendente ? 'pendente' : c.ate && new Date(c.ate).getTime() > agora ? 'ativa' : 'encerrada'}">Excluir</button>${renovarCortesiaHtml(c)}`
+      : `<button type="button" class="cta cta-b" data-gerar-link="${escR(c.email)}" data-nome="${escR(c.nome || '')}" data-dias="" data-telefone="${escR(c.telefone || '')}">Link de acesso</button><button type="button" class="cta cta-b" data-renovar="${escR(c.email)}" data-nome="${escR(c.nome || '')}" data-telefone="${escR(c.telefone || '')}" data-prazo="15">Dar mais dias</button>`;
     return `<li data-situacao="${c.estado}" data-link="${escR(c.origem)}" ${attrsLinha(c.nome || c.email, c.criadoEm, c.ate)} data-busca="${escR(`${c.nome || ''} ${c.email} ${c.telefone || ''} ${c.instagram || ''}`.toLowerCase())}">
       <p>${c.dias ? `<b>${prazoCortesia(c.dias)}</b> · ` : ''}${contato}${pagou} <small><span class="cort-origem">${escR(veioPor(c.origem))}</span>${quando}</small></p><div class="cort-reenviar">${botoes}<span role="status"></span></div></li>`;
   };
@@ -614,6 +624,30 @@ $('#painel-cortesias').addEventListener('click', e => {
   f.elements.dias.focus({ preventScroll: true });
 });
 $('#painel-cortesias').addEventListener('click', async e => {
+  const c = e.target.closest('[data-copiar-acesso]');
+  if (c) {
+    const antes = c.textContent;
+    try { await navigator.clipboard.writeText(c.dataset.copiarAcesso); c.textContent = 'Copiado ✓'; }
+    catch (er) { const i = c.closest('.cort-link')?.querySelector('input'); if (i) { i.select(); } c.textContent = 'Selecionei: copie com Ctrl+C'; }
+    setTimeout(() => { c.textContent = antes; }, 2500);
+    return;
+  }
+  const b = e.target.closest('[data-gerar-link]');
+  if (!b) return;
+  const li = b.closest('li'), aviso = b.parentElement.querySelector('[role=status]');
+  b.disabled = true; aviso.textContent = 'Gerando...'; aviso.className = '';
+  try {
+    const r = await fetch(`${SERVIDOR}/cortesia/link`, { method: 'POST', headers: { authorization: `Bearer ${await auth.currentUser.getIdToken()}`, 'content-type': 'application/json' },
+      body: JSON.stringify({ email: b.dataset.gerarLink }) });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok || !d.link) throw new Error(d.erro);
+    li.querySelector('.cort-link')?.remove();
+    li.insertAdjacentHTML('beforeend', caixaLinkHtml(d.link, b.dataset.nome, b.dataset.dias, b.dataset.telefone));
+    aviso.textContent = '';
+  } catch (er) { aviso.textContent = er.message || 'Não deu agora. Tente de novo.'; aviso.className = 'erro'; }
+  b.disabled = false;
+});
+$('#painel-cortesias').addEventListener('click', async e => {
   const b = e.target.closest('[data-reenviar]');
   if (!b) return;
   const aviso = b.parentElement.querySelector('[role=status]');
@@ -659,8 +693,13 @@ $('#painel-cortesias').addEventListener('submit', async e => {
       body: JSON.stringify({ nome: f.elements.nome.value, email, telefone: f.elements.telefone.value, dias }) });
     const d = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(d.erro);
-    alert(`${d.pendente ? 'Cortesia dada. Os dias começam a contar no primeiro acesso da pessoa, e você recebe um e-mail quando ela ativar.' : `Cortesia somada: acesso até ${new Date(d.ate).toLocaleDateString('pt-BR')}.`}${d.enviado ? ' O e-mail foi enviado; peça para conferir também o spam.' : ' O e-mail não saiu agora: avise a pessoa para entrar no site com esse e-mail.'}`);
-    desenharCortesiasPainel(); desenharAssinantesPainel();
+    const nome = f.elements.nome.value, tel = f.elements.telefone.value.replace(/\D/g, '');
+    await desenharCortesiasPainel(); desenharAssinantesPainel();
+    const nova = $('#cortesia-nova'), msg = nova.querySelector('.lead-msg');
+    msg.className = 'lead-msg'; msg.hidden = false;
+    msg.innerHTML = `${d.pendente ? 'Cortesia dada. Os dias começam a contar no primeiro acesso da pessoa, e você recebe um e-mail quando ela ativar.' : `Cortesia somada: acesso até ${new Date(d.ate).toLocaleDateString('pt-BR')}.`}${d.enviado ? ' O e-mail foi enviado (peça para olhar o spam).' : ' O e-mail não saiu agora: mande o link abaixo.'}${d.link ? ' Se preferir, mande o link pelo WhatsApp:' : ''}`;
+    if (d.link) msg.insertAdjacentHTML('afterend', caixaLinkHtml(d.link, nome, dias, tel.length >= 10 ? (tel.length <= 11 ? `55${tel}` : tel) : ''));
+    msg.scrollIntoView({ block: 'center', behavior: 'smooth' });
   } catch (er) { m.textContent = er.message || 'Não deu agora.'; m.className = 'lead-msg erro'; m.hidden = false; b.disabled = false; }
 });
 
