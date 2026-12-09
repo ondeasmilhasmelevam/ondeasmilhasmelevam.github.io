@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-09T20:12:09.187669Z",
+ "atualizado": "2026-12-09T20:18:19.618337Z",
  "dias": 30,
- "passagens": 5646,
+ "passagens": 5643,
  "promocoes": 318,
  "destinos": 187,
- "executiva": 1131,
+ "executiva": 1129,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1517,
+  "passagens": 1518,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -330,14 +330,14 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "3996014557-2782",
-    "origem": "Belo Horizonte",
-    "origem_iata": "CNF",
+    "id": "2008590742-17118",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
     "destino": "San José",
     "destino_iata": "SJO",
     "cabine": "Econômica",
-    "programa": "LatamPass",
-    "data": "2026-12-02T20:18:14Z",
+    "programa": "LATAM Pass",
+    "data": "2026-12-03T15:54:49Z",
     "milhas": 44000,
     "nivel": "muito bom",
     "regiao": "caribe"
