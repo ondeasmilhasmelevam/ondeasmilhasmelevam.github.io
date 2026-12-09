@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-09T19:20:17.712894Z",
+ "atualizado": "2026-12-09T19:26:48.705811Z",
  "dias": 30,
- "passagens": 5641,
+ "passagens": 5632,
  "promocoes": 318,
  "destinos": 188,
  "executiva": 1128,
@@ -265,19 +265,6 @@
     "regiao": "caribe"
    },
    {
-    "id": "2008590742-17089",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Aruba",
-    "destino_iata": "AUA",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-02T19:24:59Z",
-    "milhas": 59200,
-    "nivel": "espetacular",
-    "regiao": "caribe"
-   },
-   {
     "id": "2008590742-17098",
     "origem": "Porto Alegre",
     "origem_iata": "POA",
@@ -352,6 +339,19 @@
     "programa": "LatamPass",
     "data": "2026-12-02T20:18:14Z",
     "milhas": 44000,
+    "nivel": "muito bom",
+    "regiao": "caribe"
+   },
+   {
+    "id": "3964615418-2051",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Aruba",
+    "destino_iata": "AUA",
+    "cabine": "Econômica",
+    "programa": "Latam",
+    "data": "2026-12-09T17:00:42Z",
+    "milhas": 51000,
     "nivel": "muito bom",
     "regiao": "caribe"
    },
