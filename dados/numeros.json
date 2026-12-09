@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-09T17:56:37.457016Z",
+ "atualizado": "2026-12-09T18:03:31.236924Z",
  "dias": 30,
- "passagens": 5608,
+ "passagens": 5615,
  "promocoes": 320,
  "destinos": 188,
- "executiva": 1126,
+ "executiva": 1129,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1485,
+  "passagens": 1492,
   "destaques": [
    {
     "id": "3761373661-11363",
@@ -915,6 +915,19 @@
     "regiao": "outros"
    },
    {
+    "id": "3761373661-11511",
+    "origem": "São Paulo",
+    "origem_iata": "SAO",
+    "destino": "Caxias do Sul",
+    "destino_iata": "CXJ",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-09T18:00:37Z",
+    "milhas": 8000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
     "id": "3761373661-11133",
     "origem": "Belo Horizonte",
     "origem_iata": "CNF",
@@ -924,19 +937,6 @@
     "programa": "Smiles",
     "data": "2026-12-04T19:42:12Z",
     "milhas": 8400,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-11376",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Belém",
-    "destino_iata": "BEL",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-08T17:08:47Z",
-    "milhas": 8911,
     "nivel": "",
     "regiao": "brasil"
    },
