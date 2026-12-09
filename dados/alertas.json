@@ -1,5 +1,22 @@
 [
  {
+  "id": "3761373661-11451",
+  "data": "2026-12-09T12:37:10Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "8.800 milhas + Taxas",
+  "volta": "8.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
   "id": "2008590742-17672",
   "data": "2026-12-09T12:19:11Z",
   "origem": "Salvador",
