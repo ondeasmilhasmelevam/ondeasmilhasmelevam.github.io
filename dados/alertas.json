@@ -1,5 +1,63 @@
 [
  {
+  "id": "2008590742-17678",
+  "data": "2026-12-09T13:14:05Z",
+  "origem": "Natal",
+  "origem_iata": "NAT",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "LATAM + parceira",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "84.800 milhas + Taxas",
+  "volta": "84.800 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "2008590742-17677",
+  "data": "2026-12-09T13:10:49Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Curaçao",
+  "destino_iata": "CUR",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "A partir de 55.800 milhas",
+  "volta": "A partir de 55.800 milhas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "3761373661-11458",
+  "data": "2026-12-09T13:10:15Z",
+  "origem": "Vitória",
+  "origem_iata": "VIX",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "12.900 milhas + Taxas",
+  "volta": "10.700 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08"
+  ]
+ },
+ {
   "id": "3761373661-11457",
   "data": "2026-12-09T13:03:36Z",
   "origem": "Foz do Iguaçu",
