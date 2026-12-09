@@ -1,5 +1,76 @@
 [
  {
+  "id": "3964615418-2050",
+  "data": "2026-12-09T16:57:28Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "San José",
+  "destino_iata": "SJO",
+  "companhia": "LatamPass",
+  "cabine": "Econômica",
+  "programa": "LatamPass",
+  "ida": "46.000 pontos milhas o trecho + taxas",
+  "volta": "",
+  "link_nome": "LatamPass",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3761373661-11504",
+  "data": "2026-12-09T16:51:42Z",
+  "origem": "Maceió",
+  "origem_iata": "MCZ",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "16.600 milhas + Taxas",
+  "volta": "16.600 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17721",
+  "data": "2026-12-09T16:51:38Z",
+  "origem": "Maceió",
+  "origem_iata": "MCZ",
+  "destino": "Santa Cruz de La Sierra",
+  "destino_iata": "VVI",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "59.500 milhas + Taxas",
+  "volta": "59.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3964615418-2049",
+  "data": "2026-12-09T16:51:35Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Lisboa",
+  "destino_iata": "LIS",
+  "companhia": "Latam",
+  "cabine": "Econômica",
+  "programa": "Latam",
+  "ida": "60.000 pontos milhas o trecho + taxas",
+  "volta": "",
+  "link_nome": "Latam",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "1290836068-8299",
   "data": "2026-12-09T16:50:07Z",
   "tipo": "promocao",
