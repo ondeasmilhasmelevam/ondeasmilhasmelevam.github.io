@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T08:17:02.168619Z",
+ "atualizado": "2026-12-09T08:23:10.603688Z",
  "dias": 30,
  "passagens": 5570,
  "promocoes": 323,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1600,
+  "passagens": 1599,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -1188,14 +1188,14 @@
     "regiao": "caribe"
    },
    {
-    "id": "2361370250-7265",
+    "id": "2361370250-7337",
     "origem": "São Paulo",
     "origem_iata": "GRU",
-    "destino": "Paris",
-    "destino_iata": "CDG",
+    "destino": "Barcelona",
+    "destino_iata": "BCN",
     "cabine": "Executiva",
     "programa": "Flying Blue",
-    "data": "2026-12-02T08:19:39Z",
+    "data": "2026-12-02T12:17:49Z",
     "milhas": 63750,
     "nivel": "",
     "regiao": "europa"
