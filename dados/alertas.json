@@ -1,5 +1,86 @@
 [
  {
+  "id": "2008590742-17694",
+  "data": "2026-12-09T14:37:42Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Santa Cruz de La Sierra",
+  "destino_iata": "VVI",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "56.000 milhas + Taxas",
+  "volta": "56.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11486",
+  "data": "2026-12-09T14:34:18Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "28.700 milhas + Taxas",
+  "volta": "28.700 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11485",
+  "data": "2026-12-09T14:34:15Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "30.900 milhas + Taxas",
+  "volta": "30.900 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11484",
+  "data": "2026-12-09T14:34:12Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "17.300 milhas + Taxas",
+  "volta": "17.300 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-06"
+  ]
+ },
+ {
   "id": "2008590742-17693",
   "data": "2026-12-09T14:22:55Z",
   "origem": "Belo Horizonte",
@@ -14519,23 +14600,6 @@
   "link_nome": "Azul Fidelidade",
   "meses": [
    "2027-02"
-  ]
- },
- {
-  "id": "3761373661-11183",
-  "data": "2026-12-06T14:37:44Z",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "6.200 milhas Smiles + Taxas",
-  "volta": "6.200 milhas Smiles + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-05"
   ]
  },
  {
