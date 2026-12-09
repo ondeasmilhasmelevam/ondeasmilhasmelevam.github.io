@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-09T17:37:28.540318Z",
+ "atualizado": "2026-12-09T17:43:57.790243Z",
  "dias": 30,
- "passagens": 5616,
+ "passagens": 5610,
  "promocoes": 320,
  "destinos": 188,
- "executiva": 1131,
+ "executiva": 1130,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1498,
+  "passagens": 1496,
   "destaques": [
    {
     "id": "3761373661-11363",
@@ -1123,19 +1123,6 @@
     "regiao": "outros"
    },
    {
-    "id": "2361370250-7352",
-    "origem": "Doha",
-    "origem_iata": "DOH",
-    "destino": "Bangkok",
-    "destino_iata": "BKK",
-    "cabine": "Executiva",
-    "programa": "Privilege Club Qatar",
-    "data": "2026-12-02T17:41:31Z",
-    "milhas": 50000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
     "id": "2361370250-7374",
     "origem": "Belém",
     "origem_iata": "BEL",
@@ -1199,6 +1186,19 @@
     "milhas": 63200,
     "nivel": "",
     "regiao": "caribe"
+   },
+   {
+    "id": "robo-GRU-LHR-flyingblue-business",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Londres",
+    "destino_iata": "LHR",
+    "cabine": "Executiva",
+    "programa": "Flying Blue",
+    "data": "2026-12-03T00:17:04.476782Z",
+    "milhas": 63750,
+    "nivel": "",
+    "regiao": "europa"
    }
   ]
  }
