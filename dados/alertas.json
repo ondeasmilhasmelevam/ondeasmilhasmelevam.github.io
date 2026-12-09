@@ -1,5 +1,23 @@
 [
  {
+  "id": "seats-smiles-GRU-AUA-eco",
+  "data": "2026-12-09T05:35:58.126664Z",
+  "fonte": "seats.aero",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Aruba",
+  "destino_iata": "AUA",
+  "companhia": "American / Avianca / Copa",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "104.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "seats-smiles-GIG-MIA-eco",
   "data": "2026-12-09T01:08:12.237808Z",
   "fonte": "seats.aero",
@@ -64,7 +82,7 @@
   "companhia": "American / Avianca",
   "cabine": "Executiva",
   "programa": "Smiles",
-  "ida": "223.000 milhas + taxas",
+  "ida": "252.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "meses": [
@@ -6539,27 +6557,6 @@
   ]
  },
  {
-  "id": "1290836068-8274",
-  "data": "2026-12-08T10:00:02Z",
-  "tipo": "promocao",
-  "titulo": "IPIRANGA KMV: 8% DE CASHBACK NO IPIMAX TODA TERÇA",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Hoje, terça-feira 08/12, quem abastece com a linha Ipimax nos postos Ipiranga e paga pelo app KMV troca 1.000 pontos KMV por 8% de cashback.",
-  "detalhes": [
-   "Abasteça com um combustível da linha Ipimax.",
-   "No app KMV, troque 1.000 pontos pela oferta de 8% de cashback.",
-   "Pague o abastecimento pelo app KMV.",
-   "O cashback fica no app para usar no próximo abastecimento."
-  ],
-  "parceiros": "Ipiranga, KMV",
-  "validade": "Hoje, 08/12",
-  "links": [
-   "https://www.ipiranga.com.br/wps/portal/pt-br/ipiranga/km-de-vantagens"
-  ],
-  "ate": "2026-12-08T23:59:59-03:00"
- },
- {
   "id": "2361370250-7625",
   "data": "2026-12-08T09:58:36Z",
   "origem": "Rio de Janeiro",
@@ -7477,6 +7474,24 @@
    "2027-08",
    "2027-09",
    "2027-10"
+  ]
+ },
+ {
+  "id": "seats-smiles-GRU-PTY-eco",
+  "data": "2026-12-08T05:23:08.383597Z",
+  "fonte": "seats.aero",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Cidade do Panamá",
+  "destino_iata": "PTY",
+  "companhia": "Avianca / Copa / GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "93.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
   ]
  },
  {
@@ -9487,45 +9502,6 @@
    "https://www.flytap.com/pt-br/miles-and-go/club"
   ],
   "ate": "2026-12-16T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8256",
-  "data": "2026-12-07T15:18:58Z",
-  "tipo": "promocao",
-  "titulo": "SICREDI & SMILES: ATÉ 70% DE BÔNUS NA TRANSFERÊNCIA!",
-  "ultimo_dia": true,
-  "selo": "",
-  "resumo": "Transfira pontos do Sicredi para a Smiles e garanta até 70% de bônus até 08/12/2026.",
-  "detalhes": [
-   "70% de bônus para assinantes do Clube Smiles e/ou clientes Diamante ou Magno.",
-   "40% de bônus para demais clientes Smiles."
-  ],
-  "parceiros": "Sicredi, Smiles",
-  "validade": "08/12/2026",
-  "links": [
-   "https://www.smiles.com.br/portal/campanhas/bancos-sicredi-12-2026"
-  ],
-  "ate": "2026-12-08T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8255",
-  "data": "2026-12-07T15:18:53Z",
-  "tipo": "promocao",
-  "titulo": "ITAÚ & AZUL FIDELIDADE: ATÉ 100% DE BÔNUS NA TRANSFERÊNCIA!",
-  "ultimo_dia": true,
-  "selo": "",
-  "resumo": "Transfira seus pontos do Itaú para o Azul Fidelidade com até 100% de bônus até 08/12/2026.",
-  "detalhes": [
-   "40% de bônus para demais clientes Azul Fidelidade.",
-   "70% de bônus para assinantes do Clube Azul.",
-   "Bônus por tempo de clube de até 100%."
-  ],
-  "parceiros": "Itaú, Azul Fidelidade",
-  "validade": "08/12/2026",
-  "links": [
-   "https://www.voeazul.com.br/br/pt/ofertas/itau"
-  ],
-  "ate": "2026-12-08T23:59:59-03:00"
  },
  {
   "id": "1290836068-8254",
@@ -11702,7 +11678,7 @@
   "origem_iata": "FOR",
   "destino": "Paris",
   "destino_iata": "CDG",
-  "companhia": "Air France / GOL / Iberia",
+  "companhia": "Air France / Iberia",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "105.000 milhas + taxas",
@@ -11728,7 +11704,8 @@
   "link_nome": "Qatar Privilege Club",
   "meses": [
    "2026-12",
-   "2027-01"
+   "2027-01",
+   "2027-02"
   ]
  },
  {
@@ -11831,6 +11808,24 @@
    "2027-03",
    "2027-05",
    "2027-06"
+  ]
+ },
+ {
+  "id": "seats-smiles-GIG-PTY-eco",
+  "data": "2026-12-07T02:49:30.083255Z",
+  "fonte": "seats.aero",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Cidade do Panamá",
+  "destino_iata": "PTY",
+  "companhia": "Avianca / Copa / GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "70.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
   ]
  },
  {
@@ -15620,7 +15615,6 @@
   "meses": [
    "2026-12",
    "2027-03",
-   "2027-04",
    "2027-05",
    "2027-06"
   ]
@@ -15674,7 +15668,7 @@
   "companhia": "Avianca / GOL",
   "cabine": "Econômica",
   "programa": "Smiles",
-  "ida": "39.000 milhas + taxas",
+  "ida": "40.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "meses": [
@@ -15887,24 +15881,6 @@
   ]
  },
  {
-  "id": "seats-smiles-GRU-PUJ-eco",
-  "data": "2026-11-28T00:50:48.716838Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Punta Cana",
-  "destino_iata": "PUJ",
-  "companhia": "American / Avianca / GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "91.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-smiles-POA-PTY-eco",
   "data": "2026-11-28T00:50:48.716838Z",
   "fonte": "seats.aero",
@@ -15916,6 +15892,24 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "92.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "seats-smiles-GRU-PUJ-eco",
+  "data": "2026-11-28T00:50:48.716838Z",
+  "fonte": "seats.aero",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Punta Cana",
+  "destino_iata": "PUJ",
+  "companhia": "American / Avianca / GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "99.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "meses": [
@@ -15970,7 +15964,7 @@
   "origem_iata": "GRU",
   "destino": "Paris",
   "destino_iata": "CDG",
-  "companhia": "Air France / AZ / Air Europa",
+  "companhia": "Air France / AZ",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "140.000 milhas + taxas",
@@ -16010,24 +16004,6 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "136.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "seats-smiles-GRU-LHR-eco",
-  "data": "2026-11-26T05:23:27.636161Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Londres",
-  "destino_iata": "LHR",
-  "companhia": "American / Avianca / AZ",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "139.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "meses": [
