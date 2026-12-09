@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-09T15:53:41.932722Z",
+ "atualizado": "2026-12-09T16:00:06.517835Z",
  "dias": 30,
- "passagens": 5603,
+ "passagens": 5602,
  "promocoes": 317,
  "destinos": 188,
  "executiva": 1132,
@@ -86,22 +86,8 @@
   }
  ],
  "semana": {
-  "passagens": 1490,
+  "passagens": 1491,
   "destaques": [
-   {
-    "id": "3761373661-10916",
-    "origem": "Belém",
-    "origem_iata": "BEL",
-    "destino": "Macapá",
-    "destino_iata": "MCP",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-02T15:56:47Z",
-    "milhas": 3270,
-    "nivel": "",
-    "grupo": "Nacional",
-    "foto": "img/rotas/BEL-MCP.jpg"
-   },
    {
     "id": "3761373661-11363",
     "origem": "Fortaleza",
@@ -115,6 +101,20 @@
     "nivel": "",
     "grupo": "Nacional",
     "foto": "img/rotas/FOR-JDO.jpg"
+   },
+   {
+    "id": "3761373661-11163",
+    "origem": "Ribeirão Preto",
+    "origem_iata": "RAO",
+    "destino": "Brasília",
+    "destino_iata": "BSB",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-05T21:05:40Z",
+    "milhas": 3781,
+    "nivel": "",
+    "grupo": "Nacional",
+    "foto": "img/rotas/RAO-BSB.jpg"
    },
    {
     "id": "2008590742-17120",
@@ -512,19 +512,6 @@
     "regiao": "america-do-norte"
    },
    {
-    "id": "3761373661-10916",
-    "origem": "Belém",
-    "origem_iata": "BEL",
-    "destino": "Macapá",
-    "destino_iata": "MCP",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-02T15:56:47Z",
-    "milhas": 3270,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11363",
     "origem": "Fortaleza",
     "origem_iata": "FOR",
@@ -629,19 +616,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-10914",
-    "origem": "Porto Alegre",
-    "origem_iata": "POA",
-    "destino": "Santo Ângelo",
-    "destino_iata": "GEL",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-02T15:55:01Z",
-    "milhas": 5000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
     "id": "3761373661-10945",
     "origem": "São Paulo",
     "origem_iata": "CGH",
@@ -668,6 +642,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "3761373661-11123",
+    "origem": "Porto Alegre",
+    "origem_iata": "POA",
+    "destino": "Santo Ângelo",
+    "destino_iata": "GEL",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-04T17:52:16Z",
+    "milhas": 5000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
     "id": "3761373661-11217",
     "origem": "Curitiba",
     "origem_iata": "CWB",
@@ -677,6 +664,19 @@
     "programa": "Azul Fidelidade",
     "data": "2026-12-07T11:01:28Z",
     "milhas": 5000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "2008590742-17337",
+    "origem": "Belém",
+    "origem_iata": "BEL",
+    "destino": "Macapá",
+    "destino_iata": "MCP",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-05T14:03:32Z",
+    "milhas": 5300,
     "nivel": "",
     "regiao": "brasil"
    },
