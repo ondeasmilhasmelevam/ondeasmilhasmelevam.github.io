@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T08:41:36.637111Z",
+ "atualizado": "2026-12-09T08:48:09.344784Z",
  "dias": 30,
  "passagens": 5570,
  "promocoes": 323,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1599,
+  "passagens": 1598,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -629,19 +629,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-10849",
-    "origem": "Porto Alegre",
-    "origem_iata": "POA",
-    "destino": "Curitiba",
-    "destino_iata": "CWB",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-02T08:45:03Z",
-    "milhas": 5000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-10914",
     "origem": "Porto Alegre",
     "origem_iata": "POA",
@@ -653,6 +640,19 @@
     "milhas": 5000,
     "nivel": "",
     "regiao": "outros"
+   },
+   {
+    "id": "3761373661-10945",
+    "origem": "São Paulo",
+    "origem_iata": "CGH",
+    "destino": "Curitiba",
+    "destino_iata": "CWB",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-03T11:23:44Z",
+    "milhas": 5000,
+    "nivel": "",
+    "regiao": "brasil"
    },
    {
     "id": "3761373661-11048",
