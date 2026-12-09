@@ -14660,25 +14660,6 @@
   ]
  },
  {
-  "id": "3761373661-11189",
-  "data": "2026-12-06T15:12:53Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "15.000 milhas + Taxas",
-  "volta": "15.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "seats-smiles-GIG-DFW-exe",
   "data": "2026-12-06T03:59:07.271889Z",
   "fonte": "seats.aero",
