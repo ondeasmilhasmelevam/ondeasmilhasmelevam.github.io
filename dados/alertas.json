@@ -1,5 +1,71 @@
 [
  {
+  "id": "3964615418-2056",
+  "data": "2026-12-09T19:16:09Z",
+  "origem": "Chicago",
+  "origem_iata": "ORD",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Copa Airlines (conexão em Panamá PTY)",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "95.500 pontos + R$ 200,57 taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3964615418-2055",
+  "data": "2026-12-09T19:15:30Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Chicago",
+  "destino_iata": "ORD",
+  "companhia": "Copa Airlines (conexão em Panamá PTY)",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "102.000 pontos + R$ 318,18 taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2361370250-7696",
+  "data": "2026-12-09T19:15:05Z",
+  "origem": "Doha",
+  "origem_iata": "DOH",
+  "destino": "Tóquio",
+  "destino_iata": "HND",
+  "companhia": "Qatar Airways",
+  "cabine": "Executiva",
+  "programa": "Privilege Club Qatar",
+  "ida": "60.000 ~ 75.000 AVIOS + Taxas",
+  "volta": "60.000 ~ 75.000 AVIOS + Taxas",
+  "link_nome": "Privilege Club",
+  "meses": [
+   "2026-12",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "3761373661-11539",
   "data": "2026-12-09T18:43:40Z",
   "origem": "Recife",
@@ -9574,25 +9640,6 @@
   ]
  },
  {
-  "id": "3761373661-11306",
-  "data": "2026-12-08T10:51:14Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "7.600 milhas + Taxas",
-  "volta": "7.600 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "2361370250-7643",
   "data": "2026-12-08T10:51:14Z",
   "origem": "Recife",
@@ -9617,6 +9664,25 @@
    "2027-08",
    "2027-09",
    "2027-10"
+  ]
+ },
+ {
+  "id": "3761373661-11306",
+  "data": "2026-12-08T10:51:14Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "7.600 milhas + Taxas",
+  "volta": "7.600 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05"
   ]
  },
  {
