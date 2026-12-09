@@ -1,5 +1,41 @@
 [
  {
+  "id": "2008590742-17715",
+  "data": "2026-12-09T16:04:34Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Cancún",
+  "destino_iata": "CUN",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "58.900 milhas + Taxas",
+  "volta": "58.900 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2361370250-7690",
+  "data": "2026-12-09T16:02:32Z",
+  "origem": "Joanesburgo",
+  "origem_iata": "JNB",
+  "destino": "Abu Dhabi",
+  "destino_iata": "AUH",
+  "companhia": "Etihad Airways",
+  "cabine": "Executiva",
+  "programa": "Azul pelo Mundo",
+  "ida": "178.000 milhas + R$ 196,76",
+  "volta": "",
+  "link_nome": "Azul pelo Mundo",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
   "id": "2008590742-17714",
   "data": "2026-12-09T15:59:48Z",
   "origem": "Recife",
@@ -7683,25 +7719,6 @@
   ]
  },
  {
-  "id": "3761373661-11306",
-  "data": "2026-12-08T10:51:14Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "7.600 milhas + Taxas",
-  "volta": "7.600 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "2361370250-7643",
   "data": "2026-12-08T10:51:14Z",
   "origem": "Recife",
@@ -7726,6 +7743,25 @@
    "2027-08",
    "2027-09",
    "2027-10"
+  ]
+ },
+ {
+  "id": "3761373661-11306",
+  "data": "2026-12-08T10:51:14Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "7.600 milhas + Taxas",
+  "volta": "7.600 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05"
   ]
  },
  {
@@ -14209,24 +14245,6 @@
    "https://link.dia23.com.br/r/jhThoXj"
   ],
   "ate": "2027-09-15T23:59:59-03:00"
- },
- {
-  "id": "2008590742-17433",
-  "data": "2026-12-06T16:00:47Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Tóquio",
-  "destino_iata": "NRT",
-  "companhia": "LATAM + parceira",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "136.830 milhas + Taxas",
-  "volta": "136.620 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
  },
  {
   "id": "1290836068-8230",

@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-09T16:00:06.517835Z",
+ "atualizado": "2026-12-09T16:06:29.175591Z",
  "dias": 30,
- "passagens": 5602,
+ "passagens": 5603,
  "promocoes": 317,
  "destinos": 188,
  "executiva": 1132,
@@ -1123,19 +1123,6 @@
     "regiao": "outros"
    },
    {
-    "id": "2361370250-7348",
-    "origem": "Manaus",
-    "origem_iata": "MAO",
-    "destino": "Fort Lauderdale",
-    "destino_iata": "FLL",
-    "cabine": "Executiva",
-    "programa": "Aeroplan",
-    "data": "2026-12-02T16:04:09Z",
-    "milhas": 50000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
     "id": "2361370250-7352",
     "origem": "Doha",
     "origem_iata": "DOH",
@@ -1144,6 +1131,19 @@
     "cabine": "Executiva",
     "programa": "Privilege Club Qatar",
     "data": "2026-12-02T17:41:31Z",
+    "milhas": 50000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
+    "id": "2361370250-7374",
+    "origem": "Belém",
+    "origem_iata": "BEL",
+    "destino": "Fort Lauderdale",
+    "destino_iata": "FLL",
+    "cabine": "Executiva",
+    "programa": "Aeroplan",
+    "data": "2026-12-03T13:23:53Z",
     "milhas": 50000,
     "nivel": "",
     "regiao": "outros"
