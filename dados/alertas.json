@@ -1,5 +1,78 @@
 [
  {
+  "id": "2008590742-17745",
+  "data": "2026-12-09T19:43:17Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Tampa",
+  "destino_iata": "TPA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "TOTAL (Ida e Volta): 86.500 milhas + R$ 619,77",
+  "volta": "TOTAL (Ida e Volta): 86.500 milhas + R$ 619,77",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17744",
+  "data": "2026-12-09T19:43:14Z",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "Santa Cruz de la Sierra",
+  "destino_iata": "VVI",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "74.000 milhas + Taxas",
+  "volta": "74.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "3761373661-11547",
+  "data": "2026-12-09T19:43:11Z",
+  "origem": "Passo Fundo",
+  "origem_iata": "PFB",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "8.000 milhas + Taxas",
+  "volta": "8.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3761373661-11546",
+  "data": "2026-12-09T19:43:01Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Joinville",
+  "destino_iata": "JOI",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "7.080 milhas + R$ 35,15",
+  "volta": "4.646 milhas + R$ 48,81",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
   "id": "2008590742-17743",
   "data": "2026-12-09T19:39:37Z",
   "origem": "Fortaleza",
@@ -15938,24 +16011,6 @@
   "link_nome": "Smiles",
   "meses": [
    "2027-01"
-  ]
- },
- {
-  "id": "2008590742-17445",
-  "data": "2026-12-06T19:41:36Z",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "32.000 milhas + R$ 108,17 de taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-08"
   ]
  },
  {
