@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-09T17:04:50.817870Z",
+ "atualizado": "2026-12-09T17:11:37.556068Z",
  "dias": 30,
- "passagens": 5612,
+ "passagens": 5608,
  "promocoes": 319,
  "destinos": 188,
  "executiva": 1131,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1493,
+  "passagens": 1492,
   "destaques": [
    {
     "id": "3761373661-11363",
@@ -759,19 +759,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-10922",
-    "origem": "São Paulo",
-    "origem_iata": "CGH",
-    "destino": "Belo Horizonte",
-    "destino_iata": "CNF",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-02T17:07:58Z",
-    "milhas": 6300,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11212",
     "origem": "Recife",
     "origem_iata": "REC",
@@ -872,6 +859,19 @@
     "programa": "LATAM Pass",
     "data": "2026-12-03T13:39:41Z",
     "milhas": 7258,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-10998",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Belo Horizonte",
+    "destino_iata": "CNF",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-03T14:44:58Z",
+    "milhas": 7700,
     "nivel": "",
     "regiao": "brasil"
    },
