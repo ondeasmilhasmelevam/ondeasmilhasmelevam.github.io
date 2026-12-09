@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-09T20:56:53.567629Z",
+ "atualizado": "2026-12-09T21:03:50.146571Z",
  "dias": 30,
- "passagens": 5637,
+ "passagens": 5640,
  "promocoes": 318,
  "destinos": 187,
- "executiva": 1128,
+ "executiva": 1130,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1524,
+  "passagens": 1527,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -1149,6 +1149,19 @@
     "regiao": "america-do-sul"
    },
    {
+    "id": "3964615418-2061",
+    "origem": "Madri",
+    "origem_iata": "MAD",
+    "destino": "São Paulo",
+    "destino_iata": "GRU",
+    "cabine": "Executiva",
+    "programa": "Iberia Club",
+    "data": "2026-12-09T21:01:23Z",
+    "milhas": 50500,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
     "id": "2361370250-7492",
     "origem": "Joanesburgo",
     "origem_iata": "JNB",
@@ -1186,19 +1199,6 @@
     "milhas": 63200,
     "nivel": "",
     "regiao": "caribe"
-   },
-   {
-    "id": "robo-GRU-LHR-flyingblue-business",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Londres",
-    "destino_iata": "LHR",
-    "cabine": "Executiva",
-    "programa": "Flying Blue",
-    "data": "2026-12-03T00:17:04.476782Z",
-    "milhas": 63750,
-    "nivel": "",
-    "regiao": "europa"
    }
   ]
  }
