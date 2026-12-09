@@ -1,5 +1,32 @@
 [
  {
+  "id": "2008590742-17672",
+  "data": "2026-12-09T12:19:11Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Buenos Aires",
+  "destino_iata": "AEP",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "40.600 milhas + Taxas",
+  "volta": "40.600 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "3761373661-11450",
   "data": "2026-12-09T12:19:09Z",
   "origem": "Salvador",
