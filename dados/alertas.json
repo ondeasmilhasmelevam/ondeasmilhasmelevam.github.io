@@ -1,5 +1,78 @@
 [
  {
+  "id": "2008590742-17771",
+  "data": "2026-12-09T22:42:41Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Nova York",
+  "destino_iata": "JFK",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "40.090 milhas + Taxas",
+  "volta": "55.240 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3761373661-11585",
+  "data": "2026-12-09T22:37:48Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Belém",
+  "destino_iata": "BEL",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "16.000 Milhas TudoAzul + Taxas",
+  "volta": "16.000 Milhas TudoAzul + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2008590742-17770",
+  "data": "2026-12-09T22:37:43Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Punta Cana",
+  "destino_iata": "PUJ",
+  "companhia": "Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "35.600 Milhas Smiles + Taxas",
+  "volta": "35.600 Milhas Smiles + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-09"
+  ]
+ },
+ {
+  "id": "3761373661-11584",
+  "data": "2026-12-09T22:36:40Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "5.000 milhas + Taxas",
+  "volta": "5.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "3761373661-11583",
   "data": "2026-12-09T22:34:49Z",
   "origem": "Brasília",
