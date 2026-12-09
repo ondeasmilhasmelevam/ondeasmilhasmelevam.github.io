@@ -13303,23 +13303,6 @@
   ]
  },
  {
-  "id": "2361370250-7559",
-  "data": "2026-12-06T11:43:56Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "Avianca",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "182.000 milhas (173.000 no Clube Smiles)",
-  "volta": "",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2027-08"
-  ]
- },
- {
   "id": "seats-smiles-GIG-DFW-exe",
   "data": "2026-12-06T03:59:07.271889Z",
   "fonte": "seats.aero",
