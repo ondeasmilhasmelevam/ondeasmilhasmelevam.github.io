@@ -1,5 +1,43 @@
 [
  {
+  "id": "1290836068-8299",
+  "data": "2026-12-09T16:50:07Z",
+  "tipo": "promocao",
+  "titulo": "ASSINATURA CLUBE LIVELO ESSENCIAL COM 12.000 PONTOS BÔNUS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Assine o Clube Livelo Essencial e ganhe 12.000 pontos bônus (1.000 pontos/mês) além dos 12.000 pontos do plano. Custo por milheiro a partir de R$ 22,45 (à vista).",
+  "detalhes": [
+   "12.000 pontos bônus promocionais (1.000 pontos/mês).",
+   "12.000 pontos do plano (1.000 pontos/mês).",
+   "Total de 24.000 pontos em 12 meses.",
+   "Modalidades: Anual à vista, parcelado ou mensal."
+  ],
+  "parceiros": "Livelo",
+  "validade": "11/12/2026",
+  "links": [
+   "https://www.livelo.com.br/clube"
+  ],
+  "ate": "2026-12-11T23:59:59-03:00"
+ },
+ {
+  "id": "3964615418-2048",
+  "data": "2026-12-09T16:49:30Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Cabo Frio",
+  "destino_iata": "CFB",
+  "companhia": "LatamPass",
+  "cabine": "Econômica",
+  "programa": "LatamPass",
+  "ida": "15.000 pontos milhas + taxas, ida e volta",
+  "volta": "",
+  "link_nome": "LatamPass",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
   "id": "3761373661-11503",
   "data": "2026-12-09T16:44:30Z",
   "origem": "Manaus",
@@ -14412,23 +14450,6 @@
    "2027-06",
    "2027-07",
    "2027-08",
-   "2027-09"
-  ]
- },
- {
-  "id": "2008590742-17441",
-  "data": "2026-12-06T16:45:02Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "Avianca",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "92.300 milhas + Taxas",
-  "volta": "92.300 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
    "2027-09"
   ]
  },
