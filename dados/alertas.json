@@ -1,5 +1,22 @@
 [
  {
+  "id": "3761373661-11532",
+  "data": "2026-12-09T18:28:08Z",
+  "origem": "Aracaju",
+  "origem_iata": "AJU",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "29.000 milhas + Taxas",
+  "volta": "29.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
   "id": "3761373661-11531",
   "data": "2026-12-09T18:22:36Z",
   "origem": "Goiânia",
