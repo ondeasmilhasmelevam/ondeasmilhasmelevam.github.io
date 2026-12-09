@@ -1,5 +1,248 @@
 [
  {
+  "id": "3761373661-11499",
+  "data": "2026-12-09T16:22:02Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "17.000 milhas + Taxas",
+  "volta": "17.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11498",
+  "data": "2026-12-09T16:21:57Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "RIO",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "9.000 milhas + Taxas",
+  "volta": "9.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17717",
+  "data": "2026-12-09T16:20:41Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Montevidéu",
+  "destino_iata": "MVD",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "36.600 milhas + Taxas",
+  "volta": "36.600 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "1290836068-8298",
+  "data": "2026-12-09T16:20:39Z",
+  "tipo": "promocao",
+  "titulo": "IHG ONE REWARDS: COMPRE PONTOS COM ATÉ 100% DE BÔNUS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Compre pontos no programa IHG One Rewards e ganhe até 100% de bônus em oferta personalizada.",
+  "detalhes": [
+   "80% de bônus a partir de 5.000 pontos",
+   "90% de bônus a partir de 10.000 pontos",
+   "100% de bônus a partir de 30.000 pontos"
+  ],
+  "parceiros": "IHG One Rewards",
+  "validade": "11/12/2026",
+  "links": [
+   "https://storefront.points.com/IHG-rewards-club/en-US/buy"
+  ],
+  "ate": "2026-12-11T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8297",
+  "data": "2026-12-09T16:20:35Z",
+  "tipo": "promocao",
+  "titulo": "CLUBE SMILES: ORANGE FRIDAY COM ATÉ 14.000 MILHAS NO PRIMEIRO MÊS",
+  "ultimo_dia": true,
+  "selo": "",
+  "resumo": "Assine o Clube Smiles 1.000 com cupom promocional e receba até 14.000 milhas no primeiro mês.",
+  "detalhes": [
+   "13.000 milhas bônus na modalidade anual ou distribuídas na modalidade mensal",
+   "Utilize o cupom PARTIUCLUBE"
+  ],
+  "parceiros": "Smiles",
+  "validade": "Até 10h 10/12/2026",
+  "links": [
+   "https://www.smiles.com.br/portal/campanha/clubesmiles/assineja"
+  ],
+  "ate": "2026-12-10T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8296",
+  "data": "2026-12-09T16:20:32Z",
+  "tipo": "promocao",
+  "titulo": "SAM’S CLUB & AZUL FIDELIDADE: 50% OFF NA ADESÃO + ATÉ 15.000 PONTOS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Assine o Sam’s Club com 50% de desconto e garanta até 15.000 pontos Azul na adesão.",
+  "detalhes": [
+   "Plano Club por R$ 47 (preço original R$ 95)",
+   "15.000 pontos Azul para assinantes do Clube Azul",
+   "11.000 pontos Azul para demais clientes"
+  ],
+  "parceiros": "Sam’s Club, Azul Fidelidade",
+  "validade": "31/12/2026",
+  "links": [
+   "https://sejasocio.samsclub.com.br/index.php/parceria-azul-dez/"
+  ],
+  "ate": "2026-12-31T23:59:59-03:00"
+ },
+ {
+  "id": "2008590742-17716",
+  "data": "2026-12-09T16:20:31Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Assunção",
+  "destino_iata": "ASU",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "39.800 milhas + Taxas",
+  "volta": "39.800 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "1290836068-8295",
+  "data": "2026-12-09T16:20:29Z",
+  "tipo": "promocao",
+  "titulo": "PREMMIA & AZUL FIDELIDADE: RESGATE PONTOS COM ATÉ 120% DE BÔNUS",
+  "ultimo_dia": false,
+  "selo": "Milheiro Normal",
+  "resumo": "Resgate pontos Azul através do aplicativo Petrobras Premmia com até 120% de bônus.",
+  "detalhes": [
+   "80% de bônus para demais clientes Azul",
+   "120% de bônus para assinantes do Clube Azul"
+  ],
+  "parceiros": "Petrobras Premmia, Azul Fidelidade",
+  "validade": "15/12/2026",
+  "links": [
+   "https://www.voeazul.com.br/br/pt/ofertas/premmia"
+  ],
+  "ate": "2026-12-15T23:59:59-03:00"
+ },
+ {
+  "id": "3761373661-11497",
+  "data": "2026-12-09T16:20:28Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Uberlândia",
+  "destino_iata": "UDI",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "14.400 milhas + Taxas",
+  "volta": "14.400 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "1290836068-8294",
+  "data": "2026-12-09T16:20:25Z",
+  "tipo": "promocao",
+  "titulo": "INTER LOOP & AZUL FIDELIDADE: TRANSFERÊNCIA COM ATÉ 100% DE BÔNUS",
+  "ultimo_dia": true,
+  "selo": "Milheiro Normal",
+  "resumo": "Transfira pontos do Inter Loop para o Azul Fidelidade e ganhe até 100% de bônus, mais 1.000 pontos extras na primeira transferência.",
+  "detalhes": [
+   "40% de bônus para demais clientes",
+   "70% de bônus para assinantes do Clube Azul",
+   "Bônus adicional por tempo de Clube Azul (de 75% a 100%)",
+   "+ 1.000 pontos Azul extras na primeira transferência Inter Loop"
+  ],
+  "parceiros": "Inter Loop, Azul Fidelidade",
+  "validade": "09/12/2026",
+  "links": [
+   "https://www.voeazul.com.br/br/pt/ofertas/inter"
+  ],
+  "ate": "2026-12-09T23:59:59-03:00"
+ },
+ {
+  "id": "3761373661-11496",
+  "data": "2026-12-09T16:20:23Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Campo Grande",
+  "destino_iata": "CGR",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "15.000 milhas + Taxas",
+  "volta": "15.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "3761373661-11494",
   "data": "2026-12-09T16:11:37Z",
   "origem": "Recife",
@@ -5740,31 +5983,6 @@
   ]
  },
  {
-  "id": "1290836068-8277",
-  "data": "2026-12-08T13:47:43Z",
-  "tipo": "promocao",
-  "titulo": "TRANSFIRA PONTOS PREMMIA PARA AZUL FIDELIDADE COM BÔNUS",
-  "ultimo_dia": false,
-  "selo": "Milheiro Normal",
-  "resumo": "Transfira pontos Premmia para o Azul Fidelidade com até 120% de bônus. Lotes de 1.000, 5.000 e 10.000 pontos disponíveis com valores diferenciados para assinantes do Clube Azul.",
-  "detalhes": [
-   "80% de bônus para demais clientes Azul Fidelidade.",
-   "120% de bônus para assinantes do Clube Azul.",
-   "Lote de 1.000 pontos: R$ 19,44 (80%) ou R$ 15,91 (120%).",
-   "Lote de 5.000 pontos: R$ 18,89 (80%) ou R$ 15,45 (120%).",
-   "Lote de 10.000 pontos: R$ 18,72 (80%) ou R$ 15,32 (120%).",
-   "Parcelamento em até 6x sem juros no lote de 10.000 pontos.",
-   "Crédito em até 5 dias úteis (App Premmia) ou 15 dias úteis (site Azul).",
-   "Pontos bônus válidos por 6 meses."
-  ],
-  "parceiros": "Petrobras Premmia, Azul Fidelidade",
-  "validade": "15/12/2026 ou até durar estoque",
-  "links": [
-   "https://www.voeazul.com.br/br/pt/ofertas/premmia"
-  ],
-  "ate": "2026-12-15T23:59:59-03:00"
- },
- {
   "id": "3761373661-11359",
   "data": "2026-12-08T13:42:41Z",
   "origem": "Sinop",
@@ -11490,26 +11708,6 @@
   "ate": "2026-12-16T23:59:59-03:00"
  },
  {
-  "id": "1290836068-8254",
-  "data": "2026-12-07T15:18:49Z",
-  "tipo": "promocao",
-  "titulo": "INTER LOOP & AZUL FIDELIDADE: ATÉ 100% DE BÔNUS + 1.000 PONTOS EXTRAS!",
-  "ultimo_dia": false,
-  "selo": "Milheiro Normal",
-  "resumo": "Transfira pontos do Inter Loop para o Azul Fidelidade com até 100% de bônus e ganhe 1.000 pontos extras na primeira transferência até 09/12/2026.",
-  "detalhes": [
-   "40% de bônus para demais clientes.",
-   "70% de bônus para assinantes do Clube Azul.",
-   "Bônus progressivo por tempo de clube de até 100%."
-  ],
-  "parceiros": "Inter Loop, Azul Fidelidade",
-  "validade": "09/12/2026",
-  "links": [
-   "https://www.voeazul.com.br/br/pt/ofertas/inter"
-  ],
-  "ate": "2026-12-09T23:59:59-03:00"
- },
- {
   "id": "3761373661-11280",
   "data": "2026-12-07T15:00:24Z",
   "origem": "Rio de Janeiro",
@@ -14130,42 +14328,6 @@
   ]
  },
  {
-  "id": "3761373661-11198",
-  "data": "2026-12-06T16:24:49Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "7.500 milhas + R$ 35,15 de taxas",
-  "volta": "9.200 milhas + R$ 62,14 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
-  "id": "1290836068-8244",
-  "data": "2026-12-06T16:07:48Z",
-  "tipo": "promocao",
-  "titulo": "ORANGE FRIDAY CLUBE SMILES: ACUMULE ATÉ 14.000 MILHAS NO 1º MÊS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Assine o Clube Smiles 1.000 com o cupom PARTIUCLUBE e garanta até 14.000 milhas no primeiro mês com valor de milheiro a partir de R$ 13,07.",
-  "detalhes": [
-   "13.000 milhas bônus no plano anual (à vista ou parcelado) na adesão",
-   "Na opção mensal, bônus fracionado nos meses 1, 3 e 6"
-  ],
-  "parceiros": "Smiles",
-  "validade": "10/12/2026",
-  "links": [
-   "https://www.smiles.com.br/portal/campanha/clubesmiles/assineja"
-  ],
-  "ate": "2026-12-10T23:59:59-03:00"
- },
- {
   "id": "1290836068-8243",
   "data": "2026-12-06T16:07:45Z",
   "tipo": "promocao",
@@ -14189,45 +14351,6 @@
    "https://link.dia23.com.br/r/jhThoXj"
   ],
   "ate": "2027-09-15T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8230",
-  "data": "2026-12-05T12:23:24Z",
-  "tipo": "promocao",
-  "titulo": "IHG ONE REWARDS: COMPRE PONTOS COM ATÉ 100% DE BÔNUS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Compre pontos IHG One Rewards e ganhe até 100% de bônus promocional, atingindo um custo de milheiro a partir de US$ 5,00 (~ R$ 27,72).",
-  "detalhes": [
-   "80% de bônus na compra a partir de 5.000 pontos",
-   "90% de bônus na compra a partir de 10.000 pontos",
-   "100% de bônus na compra a partir de 30.000 pontos"
-  ],
-  "parceiros": "IHG One Rewards",
-  "validade": "11/12/2026",
-  "links": [
-   "https://storefront.points.com/IHG-rewards-club/en-US/buy"
-  ],
-  "ate": "2026-12-11T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8189",
-  "data": "2026-12-03T12:17:41Z",
-  "tipo": "promocao",
-  "titulo": "AZUL FIDELIDADE & SAM'S CLUB: 50% OFF NA ADESÃO + ATÉ 15.000 PONTOS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Assine o Sam's Club com 50% de desconto na anuidade e ganhe até 15.000 pontos Azul.",
-  "detalhes": [
-   "15.000 pontos Azul para assinantes do Clube Azul.",
-   "11.000 pontos Azul para demais clientes."
-  ],
-  "parceiros": "Azul Fidelidade e Sam's Club",
-  "validade": "31/12/2026",
-  "links": [
-   "https://sejasocio.samsclub.com.br/index.php/parceria-azul-dez/"
-  ],
-  "ate": "2026-12-31T23:59:59-03:00"
  },
  {
   "id": "1290836068-8180",
