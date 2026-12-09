@@ -1,5 +1,86 @@
 [
  {
+  "id": "3761373661-11444",
+  "data": "2026-12-09T11:40:04Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Joinville",
+  "destino_iata": "JOI",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "A partir de 12.099 milhas",
+  "volta": "A partir de 12.099 milhas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11443",
+  "data": "2026-12-09T11:39:17Z",
+  "origem": "São Paulo",
+  "origem_iata": "SAO",
+  "destino": "Foz do Iguaçu",
+  "destino_iata": "IGU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "14.000 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2008590742-17669",
+  "data": "2026-12-09T11:38:33Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "San Andrés",
+  "destino_iata": "ADZ",
+  "companhia": "GOL + parceira",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "62.600 milhas + Taxas",
+  "volta": "62.600 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11442",
+  "data": "2026-12-09T11:38:29Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Cascavel",
+  "destino_iata": "CAC",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "10.200 milhas + Taxas",
+  "volta": "10.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-06"
+  ]
+ },
+ {
   "id": "seats-smiles-GRU-AUA-eco",
   "data": "2026-12-09T05:35:58.126664Z",
   "fonte": "seats.aero",
@@ -5606,6 +5687,25 @@
   ]
  },
  {
+  "id": "3761373661-11306",
+  "data": "2026-12-08T10:51:14Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "7.600 milhas + Taxas",
+  "volta": "7.600 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "2361370250-7643",
   "data": "2026-12-08T10:51:14Z",
   "origem": "Recife",
@@ -5630,25 +5730,6 @@
    "2027-08",
    "2027-09",
    "2027-10"
-  ]
- },
- {
-  "id": "3761373661-11306",
-  "data": "2026-12-08T10:51:14Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "7.600 milhas + Taxas",
-  "volta": "7.600 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05"
   ]
  },
  {
@@ -13236,42 +13317,6 @@
   "link_nome": "GOL Smiles",
   "meses": [
    "2027-08"
-  ]
- },
- {
-  "id": "2361370250-7558",
-  "data": "2026-12-06T11:39:15Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Amsterdã",
-  "destino_iata": "AMS",
-  "companhia": "Air France + KLM",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "603.000 milhas (572.900 no Clube Smiles)",
-  "volta": "644.500 milhas (612.400 no Clube Smiles)",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2027-02",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "2361370250-7557",
-  "data": "2026-12-06T11:35:57Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Bogotá",
-  "destino_iata": "BOG",
-  "companhia": "GOL + Avianca",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "240.000 milhas (228.000 no Clube Smiles)",
-  "volta": "",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2026-12"
   ]
  },
  {
