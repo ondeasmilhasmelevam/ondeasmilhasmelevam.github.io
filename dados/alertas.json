@@ -11835,24 +11835,6 @@
   ]
  },
  {
-  "id": "seats-smiles-GIG-PTY-eco",
-  "data": "2026-12-07T02:49:30.083255Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Cidade do Panamá",
-  "destino_iata": "PTY",
-  "companhia": "American / Avianca / Copa",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "70.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "3761373661-11209",
   "data": "2026-12-07T02:07:32Z",
   "origem": "Campinas",
