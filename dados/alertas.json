@@ -1,5 +1,62 @@
 [
  {
+  "id": "2008590742-17696",
+  "data": "2026-12-09T14:41:45Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Milão",
+  "destino_iata": "MXP",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "70.000 milhas + Taxas",
+  "volta": "70.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "2008590742-17695",
+  "data": "2026-12-09T14:40:29Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Cidade do Panamá",
+  "destino_iata": "PTY",
+  "companhia": "COPA",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "48.700 milhas + Taxas",
+  "volta": "48.700 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "3761373661-11487",
+  "data": "2026-12-09T14:39:55Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Santo Ângelo",
+  "destino_iata": "GEL",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "A partir de 5.000 milhas",
+  "volta": "A partir de 5.000 milhas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "2008590742-17694",
   "data": "2026-12-09T14:37:42Z",
   "origem": "Salvador",
