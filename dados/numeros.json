@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-09T13:35:07.819760Z",
+ "atualizado": "2026-12-09T13:41:30.091784Z",
  "dias": 30,
- "passagens": 5570,
+ "passagens": 5579,
  "promocoes": 322,
  "destinos": 189,
  "executiva": 1128,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1477,
+  "passagens": 1485,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -759,19 +759,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-10888",
-    "origem": "Recife",
-    "origem_iata": "REC",
-    "destino": "Aracaju",
-    "destino_iata": "AJU",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-02T13:41:15Z",
-    "milhas": 7000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-10924",
     "origem": "Campinas",
     "origem_iata": "VCP",
@@ -937,6 +924,19 @@
     "programa": "LATAM Pass",
     "data": "2026-12-06T14:22:45Z",
     "milhas": 9040,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-10967",
+    "origem": "São Luís",
+    "origem_iata": "SLZ",
+    "destino": "Fortaleza",
+    "destino_iata": "FOR",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-03T13:14:04Z",
+    "milhas": 9400,
     "nivel": "",
     "regiao": "brasil"
    },
