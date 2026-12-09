@@ -15210,23 +15210,6 @@
   ]
  },
  {
-  "id": "3761373661-11174",
-  "data": "2026-12-06T00:20:43Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "9.600 milhas + R$ 34,54 de taxas",
-  "volta": "9.600 milhas + R$ 64,25 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04"
-  ]
- },
- {
   "id": "1290836068-8230",
   "data": "2026-12-05T12:23:24Z",
   "tipo": "promocao",
