@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-09T12:44:24.559346Z",
+ "atualizado": "2026-12-09T12:50:44.321932Z",
  "dias": 30,
- "passagens": 5564,
+ "passagens": 5565,
  "promocoes": 323,
  "destinos": 188,
  "executiva": 1129,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1462,
+  "passagens": 1459,
   "destaques": [
    {
     "id": "3761373661-10916",
@@ -1188,14 +1188,14 @@
     "regiao": "caribe"
    },
    {
-    "id": "2361370250-7339",
+    "id": "2361370250-7350",
     "origem": "São Paulo",
     "origem_iata": "GRU",
-    "destino": "Lisboa",
-    "destino_iata": "LIS",
+    "destino": "Amsterdã",
+    "destino_iata": "AMS",
     "cabine": "Executiva",
     "programa": "Flying Blue",
-    "data": "2026-12-02T12:47:34Z",
+    "data": "2026-12-02T17:20:40Z",
     "milhas": 63750,
     "nivel": "",
     "regiao": "europa"

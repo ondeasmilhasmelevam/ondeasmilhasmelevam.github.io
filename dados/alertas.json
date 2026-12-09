@@ -1,5 +1,24 @@
 [
  {
+  "id": "3761373661-11452",
+  "data": "2026-12-09T12:44:28Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "15.000 milhas + Taxas",
+  "volta": "15.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
   "id": "2008590742-17674",
   "data": "2026-12-09T12:39:46Z",
   "origem": "Palmas",
