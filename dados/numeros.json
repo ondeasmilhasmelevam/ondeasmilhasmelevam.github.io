@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-10T16:38:25.256708Z",
+ "atualizado": "2026-12-10T21:47:09.318776Z",
  "dias": 30,
- "passagens": 5726,
- "promocoes": 325,
+ "passagens": 5746,
+ "promocoes": 328,
  "destinos": 186,
- "executiva": 1143,
+ "executiva": 1156,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1693,
+  "passagens": 1667,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -213,19 +213,6 @@
     "regiao": "caribe"
    },
    {
-    "id": "2008590742-17184",
-    "origem": "Fortaleza",
-    "origem_iata": "FOR",
-    "destino": "Miami",
-    "destino_iata": "MIA",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-03T19:30:00Z",
-    "milhas": 38517,
-    "nivel": "espetacular",
-    "regiao": "america-do-norte"
-   },
-   {
     "id": "2008590742-17653",
     "origem": "Rio de Janeiro",
     "origem_iata": "GIG",
@@ -252,6 +239,19 @@
     "regiao": "caribe"
    },
    {
+    "id": "2008590742-17632",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Miami",
+    "destino_iata": "MIA",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-08T18:12:39Z",
+    "milhas": 43317,
+    "nivel": "espetacular",
+    "regiao": "america-do-norte"
+   },
+   {
     "id": "2008590742-17757",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -274,6 +274,19 @@
     "programa": "LATAM Pass",
     "data": "2026-12-10T10:50:24Z",
     "milhas": 17770,
+    "nivel": "muito bom",
+    "regiao": "america-do-sul"
+   },
+   {
+    "id": "3964615418-2115",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Punta Del Este",
+    "destino_iata": "PDP",
+    "cabine": "Econômica",
+    "programa": "TudoAzul",
+    "data": "2026-12-10T18:01:40Z",
+    "milhas": 17800,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
    },
@@ -304,19 +317,6 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-17730",
-    "origem": "Campinas",
-    "origem_iata": "VCP",
-    "destino": "Punta del Este",
-    "destino_iata": "PDP",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-09T17:29:44Z",
-    "milhas": 22250,
-    "nivel": "muito bom",
-    "regiao": "america-do-sul"
-   },
-   {
     "id": "2008590742-17330",
     "origem": "Rio de Janeiro",
     "origem_iata": "GIG",
@@ -343,15 +343,15 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-17168",
+    "id": "2008590742-17630",
     "origem": "Uberlândia",
     "origem_iata": "UDI",
     "destino": "San José",
     "destino_iata": "SJO",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-12-03T18:43:00Z",
-    "milhas": 44000,
+    "data": "2026-12-08T17:31:14Z",
+    "milhas": 45000,
     "nivel": "muito bom",
     "regiao": "caribe"
    },
@@ -434,6 +434,19 @@
     "regiao": "europa"
    },
    {
+    "id": "3964615418-2117",
+    "origem": "Rio de Janeiro",
+    "origem_iata": "GIG",
+    "destino": "Amsterdam",
+    "destino_iata": "AMS",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-10T18:33:04Z",
+    "milhas": 69092,
+    "nivel": "muito bom",
+    "regiao": "europa"
+   },
+   {
     "id": "2008590742-17828",
     "origem": "Porto Alegre",
     "origem_iata": "POA",
@@ -443,19 +456,6 @@
     "programa": "LATAM Pass",
     "data": "2026-12-10T10:50:13Z",
     "milhas": 69880,
-    "nivel": "muito bom",
-    "regiao": "europa"
-   },
-   {
-    "id": "2008590742-17429",
-    "origem": "Porto Alegre",
-    "origem_iata": "POA",
-    "destino": "Amsterdã",
-    "destino_iata": "AMS",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-06T15:41:39Z",
-    "milhas": 71630,
     "nivel": "muito bom",
     "regiao": "europa"
    },
@@ -720,14 +720,14 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11024",
+    "id": "3761373661-11122",
     "origem": "Porto Alegre",
     "origem_iata": "POA",
     "destino": "São Paulo",
     "destino_iata": "GRU",
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
-    "data": "2026-12-03T17:46:16Z",
+    "data": "2026-12-04T17:47:33Z",
     "milhas": 6000,
     "nivel": "",
     "regiao": "brasil"
@@ -1097,14 +1097,14 @@
     "regiao": "outros"
    },
    {
-    "id": "2361370250-7384",
-    "origem": "Manaus",
-    "origem_iata": "MAO",
+    "id": "2361370250-7485",
+    "origem": "Belém",
+    "origem_iata": "BEL",
     "destino": "Fort Lauderdale",
     "destino_iata": "FLL",
     "cabine": "Executiva",
     "programa": "Aeroplan",
-    "data": "2026-12-03T18:01:43Z",
+    "data": "2026-12-04T19:35:05Z",
     "milhas": 50000,
     "nivel": "",
     "regiao": "outros"
@@ -1188,14 +1188,14 @@
     "regiao": "outros"
    },
    {
-    "id": "2361370250-7387",
+    "id": "2361370250-7470",
     "origem": "Manaus",
     "origem_iata": "MAO",
     "destino": "Cidade do Panamá",
     "destino_iata": "PTY",
     "cabine": "Executiva",
     "programa": "Smiles",
-    "data": "2026-12-03T19:11:43Z",
+    "data": "2026-12-04T12:36:42Z",
     "milhas": 63200,
     "nivel": "",
     "regiao": "caribe"
