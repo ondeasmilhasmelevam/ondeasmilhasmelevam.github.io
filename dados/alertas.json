@@ -1,5 +1,26 @@
 [
  {
+  "id": "3761373661-11633",
+  "data": "2026-12-10T14:28:55Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Foz do Iguaçu",
+  "destino_iata": "IGU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "16.000 milhas",
+  "volta": "16.000 milhas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "2008590742-17868",
   "data": "2026-12-10T14:22:29Z",
   "origem": "Belo Horizonte",
@@ -20097,23 +20118,6 @@
   "link_nome": "Smiles",
   "meses": [
    "2027-01"
-  ]
- },
- {
-  "id": "2008590742-17471",
-  "data": "2026-12-07T14:26:32Z",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Pelotas",
-  "destino_iata": "PET",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "4.000 milhas + Taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-05"
   ]
  },
  {
