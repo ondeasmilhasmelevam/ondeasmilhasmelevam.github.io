@@ -1,5 +1,43 @@
 [
  {
+  "id": "3964615418-2102",
+  "data": "2026-12-10T15:01:19Z",
+  "origem": "Dar es Salaam",
+  "origem_iata": "DAR",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "South African (conexão em Joanesburgo JNB)",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "292.400 pontos + R$ 751,41 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-07"
+  ]
+ },
+ {
+  "id": "3964615418-2101",
+  "data": "2026-12-10T15:00:30Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Dar es Salaam",
+  "destino_iata": "DAR",
+  "companhia": "South African (conexão em Joanesburgo JNB)",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "292.400 pontos + R$ 556,71 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-11"
+  ]
+ },
+ {
   "id": "2008590742-17878",
   "data": "2026-12-10T14:47:51Z",
   "origem": "Salvador",
@@ -20342,26 +20380,6 @@
    "https://www.flytap.com/pt-br/miles-and-go/club"
   ],
   "ate": "2026-12-16T23:59:59-03:00"
- },
- {
-  "id": "3761373661-11280",
-  "data": "2026-12-07T15:00:24Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Marabá",
-  "destino_iata": "MAB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "A partir de 26.700 milhas",
-  "volta": "A partir de 26.700 milhas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
  },
  {
   "id": "seats-smiles-FOR-CDG-eco",
