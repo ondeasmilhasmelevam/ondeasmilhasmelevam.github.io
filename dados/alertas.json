@@ -1,5 +1,22 @@
 [
  {
+  "id": "3964615418-2135",
+  "data": "2026-12-10T23:03:22Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Barcelona",
+  "destino_iata": "BCN",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Econômica",
+  "programa": "TAP Miles&Go",
+  "ida": "38.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "1290836068-8326",
   "data": "2026-12-10T22:56:15Z",
   "tipo": "promocao",
@@ -872,24 +889,6 @@
   ]
  },
  {
-  "id": "2008590742-17911",
-  "data": "2026-12-10T19:15:53Z",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "GOL + parceira",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "29.900 milhas + Taxas",
-  "volta": "20.800 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "3964615418-2125",
   "data": "2026-12-10T19:15:53Z",
   "origem": "Miami",
@@ -908,6 +907,24 @@
    "2027-04",
    "2027-05",
    "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17911",
+  "data": "2026-12-10T19:15:53Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "GOL + parceira",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "29.900 milhas + Taxas",
+  "volta": "20.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
   ]
  },
  {
@@ -2905,6 +2922,23 @@
   ]
  },
  {
+  "id": "2008590742-17865",
+  "data": "2026-12-10T14:14:32Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Buenos Aires",
+  "destino_iata": "AEP",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "24.000 milhas + Taxas",
+  "volta": "24.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "1290836068-8313",
   "data": "2026-12-10T14:14:32Z",
   "tipo": "promocao",
@@ -2923,23 +2957,6 @@
    "https://latampass.latam.com/br/pt/promocoes/porto-seguro-milhas-extras"
   ],
   "ate": "2026-12-10T23:59:59-03:00"
- },
- {
-  "id": "2008590742-17865",
-  "data": "2026-12-10T14:14:32Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "24.000 milhas + Taxas",
-  "volta": "24.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2026-12"
-  ]
  },
  {
   "id": "3964615418-2099",
