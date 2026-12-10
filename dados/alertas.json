@@ -20235,43 +20235,6 @@
   ]
  },
  {
-  "id": "2008590742-17468",
-  "data": "2026-12-07T14:13:47Z",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "Roma",
-  "destino_iata": "FCO",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "A partir de 72.354 milhas",
-  "volta": "A partir de 72.354 milhas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
-  "id": "2008590742-17467",
-  "data": "2026-12-07T14:10:59Z",
-  "origem": "São Luís",
-  "origem_iata": "SLZ",
-  "destino": "Tóquio",
-  "destino_iata": "NRT",
-  "companhia": "LATAM + parceira",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "142.000 milhas + Taxas",
-  "volta": "142.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "seats-smiles-GRU-DFW-exe",
   "data": "2026-12-07T02:56:19.092735Z",
   "fonte": "seats.aero",
