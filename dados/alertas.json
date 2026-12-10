@@ -1,5 +1,55 @@
 [
  {
+  "id": "1290836068-8325",
+  "data": "2026-12-10T21:47:19Z",
+  "tipo": "promocao",
+  "titulo": "VOOS LATAM PARA NAVEGANTES A PARTIR DE 3.952 MILHAS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Voos da Latam para Navegantes a partir de 3.952 milhas por trecho. Saídas de São Paulo entre janeiro e junho de 2027, inclusive nas férias de janeiro. Resgate com milhas LATAM Pass + taxas aeroportuárias.",
+  "detalhes": [
+   "milhas_por_trecho >= 3952",
+   "datas de viagem entre janeiro e junho 2027, inclusive férias de janeiro",
+   "origem São Paulo",
+   "destino Navegantes, SC",
+   "resgate com milhas LATAM Pass",
+   "taxas aeroportuárias",
+   "São Paulo x Navegantes (NVT) a partir de 3.952 milhas o trecho",
+   "Períodos de viagem: entre janeiro e junho de 2027, férias de janeiro"
+  ],
+  "parceiros": "LATAM Pass",
+  "validade": "",
+  "links": [
+   "https://latampass.latam.com"
+  ],
+  "ate": ""
+ },
+ {
+  "id": "1290836068-8324",
+  "data": "2026-12-10T21:47:13Z",
+  "tipo": "promocao",
+  "titulo": "PASSAGENS NA AMÉRICA DO SUL A PARTIR DE 22 MIL LATAM Pass + TAXAS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "A promoção oferece passagens internacionais na América do Sul com LATAM Pass a partir de 22.307 milhas por trecho. Os valores são por trecho e por passageiro, e taxas aeroportuárias são adicionais. As datas e disponibilidade podem mudar.",
+  "detalhes": [
+   "valor por trecho e por passageiro",
+   "inclui taxas aeroportuárias",
+   "valores são as menores disponíveis em cada mês",
+   "busca realizada no momento da produção, podendo haver alteração no valor ou disponibilidade a qualquer momento",
+   "Florianópolis (FLN) x Buenos Aires (EZE) a partir de 22.307 milhas o trecho",
+   "Rio de Janeiro (GIG) x Buenos Aires (EZE) a partir de 23.689 milhas o trecho",
+   "Rio de Janeiro (GIG) x Buenos Aires (AEP) a partir de 23.689 milhas o trecho",
+   "Florianópolis (FLN) x Santiago do Chile (SCL) a partir de 25.663 milhas o trecho"
+  ],
+  "parceiros": "LATAM Pass",
+  "validade": "",
+  "links": [
+   "https://pontospravoar.com/?p=154637"
+  ],
+  "ate": ""
+ },
+ {
   "id": "3964615418-2132",
   "data": "2026-12-10T21:31:49Z",
   "origem": "Porto",
@@ -20829,23 +20879,6 @@
    "https://pontospravoar.com/?p=154103"
   ],
   "ate": ""
- },
- {
-  "id": "2361370250-7597",
-  "data": "2026-12-07T21:48:27Z",
-  "origem": "Buenos Aires",
-  "origem_iata": "EZE",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "American Airlines",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "194.600 milhas + R$ 719,70",
-  "volta": "187.600 milhas + R$ 230,72",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
  },
  {
   "id": "1290836068-8261",
