@@ -1,5 +1,22 @@
 [
  {
+  "id": "3761373661-11589",
+  "data": "2026-12-10T03:41:10Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "6.000 milhas + R$ 35,75 de taxas",
+  "volta": "6.000 milhas + R$ 62,69 de taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "seats-iberia-REC-MAD-eco",
   "data": "2026-12-10T02:50:00.746433Z",
   "fonte": "seats.aero",
@@ -11669,6 +11686,25 @@
   ]
  },
  {
+  "id": "3761373661-11306",
+  "data": "2026-12-08T10:51:14Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "7.600 milhas + Taxas",
+  "volta": "7.600 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "2361370250-7643",
   "data": "2026-12-08T10:51:14Z",
   "origem": "Recife",
@@ -11693,25 +11729,6 @@
    "2027-08",
    "2027-09",
    "2027-10"
-  ]
- },
- {
-  "id": "3761373661-11306",
-  "data": "2026-12-08T10:51:14Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "7.600 milhas + Taxas",
-  "volta": "7.600 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05"
   ]
  },
  {
