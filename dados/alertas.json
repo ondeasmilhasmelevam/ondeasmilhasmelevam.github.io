@@ -1,5 +1,40 @@
 [
  {
+  "id": "2008590742-17878",
+  "data": "2026-12-10T14:47:51Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Rosario",
+  "destino_iata": "ROS",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "52.500 milhas + Taxas",
+  "volta": "52.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11639",
+  "data": "2026-12-10T14:47:48Z",
+  "origem": "Campo Grande",
+  "origem_iata": "CGR",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "7.000 milhas + Taxas",
+  "volta": "7.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "2008590742-17877",
   "data": "2026-12-10T14:43:20Z",
   "origem": "Goiânia",
@@ -20326,23 +20361,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11279",
-  "data": "2026-12-07T14:46:42Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "7.810 milhas + Taxas",
-  "volta": "7.810 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02"
   ]
  },
  {
