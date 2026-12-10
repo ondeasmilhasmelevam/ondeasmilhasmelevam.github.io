@@ -17460,41 +17460,6 @@
   ]
  },
  {
-  "id": "3761373661-11208",
-  "data": "2026-12-07T01:41:20Z",
-  "origem": "Passo Fundo",
-  "origem_iata": "PFB",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "GOL Linhas Aéreas",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "8.000 milhas + R$ 51,15 de taxas",
-  "volta": "6.800 milhas + R$ 35,75 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "3761373661-11207",
-  "data": "2026-12-07T01:37:34Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "7.000 milhas + R$ 35,90 de taxas",
-  "volta": "7.000 milhas + R$ 48,63 de taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "1290836068-8243",
   "data": "2026-12-06T16:07:45Z",
   "tipo": "promocao",
