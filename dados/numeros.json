@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-10T14:38:03.675780Z",
+ "atualizado": "2026-12-10T14:46:05.539103Z",
  "dias": 30,
- "passagens": 5717,
+ "passagens": 5731,
  "promocoes": 324,
  "destinos": 186,
  "executiva": 1146,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1692,
+  "passagens": 1705,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -772,6 +772,19 @@
     "regiao": "outros"
    },
    {
+    "id": "3761373661-11637",
+    "origem": "Macapá",
+    "origem_iata": "MCP",
+    "destino": "Belém",
+    "destino_iata": "BEL",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-10T14:43:04Z",
+    "milhas": 6000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-11203",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -876,19 +889,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-10998",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Belo Horizonte",
-    "destino_iata": "CNF",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-03T14:44:58Z",
-    "milhas": 7700,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11425",
     "origem": "Porto Alegre",
     "origem_iata": "POA",
@@ -915,6 +915,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "3761373661-11153",
+    "origem": "Campinas",
+    "origem_iata": "VCP",
+    "destino": "Belo Horizonte",
+    "destino_iata": "CNF",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-05T14:45:33Z",
+    "milhas": 8000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-11167",
     "origem": "Aracaju",
     "origem_iata": "AJU",
@@ -926,19 +939,6 @@
     "milhas": 8000,
     "nivel": "",
     "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-11283",
-    "origem": "Belém",
-    "origem_iata": "BEL",
-    "destino": "Marabá",
-    "destino_iata": "MAB",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-07T16:06:08Z",
-    "milhas": 8000,
-    "nivel": "",
-    "regiao": "outros"
    },
    {
     "id": "2361370250-7752",

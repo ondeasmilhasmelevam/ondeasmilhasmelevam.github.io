@@ -1,5 +1,286 @@
 [
  {
+  "id": "2008590742-17877",
+  "data": "2026-12-10T14:43:20Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Montevidéu",
+  "destino_iata": "MVD",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "40.000 milhas + Taxas",
+  "volta": "40.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11638",
+  "data": "2026-12-10T14:43:16Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Cuiabá",
+  "destino_iata": "CGB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "14.800 milhas + Taxas",
+  "volta": "14.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "2008590742-17876",
+  "data": "2026-12-10T14:43:07Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "San José",
+  "destino_iata": "SJO",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "55.200 milhas + Taxas",
+  "volta": "55.200 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11637",
+  "data": "2026-12-10T14:43:04Z",
+  "origem": "Macapá",
+  "origem_iata": "MCP",
+  "destino": "Belém",
+  "destino_iata": "BEL",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "6.000 milhas + Taxas",
+  "volta": "6.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2008590742-17875",
+  "data": "2026-12-10T14:43:00Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Santa Cruz de La Sierra",
+  "destino_iata": "VVI",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "46.500 milhas + Taxas",
+  "volta": "46.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "2008590742-17874",
+  "data": "2026-12-10T14:42:56Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Buenos Aires",
+  "destino_iata": "AEP",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "36.500 milhas + Taxas",
+  "volta": "36.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2008590742-17873",
+  "data": "2026-12-10T14:42:52Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Florianópolis",
+  "destino_iata": "FLN",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "15.000 milhas + Taxas",
+  "volta": "15.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "3761373661-11636",
+  "data": "2026-12-10T14:41:58Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "SDU",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "A partir de 7.258 milhas",
+  "volta": "A partir de 7.258 milhas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "3761373661-11635",
+  "data": "2026-12-10T14:41:55Z",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Florianópolis",
+  "destino_iata": "FLN",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "A partir de 16.700 milhas",
+  "volta": "A partir de 16.700 milhas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "2008590742-17872",
+  "data": "2026-12-10T14:39:47Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "73.200 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "2008590742-17871",
+  "data": "2026-12-10T14:39:41Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Nova York",
+  "destino_iata": "JFK",
+  "companhia": "Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "85.800 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
+  "id": "3761373661-11634",
+  "data": "2026-12-10T14:39:21Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 milhas + Taxas",
+  "volta": "9.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "2008590742-17870",
+  "data": "2026-12-10T14:39:16Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "37.000 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "2008590742-17869",
+  "data": "2026-12-10T14:39:11Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Santa Cruz de la Sierra",
+  "destino_iata": "VVI",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "27.500 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
   "id": "3761373661-11633",
   "data": "2026-12-10T14:28:55Z",
   "origem": "Brasília",
