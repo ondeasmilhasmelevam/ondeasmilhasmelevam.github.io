@@ -1,5 +1,60 @@
 [
  {
+  "id": "3761373661-11620",
+  "data": "2026-12-10T12:04:31Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Vitória da Conquista",
+  "destino_iata": "VDC",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "A partir de 11.800 milhas",
+  "volta": "A partir de 11.800 milhas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3761373661-11619",
+  "data": "2026-12-10T12:01:53Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Manaus",
+  "destino_iata": "MAO",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "26.000 Smiles + Taxas",
+  "volta": "26.000 Smiles + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3964615418-2093",
+  "data": "2026-12-10T12:01:02Z",
+  "origem": "Toronto",
+  "origem_iata": "YYZ",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "Air Canada",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "233.800 pontos + R$ 362,37 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
   "id": "3761373661-11618",
   "data": "2026-12-10T11:57:09Z",
   "origem": "Belém",
@@ -20218,94 +20273,6 @@
    "2027-08",
    "2027-09",
    "2027-10"
-  ]
- },
- {
-  "id": "3761373661-11240",
-  "data": "2026-12-07T12:04:26Z",
-  "origem": "Foz do Iguaçu",
-  "origem_iata": "IGU",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "21.700 milhas + Taxas",
-  "volta": "21.700 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "3761373661-11239",
-  "data": "2026-12-07T12:04:24Z",
-  "origem": "Foz do Iguaçu",
-  "origem_iata": "IGU",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "19.500 milhas + Taxas",
-  "volta": "19.500 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "3761373661-11238",
-  "data": "2026-12-07T12:04:18Z",
-  "origem": "Foz do Iguaçu",
-  "origem_iata": "IGU",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "11.900 milhas + Taxas",
-  "volta": "11.900 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "3761373661-11237",
-  "data": "2026-12-07T12:04:13Z",
-  "origem": "Foz do Iguaçu",
-  "origem_iata": "IGU",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "13.100 milhas + Taxas",
-  "volta": "13.100 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-01",
-   "2027-02"
   ]
  },
  {
