@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-10T13:12:37.641474Z",
+ "atualizado": "2026-12-10T13:20:16.431336Z",
  "dias": 30,
- "passagens": 5719,
+ "passagens": 5720,
  "promocoes": 322,
  "destinos": 187,
  "executiva": 1146,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1711,
+  "passagens": 1704,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -525,6 +525,19 @@
     "regiao": "america-do-norte"
    },
    {
+    "id": "3964615418-2097",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Dallas",
+    "destino_iata": "DFW",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-10T13:15:26Z",
+    "milhas": 94200,
+    "nivel": "bom",
+    "regiao": "america-do-norte"
+   },
+   {
     "id": "2008590742-17842",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -926,19 +939,6 @@
     "milhas": 8000,
     "nivel": "",
     "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-11283",
-    "origem": "Belém",
-    "origem_iata": "BEL",
-    "destino": "Marabá",
-    "destino_iata": "MAB",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-07T16:06:08Z",
-    "milhas": 8000,
-    "nivel": "",
-    "regiao": "outros"
    },
    {
     "id": "2361370250-7752",

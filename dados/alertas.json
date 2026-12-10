@@ -1,5 +1,25 @@
 [
  {
+  "id": "3964615418-2097",
+  "data": "2026-12-10T13:15:26Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Dallas",
+  "destino_iata": "DFW",
+  "companhia": "American Airlines",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "94.200 pontos + R$ 347,31 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
   "id": "1290836068-8310",
   "data": "2026-12-10T13:10:47Z",
   "tipo": "promocao",
@@ -20241,47 +20261,6 @@
    "2027-03",
    "2027-04",
    "2027-05"
-  ]
- },
- {
-  "id": "3761373661-11261",
-  "data": "2026-12-07T13:14:01Z",
-  "origem": "São Luís",
-  "origem_iata": "SLZ",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "9.400 milhas + Taxas",
-  "volta": "9.400 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "3761373661-11260",
-  "data": "2026-12-07T13:13:59Z",
-  "origem": "São Luís",
-  "origem_iata": "SLZ",
-  "destino": "João Pessoa",
-  "destino_iata": "JPA",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "28.700 milhas + Taxas",
-  "volta": "28.700 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03"
   ]
  },
  {
