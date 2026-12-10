@@ -2264,10 +2264,50 @@
     const b = e.target.closest('.pass-comparar');
     if (b && window.oammlCompararDinheiro) window.oammlCompararDinheiro(b.dataset.prog, +b.dataset.milhas || 0, +b.dataset.taxa || 0);
   });
+  // Taxa de um trecho: a do alerta (R$) ou a típica do histórico (dados/normais.json, chaves taxa|...),
+  // da mais parecida para a mais geral: mesma rota, mesma origem, origem no Brasil ou fora; sempre por programa e cabine.
+  function taxaTrecho(de, para, texto, p) {
+    const real = taxaReais(texto);
+    if (real) return { v: real, est: false };
+    if (!historicoPub || !de || !para) return null;
+    const cab = ehExecutiva(p.cabine) ? 'exe' : 'eco', prog = programaTermo(p.programa);
+    if (!prog) return null;
+    const br = new Set(String(historicoPub.taxaBR || '').split(','));
+    const tipo = br.has(de) && br.has(para) ? 'nac' : 'int';
+    const v = historicoPub[`taxa|${de}-${para}|${cab}|${prog}`] || historicoPub[`taxa|${de}|${cab}|${prog}|${tipo}`]
+      || historicoPub[`taxa|${br.has(de) ? 'BR' : 'EX'}|${cab}|${prog}|${tipo}`];
+    return v ? { v, est: true } : null;
+  }
+  function taxasDe(p) {
+    const ida = taxaTrecho(p.origem_iata, p.destino_iata, p.ida, p);
+    const volta = p.volta ? taxaTrecho(p.destino_iata, p.origem_iata, p.volta, p) : null;
+    if (!ida || (p.volta && !volta)) return null;
+    return { total: Math.round(ida.v + (volta ? volta.v : 0)), est: ida.est || (volta && volta.est), idaVolta: !!volta };
+  }
+  function taxaHtml(p) {
+    const t = taxasDe(p);
+    const dolar = !t && String(`${p.ida} ${p.volta || ''}`).match(/(US\$|USD|€|EUR)\s*[\d.,]+/);
+    if (!t) return dolar ? `<span class="pass-taxa">Taxas: <b>${esc(dolar[0])}</b> <small>no alerta</small></span>` : '';
+    return `<span class="pass-taxa"${t.est ? ' title="Estimativa pela mediana das taxas de alertas parecidos (mesmo programa e cabine, saindo do mesmo lugar). O valor real aparece na hora de emitir."' : ''}>Taxas: <b>${t.est ? '≈ ' : ''}${esc(brl0(t.total))}</b> <small>${t.idaVolta ? 'ida e volta' : 'só ida'} · ${t.est ? 'estimativa pelo histórico' : 'no alerta'}</small></span>`;
+  }
+  // As taxas típicas vêm com as medianas: enquanto não chegam, o cartão guarda o lugar e preenche depois.
+  let esperaTaxas = null;
+  function preencherTaxas() {
+    document.querySelectorAll('.pass-taxa-vaga').forEach(el => {
+      const p = passagens.find(x => x.id === el.dataset.id);
+      el.outerHTML = p ? taxaHtml(p) : '';
+    });
+  }
   function custoHtml(p) {
     try {
       const v = custoReais(p), teto = tetoDe(p.programa);
-      return v ? `<p class="pass-custo" title="Quanto custariam essas milhas se você comprasse cada 1.000 por R$ ${teto} (um bom preço). As taxas são à parte."><span>Valor das milhas</span><b>≈ ${esc(brl0(v))}</b><small>comprando cada 1.000 milhas por R$ ${esc(String(teto))} · taxas à parte</small></p>` : '';
+      let taxa = taxaHtml(p);
+      if (!taxa && !historicoPub && p.id) {
+        taxa = `<span class="pass-taxa-vaga" data-id="${esc(p.id)}"></span>`;
+        esperaTaxas = esperaTaxas || carregarHistoricoPub().then(() => setTimeout(preencherTaxas));
+      }
+      if (!v) return taxa ? `<p class="pass-custo">${taxa}</p>` : '';
+      return `<p class="pass-custo" title="Quanto custariam essas milhas se você comprasse cada 1.000 por R$ ${teto} (um bom preço). As taxas são à parte."><span>Valor das milhas</span><b>≈ ${esc(brl0(v))}</b><small>comprando cada 1.000 milhas por R$ ${esc(String(teto))}${taxa ? '' : ' · taxas à parte'}</small>${taxa}</p>`;
     } catch (e) { return ''; }
   }
 
