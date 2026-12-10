@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-10T10:48:13.891695Z",
+ "atualizado": "2026-12-10T10:54:45.080499Z",
  "dias": 30,
- "passagens": 5682,
+ "passagens": 5688,
  "promocoes": 320,
  "destinos": 187,
  "executiva": 1135,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1660,
+  "passagens": 1668,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -278,6 +278,19 @@
     "regiao": "caribe"
    },
    {
+    "id": "2008590742-17829",
+    "origem": "Florianópolis",
+    "origem_iata": "FLN",
+    "destino": "Buenos Aires",
+    "destino_iata": "EZE",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-10T10:50:24Z",
+    "milhas": 17770,
+    "nivel": "muito bom",
+    "regiao": "america-do-sul"
+   },
+   {
     "id": "2008590742-17125",
     "origem": "Manaus",
     "origem_iata": "MAO",
@@ -300,19 +313,6 @@
     "programa": "Azul Fidelidade",
     "data": "2026-12-09T17:29:44Z",
     "milhas": 22250,
-    "nivel": "muito bom",
-    "regiao": "america-do-sul"
-   },
-   {
-    "id": "2008590742-17271",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Buenos Aires",
-    "destino_iata": "EZE",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-04T13:42:34Z",
-    "milhas": 23500,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
    },
@@ -417,6 +417,19 @@
     "programa": "LATAM Pass",
     "data": "2026-12-06T16:26:45Z",
     "milhas": 69010,
+    "nivel": "muito bom",
+    "regiao": "europa"
+   },
+   {
+    "id": "2008590742-17828",
+    "origem": "Porto Alegre",
+    "origem_iata": "POA",
+    "destino": "Londres",
+    "destino_iata": "LHR",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-10T10:50:13Z",
+    "milhas": 69880,
     "nivel": "muito bom",
     "regiao": "europa"
    },
@@ -926,19 +939,6 @@
     "milhas": 8000,
     "nivel": "",
     "regiao": "outros"
-   },
-   {
-    "id": "3761373661-11133",
-    "origem": "Belo Horizonte",
-    "origem_iata": "CNF",
-    "destino": "Teresina",
-    "destino_iata": "THE",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-04T19:42:12Z",
-    "milhas": 8400,
-    "nivel": "",
-    "regiao": "brasil"
    },
    {
     "id": "2361370250-7702",
