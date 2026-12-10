@@ -1,5 +1,90 @@
 [
  {
+  "id": "1290836068-8326",
+  "data": "2026-12-10T22:56:15Z",
+  "tipo": "promocao",
+  "titulo": "CLUBE LIVELO ESPECIAL: 102.000 PONTOS EM 12 MESES",
+  "ultimo_dia": true,
+  "selo": "",
+  "resumo": "Assine o Clube Livelo Especial e acumule 102.000 pontos em 12 meses, com milheiro a partir de R$ 22,19 (à vista anual).",
+  "detalhes": [
+   "60.000 pontos do Clube Livelo Especial (6.000 pontos/mês).",
+   "42.000 pontos extras (3.500 pontos/mês).",
+   "Total de 102.000 pontos em 12 meses.",
+   "Milheiro: R$ 24,69 (mensal), R$ 23,47 (anual parcelado), R$ 22,19 (anual à vista).",
+   "Oferta exclusiva para novas adesões ao Clube Livelo Especial 5.000 (mensal ou anual).",
+   "Pontos extras creditados mensalmente durante 12 meses.",
+   "Pontos não expiram enquanto a assinatura permanecer ativa (24 meses após cancelamento)."
+  ],
+  "parceiros": "Livelo",
+  "validade": "10/12/2026, das 18h às 23h59 (horário de Brasília).",
+  "links": [
+   "https://www.livelo.com.br/adesao-promo-CDC17197"
+  ],
+  "ate": "2026-12-10T23:59:59-03:00"
+ },
+ {
+  "id": "3761373661-11660",
+  "data": "2026-12-10T22:54:36Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "15.400 milhas + Taxas",
+  "volta": "15.400 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17928",
+  "data": "2026-12-10T22:54:32Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Bogotá",
+  "destino_iata": "BOG",
+  "companhia": "Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "18.400 milhas + Taxas",
+  "volta": "18.400 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "3761373661-11659",
+  "data": "2026-12-10T22:51:27Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Florianópolis",
+  "destino_iata": "FLN",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "16.200 milhas + Taxas",
+  "volta": "17.300 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "2008590742-17927",
   "data": "2026-12-10T22:38:40Z",
   "origem": "Recife",
@@ -2820,23 +2905,6 @@
   ]
  },
  {
-  "id": "2008590742-17865",
-  "data": "2026-12-10T14:14:32Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "24.000 milhas + Taxas",
-  "volta": "24.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "1290836068-8313",
   "data": "2026-12-10T14:14:32Z",
   "tipo": "promocao",
@@ -2855,6 +2923,23 @@
    "https://latampass.latam.com/br/pt/promocoes/porto-seguro-milhas-extras"
   ],
   "ate": "2026-12-10T23:59:59-03:00"
+ },
+ {
+  "id": "2008590742-17865",
+  "data": "2026-12-10T14:14:32Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Buenos Aires",
+  "destino_iata": "AEP",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "24.000 milhas + Taxas",
+  "volta": "24.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "3964615418-2099",
