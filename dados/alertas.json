@@ -1,5 +1,40 @@
 [
  {
+  "id": "3964615418-2099",
+  "data": "2026-12-10T14:01:09Z",
+  "origem": "Londres",
+  "origem_iata": "LHR",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Air France (conexão em Paris CDG)",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 pontos + US$ 722,60 taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3964615418-2098",
+  "data": "2026-12-10T14:00:23Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Londres",
+  "destino_iata": "LHR",
+  "companhia": "Air France (conexão em Paris CDG)",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 pontos + US$ 30,80 taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "2008590742-17864",
   "data": "2026-12-10T13:50:38Z",
   "origem": "São Paulo",
@@ -20237,142 +20272,6 @@
   ]
  },
  {
-  "id": "3761373661-11275",
-  "data": "2026-12-07T14:04:13Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "6.000 pontos + R$ 104,45",
-  "volta": "6.000 pontos + R$ 132,04",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "3761373661-11274",
-  "data": "2026-12-07T14:01:51Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "29.000 milhas + Taxas",
-  "volta": "29.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08"
-  ]
- },
- {
-  "id": "3761373661-11273",
-  "data": "2026-12-07T14:01:48Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "27.800 milhas + Taxas",
-  "volta": "27.800 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11272",
-  "data": "2026-12-07T14:01:46Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "SDU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "25.000 milhas + Taxas",
-  "volta": "25.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
-  "id": "3761373661-11271",
-  "data": "2026-12-07T14:01:44Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "22.000 milhas + Taxas",
-  "volta": "22.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "3761373661-11270",
-  "data": "2026-12-07T14:01:40Z",
-  "origem": "Goiânia",
-  "origem_iata": "GYN",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "13.200 milhas + Taxas",
-  "volta": "13.200 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11269",
-  "data": "2026-12-07T14:01:36Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "SDU",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "7.000 milhas + Taxas",
-  "volta": "7.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "seats-smiles-GRU-DFW-exe",
   "data": "2026-12-07T02:56:19.092735Z",
   "fonte": "seats.aero",
@@ -20465,8 +20364,7 @@
   "link_nome": "Qatar Privilege Club",
   "meses": [
    "2026-12",
-   "2027-01",
-   "2027-02"
+   "2027-01"
   ]
  },
  {
