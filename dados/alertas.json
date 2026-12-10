@@ -17826,7 +17826,8 @@
   "meses": [
    "2026-12",
    "2027-01",
-   "2027-02"
+   "2027-02",
+   "2027-03"
   ]
  },
  {
@@ -18032,6 +18033,24 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "39.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "seats-smiles-GIG-EZE-eco",
+  "data": "2026-12-03T01:23:34.003199Z",
+  "fonte": "seats.aero",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "Avianca / GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "45.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "meses": [
