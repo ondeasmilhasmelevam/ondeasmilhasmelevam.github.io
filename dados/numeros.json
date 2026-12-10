@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T12:09:00.004249Z",
+ "atualizado": "2026-12-10T12:18:01.209299Z",
  "dias": 30,
  "passagens": 5716,
  "promocoes": 320,
@@ -525,6 +525,19 @@
     "regiao": "america-do-norte"
    },
    {
+    "id": "2008590742-17842",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Newark",
+    "destino_iata": "EWR",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-10T12:11:16Z",
+    "milhas": 97500,
+    "nivel": "bom",
+    "regiao": "america-do-norte"
+   },
+   {
     "id": "2008590742-17741",
     "origem": "Fortaleza",
     "origem_iata": "FOR",
@@ -923,19 +936,6 @@
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
     "data": "2026-12-07T16:06:08Z",
-    "milhas": 8000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
-    "id": "3761373661-11511",
-    "origem": "São Paulo",
-    "origem_iata": "SAO",
-    "destino": "Caxias do Sul",
-    "destino_iata": "CXJ",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-09T18:00:37Z",
     "milhas": 8000,
     "nivel": "",
     "regiao": "outros"
