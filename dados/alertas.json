@@ -1,5 +1,66 @@
 [
  {
+  "id": "3964615418-2107",
+  "data": "2026-12-10T16:15:18Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Curaçao",
+  "destino_iata": "CUR",
+  "companhia": "Copa Airlines (conexão em Panamá PTY)",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "75.500 pontos + R$ 70,69 taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "2008590742-17880",
+  "data": "2026-12-10T16:13:11Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Boston",
+  "destino_iata": "BOS",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "60.000 milhas + Taxas",
+  "volta": "60.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "2008590742-17879",
+  "data": "2026-12-10T16:13:06Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Milão",
+  "destino_iata": "MXP",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "67.000 milhas + Taxas",
+  "volta": "67.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "3964615418-2106",
   "data": "2026-12-10T16:01:19Z",
   "origem": "Nova York",
@@ -682,6 +743,23 @@
   ]
  },
  {
+  "id": "2008590742-17865",
+  "data": "2026-12-10T14:14:32Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Buenos Aires",
+  "destino_iata": "AEP",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "24.000 milhas + Taxas",
+  "volta": "24.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "1290836068-8313",
   "data": "2026-12-10T14:14:32Z",
   "tipo": "promocao",
@@ -700,23 +778,6 @@
    "https://latampass.latam.com/br/pt/promocoes/porto-seguro-milhas-extras"
   ],
   "ate": "2026-12-10T23:59:59-03:00"
- },
- {
-  "id": "2008590742-17865",
-  "data": "2026-12-10T14:14:32Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "24.000 milhas + Taxas",
-  "volta": "24.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2026-12"
-  ]
  },
  {
   "id": "3964615418-2099",
@@ -20193,41 +20254,6 @@
    "2027-02",
    "2027-03",
    "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "3761373661-11284",
-  "data": "2026-12-07T16:17:58Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "Sinop",
-  "destino_iata": "OPS",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "27.000 Milhas + Taxas",
-  "volta": "27.000 Milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "2008590742-17472",
-  "data": "2026-12-07T16:14:58Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "Mendoza",
-  "destino_iata": "MDZ",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "51.000 milhas + Taxas",
-  "volta": "51.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
    "2027-05"
   ]
  },

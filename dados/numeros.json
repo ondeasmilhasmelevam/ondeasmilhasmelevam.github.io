@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-10T16:09:35.944340Z",
+ "atualizado": "2026-12-10T16:19:23.654134Z",
  "dias": 30,
  "passagens": 5720,
- "promocoes": 327,
+ "promocoes": 325,
  "destinos": 186,
  "executiva": 1143,
  "destaques": [
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1692,
+  "passagens": 1695,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -369,6 +369,19 @@
     "regiao": "europa"
    },
    {
+    "id": "2008590742-17880",
+    "origem": "Florianópolis",
+    "origem_iata": "FLN",
+    "destino": "Boston",
+    "destino_iata": "BOS",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-10T16:13:11Z",
+    "milhas": 60000,
+    "nivel": "muito bom",
+    "regiao": "america-do-norte"
+   },
+   {
     "id": "2008590742-17574",
     "origem": "Recife",
     "origem_iata": "REC",
@@ -484,19 +497,6 @@
     "milhas": 44400,
     "nivel": "bom",
     "regiao": "america-do-sul"
-   },
-   {
-    "id": "2008590742-17127",
-    "origem": "Belo Horizonte",
-    "origem_iata": "CNF",
-    "destino": "Boston",
-    "destino_iata": "BOS",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-03T16:38:34Z",
-    "milhas": 65000,
-    "nivel": "bom",
-    "regiao": "america-do-norte"
    },
    {
     "id": "2008590742-17280",
