@@ -17657,24 +17657,6 @@
   ]
  },
  {
-  "id": "3761373661-11210",
-  "data": "2026-12-07T05:26:30Z",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "11.600 milhas + R$ 33,44 de taxas",
-  "volta": "12.000 milhas + R$ 35,90 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "seats-smiles-GRU-DFW-exe",
   "data": "2026-12-07T02:56:19.092735Z",
   "fonte": "seats.aero",
