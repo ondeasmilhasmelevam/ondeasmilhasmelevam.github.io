@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-10T12:18:01.209299Z",
+ "atualizado": "2026-12-10T12:25:48.633337Z",
  "dias": 30,
- "passagens": 5716,
+ "passagens": 5720,
  "promocoes": 320,
  "destinos": 187,
- "executiva": 1143,
+ "executiva": 1144,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -954,6 +954,19 @@
     "regiao": "america-do-norte"
    },
    {
+    "id": "2361370250-7772",
+    "origem": "Rio de Janeiro",
+    "origem_iata": "GIG",
+    "destino": "Nova York",
+    "destino_iata": "JFK",
+    "cabine": "Executiva",
+    "programa": "Smiles",
+    "data": "2026-12-10T12:21:41Z",
+    "milhas": 195800,
+    "nivel": "espetacular",
+    "regiao": "america-do-norte"
+   },
+   {
     "id": "2361370250-7452",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -1004,19 +1017,6 @@
     "milhas": 199537,
     "nivel": "muito bom",
     "regiao": "europa"
-   },
-   {
-    "id": "2361370250-7460",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Nova York",
-    "destino_iata": "JFK",
-    "cabine": "Executiva",
-    "programa": "GOL Smiles",
-    "data": "2026-12-04T11:55:43Z",
-    "milhas": 253000,
-    "nivel": "muito bom",
-    "regiao": "america-do-norte"
    },
    {
     "id": "2361370250-7584",

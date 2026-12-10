@@ -1,5 +1,96 @@
 [
  {
+  "id": "3761373661-11622",
+  "data": "2026-12-10T12:24:46Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Fortaleza",
+  "destino_iata": "FOR",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "26.300 milhas + Taxas",
+  "volta": "26.300 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17846",
+  "data": "2026-12-10T12:22:42Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Bogotá",
+  "destino_iata": "BOG",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "49.750 milhas + Taxas",
+  "volta": "49.750 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2361370250-7772",
+  "data": "2026-12-10T12:21:41Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Nova York",
+  "destino_iata": "JFK",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "195.800 milhas + R$ 331",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2008590742-17845",
+  "data": "2026-12-10T12:18:36Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Buenos Aires",
+  "destino_iata": "AEP",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "39.100 milhas + Taxas",
+  "volta": "39.100 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "2008590742-17844",
   "data": "2026-12-10T12:16:20Z",
   "origem": "Rio de Janeiro",
@@ -20232,26 +20323,6 @@
   "meses": [
    "2027-03",
    "2027-04"
-  ]
- },
- {
-  "id": "3761373661-11247",
-  "data": "2026-12-07T12:25:06Z",
-  "origem": "João Pessoa",
-  "origem_iata": "JPA",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "A partir de 11.314 milhas",
-  "volta": "A partir de 11.314 milhas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
   ]
  },
  {
