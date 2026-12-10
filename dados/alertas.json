@@ -1,5 +1,24 @@
 [
  {
+  "id": "robo-GRU-MAD-british-business",
+  "data": "2026-12-10T00:14:49.411447Z",
+  "fonte": "robo-alertas",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "British Airways",
+  "cabine": "Executiva",
+  "programa": "Executive Club",
+  "ida": "50.500 Avios + taxas",
+  "volta": "50.500 Avios + taxas",
+  "link_nome": "Executive Club",
+  "meses": [
+   "2026-12",
+   "2027-11"
+  ]
+ },
+ {
   "id": "1290836068-8305",
   "data": "2026-12-09T23:03:57Z",
   "tipo": "promocao",
