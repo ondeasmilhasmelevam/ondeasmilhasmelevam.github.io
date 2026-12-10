@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-10T00:33:28.033937Z",
+ "atualizado": "2026-12-10T00:39:37.214978Z",
  "dias": 30,
- "passagens": 5658,
+ "passagens": 5660,
  "promocoes": 322,
- "destinos": 187,
- "executiva": 1130,
+ "destinos": 188,
+ "executiva": 1131,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1568,
+  "passagens": 1570,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -145,15 +145,15 @@
     "foto": "img/rotas/FOR-MAD.jpg"
    },
    {
-    "id": "2361370250-7454",
+    "id": "2361370250-7702",
     "origem": "São Paulo",
     "origem_iata": "GRU",
     "destino": "Miami",
     "destino_iata": "MIA",
     "cabine": "Executiva",
-    "programa": "GOL Smiles",
-    "data": "2026-12-04T11:32:30Z",
-    "milhas": 170200,
+    "programa": "Smiles",
+    "data": "2026-12-10T00:36:43Z",
+    "milhas": 166500,
     "nivel": "espetacular",
     "grupo": "Executiva",
     "foto": "img/rotas/GRU-MIA.jpg"
@@ -941,15 +941,15 @@
     "regiao": "brasil"
    },
    {
-    "id": "2361370250-7454",
+    "id": "2361370250-7702",
     "origem": "São Paulo",
     "origem_iata": "GRU",
     "destino": "Miami",
     "destino_iata": "MIA",
     "cabine": "Executiva",
-    "programa": "GOL Smiles",
-    "data": "2026-12-04T11:32:30Z",
-    "milhas": 170200,
+    "programa": "Smiles",
+    "data": "2026-12-10T00:36:43Z",
+    "milhas": 166500,
     "nivel": "espetacular",
     "regiao": "america-do-norte"
    },

@@ -1,5 +1,39 @@
 [
  {
+  "id": "3964615418-2084",
+  "data": "2026-12-10T00:36:46Z",
+  "origem": "Toronto",
+  "origem_iata": "YYZ",
+  "destino": "Reykjavík",
+  "destino_iata": "KEF",
+  "companhia": "Air Canada",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "43.000 pontos",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2361370250-7702",
+  "data": "2026-12-10T00:36:43Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "166.500 milhas + R$ 319",
+  "volta": "166.500 milhas + R$ 319",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
   "id": "robo-GRU-MAD-british-business",
   "data": "2026-12-10T00:14:49.411447Z",
   "fonte": "robo-alertas",
