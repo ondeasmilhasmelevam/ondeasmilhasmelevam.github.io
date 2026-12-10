@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-10T13:35:46.178239Z",
+ "atualizado": "2026-12-10T13:43:31.700315Z",
  "dias": 30,
- "passagens": 5723,
- "promocoes": 322,
+ "passagens": 5728,
+ "promocoes": 324,
  "destinos": 187,
  "executiva": 1146,
  "destaques": [
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1699,
+  "passagens": 1697,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -876,19 +876,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-10978",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "SDU",
-    "destino": "Palmas",
-    "destino_iata": "PMW",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-03T13:39:41Z",
-    "milhas": 7258,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-10998",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -939,6 +926,19 @@
     "milhas": 8000,
     "nivel": "",
     "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11283",
+    "origem": "Belém",
+    "origem_iata": "BEL",
+    "destino": "Marabá",
+    "destino_iata": "MAB",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-07T16:06:08Z",
+    "milhas": 8000,
+    "nivel": "",
+    "regiao": "outros"
    },
    {
     "id": "2361370250-7752",

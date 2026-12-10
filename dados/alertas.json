@@ -1,5 +1,159 @@
 [
  {
+  "id": "3761373661-11630",
+  "data": "2026-12-10T13:41:10Z",
+  "origem": "Imperatriz",
+  "origem_iata": "IMP",
+  "destino": "São Luís",
+  "destino_iata": "SLZ",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "8.000 milhas + R$ 49,73 de taxas",
+  "volta": "8.000 milhas + R$ 49,73 de taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2008590742-17860",
+  "data": "2026-12-10T13:38:31Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "Assunção",
+  "destino_iata": "ASU",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "38.400 milhas + Taxas",
+  "volta": "38.400 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2008590742-17859",
+  "data": "2026-12-10T13:38:26Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "43.200 milhas + Taxas",
+  "volta": "43.200 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11629",
+  "data": "2026-12-10T13:38:24Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 milhas + Taxas",
+  "volta": "18.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3761373661-11628",
+  "data": "2026-12-10T13:38:19Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "Fortaleza",
+  "destino_iata": "FOR",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "18.000 milhas + Taxas",
+  "volta": "18.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "1290836068-8312",
+  "data": "2026-12-10T13:37:05Z",
+  "tipo": "promocao",
+  "titulo": "TRANSFIRA PONTOS BANRISUL PARA AZUL FIDELIDADE COM ATÉ 100% DE BÔNUS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Transfira pontos do Banrisul para o Azul Fidelidade com até 100% de bônus. Bônus adicionais por tempo de assinatura do Clube Azul Fidelidade.",
+  "detalhes": [
+   "Bônus de até 70% para assinantes do Clube Azul Fidelidade.",
+   "Bônus de 40% para demais clientes Azul Fidelidade.",
+   "Bônus adicional por tempo de Clube Azul Fidelidade: +20% (planos 10.000 ou 20.000 há mais de 12 meses), +10% (planos 1.000, 2.000, 3.000 ou 5.000 há mais de 12 meses), +5% (qualquer plano há mais de 6 meses).",
+   "Pontos bônus creditados em até 15 dias úteis após o término da promoção.",
+   "Validade dos pontos bônus: 6 meses para clientes não premium. Pontos não expiram para clientes Clube Azul 10.000 e 20.000 (com plano ativo e pagamento em dia) ou com cartões Azul Itaú Visa Infinite e Azul Skyline."
+  ],
+  "parceiros": "Banrisul, Azul Fidelidade",
+  "validade": "13/12/2026",
+  "links": [
+   "https://www.voeazul.com.br/br/pt/ofertas/banrisul"
+  ],
+  "ate": "2026-12-13T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8311",
+  "data": "2026-12-10T13:37:01Z",
+  "tipo": "promocao",
+  "titulo": "TRANSFIRA PONTOS ALLOYAL PARA AZUL FIDELIDADE COM ATÉ 100% DE BÔNUS",
+  "ultimo_dia": true,
+  "selo": "",
+  "resumo": "Transfira pontos do programa Alloyal para o Azul Fidelidade com até 100% de bônus. Bônus adicionais por tempo de assinatura do Clube Azul.",
+  "detalhes": [
+   "Bônus de até 70% para assinantes do Clube Azul Fidelidade.",
+   "Bônus de 40% para demais clientes Azul Fidelidade.",
+   "Bônus adicional por tempo de Clube Azul: +5% (6 meses), +10% (1-2 anos), +20% (3-4 anos), +30% (mais de 5 anos).",
+   "Limite de 100.000 pontos por ano para bônus adicional por tempo de adesão.",
+   "Pontos bônus creditados em até 15 dias úteis após o término da campanha.",
+   "Validade dos pontos bônus: 6 meses para clientes do Programa de Fidelidade Azul ou Clube Azul 1.000, 2.000, 3.000 e 5.000. Pontos não expiram para clientes Clube Azul 10.000 e 20.000 (com plano ativo e pagamento em dia) ou com cartão Azul Itaú Visa Infinite."
+  ],
+  "parceiros": "Alloyal, Azul Fidelidade",
+  "validade": "11/12/2026",
+  "links": [
+   "https://www.voeazul.com.br/br/pt/ofertas/alloyal"
+  ],
+  "ate": "2026-12-11T23:59:59-03:00"
+ },
+ {
   "id": "2008590742-17858",
   "data": "2026-12-10T13:32:59Z",
   "origem": "Uberlândia",
