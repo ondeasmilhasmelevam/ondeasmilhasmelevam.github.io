@@ -1,5 +1,46 @@
 [
  {
+  "id": "1290836068-8310",
+  "data": "2026-12-10T13:10:47Z",
+  "tipo": "promocao",
+  "titulo": "DUO GOURMET 6 MESES GRÁTIS NA ASSINATURA ANUAL",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "O Duo Gourmet oferece 6 meses grátis na assinatura anual, com custo anual de R$708, equivalendo a R$39,33 por mês. A assinatura pode ser feita pelo site da promoção ou pelo aplicativo do Banco Inter usando o cupom SAUDADESANUAL. O plano anual inclui upgrade para o segmento Inter Prime.",
+  "detalhes": [
+   "custo anual R$708",
+   "6 meses grátis",
+   "custo mensal equivalente R$39,33",
+   "upgrade para Inter Prime",
+   "cupom SAUDADESANUAL",
+   "assinatura pelo site da promoção ou aplicativo do Banco Inter",
+   "✅ Validade: até 13 de dezembro ou enquanto durarem os cupons"
+  ],
+  "parceiros": "",
+  "validade": "até 13 de dezembro ou enquanto durarem os cupons",
+  "links": [
+   "https://pontospravoar.com/?p=154567"
+  ],
+  "ate": ""
+ },
+ {
+  "id": "2008590742-17856",
+  "data": "2026-12-10T13:07:42Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Barcelona",
+  "destino_iata": "BCN",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "70.300 milhas + Taxas",
+  "volta": "70.300 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
   "id": "3964615418-2096",
   "data": "2026-12-10T13:00:51Z",
   "origem": "Cidade do Cabo",
@@ -20241,95 +20282,6 @@
   "meses": [
    "2027-02",
    "2027-03"
-  ]
- },
- {
-  "id": "3761373661-11259",
-  "data": "2026-12-07T13:10:06Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "18.600 milhas + Taxas",
-  "volta": "18.600 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "3761373661-11258",
-  "data": "2026-12-07T13:10:04Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "12.000 milhas + Taxas",
-  "volta": "12.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11257",
-  "data": "2026-12-07T13:09:59Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "9.400 milhas + Taxas",
-  "volta": "9.400 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2008590742-17465",
-  "data": "2026-12-07T13:09:55Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Santiago",
-  "destino_iata": "SCL",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "42.500 milhas + Taxas",
-  "volta": "42.500 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-04"
   ]
  },
  {
