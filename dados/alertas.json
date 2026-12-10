@@ -5170,24 +5170,6 @@
   ]
  },
  {
-  "id": "seats-smiles-GIG-CDG-eco",
-  "data": "2026-12-10T05:33:40.292011Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "American / Air France / Aerolíneas Argentinas",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "136.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "3761373661-11589",
   "data": "2026-12-10T03:41:10Z",
   "origem": "São Paulo",
@@ -18615,24 +18597,6 @@
   ]
  },
  {
-  "id": "seats-smiles-SSA-CDG-eco",
-  "data": "2026-12-08T01:58:08.838985Z",
-  "fonte": "seats.aero",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "Air France / GOL / Air Europa",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "118.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "2008590742-17522",
   "data": "2026-12-07T23:53:22Z",
   "origem": "Manaus",
@@ -20287,27 +20251,6 @@
   ]
  },
  {
-  "id": "2361370250-7594",
-  "data": "2026-12-07T15:58:15Z",
-  "origem": "Hong Kong",
-  "origem_iata": "HKG",
-  "destino": "Seul",
-  "destino_iata": "ICN",
-  "companhia": "Korean Air",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "A partir de 37.600 milhas",
-  "volta": "A partir de 37.600 milhas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
   "id": "1290836068-8261",
   "data": "2026-12-07T15:42:29Z",
   "tipo": "promocao",
@@ -20349,24 +20292,6 @@
    "https://www.flytap.com/pt-br/miles-and-go/club"
   ],
   "ate": "2026-12-16T23:59:59-03:00"
- },
- {
-  "id": "seats-smiles-FOR-CDG-eco",
-  "data": "2026-12-07T02:56:19.092735Z",
-  "fonte": "seats.aero",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "Air France / Iberia",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "105.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
  },
  {
   "id": "1290836068-8243",

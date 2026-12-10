@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T15:49:56.775084Z",
+ "atualizado": "2026-12-10T15:59:10.567376Z",
  "dias": 30,
  "passagens": 5718,
  "promocoes": 327,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1699,
+  "passagens": 1693,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -343,14 +343,14 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-17118",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
+    "id": "2008590742-17168",
+    "origem": "Uberlândia",
+    "origem_iata": "UDI",
     "destino": "San José",
     "destino_iata": "SJO",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-12-03T15:54:49Z",
+    "data": "2026-12-03T18:43:00Z",
     "milhas": 44000,
     "nivel": "muito bom",
     "regiao": "caribe"
