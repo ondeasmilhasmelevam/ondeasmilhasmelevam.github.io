@@ -20972,40 +20972,6 @@
   ]
  },
  {
-  "id": "2008590742-17517",
-  "data": "2026-12-07T23:08:20Z",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Lisboa",
-  "destino_iata": "LIS",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "73.940 milhas + Taxas",
-  "volta": "66.220 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "2008590742-17516",
-  "data": "2026-12-07T23:07:20Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "Copa Airlines",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "81.200 milhas + Taxas",
-  "volta": "81.200 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "1290836068-8261",
   "data": "2026-12-07T15:42:29Z",
   "tipo": "promocao",
