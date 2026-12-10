@@ -1,5 +1,39 @@
 [
  {
+  "id": "3964615418-2106",
+  "data": "2026-12-10T16:01:19Z",
+  "origem": "Nova York",
+  "origem_iata": "JFK",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "Finnair Plus",
+  "ida": "55.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Finnair Plus",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "3964615418-2105",
+  "data": "2026-12-10T16:00:18Z",
+  "origem": "Buenos Aires",
+  "origem_iata": "EZE",
+  "destino": "Nova York",
+  "destino_iata": "JFK",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "Finnair Plus",
+  "ida": "55.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Finnair Plus",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "1290836068-8316",
   "data": "2026-12-10T15:48:05Z",
   "tipo": "promocao",
@@ -20195,59 +20229,6 @@
   "meses": [
    "2027-02",
    "2027-05"
-  ]
- },
- {
-  "id": "3761373661-11283",
-  "data": "2026-12-07T16:06:08Z",
-  "origem": "Belém",
-  "origem_iata": "BEL",
-  "destino": "Marabá",
-  "destino_iata": "MAB",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "8.000 pontos + R$ 124,35",
-  "volta": "8.000 pontos + R$ 108,29",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "3761373661-11282",
-  "data": "2026-12-07T16:06:02Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "25.000 pontos + R$ 129,86",
-  "volta": "25.000 pontos + R$ 105,06",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "3761373661-11281",
-  "data": "2026-12-07T16:04:24Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Florianópolis",
-  "destino_iata": "FLN",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "4.152 milhas",
-  "volta": "4.152 milhas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03"
   ]
  },
  {
