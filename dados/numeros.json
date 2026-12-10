@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-10T11:20:18.298199Z",
+ "atualizado": "2026-12-10T11:28:07.730391Z",
  "dias": 30,
- "passagens": 5703,
+ "passagens": 5706,
  "promocoes": 320,
  "destinos": 187,
- "executiva": 1136,
+ "executiva": 1137,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1693,
+  "passagens": 1697,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -629,19 +629,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-10945",
-    "origem": "São Paulo",
-    "origem_iata": "CGH",
-    "destino": "Curitiba",
-    "destino_iata": "CWB",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-03T11:23:44Z",
-    "milhas": 5000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11048",
     "origem": "Curitiba",
     "origem_iata": "CWB",
@@ -666,6 +653,19 @@
     "milhas": 5000,
     "nivel": "",
     "regiao": "outros"
+   },
+   {
+    "id": "3761373661-11173",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Curitiba",
+    "destino_iata": "CWB",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-05T23:25:52Z",
+    "milhas": 5000,
+    "nivel": "",
+    "regiao": "brasil"
    },
    {
     "id": "3761373661-11217",
