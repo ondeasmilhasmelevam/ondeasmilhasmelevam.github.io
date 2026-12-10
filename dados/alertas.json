@@ -1,5 +1,30 @@
 [
  {
+  "id": "1290836068-8314",
+  "data": "2026-12-10T15:26:49Z",
+  "tipo": "promocao",
+  "titulo": "LATAM Pass: 25% DE BÔNUS NA TRANSFERÊNCIA DE PONTOS DO PORTO BANK",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "LATAM Pass oferece 25% de milhas bônus nas transferências de pontos do Porto Bank. Clientes devem cadastrar CPF no site da campanha. Milhas extras serão creditadas em até 30 dias após término da promoção.",
+  "detalhes": [
+   "25% de bônus nas transferências de pontos do Porto Bank",
+   "Cadastro de CPF no site da campanha obrigatório",
+   "Milhas extras creditadas em até 30 dias após término da promoção",
+   "Oferta não cumulativa com milhas dos planos do Clube LATAM Pass",
+   "Pontos transferidos têm validade de 36 meses",
+   "Milhas para clientes elite não expiram",
+   "Milhas bônus não geram pontos qualificáveis",
+   "Milhas só podem ser transferidas para a conta LATAM Pass da mesma titularidade da conta Porto Bank"
+  ],
+  "parceiros": "LATAM Pass",
+  "validade": "até 30 dias corridos após o término da campanha",
+  "links": [
+   "https://passageirodeprimeira.com/latam-pass-oferece-25-bonus-transferencia-pontos-porto-bank/"
+  ],
+  "ate": ""
+ },
+ {
   "id": "3964615418-2104",
   "data": "2026-12-10T15:16:04Z",
   "origem": "Atlanta",
@@ -575,23 +600,6 @@
   ]
  },
  {
-  "id": "2008590742-17865",
-  "data": "2026-12-10T14:14:32Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "24.000 milhas + Taxas",
-  "volta": "24.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "1290836068-8313",
   "data": "2026-12-10T14:14:32Z",
   "tipo": "promocao",
@@ -610,6 +618,23 @@
    "https://latampass.latam.com/br/pt/promocoes/porto-seguro-milhas-extras"
   ],
   "ate": "2026-12-10T23:59:59-03:00"
+ },
+ {
+  "id": "2008590742-17865",
+  "data": "2026-12-10T14:14:32Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Buenos Aires",
+  "destino_iata": "AEP",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "24.000 milhas + Taxas",
+  "volta": "24.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "3964615418-2099",
@@ -20301,110 +20326,6 @@
    "https://pontospravoar.com/?p=153993"
   ],
   "ate": ""
- },
- {
-  "id": "2361370250-7593",
-  "data": "2026-12-07T15:29:05Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Cidade do Panamá",
-  "destino_iata": "PTY",
-  "companhia": "Copa Airlines",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "63.200 milhas + Taxas",
-  "volta": "63.200 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2361370250-7592",
-  "data": "2026-12-07T15:29:02Z",
-  "origem": "Belém",
-  "origem_iata": "BEL",
-  "destino": "Roma",
-  "destino_iata": "FCO",
-  "companhia": "TAP Air Portugal",
-  "cabine": "Executiva",
-  "programa": "TAP Miles&Go",
-  "ida": "135.000 milhas + Taxas",
-  "volta": "135.000 milhas + Taxas",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2361370250-7591",
-  "data": "2026-12-07T15:28:58Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Bogotá",
-  "destino_iata": "BOG",
-  "companhia": "Air Canada",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "35.000 milhas + Taxas",
-  "volta": "35.000 milhas + Taxas",
-  "link_nome": "Aeroplan",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
-  "id": "2361370250-7590",
-  "data": "2026-12-07T15:28:53Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "GOL",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "70.500 milhas + Taxas",
-  "volta": "70.500 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
-  "id": "2361370250-7589",
-  "data": "2026-12-07T15:28:46Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Frankfurt",
-  "destino_iata": "FRA",
-  "companhia": "Air Canada",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "80.000 milhas + Taxas",
-  "volta": "80.000 milhas + Taxas",
-  "link_nome": "Aeroplan",
-  "meses": [
-   "2026-12",
-   "2027-04"
-  ]
  },
  {
   "id": "1290836068-8257",
