@@ -1,5 +1,23 @@
 [
  {
+  "id": "seats-smiles-GIG-CDG-eco",
+  "data": "2026-12-10T05:33:40.292011Z",
+  "fonte": "seats.aero",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "American / Air France / Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "136.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "3761373661-11589",
   "data": "2026-12-10T03:41:10Z",
   "origem": "São Paulo",
@@ -18156,24 +18174,6 @@
    "2027-08",
    "2027-09",
    "2027-11"
-  ]
- },
- {
-  "id": "seats-smiles-GIG-CDG-eco",
-  "data": "2026-11-26T05:23:27.636161Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "American / Air France / Avianca",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "136.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
   ]
  },
  {
