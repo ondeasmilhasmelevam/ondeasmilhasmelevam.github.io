@@ -1,5 +1,22 @@
 [
  {
+  "id": "3761373661-11663",
+  "data": "2026-12-10T23:41:17Z",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Goiânia",
+  "destino_iata": "GYN",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "10.700 milhas + R$ 64,25 de taxas",
+  "volta": "10.700 milhas + R$ 50,42 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
   "id": "3964615418-2135",
   "data": "2026-12-10T23:03:22Z",
   "origem": "Fortaleza",
