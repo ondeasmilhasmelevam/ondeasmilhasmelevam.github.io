@@ -1,5 +1,45 @@
 [
  {
+  "id": "3964615418-2104",
+  "data": "2026-12-10T15:16:04Z",
+  "origem": "Atlanta",
+  "origem_iata": "ATL",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Flying Blue",
+  "cabine": "Econômica",
+  "programa": "Flying Blue",
+  "ida": "32.000 pontos + US$ 33,50 taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "3964615418-2103",
+  "data": "2026-12-10T15:15:22Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Atlanta",
+  "destino_iata": "ATL",
+  "companhia": "Delta Air Lines",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass, Flying Blue",
+  "ida": "32.000 pontos + US$ 54,09 taxas",
+  "volta": "",
+  "link_nome": "LATAM Pass, Flying Blue",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "2361370250-7774",
   "data": "2026-12-10T15:04:04Z",
   "origem": "São Paulo",
@@ -20365,24 +20405,6 @@
    "2026-12",
    "2027-04"
   ]
- },
- {
-  "id": "1290836068-8258",
-  "data": "2026-12-07T15:19:06Z",
-  "tipo": "promocao",
-  "titulo": "MASTERCARD SURPREENDA: RESGATE PONTOS EXTRAS COM CÓDIGOS PROMOCIONAIS!",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Insira os códigos promocionais no programa Mastercard Surpreenda e resgate pontos extras gratuitamente.",
-  "detalhes": [
-   "Cupons PICPAY50, PICPAY100, INTERDEBITO30, 200BBMASTERCARD e DEZ26."
-  ],
-  "parceiros": "Mastercard Surpreenda",
-  "validade": "Até durar o estoque",
-  "links": [
-   "https://surpreenda.naotempreco.com.br/codigo-promocional"
-  ],
-  "ate": ""
  },
  {
   "id": "1290836068-8257",
