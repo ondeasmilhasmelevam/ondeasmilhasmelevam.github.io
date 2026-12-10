@@ -17912,24 +17912,6 @@
   ]
  },
  {
-  "id": "seats-smiles-FLN-EZE-eco",
-  "data": "2026-12-04T00:13:55.091369Z",
-  "fonte": "seats.aero",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "32.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-smiles-CNF-EZE-eco",
   "data": "2026-12-03T01:23:34.003199Z",
   "fonte": "seats.aero",
