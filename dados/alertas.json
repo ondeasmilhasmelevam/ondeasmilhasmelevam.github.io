@@ -1,5 +1,56 @@
 [
  {
+  "id": "3964615418-2134",
+  "data": "2026-12-10T22:01:00Z",
+  "origem": "Abu Dhabi",
+  "origem_iata": "AUH",
+  "destino": "Lisboa",
+  "destino_iata": "LIS",
+  "companhia": "Etihad Airways",
+  "cabine": "Executiva",
+  "programa": "Azul Fidelidade",
+  "ida": "191.500 pontos + R$ 212,22 taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3964615418-2133",
+  "data": "2026-12-10T22:00:25Z",
+  "origem": "Lisboa",
+  "origem_iata": "LIS",
+  "destino": "Abu Dhabi",
+  "destino_iata": "AUH",
+  "companhia": "Etihad Airways",
+  "cabine": "Executiva",
+  "programa": "Azul Fidelidade",
+  "ida": "191.500 pontos + R$ 254,90 taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "1290836068-8325",
   "data": "2026-12-10T21:47:19Z",
   "tipo": "promocao",
