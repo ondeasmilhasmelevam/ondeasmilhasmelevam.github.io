@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-11T16:16:18.989243Z",
+ "atualizado": "2026-12-11T16:25:32.573145Z",
  "dias": 30,
- "passagens": 5756,
- "promocoes": 328,
- "destinos": 184,
+ "passagens": 5747,
+ "promocoes": 327,
+ "destinos": 183,
  "executiva": 1159,
  "destaques": [
   {
@@ -59,19 +59,6 @@
    "foto": "img/rotas/MAO-CUR.jpg"
   },
   {
-   "id": "2008590742-15363",
-   "origem": "Belo Horizonte",
-   "origem_iata": "CNF",
-   "destino": "San José",
-   "destino_iata": "SJO",
-   "cabine": "Econômica",
-   "programa": "LATAM Pass",
-   "data": "2026-11-11T16:17:38Z",
-   "milhas": 34900,
-   "nivel": "espetacular",
-   "foto": "img/rotas/CNF-SJO.jpg"
-  },
-  {
    "id": "2008590742-17652",
    "origem": "Manaus",
    "origem_iata": "MAO",
@@ -83,10 +70,23 @@
    "milhas": 35600,
    "nivel": "espetacular",
    "foto": "img/rotas/MAO-PUJ.jpg"
+  },
+  {
+   "id": "2008590742-15508",
+   "origem": "Curitiba",
+   "origem_iata": "CWB",
+   "destino": "San José",
+   "destino_iata": "SJO",
+   "cabine": "Econômica",
+   "programa": "LATAM Pass",
+   "data": "2026-11-12T19:31:47Z",
+   "milhas": 35719,
+   "nivel": "espetacular",
+   "foto": "img/rotas/CWB-SJO.jpg"
   }
  ],
  "semana": {
-  "passagens": 1567,
+  "passagens": 1568,
   "destaques": [
    {
     "id": "2008590742-17741",
