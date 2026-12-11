@@ -1,5 +1,25 @@
 [
  {
+  "id": "2008590742-17962",
+  "data": "2026-12-11T14:25:37Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "San José",
+  "destino_iata": "SJO",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "45.800 milhas + Taxas",
+  "volta": "45.800 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "2008590742-17961",
   "data": "2026-12-11T14:23:16Z",
   "origem": "Sinop",
@@ -19231,109 +19251,6 @@
   "ida": "51.000 milhas + Taxas",
   "volta": "51.500 milhas + Taxas",
   "link_nome": "Smiles",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
-  "id": "3761373661-11364",
-  "data": "2026-12-08T14:30:00Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "7.966 milhas + Taxas",
-  "volta": "7.966 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11363",
-  "data": "2026-12-08T14:29:51Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Juazeiro do Norte",
-  "destino_iata": "JDO",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "3.332 milhas + Taxas",
-  "volta": "3.332 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "2361370250-7672",
-  "data": "2026-12-08T14:29:46Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Bogotá",
-  "destino_iata": "BOG",
-  "companhia": "Avianca",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "68.900 milhas + Taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-05"
-  ]
- },
- {
-  "id": "3761373661-11362",
-  "data": "2026-12-08T14:29:31Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "7.583 milhas + Taxas",
-  "volta": "7.612 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "3761373661-11361",
-  "data": "2026-12-08T14:29:26Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "9.631 milhas + Taxas",
-  "volta": "9.442 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
-  "id": "3761373661-11360",
-  "data": "2026-12-08T14:29:19Z",
-  "origem": "Belém",
-  "origem_iata": "BEL",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "11.117 milhas + Taxas",
-  "volta": "4.640 milhas + Taxas",
-  "link_nome": "LATAM Pass",
   "meses": [
    "2027-03"
   ]
