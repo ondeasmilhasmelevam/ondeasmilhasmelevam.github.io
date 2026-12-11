@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-11T16:44:26.980437Z",
+ "atualizado": "2026-12-11T16:53:50.384328Z",
  "dias": 30,
- "passagens": 5755,
+ "passagens": 5754,
  "promocoes": 326,
  "destinos": 183,
  "executiva": 1160,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1578,
+  "passagens": 1580,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -772,6 +772,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "3761373661-11719",
+    "origem": "Rio de Janeiro",
+    "origem_iata": "RIO",
+    "destino": "Campinas",
+    "destino_iata": "VCP",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-11T16:45:17Z",
+    "milhas": 6000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
     "id": "3761373661-11203",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -872,19 +885,6 @@
     "programa": "Azul Fidelidade",
     "data": "2026-12-11T15:41:29Z",
     "milhas": 7000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-11118",
-    "origem": "Uberlândia",
-    "origem_iata": "UDI",
-    "destino": "Campinas",
-    "destino_iata": "VCP",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-04T17:02:39Z",
-    "milhas": 8000,
     "nivel": "",
     "regiao": "brasil"
    },
