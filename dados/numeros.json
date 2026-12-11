@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-11T13:16:01.823211Z",
+ "atualizado": "2026-12-11T13:23:57.739159Z",
  "dias": 30,
  "passagens": 5755,
  "promocoes": 332,
  "destinos": 185,
- "executiva": 1160,
+ "executiva": 1161,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1571,
+  "passagens": 1578,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -798,6 +798,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "3761373661-11697",
+    "origem": "Campinas",
+    "origem_iata": "VCP",
+    "destino": "São Luís",
+    "destino_iata": "SLZ",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-11T13:18:44Z",
+    "milhas": 6300,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-11212",
     "origem": "Recife",
     "origem_iata": "REC",
@@ -926,19 +939,6 @@
     "milhas": 8000,
     "nivel": "",
     "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-11283",
-    "origem": "Belém",
-    "origem_iata": "BEL",
-    "destino": "Marabá",
-    "destino_iata": "MAB",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-07T16:06:08Z",
-    "milhas": 8000,
-    "nivel": "",
-    "regiao": "outros"
    },
    {
     "id": "2361370250-7752",
