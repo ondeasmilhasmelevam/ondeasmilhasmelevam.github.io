@@ -1,5 +1,31 @@
 [
  {
+  "id": "2008590742-17946",
+  "data": "2026-12-11T12:52:43Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Lima",
+  "destino_iata": "LIM",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "47.800 milhas + Taxas",
+  "volta": "47.800 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "3761373661-11688",
   "data": "2026-12-11T12:38:25Z",
   "origem": "Navegantes",
@@ -2207,7 +2233,7 @@
   "parceiros": "Azul Fidelidade",
   "validade": "",
   "links": [
-   "https://link.dia23.com.br/r/KXAogPc"
+   "https://www.voeazul.com.br"
   ],
   "ate": ""
  },
@@ -18039,7 +18065,7 @@
   "parceiros": "Azul Fidelidade",
   "validade": "até 12/12/2026",
   "links": [
-   "https://link.dia23.com.br/r/KXAogPc"
+   "https://www.voeazul.com.br"
   ],
   "ate": "2026-12-12T23:59:59-03:00"
  },
@@ -18833,68 +18859,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11342",
-  "data": "2026-12-08T12:53:17Z",
-  "origem": "Foz do Iguaçu",
-  "origem_iata": "IGU",
-  "destino": "São Luís",
-  "destino_iata": "SLZ",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "28.000 milhas + Taxas",
-  "volta": "28.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "3761373661-11341",
-  "data": "2026-12-08T12:53:15Z",
-  "origem": "Foz do Iguaçu",
-  "origem_iata": "IGU",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "18.500 milhas + Taxas",
-  "volta": "18.500 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17590",
-  "data": "2026-12-08T12:53:09Z",
-  "origem": "Foz do Iguaçu",
-  "origem_iata": "IGU",
-  "destino": "Joanesburgo",
-  "destino_iata": "JNB",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "73.800 milhas + Taxas",
-  "volta": "73.800 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03"
   ]
  },
  {
