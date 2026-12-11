@@ -21853,27 +21853,6 @@
   ]
  },
  {
-  "id": "seats-iberia-GIG-MAD-eco",
-  "data": "2026-12-04T00:13:55.091369Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "Iberia / LATAM",
-  "cabine": "Econômica",
-  "programa": "Iberia Plus",
-  "ida": "24.250 Avios + taxas",
-  "volta": "20.000 Avios + taxas",
-  "link_nome": "Iberia Plus",
-  "nivel": "bom",
-  "meses": [
-   "2027-02",
-   "2027-04",
-   "2027-11"
-  ]
- },
- {
   "id": "seats-smiles-FLN-EZE-eco",
   "data": "2026-12-04T00:13:55.091369Z",
   "fonte": "seats.aero",
@@ -21890,6 +21869,26 @@
   "nivel": "bom",
   "meses": [
    "2026-12"
+  ]
+ },
+ {
+  "id": "seats-iberia-GIG-MAD-eco",
+  "data": "2026-12-04T00:13:55.091369Z",
+  "fonte": "seats.aero",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "Iberia / LATAM",
+  "cabine": "Econômica",
+  "programa": "Iberia Plus",
+  "ida": "41.500 Avios + taxas",
+  "volta": "",
+  "link_nome": "Iberia Plus",
+  "nivel": "bom",
+  "meses": [
+   "2027-02",
+   "2027-04"
   ]
  },
  {
