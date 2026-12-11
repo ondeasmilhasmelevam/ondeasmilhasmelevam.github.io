@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-11T21:25:41.244509Z",
+ "atualizado": "2026-12-11T21:33:35.091384Z",
  "dias": 30,
- "passagens": 5752,
+ "passagens": 5754,
  "promocoes": 321,
  "destinos": 184,
  "executiva": 1165,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1577,
+  "passagens": 1578,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -1136,19 +1136,6 @@
     "regiao": "outros"
    },
    {
-    "id": "2361370250-7492",
-    "origem": "Joanesburgo",
-    "origem_iata": "JNB",
-    "destino": "Abu Dhabi",
-    "destino_iata": "AUH",
-    "cabine": "Executiva",
-    "programa": "AAdvantage",
-    "data": "2026-12-04T21:32:05Z",
-    "milhas": 55000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
     "id": "3964615418-2106",
     "origem": "Nova York",
     "origem_iata": "JFK",
@@ -1196,6 +1183,19 @@
     "cabine": "Executiva",
     "programa": "Flying Blue",
     "data": "2026-12-05T12:20:40Z",
+    "milhas": 63750,
+    "nivel": "",
+    "regiao": "europa"
+   },
+   {
+    "id": "2361370250-7503",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Amsterdã",
+    "destino_iata": "AMS",
+    "cabine": "Executiva",
+    "programa": "Flying Blue",
+    "data": "2026-12-05T12:29:51Z",
     "milhas": 63750,
     "nivel": "",
     "regiao": "europa"
