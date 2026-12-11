@@ -2939,23 +2939,6 @@
   ]
  },
  {
-  "id": "2008590742-17865",
-  "data": "2026-12-10T14:14:32Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "24.000 milhas + Taxas",
-  "volta": "24.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "1290836068-8313",
   "data": "2026-12-10T14:14:32Z",
   "tipo": "promocao",
@@ -2974,6 +2957,23 @@
    "https://latampass.latam.com/br/pt/promocoes/porto-seguro-milhas-extras"
   ],
   "ate": "2026-12-10T23:59:59-03:00"
+ },
+ {
+  "id": "2008590742-17865",
+  "data": "2026-12-10T14:14:32Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Buenos Aires",
+  "destino_iata": "AEP",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "24.000 milhas + Taxas",
+  "volta": "24.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12"
+  ]
  },
  {
   "id": "3964615418-2099",
