@@ -1,5 +1,22 @@
 [
  {
+  "id": "3761373661-11741",
+  "data": "2026-12-11T22:53:10Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Belém",
+  "destino_iata": "BEL",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "6.620 milhas + R$ 0,00",
+  "volta": "5.340 milhas + R$ 0,00",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
   "id": "3761373661-11740",
   "data": "2026-12-11T22:47:07Z",
   "origem": "Brasília",
@@ -18246,23 +18263,6 @@
    "2027-08",
    "2027-09",
    "2027-10"
-  ]
- },
- {
-  "id": "3761373661-11439",
-  "data": "2026-12-08T22:54:39Z",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "21.000 milhas + Taxas",
-  "volta": "21.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-03"
   ]
  },
  {
