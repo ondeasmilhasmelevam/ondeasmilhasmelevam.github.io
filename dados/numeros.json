@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-11T01:37:13.490486Z",
+ "atualizado": "2026-12-11T01:46:12.362477Z",
  "dias": 30,
- "passagens": 5732,
+ "passagens": 5743,
  "promocoes": 331,
  "destinos": 186,
- "executiva": 1154,
+ "executiva": 1159,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1665,
+  "passagens": 1673,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -642,19 +642,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11048",
-    "origem": "Curitiba",
-    "origem_iata": "CWB",
-    "destino": "Porto Alegre",
-    "destino_iata": "POA",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-04T01:41:40Z",
-    "milhas": 5000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11123",
     "origem": "Porto Alegre",
     "origem_iata": "POA",
@@ -689,6 +676,19 @@
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
     "data": "2026-12-07T11:01:28Z",
+    "milhas": 5000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "seats-azul-CWB-POA-eco",
+    "origem": "Curitiba",
+    "origem_iata": "CWB",
+    "destino": "Porto Alegre",
+    "destino_iata": "POA",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-11T01:46:18.482052Z",
     "milhas": 5000,
     "nivel": "",
     "regiao": "brasil"
@@ -798,19 +798,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11050",
-    "origem": "São José do Rio Preto",
-    "origem_iata": "SJP",
-    "destino": "Campinas",
-    "destino_iata": "VCP",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-04T01:42:24Z",
-    "milhas": 7000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11086",
     "origem": "Porto Alegre",
     "origem_iata": "POA",
@@ -872,6 +859,19 @@
     "programa": "Azul Fidelidade",
     "data": "2026-12-09T12:19:07Z",
     "milhas": 7000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11058",
+    "origem": "Porto Alegre",
+    "origem_iata": "POA",
+    "destino": "Campinas",
+    "destino_iata": "VCP",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-04T11:58:54Z",
+    "milhas": 7800,
     "nivel": "",
     "regiao": "brasil"
    },
@@ -1058,15 +1058,15 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2361370250-7482",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
+    "id": "seats-aeroplan-MAO-BOG-exe",
+    "origem": "Manaus",
+    "origem_iata": "MAO",
     "destino": "Bogotá",
     "destino_iata": "BOG",
     "cabine": "Executiva",
     "programa": "Aeroplan",
-    "data": "2026-12-04T18:04:43Z",
-    "milhas": 35000,
+    "data": "2026-12-11T01:46:18.482052Z",
+    "milhas": 20000,
     "nivel": "",
     "regiao": "america-do-sul"
    },
@@ -1082,6 +1082,19 @@
     "milhas": 37600,
     "nivel": "",
     "regiao": "outros"
+   },
+   {
+    "id": "seats-qatar-GRU-LIM-exe",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Lima",
+    "destino_iata": "LIM",
+    "cabine": "Executiva",
+    "programa": "Qatar Privilege Club",
+    "data": "2026-12-11T01:46:18.482052Z",
+    "milhas": 38750,
+    "nivel": "",
+    "regiao": "america-do-sul"
    },
    {
     "id": "2361370250-7491",
@@ -1121,19 +1134,6 @@
     "milhas": 50000,
     "nivel": "",
     "regiao": "outros"
-   },
-   {
-    "id": "3964615418-2033",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Lima",
-    "destino_iata": "LIM",
-    "cabine": "Executiva",
-    "programa": "Avios Finnair",
-    "data": "2026-12-08T21:46:58Z",
-    "milhas": 50000,
-    "nivel": "",
-    "regiao": "america-do-sul"
    },
    {
     "id": "3964615418-2061",
