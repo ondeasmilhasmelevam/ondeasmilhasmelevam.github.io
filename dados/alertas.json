@@ -19097,29 +19097,6 @@
   ]
  },
  {
-  "id": "1290836068-8281",
-  "data": "2026-12-08T15:12:03Z",
-  "tipo": "promocao",
-  "titulo": "LATAM Pass: VOOS SÃO PAULO-BELÉM A PARTIR DE 8 MIL MILHAS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "LATAM Pass oferece voos diretos de São Paulo para Belém a partir de 8 mil milhas por trecho. A tarifa inclui taxas aeroportuárias e está disponível nos meses de fevereiro, março, abril, maio, junho e outubro de 2027. Resgate no site da Latam.",
-  "detalhes": [
-   "milhas_por_trecho: 8000",
-   "taxas aeroportuárias: adicionais",
-   "voo direto: sim",
-   "disponibilidade: meses de fevereiro, março, abril, maio, junho e outubro de 2027",
-   "São Paulo x Belém (BEL) a partir de 8.000 milhas o trecho",
-   "Períodos de viagem: fevereiro, março, abril, maio, junho e outubro de 2027"
-  ],
-  "parceiros": "LATAM Pass",
-  "validade": "",
-  "links": [
-   "https://latampass.latam.com"
-  ],
-  "ate": ""
- },
- {
   "id": "1290836068-8278",
   "data": "2026-12-08T15:11:52Z",
   "tipo": "promocao",
@@ -19140,23 +19117,6 @@
    "https://www.voeazul.com.br"
   ],
   "ate": "2026-12-12T23:59:59-03:00"
- },
- {
-  "id": "2008590742-17601",
-  "data": "2026-12-08T15:02:27Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "55.000 milhas + Taxas",
-  "volta": "55.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02"
-  ]
  },
  {
   "id": "1290836068-8261",
