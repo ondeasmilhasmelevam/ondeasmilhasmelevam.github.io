@@ -1,5 +1,24 @@
 [
  {
+  "id": "2008590742-17943",
+  "data": "2026-12-11T12:16:56Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Genebra",
+  "destino_iata": "GVA",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "A partir de 74.467 milhas",
+  "volta": "A partir de 74.467 milhas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "3761373661-11680",
   "data": "2026-12-11T12:14:37Z",
   "origem": "Goiânia",
@@ -739,8 +758,7 @@
   "meses": [
    "2026-12",
    "2027-01",
-   "2027-02",
-   "2027-03"
+   "2027-02"
   ]
  },
  {
@@ -14658,7 +14676,7 @@
   "fonte": "seats.aero",
   "origem": "Rio de Janeiro",
   "origem_iata": "GIG",
-  "destino": "Nova York",
+  "destino": "Nova Iorque",
   "destino_iata": "JFK",
   "companhia": "American / Avianca",
   "cabine": "Executiva",
@@ -19015,7 +19033,7 @@
   "fonte": "seats.aero",
   "origem": "São Paulo",
   "origem_iata": "GRU",
-  "destino": "Nova York",
+  "destino": "Nova Iorque",
   "destino_iata": "JFK",
   "companhia": "American / Avianca / GOL",
   "cabine": "Econômica",
@@ -19034,7 +19052,7 @@
   "fonte": "seats.aero",
   "origem": "Rio de Janeiro",
   "origem_iata": "GIG",
-  "destino": "Nova York",
+  "destino": "Nova Iorque",
   "destino_iata": "JFK",
   "companhia": "American / Avianca / Copa",
   "cabine": "Econômica",
@@ -19227,8 +19245,7 @@
   "meses": [
    "2026-12",
    "2027-01",
-   "2027-02",
-   "2027-03"
+   "2027-02"
   ]
  },
  {
@@ -19342,7 +19359,7 @@
   "fonte": "seats.aero",
   "origem": "São Paulo",
   "origem_iata": "GRU",
-  "destino": "Nova York",
+  "destino": "Nova Iorque",
   "destino_iata": "JFK",
   "companhia": "American",
   "cabine": "Executiva",
