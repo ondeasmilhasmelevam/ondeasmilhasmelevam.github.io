@@ -1,5 +1,24 @@
 [
  {
+  "id": "robo-GIG-MAD-iberia-business",
+  "data": "2026-12-11T03:04:05.702286Z",
+  "fonte": "robo-alertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "Iberia",
+  "cabine": "Executiva",
+  "programa": "Avios",
+  "ida": "74.000 Avios + taxas",
+  "volta": "50.500 Avios + taxas",
+  "link_nome": "Avios",
+  "meses": [
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "seats-smiles-CNF-PTY-eco",
   "data": "2026-12-11T01:55:25.565442Z",
   "fonte": "seats.aero",
