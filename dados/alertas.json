@@ -19216,66 +19216,6 @@
   ]
  },
  {
-  "id": "2008590742-17638",
-  "data": "2026-12-08T18:57:34Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "San José",
-  "destino_iata": "SJO",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "66.000 milhas + Taxas",
-  "volta": "66.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17637",
-  "data": "2026-12-08T18:57:29Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "Bogotá",
-  "destino_iata": "BOG",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "62.000 milhas + Taxas",
-  "volta": "62.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
-  "id": "2008590742-17636",
-  "data": "2026-12-08T18:57:23Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "Lima",
-  "destino_iata": "LIM",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "49.000 milhas + Taxas",
-  "volta": "49.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "1290836068-8278",
   "data": "2026-12-08T15:11:52Z",
   "tipo": "promocao",
