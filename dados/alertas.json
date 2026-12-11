@@ -18068,64 +18068,6 @@
   ]
  },
  {
-  "id": "2008590742-17659",
-  "data": "2026-12-08T20:29:28Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "San Andrés",
-  "destino_iata": "ADZ",
-  "companhia": "Copa Airlines",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "41.900 milhas + Taxas",
-  "volta": "36.400 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04"
-  ]
- },
- {
-  "id": "2008590742-17658",
-  "data": "2026-12-08T20:28:18Z",
-  "origem": "Vitória",
-  "origem_iata": "VIX",
-  "destino": "Santiago",
-  "destino_iata": "SCL",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "40.000 milhas + Taxas",
-  "volta": "40.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
-  "id": "2008590742-17657",
-  "data": "2026-12-08T20:22:43Z",
-  "origem": "Vitória",
-  "origem_iata": "VIX",
-  "destino": "Lisboa",
-  "destino_iata": "LIS",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "70.040 milhas + Taxas",
-  "volta": "68.420 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
   "id": "1290836068-8278",
   "data": "2026-12-08T15:11:52Z",
   "tipo": "promocao",
