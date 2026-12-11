@@ -1,5 +1,94 @@
 [
  {
+  "id": "3964615418-2169",
+  "data": "2026-12-11T16:15:54Z",
+  "origem": "Cidade do Cabo",
+  "origem_iata": "CPT",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "South African",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "77.000 pontos + R$ 229,37 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2008590742-17975",
+  "data": "2026-12-11T16:15:29Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Lima",
+  "destino_iata": "LIM",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "38.000 milhas + Taxas",
+  "volta": "38.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2008590742-17974",
+  "data": "2026-12-11T16:15:25Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Maiquetía",
+  "destino_iata": "CCS",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "73.500 milhas + Taxas",
+  "volta": "73.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3964615418-2168",
+  "data": "2026-12-11T16:15:11Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Cidade do Cabo",
+  "destino_iata": "CPT",
+  "companhia": "South African",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "77.000 pontos + R$ 108,61 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "3964615418-2167",
   "data": "2026-12-11T16:00:54Z",
   "origem": "Madri",
@@ -18900,76 +18989,6 @@
    "2027-08",
    "2027-09",
    "2027-10"
-  ]
- },
- {
-  "id": "2008590742-17610",
-  "data": "2026-12-08T16:10:17Z",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Santiago",
-  "destino_iata": "SCL",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "31.500 milhas + Taxas",
-  "volta": "31.500 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "2008590742-17609",
-  "data": "2026-12-08T16:10:07Z",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "San José",
-  "destino_iata": "SJO",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "45.200 milhas + Taxas",
-  "volta": "45.200 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "3761373661-11372",
-  "data": "2026-12-08T16:10:00Z",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Vitória",
-  "destino_iata": "VIX",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "11.000 milhas + Taxas",
-  "volta": "11.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03"
   ]
  },
  {

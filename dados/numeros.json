@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-11T16:05:51.108689Z",
+ "atualizado": "2026-12-11T16:16:18.989243Z",
  "dias": 30,
- "passagens": 5755,
+ "passagens": 5756,
  "promocoes": 328,
  "destinos": 184,
  "executiva": 1159,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1564,
+  "passagens": 1567,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -473,15 +473,15 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-17463",
-    "origem": "Goiânia",
-    "origem_iata": "GYN",
+    "id": "2008590742-17975",
+    "origem": "Florianópolis",
+    "origem_iata": "FLN",
     "destino": "Lima",
     "destino_iata": "LIM",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-12-07T12:57:52Z",
-    "milhas": 44400,
+    "data": "2026-12-11T16:15:29Z",
+    "milhas": 38000,
     "nivel": "bom",
     "regiao": "america-do-sul"
    },
