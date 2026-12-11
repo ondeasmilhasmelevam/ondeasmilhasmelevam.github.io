@@ -1,5 +1,94 @@
 [
  {
+  "id": "3761373661-11688",
+  "data": "2026-12-11T12:38:25Z",
+  "origem": "Navegantes",
+  "origem_iata": "NVT",
+  "destino": "Aracaju",
+  "destino_iata": "AJU",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "18.500 milhas + Taxas",
+  "volta": "18.500 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11687",
+  "data": "2026-12-11T12:38:20Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Petrolina",
+  "destino_iata": "PNZ",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "21.800 milhas + Taxas",
+  "volta": "21.800 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11686",
+  "data": "2026-12-11T12:38:19Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Maceió",
+  "destino_iata": "MCZ",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "34.600 milhas + Taxas",
+  "volta": "34.600 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11685",
+  "data": "2026-12-11T12:38:16Z",
+  "origem": "Navegantes",
+  "origem_iata": "NVT",
+  "destino": "São Luís",
+  "destino_iata": "SLZ",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "28.800 milhas + Taxas",
+  "volta": "28.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-05"
+  ]
+ },
+ {
   "id": "3761373661-11684",
   "data": "2026-12-11T12:34:27Z",
   "origem": "Maceió",
@@ -2118,7 +2207,7 @@
   "parceiros": "Azul Fidelidade",
   "validade": "",
   "links": [
-   "https://www.voeazul.com.br"
+   "https://link.dia23.com.br/r/KXAogPc"
   ],
   "ate": ""
  },
@@ -17950,7 +18039,7 @@
   "parceiros": "Azul Fidelidade",
   "validade": "até 12/12/2026",
   "links": [
-   "https://www.voeazul.com.br"
+   "https://link.dia23.com.br/r/KXAogPc"
   ],
   "ate": "2026-12-12T23:59:59-03:00"
  },
@@ -18806,30 +18895,6 @@
   "meses": [
    "2027-02",
    "2027-03"
-  ]
- },
- {
-  "id": "3761373661-11340",
-  "data": "2026-12-08T12:37:41Z",
-  "origem": "Navegantes",
-  "origem_iata": "NVT",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "25.600 milhas + Taxas",
-  "volta": "25.600 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
   ]
  },
  {
