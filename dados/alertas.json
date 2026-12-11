@@ -1,5 +1,101 @@
 [
  {
+  "id": "3964615418-2171",
+  "data": "2026-12-11T17:00:44Z",
+  "origem": "Bogotá",
+  "origem_iata": "BOG",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Avianca",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "182.800 pontos + R$ 554,22 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "3964615418-2170",
+  "data": "2026-12-11T17:00:12Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Bogotá",
+  "destino_iata": "BOG",
+  "companhia": "avianca",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "182.800 pontos + R$ 194,62 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "2008590742-17989",
+  "data": "2026-12-11T16:59:57Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "Boston",
+  "destino_iata": "BOS",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "81.000 milhas + Taxas",
+  "volta": "81.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "2008590742-17988",
+  "data": "2026-12-11T16:56:56Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "Maiquetía",
+  "destino_iata": "CCS",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "63.000 milhas + Taxas",
+  "volta": "63.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "1290836068-8336",
+  "data": "2026-12-11T16:56:09Z",
+  "tipo": "promocao",
+  "titulo": "VOOS LATAM PARA LISBOA A PARTIR DE 59.733 MILHAS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Latam oferece voos para Lisboa com milhas a partir de 59.733 por trecho. A promoção válida para viagens entre fevereiro e abril de 2027. O menor valor é de Fortaleza (59.733 milhas trecho, 119.466 ida e volta).",
+  "detalhes": [
+   "59.733 milhas por trecho + taxas aeroportuárias",
+   "válido para viagens entre fevereiro e abril de 2027",
+   "menor valor de Fortaleza 59.733 trecho, 119.466 ida e volta",
+   "obrigatório pesquisar ida e volta no site da Latam",
+   "Fortaleza (FOR) x Lisboa (LIS) a partir de 59.733 milhas o trecho",
+   "São Paulo (GRU) x Lisboa (LIS)",
+   "Períodos de viagem: fevereiro e abril de 2027"
+  ],
+  "parceiros": "LATAM Pass",
+  "validade": "",
+  "links": [
+   "https://latampass.latam.com"
+  ],
+  "ate": ""
+ },
+ {
   "id": "2008590742-17987",
   "data": "2026-12-11T16:51:57Z",
   "origem": "São Luís",
@@ -4107,24 +4203,6 @@
   ]
  },
  {
-  "id": "2008590742-17911",
-  "data": "2026-12-10T19:15:53Z",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "GOL + parceira",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "29.900 milhas + Taxas",
-  "volta": "20.800 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "3964615418-2125",
   "data": "2026-12-10T19:15:53Z",
   "origem": "Miami",
@@ -4143,6 +4221,24 @@
    "2027-04",
    "2027-05",
    "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17911",
+  "data": "2026-12-10T19:15:53Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "GOL + parceira",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "29.900 milhas + Taxas",
+  "volta": "20.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
   ]
  },
  {
@@ -19027,75 +19123,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "2361370250-7675",
-  "data": "2026-12-08T16:59:57Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Bogotá",
-  "destino_iata": "BOG",
-  "companhia": "Avianca",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "182.800 milhas + R$ 194",
-  "volta": "182.800 milhas + R$ 547",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
-  "id": "2008590742-17620",
-  "data": "2026-12-08T16:54:32Z",
-  "origem": "Maceió",
-  "origem_iata": "MCZ",
-  "destino": "Montevidéu",
-  "destino_iata": "MVD",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "36.000 milhas + Taxas",
-  "volta": "36.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "2008590742-17619",
-  "data": "2026-12-08T16:54:27Z",
-  "origem": "Maceió",
-  "origem_iata": "MCZ",
-  "destino": "Santiago",
-  "destino_iata": "SCL",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "42.300 milhas + Taxas",
-  "volta": "42.300 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07"
   ]
  },
  {
