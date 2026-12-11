@@ -1,5 +1,68 @@
 [
  {
+  "id": "2008590742-17936",
+  "data": "2026-12-11T11:58:04Z",
+  "origem": "Vitória",
+  "origem_iata": "VIX",
+  "destino": "Cidade do Panamá",
+  "destino_iata": "PTY",
+  "companhia": "Azul + parceira",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "74.500 milhas + Taxas",
+  "volta": "74.500 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2008590742-17935",
+  "data": "2026-12-11T11:57:49Z",
+  "origem": "Vitória",
+  "origem_iata": "VIX",
+  "destino": "Orlando",
+  "destino_iata": "MCO",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "59.700 milhas + Taxas",
+  "volta": "59.700 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3761373661-11673",
+  "data": "2026-12-11T11:57:46Z",
+  "origem": "Vitória",
+  "origem_iata": "VIX",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "16.000 milhas + Taxas",
+  "volta": "16.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "3761373661-11672",
   "data": "2026-12-11T11:48:49Z",
   "origem": "Foz do Iguaçu",
@@ -18777,118 +18840,6 @@
   "meses": [
    "2027-02",
    "2027-03"
-  ]
- },
- {
-  "id": "2361370250-7661",
-  "data": "2026-12-08T11:55:55Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Cidade do Panamá",
-  "destino_iata": "PTY",
-  "companhia": "Copa Airlines",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "70.000 milhas (66.400 no Clube Smiles)",
-  "volta": "71.500 milhas (68.000 no Clube Smiles)",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02"
-  ]
- },
- {
-  "id": "2008590742-17585",
-  "data": "2026-12-08T11:55:16Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Ribeirão Preto",
-  "destino_iata": "RAO",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "12.000 milhas + Taxas",
-  "volta": "12.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17584",
-  "data": "2026-12-08T11:55:13Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Governador Valadares",
-  "destino_iata": "GVR",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "14.000 milhas + Taxas",
-  "volta": "14.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "3761373661-11320",
-  "data": "2026-12-08T11:55:08Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Maceió",
-  "destino_iata": "MCZ",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "39.800 milhas + Taxas",
-  "volta": "39.800 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17583",
-  "data": "2026-12-08T11:55:01Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Vitória da Conquista",
-  "destino_iata": "VDC",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "11.000 milhas + Taxas",
-  "volta": "11.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "2361370250-7660",
-  "data": "2026-12-08T11:53:17Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Bogotá",
-  "destino_iata": "BOG",
-  "companhia": "Avianca",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "213.700 milhas (203.000 no Clube Smiles)",
-  "volta": "213.700 milhas (203.000 no Clube Smiles)",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2026-12"
   ]
  },
  {
