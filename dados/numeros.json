@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T00:15:54.330249Z",
+ "atualizado": "2026-12-11T00:24:39.328501Z",
  "dias": 30,
  "passagens": 5736,
  "promocoes": 331,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1674,
+  "passagens": 1668,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -117,18 +117,18 @@
     "foto": "img/rotas/RAO-BSB.jpg"
    },
    {
-    "id": "robo-FOR-MAD-iberia-economy",
-    "origem": "Fortaleza",
-    "origem_iata": "FOR",
-    "destino": "Madrid",
+    "id": "3964615418-2100",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Madri",
     "destino_iata": "MAD",
     "cabine": "Econômica",
-    "programa": "Avios",
-    "data": "2026-12-04T00:18:30.095872Z",
-    "milhas": 19500,
+    "programa": "Iberia Plus",
+    "data": "2026-12-10T14:15:12Z",
+    "milhas": 20000,
     "nivel": "espetacular",
     "grupo": "Internacional",
-    "foto": "img/rotas/FOR-MAD.jpg"
+    "foto": "img/rotas/GRU-MAD.jpg"
    },
    {
     "id": "2008590742-17648",
@@ -161,15 +161,15 @@
   ],
   "candidatas": [
    {
-    "id": "robo-FOR-MAD-iberia-economy",
-    "origem": "Fortaleza",
-    "origem_iata": "FOR",
-    "destino": "Madrid",
+    "id": "3964615418-2100",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Madri",
     "destino_iata": "MAD",
     "cabine": "Econômica",
-    "programa": "Avios",
-    "data": "2026-12-04T00:18:30.095872Z",
-    "milhas": 19500,
+    "programa": "Iberia Plus",
+    "data": "2026-12-10T14:15:12Z",
+    "milhas": 20000,
     "nivel": "espetacular",
     "regiao": "europa"
    },
