@@ -1,5 +1,86 @@
 [
  {
+  "id": "2008590742-17934",
+  "data": "2026-12-11T11:41:18Z",
+  "origem": "Foz do Iguaçu",
+  "origem_iata": "IGU",
+  "destino": "Montevidéu",
+  "destino_iata": "MVD",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "38.400 milhas + Taxas",
+  "volta": "38.400 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11670",
+  "data": "2026-12-11T11:40:09Z",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Vitória",
+  "destino_iata": "VIX",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "6.100 milhas + Taxas",
+  "volta": "6.100 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3761373661-11669",
+  "data": "2026-12-11T11:39:59Z",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "SDU",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "6.500 milhas + Taxas",
+  "volta": "6.500 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3761373661-11668",
+  "data": "2026-12-11T11:39:57Z",
+  "origem": "São Paulo",
+  "origem_iata": "SAO",
+  "destino": "Ilhéus",
+  "destino_iata": "IOS",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "8.000 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "2008590742-17933",
   "data": "2026-12-11T11:31:47Z",
   "origem": "Foz do Iguaçu",
@@ -18867,68 +18948,6 @@
    "2027-03",
    "2027-04",
    "2027-05"
-  ]
- },
- {
-  "id": "2008590742-17581",
-  "data": "2026-12-08T11:43:17Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "Avianca",
-  "cabine": "Econômica",
-  "programa": "GOL Smiles",
-  "ida": "148.500 milhas (141.000 no Clube Smiles)",
-  "volta": "55.800 milhas (53.000 no Clube Smiles)",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2361370250-7658",
-  "data": "2026-12-08T11:38:35Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Tóquio",
-  "destino_iata": "HND",
-  "companhia": "Air France",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "166.000 milhas + US$ 86,00",
-  "volta": "163.500 milhas + US$ 700,90",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "2361370250-7657",
-  "data": "2026-12-08T11:36:21Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "Air France",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "486.300 milhas (462.000 no Clube Smiles)",
-  "volta": "",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2026-12"
   ]
  },
  {
