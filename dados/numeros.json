@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-11T23:41:42.070145Z",
+ "atualizado": "2026-12-11T23:49:29.532472Z",
  "dias": 30,
- "passagens": 5764,
+ "passagens": 5775,
  "promocoes": 319,
  "destinos": 184,
- "executiva": 1171,
+ "executiva": 1180,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1596,
+  "passagens": 1607,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -1019,6 +1019,19 @@
     "regiao": "america-do-norte"
    },
    {
+    "id": "seats-smiles-FOR-CDG-exe",
+    "origem": "Fortaleza",
+    "origem_iata": "FOR",
+    "destino": "Paris",
+    "destino_iata": "CDG",
+    "cabine": "Executiva",
+    "programa": "Smiles",
+    "data": "2026-12-11T23:49:35.014271Z",
+    "milhas": 413000,
+    "nivel": "bom",
+    "regiao": "europa"
+   },
+   {
     "id": "3964615418-2029",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -1170,19 +1183,6 @@
     "cabine": "Executiva",
     "programa": "Flying Blue",
     "data": "2026-12-05T12:08:40Z",
-    "milhas": 63750,
-    "nivel": "",
-    "regiao": "europa"
-   },
-   {
-    "id": "2361370250-7502",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Paris",
-    "destino_iata": "CDG",
-    "cabine": "Executiva",
-    "programa": "Flying Blue",
-    "data": "2026-12-05T12:20:40Z",
     "milhas": 63750,
     "nivel": "",
     "regiao": "europa"
