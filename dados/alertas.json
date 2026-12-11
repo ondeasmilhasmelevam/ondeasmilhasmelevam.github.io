@@ -1,5 +1,24 @@
 [
  {
+  "id": "seats-smiles-BEL-MCP-eco",
+  "data": "2026-12-11T08:50:21.289054Z",
+  "fonte": "seats.aero",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Macapá",
+  "destino_iata": "MCP",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "5.800 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "nivel": "bom",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "robo-GIG-MAD-iberia-business",
   "data": "2026-12-11T03:04:05.702286Z",
   "fonte": "robo-alertas",
@@ -321,9 +340,9 @@
   "link_nome": "Aeroplan",
   "nivel": "bom",
   "meses": [
+   "2026-12",
    "2027-01",
-   "2027-02",
-   "2027-08"
+   "2027-02"
   ]
  },
  {
@@ -21591,7 +21610,8 @@
    "2026-12",
    "2027-01",
    "2027-02",
-   "2027-03"
+   "2027-03",
+   "2027-04"
   ]
  },
  {
@@ -21714,12 +21734,11 @@
   "cabine": "Executiva",
   "programa": "Smiles",
   "ida": "254.000 milhas + taxas",
-  "volta": "221.900 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "nivel": "muito bom",
   "meses": [
-   "2026-12",
-   "2027-01"
+   "2026-12"
   ]
  },
  {
