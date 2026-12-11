@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-11T13:53:41.788381Z",
+ "atualizado": "2026-12-11T14:01:01.211541Z",
  "dias": 30,
- "passagens": 5738,
+ "passagens": 5741,
  "promocoes": 327,
  "destinos": 184,
- "executiva": 1160,
+ "executiva": 1163,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1571,
+  "passagens": 1577,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -499,15 +499,15 @@
     "regiao": "europa"
    },
    {
-    "id": "2008590742-17434",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
+    "id": "2008590742-17954",
+    "origem": "Vitória",
+    "origem_iata": "VIX",
     "destino": "Washington",
     "destino_iata": "IAD",
     "cabine": "Econômica",
-    "programa": "Azul pelo Mundo",
-    "data": "2026-12-06T16:10:44Z",
-    "milhas": 88500,
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-11T13:53:50Z",
+    "milhas": 84000,
     "nivel": "bom",
     "regiao": "america-do-norte"
    },
@@ -1006,6 +1006,19 @@
     "regiao": "europa"
    },
    {
+    "id": "2361370250-7795",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Washington",
+    "destino_iata": "IAD",
+    "cabine": "Executiva",
+    "programa": "Azul pelo Mundo",
+    "data": "2026-12-11T14:00:06Z",
+    "milhas": 202000,
+    "nivel": "bom",
+    "regiao": "america-do-norte"
+   },
+   {
     "id": "2361370250-7584",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -1186,19 +1199,6 @@
     "milhas": 63200,
     "nivel": "",
     "regiao": "caribe"
-   },
-   {
-    "id": "2361370250-7501",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Londres",
-    "destino_iata": "LHR",
-    "cabine": "Executiva",
-    "programa": "Flying Blue",
-    "data": "2026-12-05T12:08:40Z",
-    "milhas": 63750,
-    "nivel": "",
-    "regiao": "europa"
    }
   ]
  }
