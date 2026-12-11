@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-11T13:38:57.870827Z",
+ "atualizado": "2026-12-11T13:46:22.918028Z",
  "dias": 30,
- "passagens": 5745,
- "promocoes": 331,
- "destinos": 185,
+ "passagens": 5738,
+ "promocoes": 327,
+ "destinos": 184,
  "executiva": 1161,
  "destaques": [
   {
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1578,
+  "passagens": 1575,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -837,19 +837,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11086",
-    "origem": "Porto Alegre",
-    "origem_iata": "POA",
-    "destino": "Uruguaiana",
-    "destino_iata": "URG",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-04T13:42:39Z",
-    "milhas": 7000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
     "id": "3761373661-11131",
     "origem": "Campinas",
     "origem_iata": "VCP",
@@ -939,6 +926,19 @@
     "milhas": 8000,
     "nivel": "",
     "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11283",
+    "origem": "Belém",
+    "origem_iata": "BEL",
+    "destino": "Marabá",
+    "destino_iata": "MAB",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-07T16:06:08Z",
+    "milhas": 8000,
+    "nivel": "",
+    "regiao": "outros"
    },
    {
     "id": "2361370250-7752",

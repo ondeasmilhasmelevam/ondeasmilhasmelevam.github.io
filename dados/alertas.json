@@ -18877,43 +18877,6 @@
   ]
  },
  {
-  "id": "3761373661-11359",
-  "data": "2026-12-08T13:42:41Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "18.000 milhas + Taxas",
-  "volta": "18.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "3761373661-11358",
-  "data": "2026-12-08T13:42:39Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "35.500 milhas + Taxas",
-  "volta": "35.500 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
   "id": "seats-smiles-GRU-PTY-eco",
   "data": "2026-12-08T05:23:08.383597Z",
   "fonte": "seats.aero",
