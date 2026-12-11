@@ -1,5 +1,76 @@
 [
  {
+  "id": "3964615418-2190",
+  "data": "2026-12-11T22:25:12Z",
+  "origem": "Toronto",
+  "origem_iata": "YYZ",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "Air Canada",
+  "cabine": "Executiva",
+  "programa": "Azul",
+  "ida": "209.500 pontos + R$ 317,27 taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "3964615418-2189",
+  "data": "2026-12-11T22:18:01Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Nova Iorque",
+  "destino_iata": "JFK",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "206.600 pontos",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "3761373661-11739",
+  "data": "2026-12-11T22:17:07Z",
+  "origem": "Rio Branco",
+  "origem_iata": "RBR",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "20.400 milhas + Taxas",
+  "volta": "20.400 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3964615418-2188",
+  "data": "2026-12-11T22:16:38Z",
+  "origem": "Lisboa",
+  "origem_iata": "LIS",
+  "destino": "Fortaleza",
+  "destino_iata": "FOR",
+  "companhia": "LATAM Pass",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "59.733 pontos + R$ 245,23 taxas",
+  "volta": "",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "3964615418-2187",
   "data": "2026-12-11T22:15:43Z",
   "origem": "Fortaleza",
