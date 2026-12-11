@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09",
+ "atualizado": "2026-12-11",
  "destinos": [
   {
    "slug": "alter-do-chao-para.html",
@@ -13205,6 +13205,256 @@
       {
        "nome": "Dunas Beach",
        "texto": "Espaçoso e cercado de coqueiros, bom para drinks e pratos típicos."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slug": "sao-miguel-do-gostoso.html",
+   "nome": "São Miguel do Gostoso",
+   "tipo": "nacional",
+   "marca": "3482e40a85ae57d3",
+   "atualizado": "2026-12-11",
+   "regiao": "Nordeste",
+   "pais": "Brasil",
+   "resumo": "São Miguel do Gostoso é uma vila litorânea do litoral norte potiguar, com praias largas, vento constante e ritmo tranquilo. Tem pousadas de alto nível, boa gastronomia na Rua da Xêpa e o melhor pôr do sol da região em Tourinhos. Fica a cerca de 110 km de Natal.",
+   "melhor_epoca": "Setembro a dezembro reúne pouca chuva e vento firme, ideal para kitesurf. Quem prefere menos vento pode ir entre março e junho, aceitando mais chance de chuva.",
+   "quantos_dias": "3 a 5 dias",
+   "destaques": [
+    "Pôr do sol na Praia de Tourinhos, cercada por pequena falésia.",
+    "Jantar e passeio à noite na Rua da Xêpa.",
+    "Passeio de buggy ou quadriciclo pelas dunas e praias mais afastadas.",
+    "Bordado de labirinto, patrimônio cultural do Rio Grande do Norte, na Casa Reduto.",
+    "Kitesurf e windsurf na Ponta do Santo Cristo.",
+    "Bate-volta aos Parrachos de Perobas e a Galinhos."
+   ],
+   "dicas": [
+    "Alugar carro dá mais liberdade, pois não há Uber na cidade e os táxis têm preço tabelado.",
+    "Sem carro, hospede-se perto da Rua da Xêpa para ir a pé aos restaurantes.",
+    "Venta muito o ano todo: prefira pousada com piscina.",
+    "Consulte a tábua de marés antes de passeios aos parrachos.",
+    "No Réveillon, no Carnaval e em feriados, reserve com antecedência; os preços sobem."
+   ],
+   "aeroporto_iata": "NAT",
+   "moeda": "",
+   "idioma": "",
+   "documentos": "",
+   "secoes": {
+    "quando_ir": {
+     "resumo": "O calor é constante o ano todo, e o vento sopra em todos os meses. As diferenças ficam por conta da chuva e da intensidade do vento. Abril, maio e junho são os mais chuvosos.",
+     "itens": [
+      {
+       "nome": "Setembro a dezembro",
+       "texto": "Época de pouca chuva e ventos fortes, ótima para kitesurf. O vento pode incomodar quem quer só tomar sol."
+      },
+      {
+       "nome": "Março a junho",
+       "texto": "Os ventos perdem força, mas a chuva aumenta. Fora de feriados, a vila fica mais tranquila e as pousadas ficam mais em conta."
+      },
+      {
+       "nome": "Réveillon e feriados",
+       "texto": "A procura cresce e a região fica cara. Reserve hospedagem com antecedência."
+      }
+     ]
+    },
+    "como_chegar": {
+     "resumo": "A porta de entrada é o Aeroporto de Natal (NAT), em São Gonçalo do Amarante. De lá são cerca de 110 km, em 1h30 a 2h, pela BR-101 e pela RN-221, tudo asfaltado.",
+     "itens": [
+      {
+       "nome": "Carro alugado",
+       "texto": "É a melhor opção pela autonomia, já que o destino não tem Uber. As principais locadoras estão no aeroporto."
+      },
+      {
+       "nome": "Transfer",
+       "texto": "Confortável para quem não quer dirigir. Confirme se o valor é por veículo ou por pessoa e como funciona em caso de atraso do voo."
+      },
+      {
+       "nome": "Táxi ou aplicativo",
+       "texto": "Pode funcionar, mas a disponibilidade para uma corrida tão longa não é garantida."
+      },
+      {
+       "nome": "Ônibus",
+       "texto": "Não há ônibus saindo do aeroporto. Eles partem da rodoviária de Natal, a 23 km dele."
+      },
+      {
+       "nome": "Marco Zero da BR-101",
+       "texto": "Fica em Touros, praticamente no caminho, e rende uma boa foto. O Farol do Calcanhar também vale um desvio."
+      }
+     ]
+    },
+    "onde_ficar": {
+     "resumo": "Há muitas pousadas de alto nível, com preços melhores fora da alta temporada. Sem carro, fique perto da Rua da Xêpa. De carro, a Ponta do Santo Cristo é uma ótima escolha.",
+     "itens": [
+      {
+       "nome": "Rua da Xêpa",
+       "texto": "Praticidade para a primeira visita: dá para ir a pé a restaurantes, bares e lojas. Inclui as praias da Xêpa, Maceió e Cardeiro."
+      },
+      {
+       "nome": "Ponta do Santo Cristo",
+       "texto": "Praia urbana mais bonita, com areia menos larga, bares à beira-mar e escola de kite. Pede carro."
+      },
+      {
+       "nome": "Hara Pousada e Spa",
+       "texto": "Pé na areia, na Praia do Maceió, com quartos espaçosos, café da manhã caprichado e piscina."
+      },
+      {
+       "nome": "Pousada Mi Secreto",
+       "texto": "Luxuosa, de frente para a praia na Ponta do Santo Cristo, com restaurante, piscinas e spa."
+      },
+      {
+       "nome": "Bangalô Kauli Seadi Eco-Resort",
+       "texto": "Bangalôs com teto de palha, restaurante e quadra de tênis, a cerca de 10 minutos a pé da Rua da Xêpa."
+      },
+      {
+       "nome": "Pousada Chantilly",
+       "texto": "Na própria Rua da Xêpa, de frente para o mar, com piscina e bom custo-benefício."
+      }
+     ]
+    },
+    "o_que_fazer": {
+     "resumo": "O destino combina praias extensas, passeios pelo litoral, boa comida e ritmo lento. Os esportes de vento são o forte, mas há muito mais a fazer.",
+     "itens": [
+      {
+       "nome": "Praias urbanas",
+       "texto": "Ponta do Santo Cristo, Cardeiro, Xêpa e Maceió ficam lado a lado. Nas três centrais a areia é muito larga e o mar fica longe."
+      },
+      {
+       "nome": "Casa Reduto",
+       "texto": "Antiga casa de pescador, hoje loja de artesanato de cerca de 80 artesãos, com bordado de labirinto. Fica no caminho de Tourinhos."
+      },
+      {
+       "nome": "Passeio de buggy ou quadriciclo",
+       "texto": "Leva a Tourinhos, à Praia do Marco, à Lagoa do Sal e até Galinhos. Confirme percurso, duração e o que está incluído."
+      },
+      {
+       "nome": "Parrachos de Perobas",
+       "texto": "Recifes com piscinas naturais na maré baixa, bons para banho e snorkel. Consulte a maré."
+      },
+      {
+       "nome": "Rio Catolé e lagoas",
+       "texto": "Opção para trocar o mar por águas calmas em um dia de passeio."
+      }
+     ]
+    },
+    "passeios": {
+     "resumo": "Os passeios de buggy ou 4x4 mostram praias mais afastadas e as dunas da região. Dá para ir a leste, rumo a Touros, ou a oeste, rumo à Praia do Marco.",
+     "itens": [
+      {
+       "nome": "Dunas da Lagoa do Sal",
+       "texto": "No passeio a leste, o buggy sobe uma duna alta com vista para o mar e dá para fazer esquibunda."
+      },
+      {
+       "nome": "Morro dos Martins",
+       "texto": "No passeio a oeste, oferece vista da enseada e dos parques eólicos."
+      },
+      {
+       "nome": "Farol do Calcanhar",
+       "texto": "Pode entrar em roteiros de buggy ou ser visto em um desvio no caminho de carro."
+      },
+      {
+       "nome": "Galinhos",
+       "texto": "Bate-volta que dá para fazer com mais tempo de viagem."
+      }
+     ]
+    },
+    "praias": {
+     "resumo": "Há quatro praias urbanas e duas mais afastadas que valem a visita: Tourinhos e Marco do Descobrimento. Como as condições mudam com a maré, observe o mar antes de entrar.",
+     "itens": [
+      {
+       "nome": "Tourinhos",
+       "texto": "A mais bonita, com pequena falésia que segura o vento e o melhor pôr do sol. Fica a 8 km do centro, com último trecho de terra, e não tem hotéis."
+      },
+      {
+       "nome": "Ponta do Santo Cristo",
+       "texto": "Areia de tamanho normal, bares e restaurantes e a estrutura de kite e windsurf."
+      },
+      {
+       "nome": "Cardeiro",
+       "texto": "Perto de pousadas, com bar de quadras de vôlei e beach tennis e uma lagoa no canto direito."
+      },
+      {
+       "nome": "Xêpa",
+       "texto": "A mais central, boa para combinar caminhada e passeio pela vila."
+      },
+      {
+       "nome": "Maceió",
+       "texto": "Perto do centrinho, com barcos de pescadores e mar com ondas. O fundo pode variar com a maré."
+      },
+      {
+       "nome": "Marco do Descobrimento",
+       "texto": "Tem uma réplica do marco de posse portuguesa e a tese de que Cabral teria chegado ali."
+      }
+     ]
+    },
+    "pontos_turisticos": {
+     "resumo": "A história local é parte do charme. A Praia do Marco alimenta a tese de que a esquadra de Cabral chegou ao litoral potiguar.",
+     "itens": [
+      {
+       "nome": "Praia do Marco do Descobrimento",
+       "texto": "Abriga uma réplica do marco de posse tradicionalmente datado de 1501, à beira-mar."
+      },
+      {
+       "nome": "Casa Reduto",
+       "texto": "Mostra o bordado labirinto, ensinado de mãe para filha há gerações."
+      },
+      {
+       "nome": "Farol do Calcanhar",
+       "texto": "Ícone do litoral norte, perto do caminho desde Natal."
+      },
+      {
+       "nome": "Marco Zero da BR-101",
+       "texto": "Placa em Touros que marca o início da rodovia."
+      }
+     ]
+    },
+    "onde_comer": {
+     "resumo": "A Rua da Xêpa concentra restaurantes, bares e lojinhas, e é o centro da noite. Também há boas opções à beira-mar.",
+     "itens": [
+      {
+       "nome": "Rua da Xêpa",
+       "texto": "Centro gastronômico e de passeio noturno da vila."
+      },
+      {
+       "nome": "Barraca do Luiz Pescador",
+       "texto": "Em Tourinhos, serve peixe fresco, como beijupirá com acompanhamentos. Rende bem para duas pessoas."
+      },
+      {
+       "nome": "Tartaruga Restaurante",
+       "texto": "Também em Tourinhos, tem mesas à sombra das árvores e redes."
+      },
+      {
+       "nome": "Restaurante Mar y Brasa",
+       "texto": "Da Pousada Mi Secreto, de frente para o mar na Ponta do Santo Cristo."
+      },
+      {
+       "nome": "Bar da Praia",
+       "texto": "Opção mais simples e charmosa, junto à Pousada do Gostoso."
+      },
+      {
+       "nome": "Sheiks",
+       "texto": "Bar na Praia do Cardeiro com quadras de vôlei, beach tennis e futebol de areia."
+      }
+     ]
+    },
+    "dicas": {
+     "resumo": "Planeje o transporte antes de chegar e conte com vento em qualquer época. Reserve com antecedência em feriados.",
+     "itens": [
+      {
+       "nome": "Transporte local",
+       "texto": "Não há Uber, e os táxis têm preço tabelado. Combine a volta ao ir de táxi a Tourinhos."
+      },
+      {
+       "nome": "Combustível",
+       "texto": "Abasteça antes de pegar a estrada, pois há longos trechos sem posto."
+      },
+      {
+       "nome": "Pousada com piscina",
+       "texto": "Com tanto vento, muita gente passa mais tempo na piscina do que no mar."
+      },
+      {
+       "nome": "Marés",
+       "texto": "Confira a tábua de marés para os passeios aos parrachos."
       }
      ]
     }
