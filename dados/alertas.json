@@ -1,5 +1,276 @@
 [
  {
+  "id": "2008590742-18001",
+  "data": "2026-12-11T17:50:50Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Montevidéu",
+  "destino_iata": "MVD",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "29.200 milhas + Taxas",
+  "volta": "29.200 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2008590742-18000",
+  "data": "2026-12-11T17:50:40Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "San José",
+  "destino_iata": "SJO",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "32.600 milhas + Taxas",
+  "volta": "32.600 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11722",
+  "data": "2026-12-11T17:50:35Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Vitória",
+  "destino_iata": "VIX",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "10.600 milhas + Taxas",
+  "volta": "10.600 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "2008590742-17999",
+  "data": "2026-12-11T17:50:31Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Montevidéu",
+  "destino_iata": "MVD",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "15.000 milhas + Taxas",
+  "volta": "8.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2008590742-17998",
+  "data": "2026-12-11T17:48:50Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Barcelona",
+  "destino_iata": "BCN",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "93.000 milhas + Taxas",
+  "volta": "93.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "2008590742-17997",
+  "data": "2026-12-11T17:48:45Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "93.000 milhas + Taxas",
+  "volta": "93.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2008590742-17996",
+  "data": "2026-12-11T17:48:39Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Roma",
+  "destino_iata": "FCO",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "90.000 milhas + Taxas",
+  "volta": "90.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "2008590742-17995",
+  "data": "2026-12-11T17:48:35Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Milão",
+  "destino_iata": "MXP",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "82.000 milhas + Taxas",
+  "volta": "82.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "2008590742-17994",
+  "data": "2026-12-11T17:47:24Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Montevidéu",
+  "destino_iata": "MVD",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "28.600 milhas + Taxas",
+  "volta": "28.600 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2008590742-17993",
+  "data": "2026-12-11T17:47:08Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Bogotá",
+  "destino_iata": "BOG",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "29.800 milhas + Taxas",
+  "volta": "29.800 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11721",
+  "data": "2026-12-11T17:46:56Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "13.500 milhas + Taxas",
+  "volta": "13.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11720",
+  "data": "2026-12-11T17:46:38Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Goiânia",
+  "destino_iata": "GYN",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "14.200 milhas + Taxas",
+  "volta": "14.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
   "id": "2008590742-17992",
   "data": "2026-12-11T17:40:36Z",
   "origem": "Curitiba",
@@ -10811,7 +11082,7 @@
   "parceiros": "",
   "validade": "reservas até 20/12/2026 e hospedagens até 22/01/2027",
   "links": [
-   "https://link.dia23.com.br/r/K9ifqaN"
+   "https://all.accor.com/a/pt-br/offers/50m-loyalty-reward-points.html"
   ],
   "ate": "2026-12-20T23:59:59-03:00"
  },
@@ -18930,7 +19201,7 @@
   "parceiros": "ALL Accor",
   "validade": "até 22/01/2027",
   "links": [
-   "https://link.dia23.com.br/r/K9ifqaN"
+   "https://all.accor.com/a/pt-br/offers/50m-loyalty-reward-points.html"
   ],
   "ate": "2027-01-22T23:59:59-03:00"
  },
