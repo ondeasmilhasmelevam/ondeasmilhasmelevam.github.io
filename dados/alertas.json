@@ -18066,57 +18066,6 @@
   ]
  },
  {
-  "id": "3761373661-11435",
-  "data": "2026-12-08T21:18:21Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "LATAM Airlines",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "16.442 milhas + R$ 55,17",
-  "volta": "25.791 milhas + R$ 35,75",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "3761373661-11434",
-  "data": "2026-12-08T21:18:17Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "São Luís",
-  "destino_iata": "SLZ",
-  "companhia": "GOL Linhas Aéreas",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "29.300 milhas + Taxas",
-  "volta": "30.900 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
-  "id": "3761373661-11433",
-  "data": "2026-12-08T21:18:11Z",
-  "origem": "Belém",
-  "origem_iata": "BEL",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "LATAM Airlines",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "11.685 milhas + R$ 54,45",
-  "volta": "11.685 milhas + R$ 62,62",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
   "id": "1290836068-8278",
   "data": "2026-12-08T15:11:52Z",
   "tipo": "promocao",
