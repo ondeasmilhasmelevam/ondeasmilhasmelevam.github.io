@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-11T15:31:56.449240Z",
+ "atualizado": "2026-12-11T15:47:38.627196Z",
  "dias": 30,
- "passagens": 5756,
- "promocoes": 325,
+ "passagens": 5755,
+ "promocoes": 324,
  "destinos": 184,
- "executiva": 1160,
+ "executiva": 1158,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1577,
+  "passagens": 1571,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -460,15 +460,15 @@
     "regiao": "europa"
    },
    {
-    "id": "2008590742-17287",
+    "id": "2008590742-17431",
     "origem": "Rio de Janeiro",
     "origem_iata": "GIG",
     "destino": "Assunção",
     "destino_iata": "ASU",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-12-04T15:35:35Z",
-    "milhas": 36000,
+    "data": "2026-12-06T15:54:51Z",
+    "milhas": 36500,
     "nivel": "bom",
     "regiao": "america-do-sul"
    },
@@ -863,6 +863,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "3761373661-11713",
+    "origem": "Recife",
+    "origem_iata": "REC",
+    "destino": "Aracaju",
+    "destino_iata": "AJU",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-11T15:41:29Z",
+    "milhas": 7000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-11118",
     "origem": "Uberlândia",
     "origem_iata": "UDI",
@@ -926,19 +939,6 @@
     "milhas": 8000,
     "nivel": "",
     "regiao": "outros"
-   },
-   {
-    "id": "3761373661-11133",
-    "origem": "Belo Horizonte",
-    "origem_iata": "CNF",
-    "destino": "Teresina",
-    "destino_iata": "THE",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-04T19:42:12Z",
-    "milhas": 8400,
-    "nivel": "",
-    "regiao": "brasil"
    },
    {
     "id": "2361370250-7752",
