@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T20:41:30.090046Z",
+ "atualizado": "2026-12-11T20:51:15.576733Z",
  "dias": 30,
  "passagens": 5747,
  "promocoes": 321,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1575,
+  "passagens": 1572,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -980,19 +980,6 @@
     "regiao": "europa"
    },
    {
-    "id": "2361370250-7490",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Roma",
-    "destino_iata": "FCO",
-    "cabine": "Executiva",
-    "programa": "LATAM Pass",
-    "data": "2026-12-04T20:48:41Z",
-    "milhas": 199537,
-    "nivel": "muito bom",
-    "regiao": "europa"
-   },
-   {
     "id": "2361370250-7795",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -1199,6 +1186,19 @@
     "milhas": 63200,
     "nivel": "",
     "regiao": "caribe"
+   },
+   {
+    "id": "2361370250-7501",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Londres",
+    "destino_iata": "LHR",
+    "cabine": "Executiva",
+    "programa": "Flying Blue",
+    "data": "2026-12-05T12:08:40Z",
+    "milhas": 63750,
+    "nivel": "",
+    "regiao": "europa"
    }
   ]
  }

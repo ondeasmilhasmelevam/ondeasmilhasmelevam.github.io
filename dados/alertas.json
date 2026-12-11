@@ -17926,50 +17926,6 @@
   ]
  },
  {
-  "id": "2008590742-17664",
-  "data": "2026-12-08T20:48:21Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "Copa Airlines + Azul",
-  "cabine": "Econômica",
-  "programa": "Azul pelo Mundo",
-  "ida": "75.500 milhas + Taxas",
-  "volta": "71.000 milhas + Taxas",
-  "link_nome": "Azul pelo Mundo",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
-  "id": "1290836068-8288",
-  "data": "2026-12-08T20:43:39Z",
-  "tipo": "promocao",
-  "titulo": "PASSAGENS EUA A PARTIR DE 43 MIL MILHAS LATAM Pass",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Promoção oferece passagens internacionais para os Estados Unidos usando milhas LATAM Pass. As tarifas são por trecho e variam de 43.317 a 87.723 milhas. Taxas aeroportuárias adicionais são necessárias.",
-  "detalhes": [
-   "valor por trecho",
-   "taxas aeroportuárias adicionais",
-   "mínimo de 43.317 milhas",
-   "São Paulo (GRU) x Miami (MIA) a partir de 43.317 milhas o trecho",
-   "Fortaleza (FOR) x Miami (MIA) a partir de 43.317 milhas o trecho",
-   "São Paulo (GRU) x Orlando (MCO) a partir de 47.255 milhas o trecho",
-   "São Paulo (GRU) x Raleigh Durham (RDU) a partir de 69.504 milhas o trecho",
-   "Rio de Janeiro (GIG) x Nova York (JFK) a partir de 70.882 milhas o trecho"
-  ],
-  "parceiros": "LATAM Pass",
-  "validade": "",
-  "links": [
-   "https://pontospravoar.com/?p=154211"
-  ],
-  "ate": ""
- },
- {
   "id": "1290836068-8278",
   "data": "2026-12-08T15:11:52Z",
   "tipo": "promocao",
@@ -18045,10 +18001,10 @@
   "companhia": "Iberia Plus",
   "cabine": "Econômica",
   "programa": "Iberia Plus",
-  "ida": "19.500 Avios + taxas",
+  "ida": "25.000 Avios + taxas",
   "volta": "",
   "link_nome": "Iberia Plus",
-  "nivel": "espetacular",
+  "nivel": "bom",
   "meses": [
    "2027-03",
    "2027-11"
