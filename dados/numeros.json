@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-11T14:45:52.581725Z",
+ "atualizado": "2026-12-11T14:53:56.470183Z",
  "dias": 30,
- "passagens": 5754,
+ "passagens": 5755,
  "promocoes": 326,
  "destinos": 184,
  "executiva": 1162,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1584,
+  "passagens": 1582,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -484,19 +484,6 @@
     "milhas": 44400,
     "nivel": "bom",
     "regiao": "america-do-sul"
-   },
-   {
-    "id": "2008590742-17280",
-    "origem": "Belo Horizonte",
-    "origem_iata": "CNF",
-    "destino": "Zurique",
-    "destino_iata": "ZRH",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-04T14:49:20Z",
-    "milhas": 82000,
-    "nivel": "bom",
-    "regiao": "europa"
    },
    {
     "id": "2008590742-17954",
@@ -936,6 +923,19 @@
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
     "data": "2026-12-07T16:06:08Z",
+    "milhas": 8000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
+    "id": "3761373661-11511",
+    "origem": "São Paulo",
+    "origem_iata": "SAO",
+    "destino": "Caxias do Sul",
+    "destino_iata": "CXJ",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-09T18:00:37Z",
     "milhas": 8000,
     "nivel": "",
     "regiao": "outros"
