@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-11T14:38:38.478729Z",
+ "atualizado": "2026-12-11T14:45:52.581725Z",
  "dias": 30,
- "passagens": 5745,
+ "passagens": 5754,
  "promocoes": 326,
  "destinos": 184,
  "executiva": 1162,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1575,
+  "passagens": 1584,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -382,6 +382,32 @@
     "regiao": "america-do-norte"
    },
    {
+    "id": "2008590742-17964",
+    "origem": "Recife",
+    "origem_iata": "REC",
+    "destino": "Roma",
+    "destino_iata": "FCO",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-11T14:40:05Z",
+    "milhas": 63120,
+    "nivel": "muito bom",
+    "regiao": "europa"
+   },
+   {
+    "id": "2008590742-17963",
+    "origem": "Recife",
+    "origem_iata": "REC",
+    "destino": "Paris",
+    "destino_iata": "CDG",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-11T14:39:51Z",
+    "milhas": 63120,
+    "nivel": "muito bom",
+    "regiao": "europa"
+   },
+   {
     "id": "2008590742-17574",
     "origem": "Recife",
     "origem_iata": "REC",
@@ -395,19 +421,6 @@
     "regiao": "europa"
    },
    {
-    "id": "2008590742-17703",
-    "origem": "Curitiba",
-    "origem_iata": "CWB",
-    "destino": "Paris",
-    "destino_iata": "CDG",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-09T15:02:57Z",
-    "milhas": 65340,
-    "nivel": "muito bom",
-    "regiao": "europa"
-   },
-   {
     "id": "2008590742-17331",
     "origem": "Porto Alegre",
     "origem_iata": "POA",
@@ -417,19 +430,6 @@
     "programa": "LATAM Pass",
     "data": "2026-12-05T12:24:01Z",
     "milhas": 68880,
-    "nivel": "muito bom",
-    "regiao": "europa"
-   },
-   {
-    "id": "2008590742-17437",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Roma",
-    "destino_iata": "FCO",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-06T16:26:45Z",
-    "milhas": 69010,
     "nivel": "muito bom",
     "regiao": "europa"
    },
