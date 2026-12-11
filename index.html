@@ -49,7 +49,7 @@
 .sem-entrada #entrada{display:none}
 @media (prefers-reduced-motion:reduce){#entrada{display:none}}
 </style>
-<link rel="stylesheet" href="estilo.css?v=192">
+<link rel="stylesheet" href="estilo.css?v=193">
 </head>
 <body>
 <div id="entrada" aria-hidden="true"><div><img src="img/logo-entrada.webp" alt="" width="148" height="148" fetchpriority="high"></div></div>
@@ -369,6 +369,10 @@
       <div class="seg-tipo" id="passagens-tipo" role="group" aria-label="Mostrar">
         <button type="button" data-tipo="passagem" aria-pressed="true">Passagens <small></small></button>
         <button type="button" data-tipo="promocao" aria-pressed="false">Promoções de pontos <small></small></button>
+      </div>
+      <div class="vitrine" id="vitrine" hidden>
+        <div class="vitrine-topo"><p><span class="ao-vivo"></span><b>Melhores achados saindo do Brasil</b></p><small>Os melhores preços no ar agora, pelo Termômetro. Toque para ver o alerta completo.</small></div>
+        <div class="vitrine-trilho" id="vitrine-trilho" role="list"></div>
       </div>
       <details class="seats" id="seats">
         <summary><span>🔎</span><span><b>Buscar disponibilidade em milhas</b><small>Qualquer rota e data: veja em quais programas há assento em milhas, em cada cabine. Para assinantes.</small></span></summary>
@@ -1874,7 +1878,7 @@
 <script src="planilha.js?v=3"></script>
 <script src="navegacao.js?v=1"></script>
 <script src="programas-base.js?v=3"></script>
-<script src="app.js?v=165"></script>
+<script src="app.js?v=166"></script>
 <script src="interface.js?v=4"></script>
 <script src="funil.js?v=9"></script>
 <script src="conta.js?v=7" defer></script>

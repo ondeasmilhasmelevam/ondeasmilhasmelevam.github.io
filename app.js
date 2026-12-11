@@ -1101,15 +1101,16 @@
   const numeroMilhas = t => { const m = String(t || '').match(/([\d.]+)\s*(?:milhas|pontos|avios)/i); return m ? +m[1].replace(/\./g, '') : 0; };
   // Faixa da passagem: a melhor faixa cujo limite do programa cobre as milhas do trecho.
   function nivelPassagem(p) {
-    if (!termometro || !BR.has(p.origem_iata)) return '';
+    const doRobo = ['espetacular', 'muito bom', 'bom'].includes(p.nivel) ? p.nivel : ''; // régua do robô (nacionais e programas fora do Termômetro)
+    if (!termometro || !BR.has(p.origem_iata)) return doRobo;
     const regiao = termometro.regioes.find(r => r.aeroportos.includes(p.destino_iata));
     const faixas = regiao && regiao.cabines[ehExecutiva(p.cabine) ? 'exe' : 'eco'];
     const prog = programaTermo(p.programa), milhas = numeroMilhas(p.ida);
-    if (!faixas || !prog || !milhas) return '';
+    if (!faixas || !prog || !milhas) return doRobo;
     const comPrograma = termometro.niveis.filter(n => faixas[n] && faixas[n][prog]);
     const nivel = comPrograma.find(n => milhas <= faixas[n][prog]);
     if (nivel) return nivel;
-    return comPrograma.at(-1) === 'péssimo' ? 'péssimo' : '';
+    return comPrograma.at(-1) === 'péssimo' ? 'péssimo' : doRobo;
   }
   const fmtMil = n => (n >= 1000 && n % 1000 === 0 ? `${n / 1000} mil` : n.toLocaleString('pt-BR'));
   function mostrarTermometro() {
@@ -2681,6 +2682,44 @@
   }
   $('#seats-todas').addEventListener('change', desenharSeats);
 
+  // Vitrine: os melhores achados no ar saindo do Brasil (espetacular e muito bom), um por destino,
+  // ida e volta primeiro. Tocar leva ao alerta completo na lista (filtra a rota).
+  const milhasVitrine = t => {
+    const n = numeroMilhas(t); if (!n) return String(t || '').replace(/\s*\+\s*taxas/i, '');
+    return `${n.toLocaleString('pt-BR')} ${/avios/i.test(t) ? 'Avios' : /pontos/i.test(t) ? 'pontos' : 'milhas'}`;
+  };
+  function mostrarVitrine() {
+    const caixa = $('#vitrine'); if (!caixa) return;
+    const agora = Date.now(), ordem = { espetacular: 0, 'muito bom': 1 };
+    const boas = passagens.filter(p => !ehPromocao(p) && agora < venceEm(p) && BR.has(p.origem_iata))
+      .map(p => ({ p, nv: nivelPassagem(p) })).filter(x => x.nv in ordem)
+      .sort((a, b) => ordem[a.nv] - ordem[b.nv] || (!!b.p.volta - !!a.p.volta) || milhasDe(a.p) - milhasDe(b.p));
+    const vistos = new Set(), escolhidas = [];
+    for (const x of boas) {
+      const k = x.p.destino_iata; if (vistos.has(k)) continue;
+      vistos.add(k); escolhidas.push(x); if (escolhidas.length >= 8) break;
+    }
+    caixa.hidden = escolhidas.length < 3;
+    const SELO = { espetacular: ['nv-esp', '🔥 Espetacular'], 'muito bom': ['nv-top', 'Muito bom'] };
+    $('#vitrine-trilho').innerHTML = escolhidas.map(({ p, nv }) => `<button type="button" role="listitem" class="vit-cartao ${SELO[nv][0]}${ehExecutiva(p.cabine) ? ' exe' : ''}" data-vit-o="${esc(p.origem_iata)}" data-vit-d="${esc(p.destino_iata)}">
+        <span class="vit-selo">${SELO[nv][1]}</span>
+        <span class="vit-rota"><b>${esc(p.origem_iata)}</b><i aria-hidden="true">✈</i><b>${esc(p.destino_iata)}</b></span>
+        <span class="vit-cidades">${esc(String(p.origem || '').split(/[,(]/)[0].trim())} → ${esc(String(p.destino || '').split(/[,(]/)[0].trim())}</span>
+        <span class="vit-milhas">${esc(milhasVitrine(p.ida))}</span>
+        <span class="vit-info">${esc(p.programa || '')}${p.cabine ? ` · ${esc(p.cabine)}` : ''}</span>
+        <span class="vit-tag">${p.volta ? 'Ida e volta' : 'Só ida'}${ehNacional(p) ? ' · Nacional' : ''}</span>
+      </button>`).join('');
+  }
+  document.addEventListener('termometro-pronto', () => mostrarVitrine()); // o nível depende do Termômetro
+  $('#vitrine-trilho')?.addEventListener('click', e => {
+    const b = e.target.closest('[data-vit-o]'); if (!b) return;
+    Object.assign(filtroPassagem, { tipo: 'passagem', busca: b.dataset.vitO, destino: b.dataset.vitD, cidade: '', programa: '', mes: '', escopo: '', cabine: '', todas: false });
+    $('#passagens-busca').value = b.dataset.vitO; $('#passagens-destino').value = b.dataset.vitD;
+    $('#passagens-cidade').value = ''; $('#passagens-programa').value = ''; $('#passagens-mes').value = '';
+    ['#passagens-escopo', '#passagens-cabine'].forEach(id => $(id).querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(!x.dataset.escopo && !x.dataset.cabine))));
+    mostrarPassagens();
+    $('#lista-passagens').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
   async function desenharPassagens() {
     try {
       const r = await fetch('dados/alertas.json', { cache: 'no-store' });
@@ -2691,6 +2730,7 @@
       }
     } catch (e) { /* mantém os que já estavam na tela */ }
     mostrarPassagens();
+    mostrarVitrine();
     mostrarPromocoes();
     mostrarHoje();
     if (guias.length) mostrarGuias(); // contagem de passagens no ar por destino
