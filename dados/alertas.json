@@ -21580,7 +21580,7 @@
   "origem_iata": "FOR",
   "destino": "Paris",
   "destino_iata": "CDG",
-  "companhia": "Air France / Iberia",
+  "companhia": "Air France / GOL / Iberia",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "105.000 milhas + taxas",
@@ -21771,7 +21771,7 @@
   "companhia": "Azul",
   "cabine": "Econômica",
   "programa": "Azul Fidelidade",
-  "ida": "115.000 pontos + taxas",
+  "ida": "105.000 pontos + taxas",
   "volta": "",
   "link_nome": "Azul Fidelidade",
   "nivel": "muito bom",
@@ -21926,13 +21926,13 @@
   "origem_iata": "GRU",
   "destino": "Miami",
   "destino_iata": "MIA",
-  "companhia": "American / Avianca",
+  "companhia": "Avianca",
   "cabine": "Executiva",
   "programa": "Smiles",
-  "ida": "279.000 milhas + taxas",
+  "ida": "316.000 milhas + taxas",
   "volta": "173.200 milhas + taxas",
   "link_nome": "Smiles",
-  "nivel": "muito bom",
+  "nivel": "bom",
   "meses": [
    "2026-12"
   ]
@@ -21991,6 +21991,7 @@
   "link_nome": "Azul Fidelidade",
   "nivel": "bom",
   "meses": [
+   "2027-03",
    "2027-04",
    "2027-07",
    "2027-11"
