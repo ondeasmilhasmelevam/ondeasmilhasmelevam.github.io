@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-11T15:56:49.803882Z",
+ "atualizado": "2026-12-11T16:05:51.108689Z",
  "dias": 30,
  "passagens": 5755,
  "promocoes": 328,
  "destinos": 184,
- "executiva": 1158,
+ "executiva": 1159,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1568,
+  "passagens": 1564,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -967,15 +967,15 @@
     "regiao": "america-do-norte"
    },
    {
-    "id": "3964615418-2030",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
+    "id": "3964615418-2166",
+    "origem": "Recife",
+    "origem_iata": "REC",
     "destino": "Madri",
     "destino_iata": "MAD",
     "cabine": "Executiva",
-    "programa": "Avios Iberia",
-    "data": "2026-12-08T15:30:47Z",
-    "milhas": 50500,
+    "programa": "Iberia Club",
+    "data": "2026-12-11T16:00:15Z",
+    "milhas": 40500,
     "nivel": "muito bom",
     "regiao": "europa"
    },
@@ -1097,6 +1097,19 @@
     "regiao": "america-do-sul"
    },
    {
+    "id": "3964615418-2167",
+    "origem": "Madri",
+    "origem_iata": "MAD",
+    "destino": "Recife",
+    "destino_iata": "REC",
+    "cabine": "Executiva",
+    "programa": "Iberia Plus",
+    "data": "2026-12-11T16:00:54Z",
+    "milhas": 40500,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
     "id": "2361370250-7491",
     "origem": "Madrid",
     "origem_iata": "MAD",
@@ -1186,19 +1199,6 @@
     "milhas": 57500,
     "nivel": "",
     "regiao": "outros"
-   },
-   {
-    "id": "2361370250-7593",
-    "origem": "Manaus",
-    "origem_iata": "MAO",
-    "destino": "Cidade do Panamá",
-    "destino_iata": "PTY",
-    "cabine": "Executiva",
-    "programa": "Smiles",
-    "data": "2026-12-07T15:29:05Z",
-    "milhas": 63200,
-    "nivel": "",
-    "regiao": "caribe"
    }
   ]
  }
