@@ -21946,25 +21946,6 @@
   ]
  },
  {
-  "id": "seats-smiles-GRU-AEP-eco",
-  "data": "2026-11-28T06:33:26.710498Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "Avianca / GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "41.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "nivel": "bom",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-smiles-GRU-PUJ-eco",
   "data": "2026-11-28T00:50:48.716838Z",
   "fonte": "seats.aero",
