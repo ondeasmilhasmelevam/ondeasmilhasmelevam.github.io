@@ -21912,25 +21912,6 @@
   ]
  },
  {
-  "id": "seats-smiles-CNF-EZE-eco",
-  "data": "2026-12-03T01:23:34.003199Z",
-  "fonte": "seats.aero",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "Air Canada / Avianca / GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "39.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "nivel": "bom",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "1290836068-8180",
   "data": "2026-12-02T18:38:40Z",
   "tipo": "promocao",
