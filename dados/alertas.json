@@ -1,5 +1,24 @@
 [
  {
+  "id": "2008590742-17951",
+  "data": "2026-12-11T13:49:41Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "Vitória",
+  "destino_iata": "VIX",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "20.300 milhas + Taxas",
+  "volta": "23.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "3761373661-11701",
   "data": "2026-12-11T13:34:19Z",
   "origem": "Aracaju",
@@ -1772,9 +1791,7 @@
   "nivel": "bom",
   "meses": [
    "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03"
+   "2027-01"
   ]
  },
  {
