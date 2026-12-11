@@ -1,5 +1,167 @@
 [
  {
+  "id": "3761373661-11731",
+  "data": "2026-12-11T19:07:28Z",
+  "origem": "Foz do Iguaçu",
+  "origem_iata": "IGU",
+  "destino": "Campo Grande",
+  "destino_iata": "CGR",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "20.800 milhas + Taxas",
+  "volta": "20.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2361370250-7808",
+  "data": "2026-12-11T19:06:29Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Cairo",
+  "destino_iata": "CAI",
+  "companhia": "Royal Air Maroc",
+  "cabine": "Executiva",
+  "programa": "AAdvantage",
+  "ida": "90.000 milhas + R$ 227,08",
+  "volta": "90.000 milhas + R$ 413,80",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2008590742-18009",
+  "data": "2026-12-11T19:04:33Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Buenos Aires",
+  "destino_iata": "AEP",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "43.000 milhas + Taxas",
+  "volta": "43.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2008590742-18008",
+  "data": "2026-12-11T19:04:27Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Santiago",
+  "destino_iata": "SCL",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "43.200 milhas + Taxas",
+  "volta": "43.200 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11730",
+  "data": "2026-12-11T19:04:24Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "21.600 milhas + Taxas",
+  "volta": "21.600 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-06",
+   "2027-08"
+  ]
+ },
+ {
+  "id": "3964615418-2175",
+  "data": "2026-12-11T19:01:12Z",
+  "origem": "Cairo",
+  "origem_iata": "CAI",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Royal Air Maroc (conexão em Casablanca CMN)",
+  "cabine": "Executiva",
+  "programa": "Finnair Plus",
+  "ida": "50.500 pontos + taxas",
+  "volta": "",
+  "link_nome": "Finnair Plus",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-05",
+   "2027-06",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "3964615418-2174",
+  "data": "2026-12-11T19:00:33Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Cairo",
+  "destino_iata": "CAI",
+  "companhia": "Royal Air Maroc (conexão em Casablanca CMN)",
+  "cabine": "Executiva",
+  "programa": "Finnair Plus",
+  "ida": "50.500 pontos Avios + taxas",
+  "volta": "",
+  "link_nome": "Finnair Plus",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-06",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "3761373661-11729",
   "data": "2026-12-11T18:44:27Z",
   "origem": "Natal",
@@ -19189,30 +19351,6 @@
   "link_nome": "LATAM Pass",
   "meses": [
    "2027-02"
-  ]
- },
- {
-  "id": "2008590742-17639",
-  "data": "2026-12-08T18:58:36Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "São Francisco",
-  "destino_iata": "SFO",
-  "companhia": "American Airlines",
-  "cabine": "Econômica",
-  "programa": "AAdvantage",
-  "ida": "A partir de 18.000 milhas",
-  "volta": "A partir de 18.000 milhas",
-  "link_nome": "AAdvantage",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
   ]
  },
  {
