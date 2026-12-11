@@ -1,5 +1,22 @@
 [
  {
+  "id": "3964615418-2172",
+  "data": "2026-12-11T18:00:14Z",
+  "origem": "Santiago",
+  "origem_iata": "SCL",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Turkish Airlines",
+  "cabine": "Executiva",
+  "programa": "Azul Fidelidade",
+  "ida": "71.000 pontos + R$ 143,36 taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "2008590742-18001",
   "data": "2026-12-11T17:50:50Z",
   "origem": "Curitiba",
@@ -4515,24 +4532,6 @@
   ]
  },
  {
-  "id": "2008590742-17911",
-  "data": "2026-12-10T19:15:53Z",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "GOL + parceira",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "29.900 milhas + Taxas",
-  "volta": "20.800 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "3964615418-2125",
   "data": "2026-12-10T19:15:53Z",
   "origem": "Miami",
@@ -4551,6 +4550,24 @@
    "2027-04",
    "2027-05",
    "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17911",
+  "data": "2026-12-10T19:15:53Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "GOL + parceira",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "29.900 milhas + Taxas",
+  "volta": "20.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
   ]
  },
  {
@@ -19134,29 +19151,6 @@
    "2027-10",
    "2027-11"
   ]
- },
- {
-  "id": "1290836068-8286",
-  "data": "2026-12-08T17:57:22Z",
-  "tipo": "promocao",
-  "titulo": "LATAM: PASSAGENS NACIONAIS A PARTIR DE 4.152 MILHAS + TAXAS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "LATAM oferece passagens aéreas nacionais a partir de 4.152 milhas + taxas por trecho. Os trechos disponíveis incluem São Paulo a Florianópolis, Belo Horizonte a Porto Alegre, Rio de Janeiro a Palmas, São Paulo a Belém. Promoção válida apenas para compras no site da LATAM.",
-  "detalhes": [
-   "passagens nacionais a partir de 4.152 milhas + taxas por trecho",
-   "promoção válida apenas para compras realizadas no site da LATAM",
-   "São Paulo (GRU) x Florianópolis (FLN) a partir de 4.152 milhas o trecho",
-   "Belo Horizonte (CNF) x Porto Alegre (POA) a partir de 6.815 milhas o trecho",
-   "Rio de Janeiro (GIG) x Palmas (PMW) a partir de 7.789 milhas o trecho",
-   "São Paulo (GRU) x Belém (BEL) a partir de 8.911 milhas o trecho"
-  ],
-  "parceiros": "LATAM",
-  "validade": "",
-  "links": [
-   "https://passageirodeprimeira.com/de-malas-prontas-latam-passagens-nacionais-a-partir-4-152-milhas-taxas/"
-  ],
-  "ate": ""
  },
  {
   "id": "1290836068-8278",

@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-11T17:51:22.671928Z",
+ "atualizado": "2026-12-11T18:00:33.014558Z",
  "dias": 30,
- "passagens": 5755,
+ "passagens": 5753,
  "promocoes": 326,
  "destinos": 183,
- "executiva": 1162,
+ "executiva": 1163,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1584,
+  "passagens": 1580,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -629,19 +629,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11123",
-    "origem": "Porto Alegre",
-    "origem_iata": "POA",
-    "destino": "Santo Ângelo",
-    "destino_iata": "GEL",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-04T17:52:16Z",
-    "milhas": 5000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
     "id": "3761373661-11173",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -666,6 +653,19 @@
     "milhas": 5000,
     "nivel": "",
     "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11487",
+    "origem": "Porto Alegre",
+    "origem_iata": "POA",
+    "destino": "Santo Ângelo",
+    "destino_iata": "GEL",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-09T14:39:55Z",
+    "milhas": 5000,
+    "nivel": "",
+    "regiao": "outros"
    },
    {
     "id": "seats-azul-CWB-POA-eco",
@@ -980,19 +980,6 @@
     "regiao": "europa"
    },
    {
-    "id": "2361370250-7478",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Milão",
-    "destino_iata": "MXP",
-    "cabine": "Executiva",
-    "programa": "SUMA",
-    "data": "2026-12-04T17:58:22Z",
-    "milhas": 58000,
-    "nivel": "muito bom",
-    "regiao": "europa"
-   },
-   {
     "id": "2361370250-7490",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -1199,6 +1186,19 @@
     "milhas": 57500,
     "nivel": "",
     "regiao": "outros"
+   },
+   {
+    "id": "2361370250-7593",
+    "origem": "Manaus",
+    "origem_iata": "MAO",
+    "destino": "Cidade do Panamá",
+    "destino_iata": "PTY",
+    "cabine": "Executiva",
+    "programa": "Smiles",
+    "data": "2026-12-07T15:29:05Z",
+    "milhas": 63200,
+    "nivel": "",
+    "regiao": "caribe"
    }
   ]
  }
