@@ -19201,61 +19201,6 @@
   ]
  },
  {
-  "id": "2008590742-17594",
-  "data": "2026-12-08T14:32:03Z",
-  "origem": "São Luís",
-  "origem_iata": "SLZ",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "46.800 milhas + Taxas",
-  "volta": "46.800 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "2008590742-17593",
-  "data": "2026-12-08T14:31:56Z",
-  "origem": "São Luís",
-  "origem_iata": "SLZ",
-  "destino": "Santiago",
-  "destino_iata": "SCL",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "48.000 milhas + Taxas",
-  "volta": "48.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02"
-  ]
- },
- {
-  "id": "2008590742-17592",
-  "data": "2026-12-08T14:31:54Z",
-  "origem": "São Luís",
-  "origem_iata": "SLZ",
-  "destino": "Santa Cruz de La Sierra",
-  "destino_iata": "VVI",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "51.000 milhas + Taxas",
-  "volta": "51.500 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
   "id": "seats-smiles-GRU-PTY-eco",
   "data": "2026-12-08T05:23:08.383597Z",
   "fonte": "seats.aero",
