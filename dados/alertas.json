@@ -1,5 +1,30 @@
 [
  {
+  "id": "1290836068-8337",
+  "data": "2026-12-11T18:34:37Z",
+  "tipo": "promocao",
+  "titulo": "LATAM: PASSAGENS NACIONAIS A PARTIR DE 4.602 MILHAS + TAXAS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "LATAM oferece passagens aéreas nacionais a partir de 4.602 milhas + taxas por trecho nesta sexta-feira. Os trechos disponíveis incluem Brasília a Ribeirão Preto, São Paulo a Florianópolis, São Paulo a Salvador e Porto Alegre a Rio de Janeiro. As passagens podem ser compradas diretamente no site da LATAM.",
+  "detalhes": [
+   "valor mínimo de milhas por trecho",
+   "taxas adicionais",
+   "compra no site da LATAM",
+   "filtrar por milhas",
+   "Brasília (BSB) x Ribeirão Preto (RAO) a partir de 4.602 milhas o trecho",
+   "São Paulo (CGH) x Florianópolis (FLN) a partir de 5.552 milhas o trecho",
+   "São Paulo (GRU) x Salvador (SSA) a partir de 7.465 milhas o trecho",
+   "Porto Alegre (POA) x Rio de Janeiro (GIG) a partir de 8.737 milhas o trecho"
+  ],
+  "parceiros": "LATAM",
+  "validade": "",
+  "links": [
+   "https://passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-4-602-milhas-taxas/"
+  ],
+  "ate": ""
+ },
+ {
   "id": "2008590742-18007",
   "data": "2026-12-11T18:25:38Z",
   "origem": "Maceió",
@@ -19266,50 +19291,6 @@
    "2027-01",
    "2027-02",
    "2027-03"
-  ]
- },
- {
-  "id": "2361370250-7677",
-  "data": "2026-12-08T18:39:42Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Lisboa",
-  "destino_iata": "LIS",
-  "companhia": "TAP",
-  "cabine": "Executiva",
-  "programa": "TAP Miles&Go",
-  "ida": "135.000 milhas + R$ 211",
-  "volta": "135.000 milhas + R$ 456",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "2008590742-17634",
-  "data": "2026-12-08T18:34:33Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Curaçao",
-  "destino_iata": "CUR",
-  "companhia": "Avianca",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "A partir de 33.400 milhas",
-  "volta": "A partir de 33.400 milhas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
   ]
  },
  {
