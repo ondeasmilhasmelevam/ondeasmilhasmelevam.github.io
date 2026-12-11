@@ -1,5 +1,66 @@
 [
  {
+  "id": "2361370250-7809",
+  "data": "2026-12-11T20:02:06Z",
+  "origem": "Vancouver",
+  "origem_iata": "YVR",
+  "destino": "Sydney",
+  "destino_iata": "SYD",
+  "companhia": "Qantas",
+  "cabine": "Executiva",
+  "programa": "AAdvantage",
+  "ida": "80.000 milhas + R$ 398,71",
+  "volta": "",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "3964615418-2178",
+  "data": "2026-12-11T20:00:28Z",
+  "origem": "Vancouver",
+  "origem_iata": "YVR",
+  "destino": "Sydney",
+  "destino_iata": "SYD",
+  "companhia": "Qantas Airways",
+  "cabine": "Executiva",
+  "programa": "AAdvantage",
+  "ida": "80.000 pontos + R$ 398,71 taxas",
+  "volta": "",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "2008590742-18012",
+  "data": "2026-12-11T19:59:16Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Nova York",
+  "destino_iata": "JFK",
+  "companhia": "American Airlines",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "64.200 milhas + Taxas",
+  "volta": "68.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "2008590742-18011",
   "data": "2026-12-11T19:09:13Z",
   "origem": "Foz do Iguaçu",
@@ -18193,168 +18254,6 @@
   "meses": [
    "2026-12",
    "2027-01"
-  ]
- },
- {
-  "id": "2008590742-17649",
-  "data": "2026-12-08T20:04:19Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Santa Cruz de la Sierra",
-  "destino_iata": "VVI",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "30.500 milhas + Taxas",
-  "volta": "33.500 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2361370250-7678",
-  "data": "2026-12-08T20:03:50Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Dubai",
-  "destino_iata": "DXB",
-  "companhia": "Emirates",
-  "cabine": "Executiva",
-  "programa": "Azul pelo Mundo",
-  "ida": "880.000 milhas + R$ 71,34",
-  "volta": "880.000 milhas + R$ 209,31",
-  "link_nome": "Azul pelo Mundo",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2008590742-17648",
-  "data": "2026-12-08T20:01:12Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Cidade do Panamá",
-  "destino_iata": "PTY",
-  "companhia": "Copa Airlines",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "27.600 milhas + Taxas",
-  "volta": "27.600 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
-  "id": "3761373661-11430",
-  "data": "2026-12-08T19:58:45Z",
-  "origem": "Aracaju",
-  "origem_iata": "AJU",
-  "destino": "Vitória",
-  "destino_iata": "VIX",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "16.340 milhas + Taxas",
-  "volta": "16.340 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "3761373661-11429",
-  "data": "2026-12-08T19:58:30Z",
-  "origem": "Maceió",
-  "origem_iata": "MCZ",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "8.680 milhas + Taxas",
-  "volta": "8.680 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11428",
-  "data": "2026-12-08T19:57:07Z",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "14.630 milhas + Taxas",
-  "volta": "14.630 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-10"
-  ]
- },
- {
-  "id": "3761373661-11427",
-  "data": "2026-12-08T19:56:40Z",
-  "origem": "São Paulo",
-  "origem_iata": "SAO",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "5.000 milhas + Taxas",
-  "volta": "5.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "3761373661-11426",
-  "data": "2026-12-08T19:56:28Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "11.240 milhas + Taxas",
-  "volta": "11.240 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-09",
-   "2027-10"
   ]
  },
  {

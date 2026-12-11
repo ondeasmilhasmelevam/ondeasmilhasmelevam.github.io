@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-11T19:56:00.140131Z",
+ "atualizado": "2026-12-11T20:05:08.885347Z",
  "dias": 30,
- "passagens": 5743,
+ "passagens": 5746,
  "promocoes": 321,
  "destinos": 183,
- "executiva": 1164,
+ "executiva": 1166,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1572,
+  "passagens": 1574,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -1188,17 +1188,17 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2361370250-7488",
-    "origem": "Nova York",
-    "origem_iata": "JFK",
-    "destino": "Helsinque",
-    "destino_iata": "HEL",
+    "id": "2361370250-7593",
+    "origem": "Manaus",
+    "origem_iata": "MAO",
+    "destino": "Cidade do Panamá",
+    "destino_iata": "PTY",
     "cabine": "Executiva",
-    "programa": "AAdvantage",
-    "data": "2026-12-04T20:03:18Z",
-    "milhas": 57500,
+    "programa": "Smiles",
+    "data": "2026-12-07T15:29:05Z",
+    "milhas": 63200,
     "nivel": "",
-    "regiao": "outros"
+    "regiao": "caribe"
    }
   ]
  }
