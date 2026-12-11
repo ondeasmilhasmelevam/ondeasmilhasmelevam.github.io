@@ -2693,7 +2693,7 @@
     const agora = Date.now(), ordem = { espetacular: 0, 'muito bom': 1 };
     const boas = passagens.filter(p => !ehPromocao(p) && agora < venceEm(p) && BR.has(p.origem_iata))
       .map(p => ({ p, nv: nivelPassagem(p) })).filter(x => x.nv in ordem)
-      .sort((a, b) => ordem[a.nv] - ordem[b.nv] || (!!b.p.volta - !!a.p.volta) || milhasDe(a.p) - milhasDe(b.p));
+      .sort((a, b) => ordem[a.nv] - ordem[b.nv] || (Date.parse(b.p.data) || 0) - (Date.parse(a.p.data) || 0) || (!!b.p.volta - !!a.p.volta) || milhasDe(a.p) - milhasDe(b.p)); // mesmo nível: o mais novo primeiro
     const vistos = new Set(), escolhidas = [];
     for (const x of boas) {
       const k = x.p.destino_iata; if (vistos.has(k)) continue;
@@ -2702,7 +2702,7 @@
     caixa.hidden = escolhidas.length < 3;
     const SELO = { espetacular: ['nv-esp', '🔥 Espetacular'], 'muito bom': ['nv-top', 'Muito bom'] };
     $('#vitrine-trilho').innerHTML = escolhidas.map(({ p, nv }) => `<button type="button" role="listitem" class="vit-cartao ${SELO[nv][0]}${ehExecutiva(p.cabine) ? ' exe' : ''}" data-vit-o="${esc(p.origem_iata)}" data-vit-d="${esc(p.destino_iata)}">
-        <span class="vit-selo">${SELO[nv][1]}</span>
+        <span class="vit-selo"><span>${SELO[nv][1]}</span><time datetime="${esc(p.data)}">${haQuanto(agora - new Date(p.data)).replace(' dias', ' d')}</time></span>
         <span class="vit-rota"><b>${esc(p.origem_iata)}</b><i aria-hidden="true">✈</i><b>${esc(p.destino_iata)}</b></span>
         <span class="vit-cidades">${esc(String(p.origem || '').split(/[,(]/)[0].trim())} → ${esc(String(p.destino || '').split(/[,(]/)[0].trim())}</span>
         <span class="vit-milhas">${esc(milhasVitrine(p.ida))}</span>
