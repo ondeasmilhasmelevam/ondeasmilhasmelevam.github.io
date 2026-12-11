@@ -1,5 +1,23 @@
 [
  {
+  "id": "2008590742-17992",
+  "data": "2026-12-11T17:40:36Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Cartagena",
+  "destino_iata": "CTG",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "62.469 milhas + R$ 171,55",
+  "volta": "63.062 milhas + R$ 365,47",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "2008590742-17990",
   "data": "2026-12-11T17:08:55Z",
   "origem": "Cuiabá",
@@ -10793,7 +10811,7 @@
   "parceiros": "",
   "validade": "reservas até 20/12/2026 e hospedagens até 22/01/2027",
   "links": [
-   "https://all.accor.com/a/pt-br/offers/50m-loyalty-reward-points.html"
+   "https://link.dia23.com.br/r/K9ifqaN"
   ],
   "ate": "2026-12-20T23:59:59-03:00"
  },
@@ -18912,7 +18930,7 @@
   "parceiros": "ALL Accor",
   "validade": "até 22/01/2027",
   "links": [
-   "https://all.accor.com/a/pt-br/offers/50m-loyalty-reward-points.html"
+   "https://link.dia23.com.br/r/K9ifqaN"
   ],
   "ate": "2027-01-22T23:59:59-03:00"
  },
