@@ -1,5 +1,22 @@
 [
  {
+  "id": "3761373661-11740",
+  "data": "2026-12-11T22:47:07Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "São Luís",
+  "destino_iata": "SLZ",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "23.300 milhas + Taxas",
+  "volta": "27.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "2008590742-18023",
   "data": "2026-12-11T22:37:39Z",
   "origem": "Salvador",
@@ -4654,25 +4671,6 @@
   "origem_iata": "CWB",
   "destino": "São Paulo",
   "destino_iata": "CGH",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "5.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "nivel": "bom",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "seats-azul-CWB-POA-eco",
-  "data": "2026-12-11T01:46:18.482052Z",
-  "fonte": "seats.aero",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
   "companhia": "Azul Fidelidade",
   "cabine": "Econômica",
   "programa": "Azul Fidelidade",
@@ -18268,28 +18266,6 @@
   ]
  },
  {
-  "id": "2008590742-17666",
-  "data": "2026-12-08T22:50:45Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "39.500 milhas + Taxas",
-  "volta": "39.500 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08"
-  ]
- },
- {
   "id": "1290836068-8278",
   "data": "2026-12-08T15:11:52Z",
   "tipo": "promocao",
@@ -18370,8 +18346,7 @@
   "link_nome": "Iberia Plus",
   "nivel": "bom",
   "meses": [
-   "2027-03",
-   "2027-11"
+   "2027-03"
   ]
  },
  {
