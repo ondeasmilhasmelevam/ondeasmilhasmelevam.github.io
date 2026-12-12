@@ -1,5 +1,132 @@
 [
  {
+  "id": "robo-BOG-FRA-lufthansa-business",
+  "data": "2026-12-12T00:16:01.737642Z",
+  "fonte": "robo-alertas",
+  "origem": "Bogotá",
+  "origem_iata": "BOG",
+  "destino": "Frankfurt",
+  "destino_iata": "FRA",
+  "companhia": "Lufthansa",
+  "cabine": "Executiva",
+  "programa": "Miles & More",
+  "ida": "43.871 milhas + taxas",
+  "volta": "59.308 milhas + taxas",
+  "link_nome": "Miles & More",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "robo-BOG-FRA-aeroplan-business",
+  "data": "2026-12-12T00:16:01.737642Z",
+  "fonte": "robo-alertas",
+  "origem": "Bogotá",
+  "origem_iata": "BOG",
+  "destino": "Frankfurt",
+  "destino_iata": "FRA",
+  "companhia": "Air Canada",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "80.000 milhas + taxas",
+  "volta": "80.000 milhas + taxas",
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "robo-LIM-MAD-iberia-business",
+  "data": "2026-12-12T00:16:01.737642Z",
+  "fonte": "robo-alertas",
+  "origem": "Lima",
+  "origem_iata": "LIM",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "Iberia",
+  "cabine": "Executiva",
+  "programa": "Avios",
+  "ida": "50.500 Avios + taxas",
+  "volta": "50.500 Avios + taxas",
+  "link_nome": "Avios",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "robo-GRU-MXP-flyingblue-business",
+  "data": "2026-12-12T00:16:01.737642Z",
+  "fonte": "robo-alertas",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Milão",
+  "destino_iata": "MXP",
+  "companhia": "Air France/KLM",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 milhas + taxas",
+  "volta": "63.750 milhas + taxas",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "robo-SCL-LHR-british-economy",
+  "data": "2026-12-12T00:16:01.737642Z",
+  "fonte": "robo-alertas",
+  "origem": "Santiago",
+  "origem_iata": "SCL",
+  "destino": "Londres",
+  "destino_iata": "LHR",
+  "companhia": "British Airways",
+  "cabine": "Econômica",
+  "programa": "Executive Club",
+  "ida": "30.500 Avios + taxas",
+  "volta": "",
+  "link_nome": "Executive Club",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "1290836068-8339",
   "data": "2026-12-11T23:54:20Z",
   "tipo": "promocao",
@@ -6286,24 +6413,6 @@
   ]
  },
  {
-  "id": "2008590742-17911",
-  "data": "2026-12-10T19:15:53Z",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "GOL + parceira",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "29.900 milhas + Taxas",
-  "volta": "20.800 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "3964615418-2125",
   "data": "2026-12-10T19:15:53Z",
   "origem": "Miami",
@@ -6322,6 +6431,24 @@
    "2027-04",
    "2027-05",
    "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17911",
+  "data": "2026-12-10T19:15:53Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "GOL + parceira",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "29.900 milhas + Taxas",
+  "volta": "20.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
   ]
  },
  {
@@ -12838,6 +12965,7 @@
   "link_nome": "Executive Club",
   "meses": [
    "2026-12",
+   "2027-04",
    "2027-11"
   ]
  },
@@ -18801,32 +18929,6 @@
   "meses": [
    "2027-01",
    "2027-06"
-  ]
- },
- {
-  "id": "robo-BOG-BCN-smiles-business",
-  "data": "2026-12-09T00:16:35.022619Z",
-  "fonte": "robo-alertas",
-  "origem": "Bogotá",
-  "origem_iata": "BOG",
-  "destino": "Barcelona",
-  "destino_iata": "BCN",
-  "companhia": "GOL",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "366.000 milhas + taxas",
-  "volta": "493.000 milhas + taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
   ]
  },
  {
