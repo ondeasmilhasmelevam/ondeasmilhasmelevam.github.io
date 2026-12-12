@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T23:18:13.647358Z",
+ "atualizado": "2026-12-12T23:25:39.675660Z",
  "dias": 30,
  "passagens": 6122,
  "promocoes": 316,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2111,
+  "passagens": 2103,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -928,17 +928,17 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11167",
-    "origem": "Aracaju",
-    "origem_iata": "AJU",
-    "destino": "Recife",
-    "destino_iata": "REC",
+    "id": "3761373661-11283",
+    "origem": "Belém",
+    "origem_iata": "BEL",
+    "destino": "Marabá",
+    "destino_iata": "MAB",
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
-    "data": "2026-12-05T23:25:16Z",
+    "data": "2026-12-07T16:06:08Z",
     "milhas": 8000,
     "nivel": "",
-    "regiao": "brasil"
+    "regiao": "outros"
    },
    {
     "id": "2361370250-7752",
