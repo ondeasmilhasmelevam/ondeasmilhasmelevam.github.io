@@ -21596,44 +21596,6 @@
   ]
  },
  {
-  "id": "2008590742-17754",
-  "data": "2026-12-09T20:47:35Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Fort Lauderdale",
-  "destino_iata": "FLL",
-  "companhia": "Avianca",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "43.800 milhas Smiles + Taxas",
-  "volta": "43.800 milhas Smiles + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "2008590742-17753",
-  "data": "2026-12-09T20:46:30Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Aruba",
-  "destino_iata": "AUA",
-  "companhia": "Copa Airlines",
-  "cabine": "Econômica",
-  "programa": "Azul pelo Mundo",
-  "ida": "71.500 milhas",
-  "volta": "71.500 milhas",
-  "link_nome": "Azul pelo Mundo",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "1290836068-8296",
   "data": "2026-12-09T16:20:32Z",
   "tipo": "promocao",
