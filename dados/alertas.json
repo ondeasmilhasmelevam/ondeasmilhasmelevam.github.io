@@ -1,5 +1,26 @@
 [
  {
+  "id": "3761373661-11775",
+  "data": "2026-12-12T19:52:13Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "A partir de 12.000 milhas",
+  "volta": "A partir de 12.000 milhas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "3761373661-11774",
   "data": "2026-12-12T19:43:05Z",
   "origem": "Fortaleza",
