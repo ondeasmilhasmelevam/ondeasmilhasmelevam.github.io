@@ -3168,3 +3168,23 @@ details.menu-grupo[open]>summary::after{transform:rotate(45deg)}
   .cort-colunas:not(.uma) .painel-lista,.cort-colunas:not(.uma) .painel-lista.curta{max-height:min(72vh,720px);margin-bottom:0}
   .cort-colunas:not(.uma) .painel-campo{flex-basis:140px}
 }
+/* Promoções: card enxuto (o que importa em até 3 linhas, detalhes em "Como funciona") */
+.promo-banner{min-height:146px;grid-template-rows:auto 1fr}
+.pb-ate.pb-hoje{padding:4px 9px;border-radius:999px;background:#ff5a4e;color:#fff;letter-spacing:.06em}
+.promo-corpo{gap:10px}
+.promo-fatos{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.promo-fatos li{display:grid;grid-template-columns:5.6em 1fr;gap:8px;align-items:baseline;font-size:13.5px;line-height:1.4}
+.promo-fatos span{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--ash-dim)}
+.promo-fatos b{font-weight:700;color:var(--rice)}
+.promo-fatos li.hist b{font-weight:600;color:var(--ash)}
+.promo-fatos li.hist.boa b{color:var(--verde)}
+.promo-pe{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:2px}
+.promo-pe small{font-size:11.5px;color:var(--ash-dim);white-space:nowrap}
+.promo-pe .cta{flex:0 0 auto}
+.promo-fatos li.milheiro b{color:var(--ouro);font-size:14.5px}
+.promo-fatos li.milheiro.ref b{color:var(--rice);font-size:13.5px}
+.promo-planos{margin:10px 0 4px;padding:10px 12px;border:1px solid rgba(226,180,88,.35);border-radius:12px;background:rgba(226,180,88,.06)}
+.promo-planos p{margin:0 0 6px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ash-dim)}
+.promo-planos dl{margin:0;display:grid;gap:4px}
+.promo-planos dl div{display:flex;justify-content:space-between;gap:10px;font-size:13.5px}
+.promo-planos dt{color:var(--ash)}.promo-planos dd{margin:0;font-weight:800;color:var(--ouro);font-variant-numeric:tabular-nums}

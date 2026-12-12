@@ -2045,7 +2045,7 @@
   ];
   const OUTROS_PROMO = ['Outros', null, '#5b6478'];
   const TIPOS_PROMO = [
-    ['Transferência', /TRANSFER|TRANSFIRA/], ['Compra de pontos', /COMPRA DE (MILHAS|PONTOS)|COMPRE (MILHAS|PONTOS)/], ['Cashback', /CASHBACK/],
+    ['Transferência', /TRANSFER|TRANSFIRA|TROQUE PONTOS|TROCA DE PONTOS|RESGATE PONTOS/], ['Compra de pontos', /COMPRA DE (MILHAS|PONTOS)|COMPRE (MILHAS|PONTOS)/], ['Cashback', /CASHBACK/],
     ['Clubes', /CLUBE|ASSINATURA|ASSINE|ADESAO/], ['Compra bonificada', /POR REAL|PONTOS POR R|GANHE ATE|SOLICITAR CARTAO/],
     ['Passagens', /VOOS?\b|PASSAGE|POR TRECHO|CLASSE EXECUTIVA|A PARTIR DE [\d.]+ ?(MIL|MILHAS|PONTOS|AVIOS)/], ['Desconto', /DESCONTO|% OFF/]
   ];
@@ -2098,7 +2098,7 @@
     const o = ofertaPromo(p.titulo);
     const quem = (p.parceiros || '').split(/,\s*/).slice(0, 2).join(' e ');
     return `<div class="promo-banner" aria-hidden="true">
-        <div class="pb-topo"><span class="promo-tipo">${esc(tipoPromo(p))}</span>${temData ? `<span class="pb-ate">até ${esc(diaBR(Date.parse(p.ate)))}</span>` : ''}</div>
+        <div class="pb-topo"><span class="promo-tipo">${esc(tipoPromo(p))}</span>${ultimoDia(p, Date.now()) ? '<span class="pb-ate pb-hoje">Termina hoje</span>' : temData ? `<span class="pb-ate">até ${esc(diaBR(Date.parse(p.ate)).slice(0, 5))}</span>` : ''}</div>
         <div class="pb-meio">
           <span class="pb-ticket">${logoPromo(p, prog)}</span>
           <span class="pb-oferta">
@@ -2106,8 +2106,51 @@
             ${o ? `${o.pre ? `<i>${esc(o.pre)}</i>` : ''}<strong>${esc(o.num)}</strong>${o.legenda ? `<em>${esc(o.legenda)}</em>` : ''}` : `<strong class="pb-texto">${esc(tipoPromo(p) === 'Outras' ? 'Promoção' : tipoPromo(p))}</strong>`}
           </span>
         </div>
-        <div class="pb-pe"><span>Onde as Milhas Me Levam</span><span>alerta de ${esc(diaBR(Date.parse(p.data)).slice(0, 5))}</span></div>
       </div>`;
+  }
+  // Fontes que nunca aparecem no site (nem como link de "Ver promoção").
+  // Quando o único link era de uma fonte proibida, o botão leva ao site oficial do programa.
+  const SITE_PROGRAMA = { 'LATAM Pass': 'https://latampass.latam.com/pt_br/', 'Smiles': 'https://www.smiles.com.br/', 'Azul': 'https://www.voeazul.com.br/br/pt/programa-fidelidade',
+    'Livelo': 'https://www.livelo.com.br/', 'Esfera': 'https://www.esfera.com.vc/', 'TAP': 'https://www.flytap.com/pt-br/miles-and-go', 'ALL Accor': 'https://all.accor.com/' };
+  const FONTES_PROIBIDAS = /passageirodeprimeira|vaidemilhas|vmm\.|avdm|mundoultra/i;
+  // O que importa de cada promoção em até 3 linhas curtas: o preço do milheiro, o valor em milhas
+  // ou reais quando é passagem, e como ela se compara com as que já passaram.
+  function fatosPromo(p, prog) {
+    const texto = [p.titulo, p.resumo, ...(p.detalhes || [])].join(' · ');
+    const fatos = [];
+    // Milheiro: o menor que o anúncio informa (ex.: mensal R$ 25,70, anual à vista R$ 23,10 → a partir de R$ 23,10).
+    const valorBR = v => Number(v.replace(/\./g, '').replace(',', '.'));
+    const mils = [...texto.matchAll(/milheiro[^\d·]{0,30}R\$\s?(\d{1,3}(?:\.\d{3})*(?:,\d{2})?)/gi)].map(m => m[1]).filter(v => valorBR(v) > 0);
+    const mil = mils.length ? [null, mils.reduce((a, b) => (valorBR(b) < valorBR(a) ? b : a))] : null;
+    const tipo = tipoPromo(p);
+    if (mil) fatos.push(`<li class="milheiro"><span>Milheiro</span><b>a partir de R$ ${esc(/,/.test(mil[1]) ? mil[1] : `${mil[1]},00`)}</b></li>`);
+    else if (/Transfer|Compra de pontos/.test(tipo) || (tipo === 'Clubes' && /CLUB/.test(norm(`${p.titulo} ${p.resumo || ''}`)) && !/SAM.?S|CARTAO|CARTOES|ANUIDADE/.test(norm(p.titulo)))) {
+      // Sem milheiro no anúncio: mostra a referência de preço bom do programa que recebe (precos.js), nunca uma conta estimada.
+      const bom = (window.PRECO_MILHAS || []).find(x => x.nome === ({ Azul: 'Azul Fidelidade', TAP: 'TAP Miles&Go' }[prog] || prog));
+      if (bom) fatos.push(`<li class="milheiro ref"><span>Preço bom</span><b>milheiro ${esc(prog)} ${esc(/ou menos/.test(bom.preco) ? `até ${bom.preco.replace(/\s*ou menos/, '')}` : bom.preco)}</b></li>`);
+    }
+    if (tipo === 'Passagens') {
+      const milhas = /(?:a partir de|por)\s+([\d.]+)\s*(mil)?\s*milhas/i.exec(texto);
+      const o = ofertaPromo(p.titulo) || {};
+      // Só quando o banner mostra o preço em reais: aí o valor em milhas é a outra forma de emitir a mesma passagem.
+      if (milhas && /R\$/.test(p.titulo) && !String(o.num || '').includes(milhas[1])) fatos.push(`<li><span>Em milhas</span><b>a partir de ${esc(milhas[2] ? `${milhas[1]} mil` : milhas[1])}</b></li>`);
+      const per = /per[íi]odos? de viagem:?\s*([^·]+)/i.exec(texto) || /viagens? (entre [^.·]+)/i.exec(texto);
+      // Período só quando faz sentido (a fonte às vezes troca o ano: fim antes do começo).
+      const datasPer = per ? [...per[1].matchAll(/(\d{2})\/(\d{2})\/(\d{4})/g)].map(m => Date.parse(`${m[3]}-${m[2]}-${m[1]}`)) : [];
+      if (per && !(datasPer.length === 2 && datasPer[1] < datasPer[0])) fatos.push(`<li><span>Para voar</span><b>${esc(per[1].trim().replace(/\.$/, ''))}</b></li>`);
+    }
+    // Histórico só onde a porcentagem é comparável (bônus de transferência e desconto na compra de pontos).
+    const h = /Transfer|Compra/.test(tipo) ? linhaHistPromo(p, prog) : '';
+    if (h) fatos.push(h.replace(/^<p class="promo-hist-linha( boa)?">(.*)<\/p>$/, (m, boa, t) => `<li class="hist${boa ? ' boa' : ''}"><span>Histórico</span><b>${t}</b></li>`));
+    return fatos.slice(0, 3);
+  }
+  // Milheiro de cada plano, quando o anúncio traz (ex.: "Milheiro mensal: R$ 25,70", "Milheiro anual à vista: R$ 23,10").
+  function planosPromo(p) {
+    const linhas = [p.resumo, ...(p.detalhes || [])].join(' · ');
+    const planos = [...linhas.matchAll(/milheiro\s+([a-zà-ú][a-zà-ú ]{1,28}?)\s*:\s*R\$\s?(\d{1,3}(?:\.\d{3})*,\d{2})/gi)]
+      .map(m => [m[1].trim().replace(/^./, c => c.toUpperCase()), m[2]]);
+    if (planos.length < 2) return '';
+    return `<div class="promo-planos"><p>Milheiro por plano</p><dl>${planos.map(([n, v]) => `<div><dt>${esc(n)}</dt><dd>R$ ${esc(v)}</dd></div>`).join('')}</dl></div>`;
   }
   function mostrarPromocoes() {
     const agora = Date.now(), f = filtroPromo;
@@ -2127,18 +2170,20 @@
     const lista = doProg.filter(passa);
     if (f.ordem === 'vence') lista.sort((a, b) => venceEm(a) - venceEm(b));
     $('#promo-lista').innerHTML = lista.map(p => {
-      const [prog, , cor] = programaPromo(p), links = (p.links || []).filter(httpOk);
+      const [prog, , cor] = programaPromo(p);
+      let links = (p.links || []).filter(u => httpOk(u) && !FONTES_PROIBIDAS.test(u));
+      if (!links.length && SITE_PROGRAMA[prog]) links = [SITE_PROGRAMA[prog]];
       const site = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return 'site'; } };
       const temData = !isNaN(Date.parse(p.ate));
+      const fatos = fatosPromo(p, prog);
+      const como = [p.resumo, ...(p.detalhes || [])].filter(Boolean);
       return `<li class="promo-card" style="--pc:${cor}">
         ${bannerPromo(p, prog, temData)}
         <div class="promo-corpo">
-          <p class="promo-quando"><span>${haQuanto(agora - new Date(p.data))}</span>${ultimoDia(p, agora) ? '<span class="urgente">Último dia</span>' : temData ? `<span class="vence">Vence ${esc(diaBR(Date.parse(p.ate)).slice(0, 5))}</span>` : ''}${p.selo ? `<span>${esc(p.selo)}</span>` : ''}</p>
           <h3>${esc(tituloPromo(p.titulo))}</h3>
-          ${p.resumo ? `<p class="promo-resumo">${esc(p.resumo)}</p>` : ''}
-          ${linhaHistPromo(p, prog)}
-          ${p.detalhes && p.detalhes.length ? `<details class="promo-detalhes"><summary>Como funciona</summary><ul>${p.detalhes.map(d => `<li>${esc(d)}</li>`).join('')}</ul></details>` : ''}
-          <div class="promo-links">${links.map((u, i) => `<a class="cta ${i ? 'cta-b' : 'cta-a'} pass-link" href="${esc(u)}" target="_blank" rel="noopener">${links.length > 1 ? `Abrir ${esc(site(u))}` : 'Ver promoção'} ↗</a>`).join('')}</div>
+          ${fatos.length ? `<ul class="promo-fatos">${fatos.join('')}</ul>` : ''}
+          ${como.length ? `<details class="promo-detalhes"><summary>Como funciona</summary>${planosPromo(p)}<ul>${como.map(d => `<li>${esc(d)}</li>`).join('')}</ul></details>` : ''}
+          <div class="promo-pe">${links.length ? links.map((u, i) => `<a class="cta ${i ? 'cta-b' : 'cta-a'} pass-link" href="${esc(u)}" target="_blank" rel="noopener">${links.length > 1 ? `Abrir ${esc(site(u))}` : 'Ver promoção'} ↗</a>`).join('') : ''}<small>alerta ${esc(haQuanto(agora - new Date(p.data)))}</small></div>
         </div>
       </li>`;
     }).join('');
@@ -2172,7 +2217,10 @@
     if (!histPromo) return '';
     const pct = pctPromo(p.titulo), tipo = tipoPromo(p), t = Date.parse(p.data);
     if (!pct || tipo === 'Outras') return '';
-    const antes = histPromo.filter(c => c.prog === prog && c.tipo === tipo && c.pct && !c.ids.includes(p.id) && c.fim < t - 5 * 864e5);
+    // Só compara com a mesma origem (Caixa → Azul com Caixa → Azul; nunca Porto Bank com Livelo).
+    const origemDe = x => norm(`${x.titulo} ${x.parceiros || ''}`).match(/LIVELO|ESFERA|CAIXA|BANRISUL|PORTO|PREMMIA|ITAU|BRADESCO|SANTANDER|INTER|C6|NUBANK|BTG|XP|SICOOB|SICREDI|BB\b|BANCO DO BRASIL|ATOMOS|IUPP|KM DE VANTAGENS|DOTZ/g)?.filter(o => o !== norm(prog)).sort().join('+') || '';
+    const minhaOrigem = origemDe(p);
+    const antes = histPromo.filter(c => c.prog === prog && c.tipo === tipo && c.pct && !c.ids.includes(p.id) && c.fim < t - 5 * 864e5 && (!/Transfer/.test(tipo) || (minhaOrigem && origemDe(c) === minhaOrigem)));
     if (!antes.length) return '';
     const melhor = antes.reduce((a, b) => (b.pct > a.pct ? b : a));
     const desde = diaBR(antes[0].ini);
