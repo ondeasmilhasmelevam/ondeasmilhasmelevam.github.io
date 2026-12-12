@@ -1,5 +1,40 @@
 [
  {
+  "id": "3964615418-2210",
+  "data": "2026-12-12T01:11:45Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "BHZ",
+  "destino": "Curaçao",
+  "destino_iata": "CUR",
+  "companhia": "TudoAzul",
+  "cabine": "Econômica",
+  "programa": "TudoAzul",
+  "ida": "114.000 pontos + R$ 588,23 taxas, ida e volta",
+  "volta": "",
+  "link_nome": "TudoAzul",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "latam-CWB-LDB-2027-03-17",
+  "data": "2026-12-12T01:11:21Z",
+  "fonte": "olheiro-latam",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Londrina",
+  "destino_iata": "LDB",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "3.503 milhas + R$ 48,63",
+  "volta": "",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
   "id": "3964615418-2209",
   "data": "2026-12-12T01:06:43Z",
   "origem": "Montevideo",
@@ -29,6 +64,24 @@
   "ida": "7.440 pontos + R$ 118,48 taxas",
   "volta": "",
   "link_nome": "TudoAzul",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
+  "id": "latam-CWB-SCL-2027-05-15",
+  "data": "2026-12-12T01:05:48Z",
+  "fonte": "olheiro-latam",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Santiago",
+  "destino_iata": "SCL",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "23.893 milhas + R$ 117,24",
+  "volta": "",
+  "link_nome": "LATAM Pass",
   "meses": [
    "2027-05"
   ]
@@ -112,6 +165,60 @@
    "2027-08",
    "2027-09",
    "2027-11"
+  ]
+ },
+ {
+  "id": "latam-CGB-GRU-2027-03-24",
+  "data": "2026-12-12T01:02:01Z",
+  "fonte": "olheiro-latam",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "8.399 milhas + R$ 48,75",
+  "volta": "",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "latam-UDI-CUN-2027-02-26",
+  "data": "2026-12-12T01:00:25Z",
+  "fonte": "olheiro-latam",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Cancún",
+  "destino_iata": "CUN",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "64.397 milhas + R$ 464,82",
+  "volta": "",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "latam-UDI-LIM-2027-03-18",
+  "data": "2026-12-12T00:51:34Z",
+  "fonte": "olheiro-latam",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Lima",
+  "destino_iata": "LIM",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "49.778 milhas + R$ 199,49",
+  "volta": "",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
   ]
  },
  {
@@ -885,7 +992,7 @@
   "origem_iata": "MAO",
   "destino": "Miami",
   "destino_iata": "MIA",
-  "companhia": "American / Avianca / Copa",
+  "companhia": "American / Avianca / GOL",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "52.500 milhas + taxas",

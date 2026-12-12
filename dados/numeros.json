@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-12T01:10:10.954341Z",
+ "atualizado": "2026-12-12T01:18:05.366682Z",
  "dias": 30,
- "passagens": 5804,
+ "passagens": 5810,
  "promocoes": 320,
  "destinos": 184,
  "executiva": 1192,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1633,
+  "passagens": 1639,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -103,18 +103,18 @@
     "foto": "img/rotas/FOR-JDO.jpg"
    },
    {
-    "id": "3761373661-11163",
-    "origem": "Ribeirão Preto",
-    "origem_iata": "RAO",
-    "destino": "Brasília",
-    "destino_iata": "BSB",
+    "id": "latam-CWB-LDB-2027-03-17",
+    "origem": "Curitiba",
+    "origem_iata": "CWB",
+    "destino": "Londrina",
+    "destino_iata": "LDB",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-12-05T21:05:40Z",
-    "milhas": 3781,
+    "data": "2026-12-12T01:11:21Z",
+    "milhas": 3503,
     "nivel": "",
     "grupo": "Nacional",
-    "foto": "img/rotas/RAO-BSB.jpg"
+    "foto": "img/rotas/CWB-LDB.jpg"
    },
    {
     "id": "3964615418-2208",
@@ -460,6 +460,19 @@
     "regiao": "europa"
    },
    {
+    "id": "latam-CWB-SCL-2027-05-15",
+    "origem": "Curitiba",
+    "origem_iata": "CWB",
+    "destino": "Santiago",
+    "destino_iata": "SCL",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-12T01:05:48Z",
+    "milhas": 23893,
+    "nivel": "bom",
+    "regiao": "america-do-sul"
+   },
+   {
     "id": "2008590742-17431",
     "origem": "Rio de Janeiro",
     "origem_iata": "GIG",
@@ -551,6 +564,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "latam-CWB-LDB-2027-03-17",
+    "origem": "Curitiba",
+    "origem_iata": "CWB",
+    "destino": "Londrina",
+    "destino_iata": "LDB",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-12T01:11:21Z",
+    "milhas": 3503,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-11163",
     "origem": "Ribeirão Preto",
     "origem_iata": "RAO",
@@ -560,19 +586,6 @@
     "programa": "LATAM Pass",
     "data": "2026-12-05T21:05:40Z",
     "milhas": 3781,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-11216",
-    "origem": "Curitiba",
-    "origem_iata": "CWB",
-    "destino": "Londrina",
-    "destino_iata": "LDB",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-07T11:01:12Z",
-    "milhas": 3800,
     "nivel": "",
     "regiao": "brasil"
    },
@@ -926,19 +939,6 @@
     "milhas": 8000,
     "nivel": "",
     "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-11283",
-    "origem": "Belém",
-    "origem_iata": "BEL",
-    "destino": "Marabá",
-    "destino_iata": "MAB",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-07T16:06:08Z",
-    "milhas": 8000,
-    "nivel": "",
-    "regiao": "outros"
    },
    {
     "id": "2361370250-7752",
