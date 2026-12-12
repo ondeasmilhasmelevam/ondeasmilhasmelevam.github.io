@@ -1,21 +1,21 @@
 {
- "atualizado": "2026-12-12T01:01:57.054485Z",
+ "atualizado": "2026-12-12T01:10:10.954341Z",
  "dias": 30,
- "passagens": 5801,
+ "passagens": 5804,
  "promocoes": 320,
  "destinos": 184,
  "executiva": 1192,
  "destaques": [
   {
-   "id": "2008590742-17120",
+   "id": "3964615418-2208",
    "origem": "Porto Alegre",
    "origem_iata": "POA",
-   "destino": "Montevidéu",
+   "destino": "Montevideo",
    "destino_iata": "MVD",
    "cabine": "Econômica",
-   "programa": "Azul Fidelidade",
-   "data": "2026-12-03T16:08:56Z",
-   "milhas": 8000,
+   "programa": "TudoAzul",
+   "data": "2026-12-12T01:06:43Z",
+   "milhas": 7440,
    "nivel": "espetacular",
    "foto": "img/rotas/POA-MVD.jpg"
   },
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1630,
+  "passagens": 1633,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -117,6 +117,20 @@
     "foto": "img/rotas/RAO-BSB.jpg"
    },
    {
+    "id": "3964615418-2208",
+    "origem": "Porto Alegre",
+    "origem_iata": "POA",
+    "destino": "Montevideo",
+    "destino_iata": "MVD",
+    "cabine": "Econômica",
+    "programa": "TudoAzul",
+    "data": "2026-12-12T01:06:43Z",
+    "milhas": 7440,
+    "nivel": "espetacular",
+    "grupo": "Internacional",
+    "foto": "img/rotas/POA-MVD.jpg"
+   },
+   {
     "id": "3964615418-2100",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -129,20 +143,6 @@
     "nivel": "espetacular",
     "grupo": "Internacional",
     "foto": "img/rotas/GRU-MAD.jpg"
-   },
-   {
-    "id": "2008590742-17648",
-    "origem": "Manaus",
-    "origem_iata": "MAO",
-    "destino": "Cidade do Panamá",
-    "destino_iata": "PTY",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-08T20:01:12Z",
-    "milhas": 27600,
-    "nivel": "espetacular",
-    "grupo": "Internacional",
-    "foto": "img/rotas/MAO-PTY.jpg"
    },
    {
     "id": "2361370250-7752",
@@ -160,6 +160,19 @@
    }
   ],
   "candidatas": [
+   {
+    "id": "3964615418-2208",
+    "origem": "Porto Alegre",
+    "origem_iata": "POA",
+    "destino": "Montevideo",
+    "destino_iata": "MVD",
+    "cabine": "Econômica",
+    "programa": "TudoAzul",
+    "data": "2026-12-12T01:06:43Z",
+    "milhas": 7440,
+    "nivel": "espetacular",
+    "regiao": "america-do-sul"
+   },
    {
     "id": "3964615418-2100",
     "origem": "São Paulo",
@@ -286,19 +299,6 @@
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
     "data": "2026-12-11T16:31:44Z",
-    "milhas": 15000,
-    "nivel": "muito bom",
-    "regiao": "america-do-sul"
-   },
-   {
-    "id": "2008590742-17999",
-    "origem": "Porto Alegre",
-    "origem_iata": "POA",
-    "destino": "Montevidéu",
-    "destino_iata": "MVD",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-11T17:50:31Z",
     "milhas": 15000,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
