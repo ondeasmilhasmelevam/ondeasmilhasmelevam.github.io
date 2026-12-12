@@ -1,5 +1,25 @@
 [
  {
+  "id": "seats-azul-CNF-GIG-eco",
+  "data": "2026-12-12T08:23:36.632867Z",
+  "fonte": "seats.aero",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "9.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
   "id": "seats-smiles-GRU-AEP-eco",
   "data": "2026-12-12T06:47:30.729581Z",
   "fonte": "seats.aero",
@@ -1043,7 +1063,6 @@
   "so_volta": false,
   "nivel": "muito bom",
   "meses": [
-   "2027-04",
    "2027-05",
    "2027-06",
    "2027-08",
@@ -1448,28 +1467,6 @@
    "2027-02",
    "2027-03",
    "2027-04"
-  ]
- },
- {
-  "id": "seats-azul-GIG-CNF-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "9.000 pontos + taxas",
-  "volta": "9.000 pontos + taxas",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05"
   ]
  },
  {
@@ -3434,26 +3431,6 @@
   ]
  },
  {
-  "id": "seats-azul-OPO-REC-eco",
-  "data": "2026-12-12T00:30:04.690513Z",
-  "fonte": "seats.aero",
-  "origem": "Porto",
-  "origem_iata": "OPO",
-  "destino": "Recife",
-  "destino_iata": "REC",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "100.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": true,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-11"
-  ]
- },
- {
   "id": "seats-azul-MAD-REC-eco",
   "data": "2026-12-12T00:30:04.690513Z",
   "fonte": "seats.aero",
@@ -4085,7 +4062,7 @@
   "origem_iata": "GRU",
   "destino": "Miami",
   "destino_iata": "MIA",
-  "companhia": "American / Avianca / GOL",
+  "companhia": "American / Avianca / Copa",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "71.200 milhas + taxas",
@@ -22852,12 +22829,14 @@
   "cabine": "Econômica",
   "programa": "Azul Fidelidade",
   "ida": "105.000 pontos + taxas",
-  "volta": "",
+  "volta": "100.000 pontos + taxas",
   "link_nome": "Azul Fidelidade",
   "so_volta": false,
   "nivel": "muito bom",
   "meses": [
-   "2027-07"
+   "2027-07",
+   "2027-09",
+   "2027-11"
   ]
  },
  {
