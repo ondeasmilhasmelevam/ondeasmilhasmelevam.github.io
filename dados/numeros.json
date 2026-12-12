@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-12T14:24:18.546610Z",
+ "atualizado": "2026-12-12T14:32:13.203506Z",
  "dias": 30,
- "passagens": 5921,
+ "passagens": 5923,
  "promocoes": 321,
  "destinos": 182,
  "executiva": 1214,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1874,
+  "passagens": 1873,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -1084,6 +1084,19 @@
     "regiao": "outros"
    },
    {
+    "id": "2361370250-7875",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Lima",
+    "destino_iata": "LIM",
+    "cabine": "Executiva",
+    "programa": "Finnair AVIOS",
+    "data": "2026-12-12T14:29:27Z",
+    "milhas": 20000,
+    "nivel": "",
+    "regiao": "america-do-sul"
+   },
+   {
     "id": "2361370250-7594",
     "origem": "Hong Kong",
     "origem_iata": "HKG",
@@ -1095,19 +1108,6 @@
     "milhas": 37600,
     "nivel": "",
     "regiao": "outros"
-   },
-   {
-    "id": "seats-qatar-GRU-LIM-exe",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Lima",
-    "destino_iata": "LIM",
-    "cabine": "Executiva",
-    "programa": "Qatar Privilege Club",
-    "data": "2026-12-11T01:46:18.482052Z",
-    "milhas": 38750,
-    "nivel": "",
-    "regiao": "america-do-sul"
    },
    {
     "id": "seats-qatar-BOG-GRU-exe",
