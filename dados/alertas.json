@@ -1,5 +1,59 @@
 [
  {
+  "id": "2361370250-7854",
+  "data": "2026-12-12T11:31:16Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "274.700 milhas (261.000 no Clube Smiles)",
+  "volta": "267.500 milhas (254.000 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2361370250-7853",
+  "data": "2026-12-12T11:28:23Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "501.000 milhas (476.000 no Clube Smiles)",
+  "volta": "458.000 milhas (435.000 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2026-12",
+   "2027-05",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2361370250-7852",
+  "data": "2026-12-12T11:25:21Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Amsterdã",
+  "destino_iata": "AMS",
+  "companhia": "Air France + KLM",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "628.500 milhas (597.000 no Clube Smiles)",
+  "volta": "679.000 milhas (645.000 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "seats-smiles-UDI-CGH-eco",
   "data": "2026-12-12T11:23:43.064910Z",
   "fonte": "seats.aero",
