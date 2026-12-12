@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-12T14:40:23.548491Z",
+ "atualizado": "2026-12-12T14:48:36.269834Z",
  "dias": 30,
- "passagens": 5925,
+ "passagens": 5922,
  "promocoes": 321,
  "destinos": 182,
- "executiva": 1214,
+ "executiva": 1213,
  "destaques": [
   {
    "id": "3964615418-2208",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1873,
+  "passagens": 1872,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -928,14 +928,14 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11153",
-    "origem": "Campinas",
-    "origem_iata": "VCP",
-    "destino": "Belo Horizonte",
-    "destino_iata": "CNF",
+    "id": "3761373661-11167",
+    "origem": "Aracaju",
+    "origem_iata": "AJU",
+    "destino": "Recife",
+    "destino_iata": "REC",
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
-    "data": "2026-12-05T14:45:33Z",
+    "data": "2026-12-05T23:25:16Z",
     "milhas": 8000,
     "nivel": "",
     "regiao": "brasil"
