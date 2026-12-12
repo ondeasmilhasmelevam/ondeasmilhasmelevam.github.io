@@ -5106,27 +5106,6 @@
   ]
  },
  {
-  "id": "seats-smiles-GRU-CWB-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "8.600 milhas + taxas",
-  "volta": "9.000 milhas + taxas",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
   "id": "seats-azul-GIG-POA-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -5380,26 +5359,6 @@
    "2027-02",
    "2027-04",
    "2027-09"
-  ]
- },
- {
-  "id": "seats-smiles-GIG-GRU-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "10.300 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02"
   ]
  },
  {
@@ -12365,27 +12324,6 @@
    "2026-12",
    "2027-01",
    "2027-02"
-  ]
- },
- {
-  "id": "seats-smiles-MAO-PTY-eco",
-  "data": "2026-12-11T01:46:18.482052Z",
-  "fonte": "seats.aero",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Cidade do Panamá",
-  "destino_iata": "PTY",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "27.800 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "espetacular",
-  "meses": [
-   "2027-07",
-   "2027-08"
   ]
  },
  {
@@ -21895,72 +21833,6 @@
   "link_nome": "LATAM Pass",
   "meses": [
    "2027-03"
-  ]
- },
- {
-  "id": "3964615418-2056",
-  "data": "2026-12-09T19:16:09Z",
-  "origem": "Chicago",
-  "origem_iata": "ORD",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Copa Airlines (conexão em Panamá PTY)",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "95.500 pontos + R$ 200,57 taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3964615418-2055",
-  "data": "2026-12-09T19:15:30Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Chicago",
-  "destino_iata": "ORD",
-  "companhia": "Copa Airlines (conexão em Panamá PTY)",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "102.000 pontos + R$ 318,18 taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2361370250-7696",
-  "data": "2026-12-09T19:15:05Z",
-  "origem": "Doha",
-  "origem_iata": "DOH",
-  "destino": "Tóquio",
-  "destino_iata": "HND",
-  "companhia": "Qatar Airways",
-  "cabine": "Executiva",
-  "programa": "Privilege Club Qatar",
-  "ida": "60.000 ~ 75.000 AVIOS + Taxas",
-  "volta": "60.000 ~ 75.000 AVIOS + Taxas",
-  "link_nome": "Privilege Club",
-  "meses": [
-   "2026-12",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
   ]
  },
  {
