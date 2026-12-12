@@ -15132,7 +15132,7 @@
   "parceiros": "Azul pelo Mundo",
   "validade": "válida apenas hoje, dia 10 de dezembro de 2026",
   "links": [
-   "https://link.dia23.com.br/r/W3aoZo5"
+   "https://passageirodeprimeira.com/azul-oferece-ate-10-de-desconto-em-passagens-em-executiva-no-azul-pelo-mundo/"
   ],
   "ate": ""
  },
@@ -15155,7 +15155,7 @@
   "parceiros": "Azul pelo Mundo",
   "validade": "válida somente hoje (10)",
   "links": [
-   "https://link.dia23.com.br/r/W3aoZo5"
+   "https://passageirodeprimeira.com/azul-oferece-ate-10-de-desconto-em-passagens-em-executiva-no-azul-pelo-mundo/"
   ],
   "ate": ""
  },
@@ -15180,7 +15180,7 @@
   "parceiros": "LATAM Pass",
   "validade": "até 30 dias corridos após o término da campanha",
   "links": [
-   "https://link.dia23.com.br/r/YEkAh9f"
+   "https://passageirodeprimeira.com/latam-pass-oferece-25-bonus-transferencia-pontos-porto-bank/"
   ],
   "ate": ""
  },
@@ -21628,67 +21628,6 @@
   "link_nome": "Azul pelo Mundo",
   "meses": [
    "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "2008590742-17752",
-  "data": "2026-12-09T20:40:56Z",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Santiago",
-  "destino_iata": "SCL",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "25.980 milhas + Taxas",
-  "volta": "25.980 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2008590742-17751",
-  "data": "2026-12-09T20:34:59Z",
-  "origem": "Maceió",
-  "origem_iata": "MCZ",
-  "destino": "Montevidéu",
-  "destino_iata": "MVD",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "36.680 milhas + R$ 122,43",
-  "volta": "36.680 milhas + R$ 454,66",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-04"
-  ]
- },
- {
-  "id": "3761373661-11550",
-  "data": "2026-12-09T20:34:55Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Goiânia",
-  "destino_iata": "GYN",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "21.000 pontos + R$ 133,24",
-  "volta": "21.000 pontos + R$ 120,32",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
    "2027-03",
    "2027-04",
    "2027-05"
