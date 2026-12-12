@@ -1,5 +1,45 @@
 [
  {
+  "id": "3964615418-2228",
+  "data": "2026-12-12T22:01:03Z",
+  "origem": "Amsterdam",
+  "origem_iata": "AMS",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "KLM",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 pontos + US$ 479,10 taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "3964615418-2227",
+  "data": "2026-12-12T22:00:24Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Amsterdam",
+  "destino_iata": "AMS",
+  "companhia": "KLM",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 pontos + US$ 12,00 taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "seats-smiles-VIX-GIG-eco",
   "data": "2026-12-12T20:19:35.788570Z",
   "fonte": "seats.aero",
@@ -20635,34 +20675,6 @@
    "2027-08",
    "2027-09",
    "2027-10"
-  ]
- },
- {
-  "id": "3964615418-2065",
-  "data": "2026-12-09T22:01:03Z",
-  "origem": "Londres",
-  "origem_iata": "LHR",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "British Airways",
-  "cabine": "Executiva",
-  "programa": "Avios (British Airways Club)",
-  "ida": "110.000 pontos + R$ 3.976,40 taxas",
-  "volta": "",
-  "link_nome": "Avios (British Airways Club)",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
   ]
  },
  {
