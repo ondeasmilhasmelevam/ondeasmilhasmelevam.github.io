@@ -1,5 +1,53 @@
 [
  {
+  "id": "3761373661-11759",
+  "data": "2026-12-12T16:03:59Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Uberlândia",
+  "destino_iata": "UDI",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "25.000 milhas + Taxas",
+  "volta": "22.100 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "3964615418-2216",
+  "data": "2026-12-12T16:00:53Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Londres",
+  "destino_iata": "LHR",
+  "companhia": "British Airways",
+  "cabine": "Executiva",
+  "programa": "Avios",
+  "ida": "110.000 pontos + R$ 64,56 taxas",
+  "volta": "",
+  "link_nome": "Avios",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "2008590742-18085",
   "data": "2026-12-12T15:56:51Z",
   "origem": "Recife",
@@ -13040,24 +13088,6 @@
   ]
  },
  {
-  "id": "2008590742-17911",
-  "data": "2026-12-10T19:15:53Z",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "GOL + parceira",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "29.900 milhas + Taxas",
-  "volta": "20.800 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "3964615418-2125",
   "data": "2026-12-10T19:15:53Z",
   "origem": "Miami",
@@ -13076,6 +13106,24 @@
    "2027-04",
    "2027-05",
    "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17911",
+  "data": "2026-12-10T19:15:53Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "GOL + parceira",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "29.900 milhas + Taxas",
+  "volta": "20.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
   ]
  },
  {
@@ -23271,81 +23319,6 @@
   "link_nome": "LATAM Pass",
   "meses": [
    "2027-03"
-  ]
- },
- {
-  "id": "2008590742-17715",
-  "data": "2026-12-09T16:04:34Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Cancún",
-  "destino_iata": "CUN",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "58.900 milhas + Taxas",
-  "volta": "58.900 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "2361370250-7690",
-  "data": "2026-12-09T16:02:32Z",
-  "origem": "Joanesburgo",
-  "origem_iata": "JNB",
-  "destino": "Abu Dhabi",
-  "destino_iata": "AUH",
-  "companhia": "Etihad Airways",
-  "cabine": "Executiva",
-  "programa": "Azul pelo Mundo",
-  "ida": "178.000 milhas + R$ 196,76",
-  "volta": "",
-  "link_nome": "Azul pelo Mundo",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
-  "id": "2008590742-17714",
-  "data": "2026-12-09T15:59:48Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Barcelona",
-  "destino_iata": "BCN",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "72.400 milhas + Taxas",
-  "volta": "72.400 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "3761373661-11493",
-  "data": "2026-12-09T15:59:43Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "12.000 milhas + Taxas",
-  "volta": "12.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
   ]
  },
  {
