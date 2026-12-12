@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-12T01:26:51.219307Z",
+ "atualizado": "2026-12-12T01:34:32.572448Z",
  "dias": 30,
- "passagens": 5810,
+ "passagens": 5949,
  "promocoes": 320,
  "destinos": 184,
- "executiva": 1192,
+ "executiva": 1201,
  "destaques": [
   {
    "id": "3964615418-2208",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1639,
+  "passagens": 1778,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -915,6 +915,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "seats-azul-IOS-SSA-eco",
+    "origem": "Ilhéus",
+    "origem_iata": "IOS",
+    "destino": "Salvador",
+    "destino_iata": "SSA",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-12T01:34:38.199145Z",
+    "milhas": 7000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-11153",
     "origem": "Campinas",
     "origem_iata": "VCP",
@@ -923,19 +936,6 @@
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
     "data": "2026-12-05T14:45:33Z",
-    "milhas": 8000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-11167",
-    "origem": "Aracaju",
-    "origem_iata": "AJU",
-    "destino": "Recife",
-    "destino_iata": "REC",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-05T23:25:16Z",
     "milhas": 8000,
     "nivel": "",
     "regiao": "brasil"
