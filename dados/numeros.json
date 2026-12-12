@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-12T13:59:09.567237Z",
+ "atualizado": "2026-12-12T14:07:36.356089Z",
  "dias": 30,
- "passagens": 5926,
+ "passagens": 5919,
  "promocoes": 321,
  "destinos": 182,
- "executiva": 1215,
+ "executiva": 1214,
  "destaques": [
   {
    "id": "3964615418-2208",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1869,
+  "passagens": 1868,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -707,15 +707,15 @@
     "regiao": "brasil"
    },
    {
-    "id": "2008590742-17337",
+    "id": "seats-smiles-BEL-MCP-eco",
     "origem": "Belém",
     "origem_iata": "BEL",
     "destino": "Macapá",
     "destino_iata": "MCP",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-12-05T14:03:32Z",
-    "milhas": 5300,
+    "data": "2026-12-11T08:50:21.289054Z",
+    "milhas": 5800,
     "nivel": "",
     "regiao": "brasil"
    },

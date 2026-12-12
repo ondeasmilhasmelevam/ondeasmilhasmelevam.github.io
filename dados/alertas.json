@@ -12371,24 +12371,6 @@
   ]
  },
  {
-  "id": "2008590742-17911",
-  "data": "2026-12-10T19:15:53Z",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "GOL + parceira",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "29.900 milhas + Taxas",
-  "volta": "20.800 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "3964615418-2125",
   "data": "2026-12-10T19:15:53Z",
   "origem": "Miami",
@@ -12407,6 +12389,24 @@
    "2027-04",
    "2027-05",
    "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17911",
+  "data": "2026-12-10T19:15:53Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "GOL + parceira",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "29.900 milhas + Taxas",
+  "volta": "20.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
   ]
  },
  {
@@ -23483,121 +23483,6 @@
    "2027-01",
    "2027-04",
    "2027-11"
-  ]
- },
- {
-  "id": "2008590742-17691",
-  "data": "2026-12-09T14:05:48Z",
-  "origem": "Vitória",
-  "origem_iata": "VIX",
-  "destino": "San José",
-  "destino_iata": "SJO",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "46.000 milhas + Taxas",
-  "volta": "46.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08"
-  ]
- },
- {
-  "id": "2361370250-7686",
-  "data": "2026-12-09T14:03:02Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Toronto",
-  "destino_iata": "YYZ",
-  "companhia": "Air Canada",
-  "cabine": "Executiva",
-  "programa": "Azul pelo Mundo",
-  "ida": "163.500 milhas + R$ 63,59",
-  "volta": "",
-  "link_nome": "Azul pelo Mundo",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "2361370250-7685",
-  "data": "2026-12-09T14:02:45Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Doha",
-  "destino_iata": "DOH",
-  "companhia": "Qatar Airways",
-  "cabine": "Executiva",
-  "programa": "Qatar Privilege Club",
-  "ida": "70.000 AVIOS + Taxas",
-  "volta": "",
-  "link_nome": "Privilege Club",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "3761373661-11478",
-  "data": "2026-12-09T14:02:05Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "João Pessoa",
-  "destino_iata": "JPA",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "19.700 milhas + Taxas",
-  "volta": "19.700 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11477",
-  "data": "2026-12-09T14:00:18Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Teresina",
-  "destino_iata": "THE",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "16.200 milhas + Taxas",
-  "volta": "16.200 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11476",
-  "data": "2026-12-09T13:59:47Z",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "Belém",
-  "destino_iata": "BEL",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "18.200 milhas + Taxas",
-  "volta": "18.200 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04",
-   "2027-05",
-   "2027-06"
   ]
  },
  {
