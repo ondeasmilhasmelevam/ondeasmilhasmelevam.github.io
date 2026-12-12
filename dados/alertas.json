@@ -1,5 +1,46 @@
 [
  {
+  "id": "2008590742-18091",
+  "data": "2026-12-12T16:45:49Z",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Macapá",
+  "destino_iata": "MCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "14.000 milhas + Taxas",
+  "volta": "8.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "3761373661-11767",
+  "data": "2026-12-12T16:43:08Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "Campo Grande",
+  "destino_iata": "CGR",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "21.300 milhas + Taxas",
+  "volta": "21.300 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08"
+  ]
+ },
+ {
   "id": "1290836068-8346",
   "data": "2026-12-12T16:35:34Z",
   "tipo": "promocao",
@@ -23195,53 +23236,6 @@
   "link_nome": "LatamPass",
   "meses": [
    "2027-01"
-  ]
- },
- {
-  "id": "3761373661-11503",
-  "data": "2026-12-09T16:44:30Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Porto Velho",
-  "destino_iata": "PVH",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "25.900 milhas Smiles + Taxas",
-  "volta": "25.900 milhas Smiles + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "3761373661-11502",
-  "data": "2026-12-09T16:44:26Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Goiânia",
-  "destino_iata": "GYN",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "27.300 milhas Smiles + Taxas",
-  "volta": "27.300 milhas Smiles + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
   ]
  },
  {
