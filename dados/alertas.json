@@ -1,5 +1,22 @@
 [
  {
+  "id": "2008590742-18069",
+  "data": "2026-12-12T12:46:45Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "39.000 milhas + Taxas",
+  "volta": "39.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "seats-smiles-PUJ-GRU-eco",
   "data": "2026-12-12T12:29:41.516084Z",
   "fonte": "seats.aero",
@@ -24353,41 +24370,6 @@
    "2027-03",
    "2027-04",
    "2027-05"
-  ]
- },
- {
-  "id": "2008590742-17676",
-  "data": "2026-12-09T12:53:47Z",
-  "origem": "Foz do Iguaçu",
-  "origem_iata": "IGU",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "64.900 milhas + Taxas",
-  "volta": "64.900 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "2008590742-17675",
-  "data": "2026-12-09T12:53:42Z",
-  "origem": "Foz do Iguaçu",
-  "origem_iata": "IGU",
-  "destino": "Lisboa",
-  "destino_iata": "LIS",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "80.400 milhas + Taxas",
-  "volta": "80.400 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03"
   ]
  },
  {
