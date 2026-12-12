@@ -23132,24 +23132,6 @@
   ]
  },
  {
-  "id": "3964615418-2052",
-  "data": "2026-12-09T17:03:54Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "25.000 pontos milhas o trecho + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "1290836068-8296",
   "data": "2026-12-09T16:20:32Z",
   "tipo": "promocao",
