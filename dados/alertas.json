@@ -1,5 +1,61 @@
 [
  {
+  "id": "2361370250-7858",
+  "data": "2026-12-12T11:47:35Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "608.500 milhas (578.000 no Clube Smiles)",
+  "volta": "608.500 milhas (578.000 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08"
+  ]
+ },
+ {
+  "id": "2361370250-7857",
+  "data": "2026-12-12T11:44:22Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Bogotá",
+  "destino_iata": "BOG",
+  "companhia": "Avianca",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "213.700 milhas (203.000 no Clube Smiles)",
+  "volta": "226.300 milhas (215.000 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2026-12",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2361370250-7856",
+  "data": "2026-12-12T11:41:38Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "GOL + American Airlines",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "195.800 milhas (186.000 no Clube Smiles)",
+  "volta": "",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "2361370250-7855",
   "data": "2026-12-12T11:38:32Z",
   "origem": "Brasília",
@@ -24296,25 +24352,6 @@
    "2027-05",
    "2027-06",
    "2027-08"
-  ]
- },
- {
-  "id": "3761373661-11444",
-  "data": "2026-12-09T11:40:04Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Joinville",
-  "destino_iata": "JOI",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "A partir de 12.099 milhas",
-  "volta": "A partir de 12.099 milhas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-04",
-   "2027-05",
-   "2027-06"
   ]
  },
  {
