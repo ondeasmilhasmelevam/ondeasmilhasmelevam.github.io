@@ -20,28 +20,6 @@
   ]
  },
  {
-  "id": "seats-smiles-GIG-POA-eco",
-  "data": "2026-12-12T02:22:29.261322Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "11.700 milhas + taxas",
-  "volta": "11.800 milhas + taxas",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-05"
-  ]
- },
- {
   "id": "seats-smiles-JFK-GRU-eco",
   "data": "2026-12-12T02:22:29.261322Z",
   "fonte": "seats.aero",
@@ -799,6 +777,28 @@
   "meses": [
    "2027-03",
    "2027-04"
+  ]
+ },
+ {
+  "id": "seats-smiles-POA-GIG-eco",
+  "data": "2026-12-12T01:34:38.199145Z",
+  "fonte": "seats.aero",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "11.700 milhas + taxas",
+  "volta": "11.700 milhas + taxas",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "muito bom",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-05"
   ]
  },
  {
