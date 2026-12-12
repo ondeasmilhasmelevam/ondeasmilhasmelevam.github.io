@@ -1,5 +1,55 @@
 [
  {
+  "id": "3964615418-2226",
+  "data": "2026-12-12T20:11:05Z",
+  "origem": "Joanesburgo",
+  "origem_iata": "JNB",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "South African",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "90.200 pontos + R$ 230,32 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3964615418-2225",
+  "data": "2026-12-12T20:10:24Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Joanesburgo",
+  "destino_iata": "JNB",
+  "companhia": "South African",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "90.200 pontos + R$ 108,61 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "3964615418-2224",
   "data": "2026-12-12T20:01:06Z",
   "origem": "Madri",
