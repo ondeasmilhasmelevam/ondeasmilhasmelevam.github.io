@@ -1,5 +1,42 @@
 [
  {
+  "id": "2008590742-18077",
+  "data": "2026-12-12T14:36:50Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul + parceira",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "26.000 milhas + Taxas",
+  "volta": "26.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "2008590742-18076",
+  "data": "2026-12-12T14:32:51Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Cidade do Panamá",
+  "destino_iata": "PTY",
+  "companhia": "COPA",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "48.700 milhas + Taxas",
+  "volta": "48.700 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
   "id": "2361370250-7875",
   "data": "2026-12-12T14:29:27Z",
   "origem": "São Paulo",
@@ -23455,107 +23492,6 @@
   "meses": [
    "2027-08",
    "2027-09"
-  ]
- },
- {
-  "id": "3761373661-11487",
-  "data": "2026-12-09T14:39:55Z",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Santo Ângelo",
-  "destino_iata": "GEL",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "A partir de 5.000 milhas",
-  "volta": "A partir de 5.000 milhas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17694",
-  "data": "2026-12-09T14:37:42Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Santa Cruz de La Sierra",
-  "destino_iata": "VVI",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "56.000 milhas + Taxas",
-  "volta": "56.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11486",
-  "data": "2026-12-09T14:34:18Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "28.700 milhas + Taxas",
-  "volta": "28.700 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11485",
-  "data": "2026-12-09T14:34:15Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "30.900 milhas + Taxas",
-  "volta": "30.900 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11484",
-  "data": "2026-12-09T14:34:12Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "17.300 milhas + Taxas",
-  "volta": "17.300 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-06"
   ]
  },
  {
