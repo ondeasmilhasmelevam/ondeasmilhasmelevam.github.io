@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T21:05:14.232102Z",
+ "atualizado": "2026-12-12T21:12:46.940663Z",
  "dias": 30,
  "passagens": 5930,
  "promocoes": 316,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1909,
+  "passagens": 1906,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -577,19 +577,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11163",
-    "origem": "Ribeirão Preto",
-    "origem_iata": "RAO",
-    "destino": "Brasília",
-    "destino_iata": "BSB",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-05T21:05:40Z",
-    "milhas": 3781,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "2008590742-17471",
     "origem": "Porto Alegre",
     "origem_iata": "POA",
@@ -754,6 +741,19 @@
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
     "data": "2026-12-07T11:14:54Z",
+    "milhas": 6000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "2008590742-17456",
+    "origem": "Belo Horizonte",
+    "origem_iata": "CNF",
+    "destino": "Brasília",
+    "destino_iata": "BSB",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-07T11:35:54Z",
     "milhas": 6000,
     "nivel": "",
     "regiao": "brasil"
