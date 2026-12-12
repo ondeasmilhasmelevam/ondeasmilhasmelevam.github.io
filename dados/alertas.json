@@ -1,5 +1,44 @@
 [
  {
+  "id": "3964615418-2224",
+  "data": "2026-12-12T20:01:06Z",
+  "origem": "Madri",
+  "origem_iata": "MAD",
+  "destino": "Fortaleza",
+  "destino_iata": "FOR",
+  "companhia": "Iberia Club",
+  "cabine": "Executiva",
+  "programa": "Iberia Club",
+  "ida": "40.500 pontos + US$ 114.20 taxas",
+  "volta": "",
+  "link_nome": "Iberia Club",
+  "meses": [
+   "2027-01",
+   "2027-08",
+   "2027-11",
+   "2027-12"
+  ]
+ },
+ {
+  "id": "3964615418-2223",
+  "data": "2026-12-12T20:00:30Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Madri",
+  "destino_iata": "MAD",
+  "companhia": "Iberia",
+  "cabine": "Executiva",
+  "programa": "Iberia Plus",
+  "ida": "40.500 pontos + US$ 106.20 taxas",
+  "volta": "",
+  "link_nome": "Iberia Plus",
+  "meses": [
+   "2027-07",
+   "2027-11",
+   "2027-12"
+  ]
+ },
+ {
   "id": "3761373661-11775",
   "data": "2026-12-12T19:52:13Z",
   "origem": "Salvador",
@@ -4785,27 +4824,6 @@
   ]
  },
  {
-  "id": "seats-azul-SSA-CNF-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "12.000 pontos + taxas",
-  "volta": "14.000 pontos + taxas",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2026-12",
-   "2027-02"
-  ]
- },
- {
   "id": "seats-azul-VCP-IGU-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -5585,6 +5603,27 @@
   "programa": "Azul Fidelidade",
   "ida": "12.000 pontos + taxas",
   "volta": "13.000 pontos + taxas",
+  "link_nome": "Azul Fidelidade",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2026-12",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "seats-azul-SSA-CNF-eco",
+  "data": "2026-12-12T01:34:38.199145Z",
+  "fonte": "seats.aero",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "12.000 pontos + taxas",
+  "volta": "14.000 pontos + taxas",
   "link_nome": "Azul Fidelidade",
   "so_volta": false,
   "nivel": "bom",
@@ -13553,24 +13592,6 @@
   ]
  },
  {
-  "id": "2008590742-17911",
-  "data": "2026-12-10T19:15:53Z",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "GOL + parceira",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "29.900 milhas + Taxas",
-  "volta": "20.800 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "3964615418-2125",
   "data": "2026-12-10T19:15:53Z",
   "origem": "Miami",
@@ -13589,6 +13610,24 @@
    "2027-04",
    "2027-05",
    "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17911",
+  "data": "2026-12-10T19:15:53Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "GOL + parceira",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "29.900 milhas + Taxas",
+  "volta": "20.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
   ]
  },
  {
@@ -21610,81 +21649,6 @@
   "meses": [
    "2027-02",
    "2027-03"
-  ]
- },
- {
-  "id": "2361370250-7697",
-  "data": "2026-12-09T20:04:16Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Genebra",
-  "destino_iata": "GVA",
-  "companhia": "TAP Air Portugal",
-  "cabine": "Executiva",
-  "programa": "TAP Miles&Go",
-  "ida": "135.000 milhas + R$ 278,19",
-  "volta": "135.000 milhas + R$ 592,75",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "3964615418-2058",
-  "data": "2026-12-09T20:01:13Z",
-  "origem": "Genebra",
-  "origem_iata": "GVA",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "TAP Air Portugal (conexão em Lisboa LIS)",
-  "cabine": "Executiva",
-  "programa": "TAP Miles&Go",
-  "ida": "135.000 pontos + R$ 592,75 taxas",
-  "volta": "",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "3964615418-2057",
-  "data": "2026-12-09T20:00:31Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Genebra",
-  "destino_iata": "GVA",
-  "companhia": "TAP Air Portugal (conexão em Lisboa LIS)",
-  "cabine": "Executiva",
-  "programa": "TAP Miles&Go",
-  "ida": "135.000 pontos + R$ 278,19 taxas",
-  "volta": "",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-09",
-   "2027-10",
-   "2027-11"
   ]
  },
  {

@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-12T19:56:47.149209Z",
+ "atualizado": "2026-12-12T20:04:22.529930Z",
  "dias": 30,
- "passagens": 5942,
+ "passagens": 5944,
  "promocoes": 318,
  "destinos": 182,
- "executiva": 1212,
+ "executiva": 1214,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1900,
+  "passagens": 1902,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -1136,6 +1136,19 @@
     "regiao": "outros"
    },
    {
+    "id": "3964615418-2224",
+    "origem": "Madri",
+    "origem_iata": "MAD",
+    "destino": "Fortaleza",
+    "destino_iata": "FOR",
+    "cabine": "Executiva",
+    "programa": "Iberia Club",
+    "data": "2026-12-12T20:01:06Z",
+    "milhas": 40500,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
     "id": "2361370250-7531",
     "origem": "Belo Horizonte",
     "origem_iata": "CNF",
@@ -1186,19 +1199,6 @@
     "milhas": 50500,
     "nivel": "",
     "regiao": "outros"
-   },
-   {
-    "id": "3964615418-2106",
-    "origem": "Nova York",
-    "origem_iata": "JFK",
-    "destino": "Buenos Aires",
-    "destino_iata": "EZE",
-    "cabine": "Executiva",
-    "programa": "Finnair Plus",
-    "data": "2026-12-10T16:01:19Z",
-    "milhas": 55000,
-    "nivel": "",
-    "regiao": "america-do-sul"
    }
   ]
  }
