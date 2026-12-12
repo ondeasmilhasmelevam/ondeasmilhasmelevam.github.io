@@ -2129,6 +2129,15 @@
       const bom = (window.PRECO_MILHAS || []).find(x => x.nome === ({ Azul: 'Azul Fidelidade', TAP: 'TAP Miles&Go' }[prog] || prog));
       if (bom) fatos.push(`<li class="milheiro ref"><span>Preço bom</span><b>milheiro ${esc(prog)} ${esc(/ou menos/.test(bom.preco) ? `até ${bom.preco.replace(/\s*ou menos/, '')}` : bom.preco)}</b></li>`);
     }
+    // Transferência: a faixa de bônus que o anúncio dá para cada tipo de cliente (ex.: 40% para todos, 80% no Clube).
+    if (tipo.startsWith('Transfer')) {
+      const pcts = (p.detalhes || []).filter(l => /b[oô]nus/i.test(l) && !/milhas? b[oô]nus|pontos? b[oô]nus|pontos extras/i.test(l))
+        .flatMap(l => [...l.matchAll(/(\d{1,3})\s*%/g)].map(m => +m[1])).filter(n => n > 0 && n <= 300);
+      if (pcts.length) {
+        const min = Math.min(...pcts), max = Math.max(...pcts);
+        if (min < max) fatos.splice(mil ? 1 : 0, 0, `<li><span>Bônus</span><b>de ${min}% a ${max}% <small>conforme ${/clube/i.test((p.detalhes || []).join(' ')) ? 'o clube' : 'a categoria'}</small></b></li>`);
+      }
+    }
     if (tipo === 'Passagens') {
       const milhas = /(?:a partir de|por)\s+([\d.]+)\s*(mil)?\s*milhas/i.exec(texto);
       const o = ofertaPromo(p.titulo) || {};
@@ -2152,6 +2161,30 @@
     if (planos.length < 2) return '';
     return `<div class="promo-planos"><p>Milheiro por plano</p><dl>${planos.map(([n, v]) => `<div><dt>${esc(n)}</dt><dd>R$ ${esc(v)}</dd></div>`).join('')}</dl></div>`;
   }
+  // Transferência sem milheiro no anúncio: atalho para a calculadora "Comprar pontos e transferir", já com destino e bônus.
+  function calcPromo(p) {
+    if (!/Transfer/.test(tipoPromo(p))) return '';
+    const destino = (DESTINO_CAMPANHA.find(([re]) => re.test(norm(p.titulo))) || [])[1], bonus = pctPromo(p.titulo);
+    if (!destino || !bonus) return '';
+    return `<a class="promo-calc" href="#calculadoras" data-calc-destino="${esc(destino)}" data-calc-bonus="${bonus}">Calcular meu milheiro com ${bonus}% de bônus →</a>`;
+  }
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a.promo-calc');
+    if (!a) return;
+    const pre = { destino: a.dataset.calcDestino, bonus: +a.dataset.calcBonus };
+    // Espera a página de calculadoras montar os destinos e preenche a primeira calculadora.
+    let tentativas = 0;
+    const preencher = () => {
+      const sel = $('#cc-destino'), opcao = sel && [...sel.options].find(o => chaveRef(o.value) === pre.destino);
+      if (!opcao) { if (++tentativas < 40) setTimeout(preencher, 150); return; }
+      $('#calc-aba-0')?.click();
+      sel.value = opcao.value; ajustarProporcao();
+      $('#cc-bonus').value = pre.bonus;
+      calcCompra();
+      $('#calc-0')?.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    };
+    setTimeout(preencher, 100);
+  });
   function mostrarPromocoes() {
     const agora = Date.now(), f = filtroPromo;
     const vivas = passagens.filter(p => ehPromocao(p) && agora < venceEm(p));
@@ -2182,6 +2215,7 @@
         <div class="promo-corpo">
           <h3>${esc(tituloPromo(p.titulo))}</h3>
           ${fatos.length ? `<ul class="promo-fatos">${fatos.join('')}</ul>` : ''}
+          ${fatos.some(f => f.includes('class="milheiro"')) ? '' : calcPromo(p)}
           ${como.length ? `<details class="promo-detalhes"><summary>Como funciona</summary>${planosPromo(p)}<ul>${como.map(d => `<li>${esc(d)}</li>`).join('')}</ul></details>` : ''}
           <div class="promo-pe">${links.length ? links.map((u, i) => `<a class="cta ${i ? 'cta-b' : 'cta-a'} pass-link" href="${esc(u)}" target="_blank" rel="noopener">${links.length > 1 ? `Abrir ${esc(site(u))}` : 'Ver promoção'} ↗</a>`).join('') : ''}<small>alerta ${esc(haQuanto(agora - new Date(p.data)))}</small></div>
         </div>

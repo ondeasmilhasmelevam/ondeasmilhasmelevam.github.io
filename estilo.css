@@ -3188,3 +3188,6 @@ details.menu-grupo[open]>summary::after{transform:rotate(45deg)}
 .promo-planos dl{margin:0;display:grid;gap:4px}
 .promo-planos dl div{display:flex;justify-content:space-between;gap:10px;font-size:13.5px}
 .promo-planos dt{color:var(--ash)}.promo-planos dd{margin:0;font-weight:800;color:var(--ouro);font-variant-numeric:tabular-nums}
+.promo-fatos b small{font-weight:600;color:var(--ash-dim);font-size:12px}
+.promo-calc{justify-self:start;font-size:13px;font-weight:700;color:var(--ouro);text-decoration:none;border-bottom:1px dashed rgba(226,180,88,.5)}
+.promo-calc:hover{color:var(--ouro-lt);border-bottom-style:solid}
