@@ -1,5 +1,39 @@
 [
  {
+  "id": "3761373661-11757",
+  "data": "2026-12-12T15:47:53Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "11.990 milhas + Taxas",
+  "volta": "8.320 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3761373661-11756",
+  "data": "2026-12-12T15:41:52Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Tabatinga",
+  "destino_iata": "TBT",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "25.000 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
   "id": "3761373661-11755",
   "data": "2026-12-12T15:40:52Z",
   "origem": "Salvador",
@@ -23315,85 +23349,6 @@
    "2027-09",
    "2027-10",
    "2027-11"
-  ]
- },
- {
-  "id": "2008590742-17711",
-  "data": "2026-12-09T15:49:12Z",
-  "origem": "Navegantes",
-  "origem_iata": "NVT",
-  "destino": "Lisboa",
-  "destino_iata": "LIS",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "83.000 milhas + Taxas",
-  "volta": "83.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "2008590742-17710",
-  "data": "2026-12-09T15:44:41Z",
-  "origem": "Navegantes",
-  "origem_iata": "NVT",
-  "destino": "Assunção",
-  "destino_iata": "ASU",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "41.000 milhas + Taxas",
-  "volta": "41.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "2008590742-17709",
-  "data": "2026-12-09T15:44:36Z",
-  "origem": "Navegantes",
-  "origem_iata": "NVT",
-  "destino": "Joanesburgo",
-  "destino_iata": "JNB",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "65.000 milhas + Taxas",
-  "volta": "65.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
-  "id": "2008590742-17708",
-  "data": "2026-12-09T15:43:16Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "76.600 milhas + Taxas",
-  "volta": "76.600 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04"
   ]
  },
  {
