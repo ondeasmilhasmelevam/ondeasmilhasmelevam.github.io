@@ -22093,58 +22093,6 @@
   ]
  },
  {
-  "id": "3761373661-11534",
-  "data": "2026-12-09T18:29:56Z",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Belém",
-  "destino_iata": "BEL",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "24.400 milhas + Taxas",
-  "volta": "24.400 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02"
-  ]
- },
- {
-  "id": "3761373661-11533",
-  "data": "2026-12-09T18:29:44Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Cuiabá",
-  "destino_iata": "CGB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "15.500 milhas + Taxas",
-  "volta": "15.500 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "3761373661-11532",
-  "data": "2026-12-09T18:28:08Z",
-  "origem": "Aracaju",
-  "origem_iata": "AJU",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "29.000 milhas + Taxas",
-  "volta": "29.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04"
-  ]
- },
- {
   "id": "1290836068-8296",
   "data": "2026-12-09T16:20:32Z",
   "tipo": "promocao",
