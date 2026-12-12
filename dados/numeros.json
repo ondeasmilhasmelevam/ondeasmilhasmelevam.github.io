@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T05:30:07.343057Z",
+ "atualizado": "2026-12-12T05:37:01.738282Z",
  "dias": 30,
  "passagens": 5950,
  "promocoes": 320,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1790,
+  "passagens": 1789,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -330,14 +330,14 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-17330",
+    "id": "3964615418-2052",
     "origem": "Rio de Janeiro",
     "origem_iata": "GIG",
     "destino": "Buenos Aires",
     "destino_iata": "AEP",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-12-05T05:32:40Z",
+    "data": "2026-12-09T17:03:54Z",
     "milhas": 25000,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
