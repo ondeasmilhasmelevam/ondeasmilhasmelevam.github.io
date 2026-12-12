@@ -411,26 +411,6 @@
   ]
  },
  {
-  "id": "seats-azul-PMW-VCP-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "10.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "espetacular",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-azul-VCP-GYN-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -3365,26 +3345,6 @@
   "link_nome": "LATAM Pass",
   "meses": [
    "2027-03"
-  ]
- },
- {
-  "id": "seats-iberia-MAD-GIG-eco",
-  "data": "2026-12-12T00:30:04.690513Z",
-  "fonte": "seats.aero",
-  "origem": "Madrid",
-  "origem_iata": "MAD",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "Iberia Plus",
-  "cabine": "Econômica",
-  "programa": "Iberia Plus",
-  "ida": "20.000 Avios + taxas",
-  "volta": "",
-  "link_nome": "Iberia Plus",
-  "so_volta": true,
-  "nivel": "espetacular",
-  "meses": [
-   "2027-11"
   ]
  },
  {
