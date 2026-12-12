@@ -643,11 +643,12 @@ async function desenharCortesiasPainel() {
       <input name="limite" type="number" min="1" max="100000" step="1" inputmode="numeric" placeholder="Máximo de cadastros (ex.: 3500)" aria-label="Máximo de cadastros" required>
       <button class="cta cta-a" type="submit">Gerar link</button>
     </form>
-    ${comuns.length ? `<h4 class="painel-sub">Seus links de convite</h4><div class="painel-lista curta"><ul class="cortesias grupos">${comuns.map(linkLi).join('')}</ul></div>` : ''}
-    <h4 class="painel-sub" id="convidados-titulo">Quem ganhou cortesia</h4>
+    <div class="cort-colunas${comuns.length ? '' : ' uma'}">
+    ${comuns.length ? `<section class="cort-col"><h4 class="painel-sub">Seus links de convite <small>${comuns.length}</small></h4><div class="painel-lista curta"><ul class="cortesias grupos">${comuns.map(linkLi).join('')}</ul></div></section>` : ''}
+    <section class="cort-col"><h4 class="painel-sub" id="convidados-titulo">Quem ganhou cortesia</h4>
     ${linhas.length ? `${filtrosHtml('dadas', [['todas', 'Todas'], ['ativa', 'Ativas'], ['espera', 'Não ativaram'], ['encerrada', 'Encerradas'], ['assinou', 'Assinaram']], linhas.map(c => c.estado), origens)}
       <div class="painel-lista"><ul class="cortesias">${linhas.map(linhaHtml).join('')}</ul></div>`
-    : '<p class="sugestoes-vazio">Ninguém ganhou cortesia ainda.</p>'}`;
+    : '<p class="sugestoes-vazio">Ninguém ganhou cortesia ainda.</p>'}</section></div>`;
   $('#painel-acessos').hidden = false;
   aplicarFiltro('dadas');
 }
