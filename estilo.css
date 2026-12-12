@@ -3191,3 +3191,20 @@ details.menu-grupo[open]>summary::after{transform:rotate(45deg)}
 .promo-fatos b small{font-weight:600;color:var(--ash-dim);font-size:12px}
 .promo-calc{justify-self:start;font-size:13px;font-weight:700;color:var(--ouro);text-decoration:none;border-bottom:1px dashed rgba(226,180,88,.5)}
 .promo-calc:hover{color:var(--ouro-lt);border-bottom-style:solid}
+
+/* ---------- o que mudou nos cartões (assistente mensal, em Novidades) ---------- */
+.mudancas-cartoes{display:grid;gap:12px;margin-bottom:18px}
+.mc-mes{padding:20px 22px;border-radius:18px;background:linear-gradient(180deg,rgba(214,178,94,.08),rgba(214,178,94,.015));border:1px solid rgba(214,178,94,.32)}
+.mc-mes .aviso-tag{color:var(--ouro)}
+.mc-mes h3{font-family:var(--display);font-size:clamp(19px,3.4vw,24px);margin:8px 0 4px;letter-spacing:.02em;line-height:1.25;text-wrap:balance}
+.mc-sub{margin:0 0 12px;color:var(--ash);font-size:13.5px}
+.mc-mes ul{list-style:none;margin:0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.mc-mes li{display:grid;grid-template-columns:22px 1fr;gap:12px;padding:13px 2px;border-bottom:1px solid var(--line)}
+.mc-mes li:last-child{border-bottom:0}
+.mc-mes li svg{width:22px;height:22px;color:var(--ouro);margin-top:1px}
+.mc-mes li b{display:block;font-size:15px;color:var(--rice)}
+.mc-mes li p{margin:3px 0 0;color:var(--ash);font-size:14.5px;line-height:1.55;max-width:75ch}
+.mc-mes li a{display:inline-block;margin-top:5px;font-size:12.5px;font-weight:700;color:var(--ouro);text-decoration:underline;text-underline-offset:3px}
+.mc-antigo{padding:14px 22px}
+.mc-antigo summary{cursor:pointer;font-weight:700;font-size:15px;color:var(--rice)}
+.mc-antigo[open] summary{margin-bottom:10px}

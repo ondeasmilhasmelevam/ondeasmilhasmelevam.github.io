@@ -1049,6 +1049,33 @@
     }).join('');
   }
 
+  // O que mudou nos cartões (dados/cartoes-mudancas.json): o assistente mensal confere no site
+  // oficial de cada banco e registra aqui o que mudou, com o link da fonte.
+  async function desenharMudancasCartoes() {
+    try {
+      const r = await fetch('dados/cartoes-mudancas.json', { cache: 'no-store' });
+      const meses = r.ok ? await r.json() : [];
+      if (!Array.isArray(meses) || !meses.length) return;
+      const nomeMes = m => new Date(m + '-15T12:00:00').toLocaleDateString('pt-BR', { month: 'long', year: 'numeric' });
+      const dominio = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return ''; } };
+      const bloco = (m, i) => {
+        const itens = (m.itens || []).filter(x => x && x.cartao && x.texto && httpOk(x.link));
+        if (!itens.length) return '';
+        const conf = /^\d{4}-\d{2}-\d{2}$/.test(m.conferido || '') ? new Date(m.conferido + 'T12:00:00').toLocaleDateString('pt-BR') : '';
+        const corpo = `<ul>${itens.map(x => `<li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.5 9.5h19" stroke="currentColor" stroke-width="1.8"/></svg><div><b>${esc(x.cartao)}</b><p>${esc(x.texto)}</p><a href="${esc(x.link)}" target="_blank" rel="noopener">Fonte: ${esc(dominio(x.link))} ↗</a></div></li>`).join('')}</ul>`;
+        const titulo = `Cartões: o que mudou em ${esc(nomeMes(m.mes))}`;
+        const sub = `${itens.length} ${itens.length === 1 ? 'cartão conferido' : 'cartões conferidos'} direto no site oficial de cada banco${conf ? ` em ${esc(conf)}` : ''}.`;
+        return i === 0
+          ? `<article class="mc-mes"><p class="aviso-tag">Assistente dos cartões</p><h3>${titulo}</h3><p class="mc-sub">${sub}</p>${corpo}</article>`
+          : `<details class="mc-mes mc-antigo"><summary>${titulo}</summary><p class="mc-sub">${sub}</p>${corpo}</details>`;
+      };
+      const html = meses.slice().sort((a, b) => String(b.mes).localeCompare(String(a.mes))).slice(0, 6).map(bloco).filter(Boolean).join('');
+      if (!html) return;
+      $('#mudancas-cartoes').innerHTML = html;
+      $('#mudancas-cartoes').hidden = false;
+    } catch (e) { /* sem arquivo: o bloco fica escondido */ }
+  }
+
   // Notícias de cartões de outros sites: só título, data e link para a fonte.
   // O arquivo é atualizado pelo GitHub (ferramentas/noticias.py).
   let noticias = [];
@@ -4368,6 +4395,7 @@
     desenharCombos();
     setInterval(() => { if (!document.hidden) desenharPassagens(); else mostrarPassagens(); }, 3 * 60e3);
     desenharAvisos();
+    desenharMudancasCartoes();
     const [ok] = await Promise.all([carregar(), buscarDolar()]);
     if (!ok) {
       $('#carregando').innerHTML = 'Não foi possível ler a planilha de cartões agora. Tente de novo em alguns minutos.';

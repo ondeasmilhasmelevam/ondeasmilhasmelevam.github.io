@@ -1,0 +1,28 @@
+[
+  {
+    "mes": "2026-12",
+    "conferido": "2026-12-12",
+    "itens": [
+      {
+        "cartao": "Banco do Brasil Altus",
+        "texto": "4 pontos por US$ no Brasil e 5 no exterior. Até 31/12/2026, bônus de 0,5 ponto por US$ com fatura entre R$ 25 mil e R$ 40 mil, e de 1 ponto acima de R$ 40 mil. Anuidade de R$ 4.000 (12x R$ 333,33): 50% de desconto a partir de R$ 25 mil por mês e isenção a partir de R$ 40 mil ou com R$ 5 milhões investidos.",
+        "link": "https://www.bb.com.br/site/private/cartoes/altus/"
+      },
+      {
+        "cartao": "Banco do Brasil Altus Liv",
+        "texto": "No Brasil, 3 pontos por US$ com fatura até R$ 15 mil, 3,5 até R$ 25 mil e 4 acima disso; no exterior, 4 pontos. Anuidade de R$ 3.600 (12x R$ 300): 50% de desconto com gasto acima de R$ 15 mil por mês e isenção a partir de R$ 25 mil ou com R$ 2 milhões investidos.",
+        "link": "https://www.bb.com.br/site/estilo/cartoes/altus-liv/"
+      },
+      {
+        "cartao": "BRB DUX",
+        "texto": "5 pontos por US$ no Brasil e 7 no exterior (5 normais + 2 de bônus em cada compra internacional). Anuidade de 12x R$ 400 (R$ 4.800), grátis nos 3 primeiros meses e com 50% a 100% de desconto conforme o valor da fatura.",
+        "link": "https://www.brbcard.com.br/cartoes-de-credito/dux/"
+      },
+      {
+        "cartao": "Banescard Visa Infinite",
+        "texto": "2,7 pontos por US$. Anuidade de 12x R$ 91,30, isenta gastando a partir de R$ 12 mil por mês no crédito ou com R$ 150 mil investidos no Banestes.",
+        "link": "https://banescard.com.br/"
+      }
+    ]
+  }
+]
