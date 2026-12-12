@@ -1,5 +1,103 @@
 [
  {
+  "id": "2008590742-18086",
+  "data": "2026-12-12T16:13:53Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "San Andrés",
+  "destino_iata": "ADZ",
+  "companhia": "Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "36.400 milhas + Taxas",
+  "volta": "36.400 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-08",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "3761373661-11760",
+  "data": "2026-12-12T16:11:25Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "15.300 milhas Smiles + Taxas",
+  "volta": "15.300 milhas Smiles + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "3964615418-2220",
+  "data": "2026-12-12T16:11:16Z",
+  "origem": "Punta del Este",
+  "origem_iata": "PDP",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "7.120 pontos + R$ 333,92 taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3964615418-2219",
+  "data": "2026-12-12T16:10:32Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Punta del Este",
+  "destino_iata": "PDP",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "7.120 pontos + R$ 118,48 taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3964615418-2218",
+  "data": "2026-12-12T16:07:18Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Atlanta",
+  "destino_iata": "ATL",
+  "companhia": "LATAM Pass",
+  "cabine": "Executiva",
+  "programa": "LATAM Pass",
+  "ida": "162.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "3761373661-11759",
   "data": "2026-12-12T16:03:59Z",
   "origem": "Porto Alegre",
@@ -13088,6 +13186,24 @@
   ]
  },
  {
+  "id": "2008590742-17911",
+  "data": "2026-12-10T19:15:53Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "GOL + parceira",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "29.900 milhas + Taxas",
+  "volta": "20.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "3964615418-2125",
   "data": "2026-12-10T19:15:53Z",
   "origem": "Miami",
@@ -13106,24 +13222,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17911",
-  "data": "2026-12-10T19:15:53Z",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "GOL + parceira",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "29.900 milhas + Taxas",
-  "volta": "20.800 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03"
   ]
  },
  {
@@ -23302,23 +23400,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11494",
-  "data": "2026-12-09T16:11:37Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Petrolina",
-  "destino_iata": "PNZ",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "6.668 milhas + R$ 63,34",
-  "volta": "6.668 milhas + R$ 49,73",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03"
   ]
  },
  {

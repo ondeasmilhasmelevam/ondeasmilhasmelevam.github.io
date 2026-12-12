@@ -1,11 +1,24 @@
 {
- "atualizado": "2026-12-12T16:05:46.394116Z",
+ "atualizado": "2026-12-12T16:14:00.391713Z",
  "dias": 30,
- "passagens": 5932,
+ "passagens": 5937,
  "promocoes": 319,
  "destinos": 182,
- "executiva": 1211,
+ "executiva": 1212,
  "destaques": [
+  {
+   "id": "3964615418-2219",
+   "origem": "Porto Alegre",
+   "origem_iata": "POA",
+   "destino": "Punta del Este",
+   "destino_iata": "PDP",
+   "cabine": "Econômica",
+   "programa": "Azul Fidelidade",
+   "data": "2026-12-12T16:10:32Z",
+   "milhas": 7120,
+   "nivel": "espetacular",
+   "foto": "img/rotas/POA-PDP.jpg"
+  },
   {
    "id": "3964615418-2208",
    "origem": "Porto Alegre",
@@ -70,23 +83,10 @@
    "milhas": 33400,
    "nivel": "espetacular",
    "foto": "img/rotas/MAO-CUR.jpg"
-  },
-  {
-   "id": "2008590742-17652",
-   "origem": "Manaus",
-   "origem_iata": "MAO",
-   "destino": "Punta Cana",
-   "destino_iata": "PUJ",
-   "cabine": "Econômica",
-   "programa": "Smiles",
-   "data": "2026-12-08T20:20:27Z",
-   "milhas": 35600,
-   "nivel": "espetacular",
-   "foto": "img/rotas/MAO-PUJ.jpg"
   }
  ],
  "semana": {
-  "passagens": 1878,
+  "passagens": 1883,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -117,6 +117,20 @@
     "foto": "img/rotas/CWB-LDB.jpg"
    },
    {
+    "id": "3964615418-2219",
+    "origem": "Porto Alegre",
+    "origem_iata": "POA",
+    "destino": "Punta del Este",
+    "destino_iata": "PDP",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-12T16:10:32Z",
+    "milhas": 7120,
+    "nivel": "espetacular",
+    "grupo": "Internacional",
+    "foto": "img/rotas/POA-PDP.jpg"
+   },
+   {
     "id": "3964615418-2208",
     "origem": "Porto Alegre",
     "origem_iata": "POA",
@@ -129,20 +143,6 @@
     "nivel": "espetacular",
     "grupo": "Internacional",
     "foto": "img/rotas/POA-MVD.jpg"
-   },
-   {
-    "id": "3964615418-2100",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Madri",
-    "destino_iata": "MAD",
-    "cabine": "Econômica",
-    "programa": "Iberia Plus",
-    "data": "2026-12-10T14:15:12Z",
-    "milhas": 20000,
-    "nivel": "espetacular",
-    "grupo": "Internacional",
-    "foto": "img/rotas/GRU-MAD.jpg"
    },
    {
     "id": "2361370250-7752",
@@ -160,6 +160,19 @@
    }
   ],
   "candidatas": [
+   {
+    "id": "3964615418-2219",
+    "origem": "Porto Alegre",
+    "origem_iata": "POA",
+    "destino": "Punta del Este",
+    "destino_iata": "PDP",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-12T16:10:32Z",
+    "milhas": 7120,
+    "nivel": "espetacular",
+    "regiao": "america-do-sul"
+   },
    {
     "id": "3964615418-2208",
     "origem": "Porto Alegre",
@@ -289,19 +302,6 @@
     "milhas": 59200,
     "nivel": "espetacular",
     "regiao": "caribe"
-   },
-   {
-    "id": "2008590742-17979",
-    "origem": "Porto Alegre",
-    "origem_iata": "POA",
-    "destino": "Punta del Este",
-    "destino_iata": "PDP",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-11T16:31:44Z",
-    "milhas": 15000,
-    "nivel": "muito bom",
-    "regiao": "america-do-sul"
    },
    {
     "id": "2008590742-17829",
