@@ -1,5 +1,64 @@
 [
  {
+  "id": "1290836068-8346",
+  "data": "2026-12-12T16:35:34Z",
+  "tipo": "promocao",
+  "titulo": "CLUBE LIVELO PREMIUM: UPGRADE COM ATÉ 382.000 PONTOS EM 12 MESES",
+  "ultimo_dia": true,
+  "selo": "Milheiro Normal",
+  "resumo": "Faça upgrade para o Clube Livelo Premium 20.000 e acumule até 382.000 pontos em 1 ano, com milheiro a partir de R$ 24,55.",
+  "detalhes": [
+   "Anual: 240.000 pts do plano + 102.000 pts extras + 40.000 pts de permanência (382.000 pts no total).",
+   "Mensal: 240.000 pts do plano + 97.000 pts extras + 40.000 pts de permanência (377.000 pts no total)."
+  ],
+  "parceiros": "Livelo",
+  "validade": "somente hoje, 12/12",
+  "links": [
+   "https://www.livelo.com.br/clube"
+  ],
+  "ate": "2026-12-12T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8345",
+  "data": "2026-12-12T16:35:12Z",
+  "tipo": "promocao",
+  "titulo": "UAU CAIXA E AZUL FIDELIDADE: TRANSFERÊNCIA COM ATÉ 100% DE BÔNUS",
+  "ultimo_dia": true,
+  "selo": "Milheiro Normal",
+  "resumo": "Transfira pontos Uau CAIXA para o Azul Fidelidade e ganhe até 100% de bônus com milheiro a partir de R$ 14,00 via Pontos + Dinheiro.",
+  "detalhes": [
+   "40% de bônus: demais clientes.",
+   "70% de bônus: assinantes do Clube Azul.",
+   "75% a 100% de bônus: adicional por tempo de Clube Azul ."
+  ],
+  "parceiros": "Uau CAIXA, Azul Fidelidade",
+  "validade": "12/12",
+  "links": [
+   "https://www.voeazul.com.br/br/pt/ofertas/caixa"
+  ],
+  "ate": "2026-12-12T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8344",
+  "data": "2026-12-12T16:35:09Z",
+  "tipo": "promocao",
+  "titulo": "LIVELO E SAM'S CLUB: ATÉ 100 PONTOS POR REAL MAIS 1.000 PONTOS EXTRAS E 50% OFF NA ANUIDADE",
+  "ultimo_dia": true,
+  "selo": "Milheiro Normal",
+  "resumo": "Assine o Sam's Club via Livelo e ganhe até 100 pontos por real na anuidade, 1.000 pontos extras por sócio adicional e 50% OFF no primeiro ano.",
+  "detalhes": [
+   "100 pontos por real no Plano Club (R$ 47).",
+   "14 pontos por real no Plano Plus (R$ 87).",
+   "1.000 pontos Livelo extras ao incluir gratuitamente 1 sócio adicional em qualquer plano."
+  ],
+  "parceiros": "Livelo, Sam's Club",
+  "validade": "13/12",
+  "links": [
+   "https://sejasocio.samsclub.com.br/index.php/parceria-livelo"
+  ],
+  "ate": "2026-12-13T23:59:59-03:00"
+ },
+ {
   "id": "3761373661-11766",
   "data": "2026-12-12T16:27:00Z",
   "origem": "Brasília",
@@ -1032,27 +1091,6 @@
    "2027-04",
    "2027-05"
   ]
- },
- {
-  "id": "1290836068-8341",
-  "data": "2026-12-12T13:16:44Z",
-  "tipo": "promocao",
-  "titulo": "ASSINATURA CLUBE LIVELO PREMIUM COM ATÉ 102.000 PONTOS BÔNUS",
-  "ultimo_dia": true,
-  "selo": "Milheiro Normal",
-  "resumo": "Assine o Clube Livelo Premium e ganhe até 102.000 pontos bônus em 12 meses. Planos anual e mensal disponíveis com benefícios exclusivos.",
-  "detalhes": [
-   "20.000 pontos mensais da assinatura (Plano Anual/Mensal).",
-   "8.500 pontos extras/mês (Anual) ou 8.084 pontos extras/mês (Mensal) por 12 meses.",
-   "10.000 pontos bônus a cada 3 meses por permanência no clube.",
-   "Total de 382.000 pontos (Anual) ou 377.000 pontos (Mensal) em 12 meses."
-  ],
-  "parceiros": "Livelo",
-  "validade": "12/12/2026",
-  "links": [
-   "https://www.livelo.com.br/clube"
-  ],
-  "ate": "2026-12-12T23:59:59-03:00"
  },
  {
   "id": "2008590742-18069",
@@ -4401,13 +4439,14 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "11.500 milhas + taxas",
-  "volta": "",
+  "volta": "11.400 milhas + taxas",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "muito bom",
   "meses": [
    "2027-03",
-   "2027-04"
+   "2027-04",
+   "2027-05"
   ]
  },
  {
@@ -11012,31 +11051,6 @@
    "2027-04",
    "2027-05"
   ]
- },
- {
-  "id": "1290836068-8329",
-  "data": "2026-12-11T13:11:34Z",
-  "tipo": "promocao",
-  "titulo": "TRANSFERÊNCIA DE PONTOS UAU CAIXA PARA AZUL FIDELIDADE COM BÔNUS",
-  "ultimo_dia": true,
-  "selo": "",
-  "resumo": "Transfira pontos UAU Caixa para o programa Azul Fidelidade com bônus de até 70% para assinantes do Clube Azul e 40% para demais clientes. Bônus adicionais por tempo de assinatura do Clube Azul.",
-  "detalhes": [
-   "Bônus de até 70% para assinantes do Clube Azul Fidelidade.",
-   "Bônus de 40% para demais clientes Azul.",
-   "Bônus adicional por tempo de Clube Azul:",
-   "+ 5% para assinantes há mais de 6 meses.",
-   "+ 10% para assinantes entre 1 e 2 anos (12 a 35 meses).",
-   "+ 20% para assinantes entre 3 e 4 anos (36 a 59 meses).",
-   "+ 30% para assinantes há mais de 5 anos (60 meses).",
-   "Mínimo de 4.000 pontos para transferência."
-  ],
-  "parceiros": "UAU Caixa, Azul Fidelidade",
-  "validade": "12/12/2026",
-  "links": [
-   "https://www.voeazul.com.br/br/pt/ofertas/caixa"
-  ],
-  "ate": "2026-12-12T23:59:59-03:00"
  },
  {
   "id": "3761373661-11692",
@@ -23228,133 +23242,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "2361370250-7691",
-  "data": "2026-12-09T16:38:21Z",
-  "origem": "Miami",
-  "origem_iata": "MIA",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "Iberia",
-  "cabine": "Executiva",
-  "programa": "Iberia AVIOS",
-  "ida": "50.500 ~ 74.000 AVIOS + R$ 131",
-  "volta": "50.500 ~ 74.000 AVIOS + R$ 167",
-  "link_nome": "Iberia Plus",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "2008590742-17720",
-  "data": "2026-12-09T16:36:10Z",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Montevidéu",
-  "destino_iata": "MVD",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "36.000 milhas + Taxas",
-  "volta": "36.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "2008590742-17719",
-  "data": "2026-12-09T16:36:06Z",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Cidade do Panamá",
-  "destino_iata": "PTY",
-  "companhia": "Copa Airlines",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "58.000 milhas + Taxas",
-  "volta": "58.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "3761373661-11501",
-  "data": "2026-12-09T16:36:03Z",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Santa Maria",
-  "destino_iata": "RIA",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "6.000 milhas + Taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-04",
-   "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17718",
-  "data": "2026-12-09T16:34:11Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "LATAM Airlines",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "44.096 milhas + Taxas",
-  "volta": "55.120 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "3761373661-11500",
-  "data": "2026-12-09T16:34:01Z",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Londrina",
-  "destino_iata": "LDB",
-  "companhia": "LATAM Airlines",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "5.467 milhas + Taxas",
-  "volta": "3.522 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-04"
   ]
  },
  {
