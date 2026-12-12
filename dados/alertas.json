@@ -1,5 +1,43 @@
 [
  {
+  "id": "3761373661-11769",
+  "data": "2026-12-12T17:01:50Z",
+  "origem": "Macapá",
+  "origem_iata": "MCP",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "26.900 milhas + Taxas",
+  "volta": "23.700 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11768",
+  "data": "2026-12-12T16:59:00Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "11.660 milhas + Taxas",
+  "volta": "11.660 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
   "id": "2008590742-18091",
   "data": "2026-12-12T16:45:49Z",
   "origem": "Belém",
@@ -23109,62 +23147,6 @@
   "meses": [
    "2027-04",
    "2027-05"
-  ]
- },
- {
-  "id": "3964615418-2051",
-  "data": "2026-12-09T17:00:42Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Aruba",
-  "destino_iata": "AUA",
-  "companhia": "Latam",
-  "cabine": "Econômica",
-  "programa": "Latam",
-  "ida": "51.000 pontos milhas o trecho + taxas",
-  "volta": "",
-  "link_nome": "Latam",
-  "meses": [
-   "2027-04"
-  ]
- },
- {
-  "id": "2008590742-17722",
-  "data": "2026-12-09T16:59:42Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Cidade do Panamá",
-  "destino_iata": "PTY",
-  "companhia": "Copa Airlines",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "A partir de 58.100 milhas",
-  "volta": "A partir de 58.100 milhas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "3964615418-2050",
-  "data": "2026-12-09T16:57:28Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "San José",
-  "destino_iata": "SJO",
-  "companhia": "LatamPass",
-  "cabine": "Econômica",
-  "programa": "LatamPass",
-  "ida": "46.000 pontos milhas o trecho + taxas",
-  "volta": "",
-  "link_nome": "LatamPass",
-  "meses": [
-   "2027-03"
   ]
  },
  {
