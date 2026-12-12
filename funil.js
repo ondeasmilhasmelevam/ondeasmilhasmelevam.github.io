@@ -38,6 +38,27 @@
     fetch(`${SERVIDOR}/evento`, { method: 'POST', body: corpo, keepalive: true }).catch(() => {});
   };
   if (sessao('oamml-visita')) window.oammlEvento('visita');
+
+  // Online agora (painel do dono): a aba avisa a cada 90 s enquanto está à vista; ao fechar, avisa que saiu.
+  // Só um número sorteado por aba, a parte do site, a origem e se é celular.
+  if (!/localhost|127\.0\.0\.1/.test(location.hostname)) {
+    const idAba = (() => { try { let i = sessionStorage.getItem('oamml-aba'); if (!i) sessionStorage.setItem('oamml-aba', i = Math.random().toString(36).slice(2, 14)); return i; } catch (e) { return Math.random().toString(36).slice(2, 14); } })();
+    const parte = () => (location.hash.slice(1).split(/[/?&]/)[0] || location.pathname.split('/')[1] || 'inicio');
+    let ultimo = 0;
+    const avisar = sair => {
+      if (!sair && Date.now() - ultimo < 15e3) return;
+      if (!sair) ultimo = Date.now();
+      const corpo = JSON.stringify(sair ? { id: idAba, sair: 1 } : { id: idAba, p: parte(), o: window.oammlOrigem(), m: matchMedia('(max-width: 760px)').matches ? 1 : 0 });
+      try { if (sair && navigator.sendBeacon && navigator.sendBeacon(`${SERVIDOR}/online`, corpo)) return; } catch (er) { /* tenta o fetch */ }
+      fetch(`${SERVIDOR}/online`, { method: 'POST', body: corpo, keepalive: true }).catch(() => {});
+    };
+    let timer = 0;
+    const ligar = () => { clearInterval(timer); if (document.visibilityState === 'visible') { avisar(); timer = setInterval(() => { ultimo = 0; avisar(); }, 90e3); } };
+    addEventListener('visibilitychange', ligar);
+    addEventListener('hashchange', () => document.visibilityState === 'visible' && avisar());
+    addEventListener('pagehide', () => avisar(true));
+    ligar();
+  }
   const paginaVista = () => {
     if (location.hash === '#assinar' && sessao('oamml-v-assinar')) window.oammlEvento('assinar_ver');
     if (location.hash === '#gratis' && sessao('oamml-v-gratis')) window.oammlEvento('gratis_ver');

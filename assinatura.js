@@ -300,7 +300,7 @@ async function desenharPainel() {
     <tbody>${linhas.map(([nome, l]) => `<tr><td>${nome}</td>${COLS.map(([k]) => `<td>${valor(k, l[k])}</td>`).join('')}</tr>`).join('') || `<tr><td colspan="${COLS.length + 1}">Ainda sem dados no período.</td></tr>`}</tbody>
     <tfoot><tr><td>Total</td>${COLS.map(([k]) => `<td>${valor(k, total[k])}</td>`).join('')}</tr></tfoot></table></div>`;
   const a = d.assinantes;
-  el.innerHTML = `${painelChaves()}<div class="painel-cards">
+  el.innerHTML = `${painelChaves()}<section class="painel-online" id="painel-online" aria-live="polite"><p class="po-carregando">Contando quem está no site…</p></section><div class="painel-cards">
       <div><b>${a.ativos}</b><small>assinantes ativos (${a.mensal} mensal, ${a.anual} anual)</small></div>
       <div><b>${a.vencem7}</b><small>vencem nos próximos 7 dias</small></div>
       <div><b>${d.leads.ativos}</b><small>na lista do alerta grátis${d.leads.sairam ? ` (${d.leads.sairam} saíram)` : ''}</small></div>
@@ -317,11 +317,65 @@ async function desenharPainel() {
     ${painelBusca(d.google)}
     ${tabela('Origem', Object.entries(porOrigem).sort((x, y) => y[1].visita - x[1].visita).map(([o, l]) => [ORIGEM_NOME[o] || o, l]))}
     ${tabela('Dia', porDia)}`;
+  ligarOnline();
   desenharDeposPainel();
   desenharAssinantesPainel();
   desenharCortesiasPainel();
   desenharGruposPainel();
   desenharCampanhaPainel();
+}
+
+// Online agora: pergunta ao servidor a cada 20 s enquanto o painel está aberto e à vista.
+const onlineHist = [];
+let onlineTimer = 0;
+function ligarOnline() {
+  clearInterval(onlineTimer);
+  const vez = () => { if (!$('#painel-online')) return clearInterval(onlineTimer); if (document.visibilityState === 'visible') desenharOnline(); };
+  vez();
+  onlineTimer = setInterval(vez, 20e3);
+}
+const nomeParte = p => {
+  if (p === 'inicio') return 'Início';
+  if (p === 'destinos') return 'Páginas de destino';
+  const a = document.querySelector(`#menu a[href="#${CSS.escape(p)}"]`);
+  return a ? [...a.childNodes].filter(n => n.nodeType === 3 || (n.tagName === 'SPAN' && !n.classList.contains('beta'))).map(n => n.textContent).join(' ').replace(/\s+/g, ' ').trim() : p;
+};
+async function desenharOnline() {
+  const el = $('#painel-online');
+  if (!el || !auth.currentUser) return;
+  let d;
+  try {
+    const r = await fetch(`${SERVIDOR}/online`, { headers: { authorization: `Bearer ${await auth.currentUser.getIdToken()}` } });
+    if (!r.ok) throw new Error();
+    d = await r.json();
+  } catch (e) { if (!onlineHist.length) el.innerHTML = '<p class="po-carregando">Não deu para contar agora. Tento de novo em 20 s.</p>'; return; }
+  onlineHist.push([Date.now(), d.agora]);
+  while (onlineHist.length && Date.now() - onlineHist[0][0] > 30 * 60e3) onlineHist.shift();
+  const max = Math.max(1, ...onlineHist.map(([, v]) => v));
+  const barras = (lista, nome) => {
+    const top = Math.max(1, ...lista.map(([, n]) => n));
+    return lista.slice(0, 6).map(([k, n]) => `<li><span>${escR(nome(k))}</span><i style="--w:${(100 * n / top).toFixed(1)}%"></i><b>${n}</b></li>`).join('') || '<li class="po-vazio">Ninguém agora</li>';
+  };
+  const W = 300, H = 56;
+  const pts = onlineHist.length > 1 ? onlineHist.map(([t, v], i) => `${(i * W / (onlineHist.length - 1)).toFixed(1)},${(H - 4 - (H - 10) * v / max).toFixed(1)}`).join(' ') : '';
+  const cel = d.celular, pc = d.agora - d.celular;
+  const med = d.minutos.length ? Math.round(d.minutos.reduce((x, y) => x + y, 0) / d.minutos.length) : 0;
+  el.innerHTML = `<div class="po-topo">
+      <div class="po-numero"><span class="po-pulso${d.agora ? '' : ' parado'}" aria-hidden="true"></span><b>${d.agora.toLocaleString('pt-BR')}</b>
+        <small>${d.agora === 1 ? 'pessoa no site agora' : 'pessoas no site agora'}</small></div>
+      <div class="po-mini">
+        <p><b>${cel}</b> no celular · <b>${pc}</b> no computador</p>
+        <p>${d.agora ? `Estão no site há <b>${med} min</b> em média` : 'Assim que alguém abrir o site, aparece aqui.'}</p>
+        <p class="po-hora">Ao vivo · atualiza a cada 20 s · ${new Date(d.em).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit', second: '2-digit' })}</p>
+      </div>
+      ${pts ? `<svg class="po-linha" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Pessoas online nos últimos minutos, máximo ${max}">
+        <polygon points="0,${H} ${pts} ${W},${H}"/><polyline points="${pts}" vector-effect="non-scaling-stroke"/></svg>
+        <small class="po-legenda">desde que você abriu o painel · pico ${max}</small>` : ''}
+    </div>
+    <div class="po-listas">
+      <div><h4>Onde estão</h4><ul>${barras(d.paginas, nomeParte)}</ul></div>
+      <div><h4>De onde vieram</h4><ul>${barras(d.origens, o => ORIGEM_NOME[o] || o)}</ul></div>
+    </div>`;
 }
 
 // Gráficos do painel (SVG simples, sem biblioteca).
