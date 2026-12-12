@@ -2112,7 +2112,7 @@
   // Quando o único link era de uma fonte proibida, o botão leva ao site oficial do programa.
   const SITE_PROGRAMA = { 'LATAM Pass': 'https://latampass.latam.com/pt_br/', 'Smiles': 'https://www.smiles.com.br/', 'Azul': 'https://www.voeazul.com.br/br/pt/programa-fidelidade',
     'Livelo': 'https://www.livelo.com.br/', 'Esfera': 'https://www.esfera.com.vc/', 'TAP': 'https://www.flytap.com/pt-br/miles-and-go', 'ALL Accor': 'https://all.accor.com/' };
-  const FONTES_PROIBIDAS = /passageirodeprimeira|vaidemilhas|vmm\.|avdm|mundoultra/i;
+  const FONTES_PROIBIDAS = /passageirodeprimeira|pontospravoar|melhoresdestinos|vaidemilhas|vmm\.|avdm|mundoultra/i;
   // O que importa de cada promoção em até 3 linhas curtas: o preço do milheiro, o valor em milhas
   // ou reais quando é passagem, e como ela se compara com as que já passaram.
   function fatosPromo(p, prog) {
