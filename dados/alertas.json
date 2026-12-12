@@ -1709,26 +1709,6 @@
   ]
  },
  {
-  "id": "seats-smiles-GRU-CGB-eco",
-  "data": "2026-12-12T14:16:17.470345Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Cuiabá",
-  "destino_iata": "CGB",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "12.300 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "espetacular",
-  "meses": [
-   "2027-05"
-  ]
- },
- {
   "id": "seats-smiles-BSB-CGH-eco",
   "data": "2026-12-12T14:16:17.470345Z",
   "fonte": "seats.aero",
@@ -4495,27 +4475,6 @@
   ]
  },
  {
-  "id": "seats-smiles-VIX-GRU-eco",
-  "data": "2026-12-12T01:43:22.749589Z",
-  "fonte": "seats.aero",
-  "origem": "Vitória",
-  "origem_iata": "VIX",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "9.100 milhas + taxas",
-  "volta": "9.100 milhas + taxas",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
   "id": "seats-smiles-GYN-GRU-eco",
   "data": "2026-12-12T01:43:22.749589Z",
   "fonte": "seats.aero",
@@ -5607,6 +5566,28 @@
   ]
  },
  {
+  "id": "seats-smiles-GRU-VIX-eco",
+  "data": "2026-12-12T01:34:38.199145Z",
+  "fonte": "seats.aero",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Vitória",
+  "destino_iata": "VIX",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "9.100 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-01",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "seats-smiles-BSB-VCP-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -5959,27 +5940,6 @@
   "meses": [
    "2026-12",
    "2027-02"
-  ]
- },
- {
-  "id": "seats-smiles-VCP-SSA-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "12.900 milhas + taxas",
-  "volta": "13.100 milhas + taxas",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-01",
-   "2027-03"
   ]
  },
  {
@@ -8042,8 +8002,7 @@
   "nivel": "bom",
   "meses": [
    "2027-02",
-   "2027-03",
-   "2027-04"
+   "2027-03"
   ]
  },
  {
@@ -20488,41 +20447,6 @@
   "meses": [
    "2026-12",
    "2027-03"
-  ]
- },
- {
-  "id": "3964615418-2067",
-  "data": "2026-12-09T22:16:01Z",
-  "origem": "Buenos Aires",
-  "origem_iata": "EZE",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Turkish Airlines",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "45.500 pontos + R$ 458,90 taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
-  "id": "3964615418-2066",
-  "data": "2026-12-09T22:15:25Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "42.000 pontos + R$ 68,61 taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-01"
   ]
  },
  {
