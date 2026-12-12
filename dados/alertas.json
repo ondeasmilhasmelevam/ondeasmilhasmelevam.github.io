@@ -1,5 +1,28 @@
 [
  {
+  "id": "1290836068-8347",
+  "data": "2026-12-12T18:38:19Z",
+  "tipo": "promocao",
+  "titulo": "LATAM Pass: PASSAGENS EXEC. ÁFRICA DO SUL A PARTIR DE R$ 6.383",
+  "ultimo_dia": true,
+  "selo": "",
+  "resumo": "A LATAM oferece passagens em Classe Executiva para África do Sul a partir de R$ 6.383 por trecho. O trecho também pode ser emitido a partir de 219 mil milhas LATAM Pass. Os melhores valores são obtidos com voos de ida e volta.",
+  "detalhes": [
+   "valor em reais: R$ 6.383 por trecho",
+   "valor em milhas: 219 mil milhas LATAM Pass por trecho",
+   "melhores valores com voos de ida e volta",
+   "São Paulo (GRU) x Joanesburgo (JNB) executiva a partir de 219.000 milhas o trecho",
+   "São Paulo (GRU) x Joanesburgo (JNB) executiva a partir de R$ 6.383",
+   "Períodos de viagem: 23/02/2027 a 02/03/2026"
+  ],
+  "parceiros": "LATAM Pass",
+  "validade": "",
+  "links": [
+   "https://passageirodeprimeira.com/12-12-na-latam-passagens-em-classe-executiva-para-africa-do-sul-a-partir-de-r-6-383/"
+  ],
+  "ate": ""
+ },
+ {
   "id": "3761373661-11771",
   "data": "2026-12-12T18:21:36Z",
   "origem": "Juazeiro do Norte",
@@ -22018,78 +22041,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11536",
-  "data": "2026-12-09T18:38:07Z",
-  "origem": "Foz do Iguaçu",
-  "origem_iata": "IGU",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "11.000 milhas + Taxas",
-  "volta": "11.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "3761373661-11535",
-  "data": "2026-12-09T18:37:42Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "17.500 milhas + Taxas",
-  "volta": "17.500 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2008590742-17742",
-  "data": "2026-12-09T18:36:40Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Cidade do Panamá",
-  "destino_iata": "PTY",
-  "companhia": "Copa Airlines",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "55.800 milhas + Taxas",
-  "volta": "55.800 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
   ]
  },
  {
