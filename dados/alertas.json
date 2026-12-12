@@ -1,5 +1,356 @@
 [
  {
+  "id": "azul-CWB-CGH",
+  "data": "2026-12-12T22:54:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "10.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-CWB-IGU",
+  "data": "2026-12-12T22:53:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Foz do Iguaçu",
+  "destino_iata": "IGU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "12.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-GYN-CNF",
+  "data": "2026-12-12T22:52:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "28.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "azul-VIX-REC",
+  "data": "2026-12-12T22:50:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Vitória",
+  "origem_iata": "VIX",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "31.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-BSB-VCP",
+  "data": "2026-12-12T22:49:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "28.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-MCZ-REC",
+  "data": "2026-12-12T22:49:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Maceió",
+  "origem_iata": "MCZ",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "24.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-SAO-RIO",
+  "data": "2026-12-12T22:47:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Paulo",
+  "origem_iata": "SAO",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "RIO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "16.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-FOR-VCP",
+  "data": "2026-12-12T22:45:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "30.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-GYN-MCZ",
+  "data": "2026-12-12T22:38:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Maceió",
+  "destino_iata": "MCZ",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "30.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-VCP-POA",
+  "data": "2026-12-12T22:36:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-CNF-FLN",
+  "data": "2026-12-12T22:36:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Florianópolis",
+  "destino_iata": "FLN",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "30.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-SSA-VCP",
+  "data": "2026-12-12T22:34:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "26.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-CNF-MCZ",
+  "data": "2026-12-12T22:33:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Maceió",
+  "destino_iata": "MCZ",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "24.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-GRU-SDU",
+  "data": "2026-12-12T22:31:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "SDU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "29.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-RIO-CWB",
+  "data": "2026-12-12T22:27:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "RIO",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "14.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-VCP-BPS",
+  "data": "2026-12-12T22:23:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Porto Seguro",
+  "destino_iata": "BPS",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "azul-VIX-VCP",
+  "data": "2026-12-12T22:19:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Vitória",
+  "origem_iata": "VIX",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "20.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-POA-GRU",
+  "data": "2026-12-12T22:12:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "12.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "3964615418-2230",
   "data": "2026-12-12T22:11:00Z",
   "origem": "São Paulo",
@@ -15,6 +366,64 @@
   "meses": [
    "2026-12",
    "2027-01"
+  ]
+ },
+ {
+  "id": "azul-SSA-SAO",
+  "data": "2026-12-12T22:10:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "São Paulo",
+  "destino_iata": "SAO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "26.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-POA-CWB",
+  "data": "2026-12-12T22:04:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "10.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-GRU-POA",
+  "data": "2026-12-12T22:01:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "12.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
   ]
  },
  {
@@ -39,6 +448,45 @@
   ]
  },
  {
+  "id": "azul-VCP-SDU",
+  "data": "2026-12-12T22:00:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "SDU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "24.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-MGF-CWB",
+  "data": "2026-12-12T22:00:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Maringá",
+  "origem_iata": "MGF",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "22.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-05"
+  ]
+ },
+ {
   "id": "3964615418-2227",
   "data": "2026-12-12T22:00:24Z",
   "origem": "São Paulo",
@@ -55,6 +503,412 @@
    "2026-12",
    "2027-02",
    "2027-03"
+  ]
+ },
+ {
+  "id": "azul-SLZ-CNF",
+  "data": "2026-12-12T21:58:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "30.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-GYN-VCP",
+  "data": "2026-12-12T21:57:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "24.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-NAT-REC",
+  "data": "2026-12-12T21:57:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Natal",
+  "origem_iata": "NAT",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "24.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-FOR-SAO",
+  "data": "2026-12-12T21:56:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "São Paulo",
+  "destino_iata": "SAO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "30.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-CWB-MGF",
+  "data": "2026-12-12T21:55:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Maringá",
+  "destino_iata": "MGF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "30.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-CWB-CNF",
+  "data": "2026-12-12T21:55:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "34.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-SSA-BRA",
+  "data": "2026-12-12T21:55:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Barreiras",
+  "destino_iata": "BRA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "22.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-POA-SAO",
+  "data": "2026-12-12T21:54:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "São Paulo",
+  "destino_iata": "SAO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "12.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-RIO-SAO",
+  "data": "2026-12-12T21:53:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "RIO",
+  "destino": "São Paulo",
+  "destino_iata": "SAO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "16.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-REC-BSB",
+  "data": "2026-12-12T21:51:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "31.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "azul-CNF-BPS",
+  "data": "2026-12-12T21:50:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Porto Seguro",
+  "destino_iata": "BPS",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "24.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-VCP-FLN",
+  "data": "2026-12-12T21:49:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Florianópolis",
+  "destino_iata": "FLN",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "azul-VCP-IGU",
+  "data": "2026-12-12T21:49:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Foz do Iguaçu",
+  "destino_iata": "IGU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "26.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "azul-VCP-BSB",
+  "data": "2026-12-12T21:49:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "28.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-SLZ-VCP",
+  "data": "2026-12-12T20:58:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "38.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "azul-CGR-SAO",
+  "data": "2026-12-12T20:58:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Campo Grande",
+  "origem_iata": "CGR",
+  "destino": "São Paulo",
+  "destino_iata": "SAO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "14.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-MAO-BEL",
+  "data": "2026-12-12T20:56:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Belém",
+  "destino_iata": "BEL",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "20.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-BSB-CNF",
+  "data": "2026-12-12T20:54:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-SAO-POA",
+  "data": "2026-12-12T20:52:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Paulo",
+  "origem_iata": "SAO",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "12.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-CGH-BPS",
+  "data": "2026-12-12T20:51:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Porto Seguro",
+  "destino_iata": "BPS",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "40.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-VCP-CWB",
+  "data": "2026-12-12T20:49:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
   ]
  },
  {
@@ -415,6 +1269,24 @@
   ]
  },
  {
+  "id": "azul-PMW-SAO",
+  "data": "2026-12-12T20:01:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "São Paulo",
+  "destino_iata": "SAO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "32.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
   "id": "3964615418-2224",
   "data": "2026-12-12T20:01:06Z",
   "origem": "Madri",
@@ -454,6 +1326,121 @@
   ]
  },
  {
+  "id": "azul-FOR-REC",
+  "data": "2026-12-12T19:56:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "16.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-BEL-MAO",
+  "data": "2026-12-12T19:56:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Manaus",
+  "destino_iata": "MAO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "20.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-BEL-REC",
+  "data": "2026-12-12T19:56:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "32.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-CWB-VCP",
+  "data": "2026-12-12T19:55:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-RIO-POA",
+  "data": "2026-12-12T19:53:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "RIO",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-SDU-CGH",
+  "data": "2026-12-12T19:52:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "SDU",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "20.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "3761373661-11775",
   "data": "2026-12-12T19:52:13Z",
   "origem": "Salvador",
@@ -468,6 +1455,27 @@
   "link_nome": "Azul Fidelidade",
   "meses": [
    "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-VCP-GIG",
+  "data": "2026-12-12T19:49:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "16.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
    "2027-02",
    "2027-03",
    "2027-04",
@@ -532,6 +1540,160 @@
   "link_nome": "Azul Fidelidade",
   "meses": [
    "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-UDI-CNF",
+  "data": "2026-12-12T18:59:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-THE-VCP",
+  "data": "2026-12-12T18:58:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Teresina",
+  "origem_iata": "THE",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "32.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-GYN-PMW",
+  "data": "2026-12-12T18:57:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Palmas",
+  "destino_iata": "PMW",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "39.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-06",
+   "2027-07"
+  ]
+ },
+ {
+  "id": "azul-POA-IGU",
+  "data": "2026-12-12T18:54:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Foz do Iguaçu",
+  "destino_iata": "IGU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "34.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-RIO-CGH",
+  "data": "2026-12-12T18:53:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "RIO",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "20.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-SAO-BSB",
+  "data": "2026-12-12T18:52:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Paulo",
+  "origem_iata": "SAO",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "24.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-REC-FOR",
+  "data": "2026-12-12T18:51:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Fortaleza",
+  "destino_iata": "FOR",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-REC-SSA",
+  "data": "2026-12-12T18:51:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "26.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
    "2027-02",
    "2027-03",
    "2027-04",
@@ -702,6 +1864,254 @@
   ]
  },
  {
+  "id": "azul-SLZ-SAO",
+  "data": "2026-12-12T17:58:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "São Paulo",
+  "destino_iata": "SAO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "38.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-IGU-CGH",
+  "data": "2026-12-12T17:58:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Foz do Iguaçu",
+  "origem_iata": "IGU",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "28.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-AJU-SAO",
+  "data": "2026-12-12T17:57:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Aracaju",
+  "origem_iata": "AJU",
+  "destino": "São Paulo",
+  "destino_iata": "SAO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "40.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-BEL-MAB",
+  "data": "2026-12-12T17:56:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Marabá",
+  "destino_iata": "MAB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "16.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-BEL-SLZ",
+  "data": "2026-12-12T17:56:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "São Luís",
+  "destino_iata": "SLZ",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "32.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-SSA-IOS",
+  "data": "2026-12-12T17:55:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Ilhéus",
+  "destino_iata": "IOS",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "27.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-BSB-CGH",
+  "data": "2026-12-12T17:54:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "12.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-POA-RIO",
+  "data": "2026-12-12T17:54:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "RIO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-GIG-POA",
+  "data": "2026-12-12T17:53:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-CGH-RIO",
+  "data": "2026-12-12T17:51:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "RIO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "20.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-CGH-IGU",
+  "data": "2026-12-12T17:51:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Foz do Iguaçu",
+  "destino_iata": "IGU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "28.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-CNF-GRU",
+  "data": "2026-12-12T17:50:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "16.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-VCP-VIX",
+  "data": "2026-12-12T17:49:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Vitória",
+  "destino_iata": "VIX",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "20.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "seats-smiles-GRU-CNF-eco",
   "data": "2026-12-12T17:18:09.352473Z",
   "fonte": "seats.aero",
@@ -767,6 +2177,24 @@
   ]
  },
  {
+  "id": "azul-PNZ-SAO",
+  "data": "2026-12-12T16:59:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Petrolina",
+  "origem_iata": "PNZ",
+  "destino": "São Paulo",
+  "destino_iata": "SAO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "20.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
   "id": "3761373661-11768",
   "data": "2026-12-12T16:59:00Z",
   "origem": "Cuiabá",
@@ -781,6 +2209,122 @@
   "link_nome": "LATAM Pass",
   "meses": [
    "2027-03"
+  ]
+ },
+ {
+  "id": "azul-THE-BSB",
+  "data": "2026-12-12T16:58:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Teresina",
+  "origem_iata": "THE",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "40.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-FLN-SAO",
+  "data": "2026-12-12T16:55:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "São Paulo",
+  "destino_iata": "SAO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "20.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "azul-SSA-REC",
+  "data": "2026-12-12T16:55:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "26.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "azul-GRU-CNF",
+  "data": "2026-12-12T16:51:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "16.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-CNF-JPA",
+  "data": "2026-12-12T16:50:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "João Pessoa",
+  "destino_iata": "JPA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "40.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-VCP-SSA",
+  "data": "2026-12-12T16:49:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "26.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
   ]
  },
  {
@@ -1209,6 +2753,27 @@
   ]
  },
  {
+  "id": "azul-SLZ-REC",
+  "data": "2026-12-12T15:58:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "38.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "2008590742-18085",
   "data": "2026-12-12T15:56:51Z",
   "origem": "Recife",
@@ -1251,6 +2816,129 @@
    "2027-08",
    "2027-09",
    "2027-10"
+  ]
+ },
+ {
+  "id": "azul-SAO-SSA",
+  "data": "2026-12-12T15:52:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Paulo",
+  "origem_iata": "SAO",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "26.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-CGH-SDU",
+  "data": "2026-12-12T15:51:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "SDU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "20.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-CNF-RIO",
+  "data": "2026-12-12T15:50:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "RIO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "26.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-CNF-VIX",
+  "data": "2026-12-12T15:50:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Vitória",
+  "destino_iata": "VIX",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "28.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-VCP-RIO",
+  "data": "2026-12-12T15:49:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "RIO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "16.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-VCP-FOR",
+  "data": "2026-12-12T15:49:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Fortaleza",
+  "destino_iata": "FOR",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "30.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
   ]
  },
  {
@@ -1451,6 +3139,24 @@
   ]
  },
  {
+  "id": "azul-PMW-VCP",
+  "data": "2026-12-12T15:01:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "20.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-06"
+  ]
+ },
+ {
   "id": "2008590742-18081",
   "data": "2026-12-12T14:59:49Z",
   "origem": "Foz do Iguaçu",
@@ -1466,6 +3172,83 @@
   "meses": [
    "2027-02",
    "2027-03"
+  ]
+ },
+ {
+  "id": "azul-BPS-SSA",
+  "data": "2026-12-12T14:59:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Porto Seguro",
+  "origem_iata": "BPS",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "10.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-CWB-SAO",
+  "data": "2026-12-12T14:55:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "São Paulo",
+  "destino_iata": "SAO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "10.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-FLN-CNF",
+  "data": "2026-12-12T14:55:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "30.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-BSB-REC",
+  "data": "2026-12-12T14:54:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "38.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
   ]
  },
  {
@@ -1513,6 +3296,82 @@
    "2027-08",
    "2027-09",
    "2027-10"
+  ]
+ },
+ {
+  "id": "azul-SDU-CNF",
+  "data": "2026-12-12T14:52:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "SDU",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "39.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-REC-BEL",
+  "data": "2026-12-12T14:51:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Belém",
+  "destino_iata": "BEL",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "32.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-CGH-POA",
+  "data": "2026-12-12T14:51:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "14.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-CNF-VCP",
+  "data": "2026-12-12T14:50:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "16.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03"
   ]
  },
  {
@@ -1816,6 +3675,157 @@
   ]
  },
  {
+  "id": "azul-LDB-VCP",
+  "data": "2026-12-12T14:00:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Londrina",
+  "origem_iata": "LDB",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "16.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-BPS-CGH",
+  "data": "2026-12-12T13:59:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Porto Seguro",
+  "origem_iata": "BPS",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "40.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-THE-REC",
+  "data": "2026-12-12T13:58:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Teresina",
+  "origem_iata": "THE",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "26.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-IGU-CWB",
+  "data": "2026-12-12T13:58:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Foz do Iguaçu",
+  "origem_iata": "IGU",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "12.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-SAO-FOR",
+  "data": "2026-12-12T13:52:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Paulo",
+  "origem_iata": "SAO",
+  "destino": "Fortaleza",
+  "destino_iata": "FOR",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "34.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-CGH-CWB",
+  "data": "2026-12-12T13:51:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "10.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-CNF-SSA",
+  "data": "2026-12-12T13:50:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "27.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-CNF-SDU",
+  "data": "2026-12-12T13:50:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "SDU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "30.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "2008590742-18070",
   "data": "2026-12-12T13:42:50Z",
   "origem": "São Paulo",
@@ -1855,6 +3865,87 @@
    "2027-03",
    "2027-04",
    "2027-05"
+  ]
+ },
+ {
+  "id": "azul-PMW-GYN",
+  "data": "2026-12-12T13:01:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Goiânia",
+  "destino_iata": "GYN",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "28.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-BPS-VCP",
+  "data": "2026-12-12T12:59:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Porto Seguro",
+  "origem_iata": "BPS",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-BEL-CNF",
+  "data": "2026-12-12T12:56:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "40.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-CWB-POA",
+  "data": "2026-12-12T12:55:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "10.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
   ]
  },
  {
@@ -2166,6 +4257,61 @@
   ]
  },
  {
+  "id": "azul-CGR-VCP",
+  "data": "2026-12-12T11:58:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Campo Grande",
+  "origem_iata": "CGR",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "14.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-IGU-SAO",
+  "data": "2026-12-12T11:58:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Foz do Iguaçu",
+  "origem_iata": "IGU",
+  "destino": "São Paulo",
+  "destino_iata": "SAO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "28.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-NVT-VCP",
+  "data": "2026-12-12T11:58:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Navegantes",
+  "origem_iata": "NVT",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "39.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
   "id": "2361370250-7861",
   "data": "2026-12-12T11:58:01Z",
   "origem": "Manaus",
@@ -2187,6 +4333,43 @@
    "2027-09",
    "2027-10",
    "2027-11"
+  ]
+ },
+ {
+  "id": "azul-AJU-REC",
+  "data": "2026-12-12T11:57:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Aracaju",
+  "origem_iata": "AJU",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "16.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-AJU-CNF",
+  "data": "2026-12-12T11:57:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Aracaju",
+  "origem_iata": "AJU",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "40.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04"
   ]
  },
  {
@@ -2233,6 +4416,25 @@
    "2027-09",
    "2027-10",
    "2027-11"
+  ]
+ },
+ {
+  "id": "azul-REC-CGH",
+  "data": "2026-12-12T11:51:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "35.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2026-12",
+   "2027-01"
   ]
  },
  {
@@ -2903,6 +5105,47 @@
   ]
  },
  {
+  "id": "azul-LDB-CWB",
+  "data": "2026-12-12T11:00:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Londrina",
+  "origem_iata": "LDB",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "12.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-MGF-SAO",
+  "data": "2026-12-12T11:00:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Maringá",
+  "origem_iata": "MGF",
+  "destino": "São Paulo",
+  "destino_iata": "SAO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "2361370250-7845",
   "data": "2026-12-12T10:59:45Z",
   "origem": "São Paulo",
@@ -2996,6 +5239,24 @@
    "2027-01",
    "2027-02",
    "2027-03"
+  ]
+ },
+ {
+  "id": "azul-BSB-SAO",
+  "data": "2026-12-12T10:54:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "São Paulo",
+  "destino_iata": "SAO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "12.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
   ]
  },
  {
@@ -3102,6 +5363,25 @@
    "2027-09",
    "2027-10",
    "2027-11"
+  ]
+ },
+ {
+  "id": "azul-CNF-GIG",
+  "data": "2026-12-12T10:50:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "26.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03",
+   "2027-04"
   ]
  },
  {
@@ -3978,6 +6258,24 @@
   ]
  },
  {
+  "id": "azul-RIO-VCP",
+  "data": "2026-12-12T09:53:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "RIO",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "16.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
   "id": "2361370250-7825",
   "data": "2026-12-12T09:52:02Z",
   "origem": "São Paulo",
@@ -4380,6 +6678,119 @@
   ]
  },
  {
+  "id": "azul-SLZ-IMP",
+  "data": "2026-12-12T08:58:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "Imperatriz",
+  "destino_iata": "IMP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "16.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-CNF-POA",
+  "data": "2026-12-12T04:50:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "30.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-SLZ-BEL",
+  "data": "2026-12-12T03:58:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "Belém",
+  "destino_iata": "BEL",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "24.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-MCZ-CNF",
+  "data": "2026-12-12T03:57:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Maceió",
+  "origem_iata": "MCZ",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "24.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-SSA-BPS",
+  "data": "2026-12-12T03:55:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Porto Seguro",
+  "destino_iata": "BPS",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "28.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-BSB-THE",
+  "data": "2026-12-12T03:54:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Teresina",
+  "destino_iata": "THE",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "40.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "seats-smiles-VCP-BSB-eco",
   "data": "2026-12-12T03:23:26.027581Z",
   "fonte": "seats.aero",
@@ -4455,6 +6866,42 @@
   ]
  },
  {
+  "id": "azul-FLN-VCP",
+  "data": "2026-12-12T02:55:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "20.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "azul-POA-CGH",
+  "data": "2026-12-12T02:54:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "14.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "seats-smiles-GRU-JFK-exe",
   "data": "2026-12-12T02:22:29.261322Z",
   "fonte": "seats.aero",
@@ -4472,6 +6919,42 @@
   "nivel": "espetacular",
   "meses": [
    "2026-12"
+  ]
+ },
+ {
+  "id": "azul-BPS-SAO",
+  "data": "2026-12-12T01:59:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Porto Seguro",
+  "origem_iata": "BPS",
+  "destino": "São Paulo",
+  "destino_iata": "SAO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "25.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-CWB-LDB",
+  "data": "2026-12-12T01:55:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Londrina",
+  "destino_iata": "LDB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "12.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04"
   ]
  },
  {
@@ -7190,6 +9673,45 @@
   ]
  },
  {
+  "id": "azul-PNZ-VCP",
+  "data": "2026-12-12T00:59:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Petrolina",
+  "origem_iata": "PNZ",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "20.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-CWB-RIO",
+  "data": "2026-12-12T00:55:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "RIO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "14.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "latam-UDI-LIM-2027-03-18",
   "data": "2026-12-12T00:51:34Z",
   "fonte": "olheiro-latam",
@@ -7204,6 +9726,63 @@
   "volta": "",
   "link_nome": "LATAM Pass",
   "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "azul-CGH-IOS",
+  "data": "2026-12-12T00:51:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Ilhéus",
+  "destino_iata": "IOS",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "28.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-CNF-CGH",
+  "data": "2026-12-12T00:50:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "16.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-VCP-MCZ",
+  "data": "2026-12-12T00:49:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Maceió",
+  "destino_iata": "MCZ",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "38.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
    "2027-03"
   ]
  },
@@ -7647,6 +10226,24 @@
    "https://www.smiles.com.br/portal/campanhas/bancos-caixa-12-2026"
   ],
   "ate": "2026-12-12T23:59:59-03:00"
+ },
+ {
+  "id": "azul-CGH-BSB",
+  "data": "2026-12-11T23:51:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "12.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
  },
  {
   "id": "seats-smiles-GIG-JFK-exe",
@@ -8155,6 +10752,740 @@
   ]
  },
  {
+  "id": "azul-LDB-SAO",
+  "data": "2026-12-11T23:00:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Londrina",
+  "origem_iata": "LDB",
+  "destino": "São Paulo",
+  "destino_iata": "SAO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "38.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
+  "id": "azul-MGF-VCP",
+  "data": "2026-12-11T23:00:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Maringá",
+  "origem_iata": "MGF",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-JOI-VCP",
+  "data": "2026-12-11T23:00:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Joinville",
+  "origem_iata": "JOI",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "24.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
+  "id": "azul-BPS-CNF",
+  "data": "2026-12-11T22:59:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Porto Seguro",
+  "origem_iata": "BPS",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "24.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-BPS-RAO",
+  "data": "2026-12-11T22:59:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Porto Seguro",
+  "origem_iata": "BPS",
+  "destino": "Ribeirão Preto",
+  "destino_iata": "RAO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "36.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-PNZ-REC",
+  "data": "2026-12-11T22:59:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Petrolina",
+  "origem_iata": "PNZ",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "26.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-UDI-VCP",
+  "data": "2026-12-11T22:59:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "16.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-UDI-SAO",
+  "data": "2026-12-11T22:59:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "São Paulo",
+  "destino_iata": "SAO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "azul-UDI-BPS",
+  "data": "2026-12-11T22:59:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Porto Seguro",
+  "destino_iata": "BPS",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "40.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-IOS-SSA",
+  "data": "2026-12-11T22:59:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Ilhéus",
+  "origem_iata": "IOS",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "14.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-IOS-CNF",
+  "data": "2026-12-11T22:59:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Ilhéus",
+  "origem_iata": "IOS",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "40.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-THE-CNF",
+  "data": "2026-12-11T22:58:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Teresina",
+  "origem_iata": "THE",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "24.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-IGU-VCP",
+  "data": "2026-12-11T22:58:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Foz do Iguaçu",
+  "origem_iata": "IGU",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "26.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-VIX-SAO",
+  "data": "2026-12-11T22:57:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Vitória",
+  "origem_iata": "VIX",
+  "destino": "São Paulo",
+  "destino_iata": "SAO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "20.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-VIX-CNF",
+  "data": "2026-12-11T22:57:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Vitória",
+  "origem_iata": "VIX",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "28.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-GYN-BPS",
+  "data": "2026-12-11T22:57:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Porto Seguro",
+  "destino_iata": "BPS",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "40.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-CGB-GRU",
+  "data": "2026-12-11T22:57:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "34.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-MCZ-CGH",
+  "data": "2026-12-11T22:57:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Maceió",
+  "origem_iata": "MCZ",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "35.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2026-12",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-JPA-REC",
+  "data": "2026-12-11T22:57:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "João Pessoa",
+  "origem_iata": "JPA",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "34.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-06",
+   "2027-07"
+  ]
+ },
+ {
+  "id": "azul-JPA-CNF",
+  "data": "2026-12-11T22:57:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "João Pessoa",
+  "origem_iata": "JPA",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "37.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-FOR-BEL",
+  "data": "2026-12-11T22:56:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Belém",
+  "destino_iata": "BEL",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "25.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-BEL-MCP",
+  "data": "2026-12-11T22:56:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Macapá",
+  "destino_iata": "MCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "14.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-BEL-ATM",
+  "data": "2026-12-11T22:56:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Altamira",
+  "destino_iata": "ATM",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "16.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-BEL-FOR",
+  "data": "2026-12-11T22:56:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Fortaleza",
+  "destino_iata": "FOR",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "25.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-MAO-TFF",
+  "data": "2026-12-11T22:56:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Tefé",
+  "destino_iata": "TFF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "azul-MAO-BVB",
+  "data": "2026-12-11T22:56:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Boa Vista",
+  "destino_iata": "BVB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "26.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "azul-MAO-RBR",
+  "data": "2026-12-11T22:56:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Rio Branco",
+  "destino_iata": "RBR",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "32.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-MAO-PIN",
+  "data": "2026-12-11T22:56:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Parintins",
+  "destino_iata": "PIN",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "34.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-CWB-CAC",
+  "data": "2026-12-11T22:55:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Cascavel",
+  "destino_iata": "CAC",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "13.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-CWB-GIG",
+  "data": "2026-12-11T22:55:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "14.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-CWB-GRU",
+  "data": "2026-12-11T22:55:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "20.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-FLN-XAP",
+  "data": "2026-12-11T22:55:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Chapecó",
+  "destino_iata": "XAP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "24.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-SSA-CGH",
+  "data": "2026-12-11T22:55:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "24.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2026-12",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-SSA-CNF",
+  "data": "2026-12-11T22:55:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "28.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-POA-VCP",
+  "data": "2026-12-11T22:54:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-POA-GIG",
+  "data": "2026-12-11T22:54:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-POA-CNF",
+  "data": "2026-12-11T22:54:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "34.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-GIG-CWB",
+  "data": "2026-12-11T22:53:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "14.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-GIG-VCP",
+  "data": "2026-12-11T22:53:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "21.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-06"
+  ]
+ },
+ {
+  "id": "azul-GIG-CNF",
+  "data": "2026-12-11T22:53:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "30.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-06",
+   "2027-07"
+  ]
+ },
+ {
   "id": "3761373661-11741",
   "data": "2026-12-11T22:53:10Z",
   "origem": "Fortaleza",
@@ -8169,6 +11500,156 @@
   "link_nome": "LATAM Pass",
   "meses": [
    "2027-01"
+  ]
+ },
+ {
+  "id": "azul-SDU-GRU",
+  "data": "2026-12-11T22:52:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "SDU",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-REC-PNZ",
+  "data": "2026-12-11T22:51:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Petrolina",
+  "destino_iata": "PNZ",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "26.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "azul-GRU-RIO",
+  "data": "2026-12-11T22:51:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "RIO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "azul-GRU-CWB",
+  "data": "2026-12-11T22:51:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "22.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "azul-GRU-BPS",
+  "data": "2026-12-11T22:51:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Porto Seguro",
+  "destino_iata": "BPS",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "40.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "azul-CGH-CNF",
+  "data": "2026-12-11T22:51:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "21.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "azul-CNF-BSB",
+  "data": "2026-12-11T22:50:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "azul-VCP-NVT",
+  "data": "2026-12-11T22:49:32.458000Z",
+  "fonte": "azul-ofertas",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Navegantes",
+  "destino_iata": "NVT",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "27.000 pontos ida e volta + taxas",
+  "volta": "",
+  "link_nome": "Azul",
+  "meses": [
+   "2027-02"
   ]
  },
  {
