@@ -1,5 +1,50 @@
 [
  {
+  "id": "seats-smiles-VCP-BSB-eco",
+  "data": "2026-12-12T03:23:26.027581Z",
+  "fonte": "seats.aero",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "9.900 milhas + taxas",
+  "volta": "10.600 milhas + taxas",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "seats-smiles-SSA-REC-eco",
+  "data": "2026-12-12T03:23:26.027581Z",
+  "fonte": "seats.aero",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "12.400 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
   "id": "robo-GRU-MAD-british-premium",
   "data": "2026-12-12T03:01:32.906718Z",
   "fonte": "robo-alertas",
@@ -1493,28 +1538,6 @@
   ]
  },
  {
-  "id": "seats-smiles-BSB-VCP-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "9.700 milhas + taxas",
-  "volta": "9.900 milhas + taxas",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-04",
-   "2027-05",
-   "2027-07"
-  ]
- },
- {
   "id": "seats-smiles-CGH-VIX-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -1693,7 +1716,7 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "10.600 milhas + taxas",
-  "volta": "9.700 milhas + taxas",
+  "volta": "9.900 milhas + taxas",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
@@ -1784,29 +1807,6 @@
   "nivel": "bom",
   "meses": [
    "2027-01"
-  ]
- },
- {
-  "id": "seats-smiles-REC-SSA-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "11.600 milhas + taxas",
-  "volta": "12.400 milhas + taxas",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
   ]
  },
  {
