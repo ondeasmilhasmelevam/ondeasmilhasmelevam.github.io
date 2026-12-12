@@ -22984,26 +22984,6 @@
   ]
  },
  {
-  "id": "seats-smiles-MAO-MIA-exe",
-  "data": "2026-11-30T00:23:20.237026Z",
-  "fonte": "seats.aero",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "Copa",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "142.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "espetacular",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "1290836068-8025",
   "data": "2026-11-25T18:26:30Z",
   "tipo": "promocao",
