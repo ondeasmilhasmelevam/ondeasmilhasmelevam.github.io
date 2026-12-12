@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-12T17:58:51.910381Z",
+ "atualizado": "2026-12-12T18:06:36.427615Z",
  "dias": 30,
- "passagens": 5950,
+ "passagens": 5952,
  "promocoes": 319,
  "destinos": 182,
- "executiva": 1212,
+ "executiva": 1214,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1890,
+  "passagens": 1892,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -1162,6 +1162,19 @@
     "regiao": "outros"
    },
    {
+    "id": "3964615418-2221",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Casablanca",
+    "destino_iata": "CMN",
+    "cabine": "Executiva",
+    "programa": "Finnair Plus",
+    "data": "2026-12-12T18:00:24Z",
+    "milhas": 50000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
     "id": "3964615418-2174",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -1186,19 +1199,6 @@
     "milhas": 55000,
     "nivel": "",
     "regiao": "america-do-sul"
-   },
-   {
-    "id": "2361370250-7593",
-    "origem": "Manaus",
-    "origem_iata": "MAO",
-    "destino": "Cidade do Panamá",
-    "destino_iata": "PTY",
-    "cabine": "Executiva",
-    "programa": "Smiles",
-    "data": "2026-12-07T15:29:05Z",
-    "milhas": 63200,
-    "nivel": "",
-    "regiao": "caribe"
    }
   ]
  }

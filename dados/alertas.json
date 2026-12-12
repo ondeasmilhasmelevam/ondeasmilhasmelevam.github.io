@@ -1,5 +1,52 @@
 [
  {
+  "id": "3964615418-2222",
+  "data": "2026-12-12T18:01:44Z",
+  "origem": "Casablanca",
+  "origem_iata": "CMN",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Royal Air Maroc",
+  "cabine": "Executiva",
+  "programa": "Finnair Plus",
+  "ida": "50.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Finnair Plus",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3964615418-2221",
+  "data": "2026-12-12T18:00:24Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Casablanca",
+  "destino_iata": "CMN",
+  "companhia": "Royal Air Maroc",
+  "cabine": "Executiva",
+  "programa": "Finnair Plus",
+  "ida": "50.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Finnair Plus",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-06",
+   "2027-08",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "seats-smiles-CGH-CWB-eco",
   "data": "2026-12-12T17:18:09.352473Z",
   "fonte": "seats.aero",
@@ -13374,24 +13421,6 @@
   ]
  },
  {
-  "id": "2008590742-17911",
-  "data": "2026-12-10T19:15:53Z",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "GOL + parceira",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "29.900 milhas + Taxas",
-  "volta": "20.800 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "3964615418-2125",
   "data": "2026-12-10T19:15:53Z",
   "origem": "Miami",
@@ -13410,6 +13439,24 @@
    "2027-04",
    "2027-05",
    "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-17911",
+  "data": "2026-12-10T19:15:53Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "GOL + parceira",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "29.900 milhas + Taxas",
+  "volta": "20.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
   ]
  },
  {
@@ -22454,115 +22501,6 @@
   "programa": "Azul Fidelidade",
   "ida": "23.000 milhas + Taxas",
   "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "3761373661-11514",
-  "data": "2026-12-09T18:06:31Z",
-  "origem": "Foz do Iguaçu",
-  "origem_iata": "IGU",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "SDU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "27.200 milhas + Taxas",
-  "volta": "27.200 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2361370250-7695",
-  "data": "2026-12-09T18:03:52Z",
-  "origem": "Seul",
-  "origem_iata": "ICN",
-  "destino": "New Delhi",
-  "destino_iata": "DEL",
-  "companhia": "Korean Air",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "84.600 milhas + R$ 168,52",
-  "volta": "84.600 milhas + R$ 180,17",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "3761373661-11513",
-  "data": "2026-12-09T18:01:38Z",
-  "origem": "Navegantes",
-  "origem_iata": "NVT",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "29.800 milhas + Taxas",
-  "volta": "29.800 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "3761373661-11512",
-  "data": "2026-12-09T18:00:39Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "RIO",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "9.000 milhas + Taxas",
-  "volta": "9.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11511",
-  "data": "2026-12-09T18:00:37Z",
-  "origem": "São Paulo",
-  "origem_iata": "SAO",
-  "destino": "Caxias do Sul",
-  "destino_iata": "CXJ",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "8.000 milhas + Taxas",
-  "volta": "8.000 milhas + Taxas",
   "link_nome": "Azul Fidelidade",
   "meses": [
    "2027-02"
