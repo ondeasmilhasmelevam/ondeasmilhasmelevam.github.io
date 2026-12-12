@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-12T12:21:42.431124Z",
+ "atualizado": "2026-12-12T12:29:36.116560Z",
  "dias": 30,
- "passagens": 5972,
+ "passagens": 5969,
  "promocoes": 320,
  "destinos": 184,
  "executiva": 1221,
@@ -421,15 +421,15 @@
     "regiao": "europa"
    },
    {
-    "id": "2008590742-17331",
-    "origem": "Porto Alegre",
-    "origem_iata": "POA",
+    "id": "2008590742-17976",
+    "origem": "Florianópolis",
+    "origem_iata": "FLN",
     "destino": "Barcelona",
     "destino_iata": "BCN",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-12-05T12:24:01Z",
-    "milhas": 68880,
+    "data": "2026-12-11T16:20:03Z",
+    "milhas": 69000,
     "nivel": "muito bom",
     "regiao": "europa"
    },
