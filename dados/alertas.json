@@ -724,26 +724,6 @@
   ]
  },
  {
-  "id": "seats-azul-MGF-VCP-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Maringá",
-  "origem_iata": "MGF",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "9.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-azul-POA-VCP-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
