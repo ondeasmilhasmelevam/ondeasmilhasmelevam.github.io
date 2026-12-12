@@ -1,5 +1,59 @@
 [
  {
+  "id": "robo-GRU-MAD-british-premium",
+  "data": "2026-12-12T03:01:32.906718Z",
+  "fonte": "robo-alertas",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "British Airways",
+  "cabine": "Premium Economy",
+  "programa": "Executive Club",
+  "ida": "36.750 Avios + taxas",
+  "volta": "36.750 Avios + taxas",
+  "link_nome": "Executive Club",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "robo-GRU-LHR-british-premium",
+  "data": "2026-12-12T03:01:32.906718Z",
+  "fonte": "robo-alertas",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Londres",
+  "destino_iata": "LHR",
+  "companhia": "British Airways",
+  "cabine": "Premium Economy",
+  "programa": "Executive Club",
+  "ida": "55.000 Avios + taxas",
+  "volta": "55.000 Avios + taxas",
+  "link_nome": "Executive Club",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "seats-smiles-FLN-PTY-eco",
   "data": "2026-12-12T02:39:22.732942Z",
   "fonte": "seats.aero",
@@ -6518,27 +6572,6 @@
   "ate": "2026-12-15T23:59:59-03:00"
  },
  {
-  "id": "1290836068-8332",
-  "data": "2026-12-11T15:51:30Z",
-  "tipo": "promocao",
-  "titulo": "BANCOS PARCEIROS E SMILES: TRANSFIRA COM ATÉ 80% DE BÔNUS + CUPOM DE 77,5% OFF",
-  "ultimo_dia": true,
-  "selo": "",
-  "resumo": "Transfira pontos dos bancos parceiros para a Smiles e ganhe até 80% de bônus mais cupom de 77,5% OFF para comprar milhas a R$ 18,00.",
-  "detalhes": [
-   "80% de bônus: Assinantes Clube Smiles e/ou Diamante/Magno.",
-   "40% de bônus: Demais clientes Smiles.",
-   "Cupom de 77,5% OFF para compra de até 200.000 milhas (R$ 18,00) para membros Clube/Diamante/Magno.",
-   "Transferência via Livelo Pontos + Dinheiro a partir de R$ 15,46 no Pix."
-  ],
-  "parceiros": "Smiles",
-  "validade": "11/12/2026",
-  "links": [
-   "https://www.smiles.com.br/portal/campanhas/bancos-12-2026"
-  ],
-  "ate": "2026-12-11T23:59:59-03:00"
- },
- {
   "id": "1290836068-8331",
   "data": "2026-12-11T15:51:26Z",
   "tipo": "promocao",
@@ -6558,29 +6591,6 @@
    "https://www.voeazul.com.br/br/pt/ofertas/banrisul"
   ],
   "ate": "2026-12-13T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8330",
-  "data": "2026-12-11T15:51:22Z",
-  "tipo": "promocao",
-  "titulo": "ALLOYAL E AZUL FIDELIDADE: TRANSFIRA SEUS PONTOS COM ATÉ 100% DE BÔNUS",
-  "ultimo_dia": true,
-  "selo": "",
-  "resumo": "Transfira pontos ou cashback Alloyal para o Azul Fidelidade e receba até 100% de bônus conforme seu tempo de Clube Azul.",
-  "detalhes": [
-   "40% de bônus: Demais clientes Azul Fidelidade.",
-   "70% de bônus: Assinantes do Clube Azul.",
-   "75% de bônus: Clube Azul de 6 a 11 meses.",
-   "80% de bônus: Clube Azul de 12 a 35 meses.",
-   "90% de bônus: Clube Azul de 36 a 59 meses.",
-   "100% de bônus: Clube Azul há 60 meses ou mais."
-  ],
-  "parceiros": "Alloyal, Azul Fidelidade",
-  "validade": "11/12/2026",
-  "links": [
-   "https://www.voeazul.com.br/br/pt/ofertas/alloyal"
-  ],
-  "ate": "2026-12-11T23:59:59-03:00"
  },
  {
   "id": "3761373661-11713",
@@ -12820,27 +12830,6 @@
    "2027-10",
    "2027-11"
   ]
- },
- {
-  "id": "1290836068-8309",
-  "data": "2026-12-10T12:34:56Z",
-  "tipo": "promocao",
-  "titulo": "CLUBE LIVELO ESSENCIAL: 24.000 PONTOS EM 12 MESES",
-  "ultimo_dia": true,
-  "selo": "",
-  "resumo": "",
-  "detalhes": [
-   "12.000 pontos do plano + 12.000 pontos extras (1.000 pontos bônus por mês durante 12 meses).",
-   "Mensal: R$ 24,95",
-   "Anual parcelado: R$ 23,71",
-   "Anual à vista: R$ 22,45"
-  ],
-  "parceiros": "Livelo",
-  "validade": "Até 11/12/2026",
-  "links": [
-   "https://www.livelo.com.br/adesao-promo-CDC17166"
-  ],
-  "ate": "2026-12-11T23:59:59-03:00"
  },
  {
   "id": "3761373661-11623",
@@ -20013,27 +20002,6 @@
   ]
  },
  {
-  "id": "1290836068-8299",
-  "data": "2026-12-09T16:50:07Z",
-  "tipo": "promocao",
-  "titulo": "ASSINATURA CLUBE LIVELO ESSENCIAL COM 12.000 PONTOS BÔNUS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Assine o Clube Livelo Essencial e ganhe 12.000 pontos bônus (1.000 pontos/mês) além dos 12.000 pontos do plano. Custo por milheiro a partir de R$ 22,45 (à vista).",
-  "detalhes": [
-   "12.000 pontos bônus promocionais (1.000 pontos/mês).",
-   "12.000 pontos do plano (1.000 pontos/mês).",
-   "Total de 24.000 pontos em 12 meses.",
-   "Modalidades: Anual à vista, parcelado ou mensal."
-  ],
-  "parceiros": "Livelo",
-  "validade": "11/12/2026",
-  "links": [
-   "https://www.livelo.com.br/clube"
-  ],
-  "ate": "2026-12-11T23:59:59-03:00"
- },
- {
   "id": "3964615418-2048",
   "data": "2026-12-09T16:49:30Z",
   "origem": "São Paulo",
@@ -20297,26 +20265,6 @@
    "2027-10",
    "2027-11"
   ]
- },
- {
-  "id": "1290836068-8298",
-  "data": "2026-12-09T16:20:39Z",
-  "tipo": "promocao",
-  "titulo": "IHG ONE REWARDS: COMPRE PONTOS COM ATÉ 100% DE BÔNUS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Compre pontos no programa IHG One Rewards e ganhe até 100% de bônus em oferta personalizada.",
-  "detalhes": [
-   "80% de bônus a partir de 5.000 pontos",
-   "90% de bônus a partir de 10.000 pontos",
-   "100% de bônus a partir de 30.000 pontos"
-  ],
-  "parceiros": "IHG One Rewards",
-  "validade": "11/12/2026",
-  "links": [
-   "https://storefront.points.com/IHG-rewards-club/en-US/buy"
-  ],
-  "ate": "2026-12-11T23:59:59-03:00"
  },
  {
   "id": "1290836068-8296",
