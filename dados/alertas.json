@@ -1,5 +1,25 @@
 [
  {
+  "id": "seats-smiles-GRU-PUJ-eco",
+  "data": "2026-12-12T06:39:58.527682Z",
+  "fonte": "seats.aero",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Punta Cana",
+  "destino_iata": "PUJ",
+  "companhia": "American / Avianca / Copa",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "88.000 milhas + taxas",
+  "volta": "66.500 milhas + taxas",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "muito bom",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "seats-smiles-VCP-BSB-eco",
   "data": "2026-12-12T03:23:26.027581Z",
   "fonte": "seats.aero",
@@ -3242,26 +3262,6 @@
   "programa": "Smiles",
   "ida": "89.000 milhas + taxas",
   "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "seats-smiles-GRU-PUJ-eco",
-  "data": "2026-12-12T01:02:03.345346Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Punta Cana",
-  "destino_iata": "PUJ",
-  "companhia": "American / Avianca / Copa",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "92.000 milhas + taxas",
-  "volta": "66.500 milhas + taxas",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "muito bom",
@@ -22745,7 +22745,9 @@
   "nivel": "bom",
   "meses": [
    "2026-12",
-   "2027-01"
+   "2027-01",
+   "2027-02",
+   "2027-03"
   ]
  },
  {
@@ -22969,14 +22971,14 @@
   "origem_iata": "GRU",
   "destino": "Miami",
   "destino_iata": "MIA",
-  "companhia": "Avianca",
+  "companhia": "American / Avianca",
   "cabine": "Executiva",
   "programa": "Smiles",
-  "ida": "316.000 milhas + taxas",
+  "ida": "280.000 milhas + taxas",
   "volta": "173.200 milhas + taxas",
   "link_nome": "Smiles",
   "so_volta": false,
-  "nivel": "bom",
+  "nivel": "muito bom",
   "meses": [
    "2026-12"
   ]
