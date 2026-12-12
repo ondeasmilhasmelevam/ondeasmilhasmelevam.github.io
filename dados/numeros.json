@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-12T11:47:55.245132Z",
+ "atualizado": "2026-12-12T11:55:51.356989Z",
  "dias": 30,
- "passagens": 5982,
+ "passagens": 5979,
  "promocoes": 320,
  "destinos": 184,
- "executiva": 1220,
+ "executiva": 1219,
  "destaques": [
   {
    "id": "3964615418-2208",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1868,
+  "passagens": 1871,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -980,6 +980,19 @@
     "regiao": "europa"
    },
    {
+    "id": "2361370250-7859",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Dallas",
+    "destino_iata": "DFW",
+    "cabine": "Executiva",
+    "programa": "GOL Smiles",
+    "data": "2026-12-12T11:50:53Z",
+    "milhas": 274700,
+    "nivel": "muito bom",
+    "regiao": "america-do-norte"
+   },
+   {
     "id": "2361370250-7795",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -1186,19 +1199,6 @@
     "milhas": 63200,
     "nivel": "",
     "regiao": "caribe"
-   },
-   {
-    "id": "2361370250-7501",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Londres",
-    "destino_iata": "LHR",
-    "cabine": "Executiva",
-    "programa": "Flying Blue",
-    "data": "2026-12-05T12:08:40Z",
-    "milhas": 63750,
-    "nivel": "",
-    "regiao": "europa"
    }
   ]
  }
