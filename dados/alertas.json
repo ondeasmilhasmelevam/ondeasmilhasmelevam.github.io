@@ -1,5 +1,123 @@
 [
  {
+  "id": "2361370250-7820",
+  "data": "2026-12-12T09:34:26Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Amsterdã",
+  "destino_iata": "AMS",
+  "companhia": "KLM",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "A partir de 63.750 milhas",
+  "volta": "A partir de 63.750 milhas",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2361370250-7819",
+  "data": "2026-12-12T09:32:04Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "A partir de 63.750 milhas",
+  "volta": "A partir de 63.750 milhas",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2361370250-7818",
+  "data": "2026-12-12T09:31:38Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Zurique",
+  "destino_iata": "ZRH",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "135.000 milhas",
+  "volta": "135.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11",
+   "2027-12"
+  ]
+ },
+ {
+  "id": "2008590742-18030",
+  "data": "2026-12-12T09:31:05Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Zurique",
+  "destino_iata": "ZRH",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Econômica",
+  "programa": "TAP Miles&Go",
+  "ida": "38.000 milhas",
+  "volta": "38.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2361370250-7812",
+  "data": "2026-12-12T09:28:46Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Atenas",
+  "destino_iata": "ATH",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "130.000 milhas",
+  "volta": "130.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "seats-azul-CNF-GIG-eco",
   "data": "2026-12-12T08:23:36.632867Z",
   "fonte": "seats.aero",
@@ -10055,6 +10173,24 @@
   ]
  },
  {
+  "id": "2008590742-17911",
+  "data": "2026-12-10T19:15:53Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "GOL + parceira",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "29.900 milhas + Taxas",
+  "volta": "20.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "3964615418-2125",
   "data": "2026-12-10T19:15:53Z",
   "origem": "Miami",
@@ -10073,24 +10209,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17911",
-  "data": "2026-12-10T19:15:53Z",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "GOL + parceira",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "29.900 milhas + Taxas",
-  "volta": "20.800 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03"
   ]
  },
  {
