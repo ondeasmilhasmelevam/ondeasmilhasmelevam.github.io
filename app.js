@@ -1600,7 +1600,7 @@
     }).filter(g => g.dias.length).sort((a, b) => a.mes.localeCompare(b.mes));
   }
   // consulta = programa sem busca preenchida (Aeroplan, Avios...): mesmo calendário, dias só para ver.
-  function datasAbas(completo, consulta = false) {
+  function datasAbas(completo, consulta = false, soVolta = false) { // soVolta: alerta só da volta (chega ao Brasil)
     const ida = gruposDatas(completo.datas_ida), volta = gruposDatas(completo.datas_volta);
     if (!ida.length) return '';
     const alvo = filtroPassagem.mes, comeca = gs => Math.max(0, gs.findIndex(g => g.mes === alvo));
@@ -1610,13 +1610,13 @@
           <div class="pass-meses">${gs.map((g, i) => `<button type="button" class="pass-mes${i !== ini ? '' : ' on'}" data-mes="${g.mes}" aria-pressed="${i === ini}">${nomeMes(g.mes)} <small>· ${g.dias.length}</small></button>`).join('')}</div>
           ${gs.map((g, i) => `<div class="pass-grade" data-grade="${g.mes}"${i !== ini ? ' hidden' : ''}>${g.dias.map(n => {
             const dt = `${g.mes}-${String(n).padStart(2, '0')}`, sem = SEM3[new Date(`${dt}T12:00:00Z`).getUTCDay()];
-            const rot = `${k === 'ida' ? 'Ida' : 'Volta'} ${sem} ${dt.slice(8, 10)}/${dt.slice(5, 7)}/${dt.slice(0, 4)}`;
+            const rot = `${k === 'ida' && !soVolta ? 'Ida' : 'Volta'} ${sem} ${dt.slice(8, 10)}/${dt.slice(5, 7)}/${dt.slice(0, 4)}`;
             return consulta ? `<span class="pass-dia pass-dia-ver" aria-label="${rot}">${n}<small>${sem}</small></span>`
               : `<button type="button" class="pass-dia" aria-pressed="false" aria-label="${rot}" data-k="${k}" data-dt="${dt}">${n}<small>${sem}</small></button>`;
           }).join('')}</div>`).join('')}
         </div>`;
     return `<div class="pass-datas-abas">
-        <div class="pass-abas"><button type="button" class="pass-aba${abaInicial === 'ida' ? ' on' : ''}" data-aba="ida" aria-pressed="${abaInicial === 'ida'}">Ida<span></span></button>${volta.length ? `<button type="button" class="pass-aba${abaInicial === 'volta' ? ' on' : ''}" data-aba="volta" aria-pressed="${abaInicial === 'volta'}">Volta<span></span></button>` : ''}</div>
+        <div class="pass-abas"><button type="button" class="pass-aba${abaInicial === 'ida' ? ' on' : ''}" data-aba="ida" aria-pressed="${abaInicial === 'ida'}">${soVolta ? 'Volta' : 'Ida'}<span></span></button>${volta.length ? `<button type="button" class="pass-aba${abaInicial === 'volta' ? ' on' : ''}" data-aba="volta" aria-pressed="${abaInicial === 'volta'}">Volta<span></span></button>` : ''}</div>
         ${painel('ida', ida)}${volta.length ? painel('volta', volta) : ''}
       </div>`;
   }
@@ -1641,7 +1641,7 @@
     const prog = `${p.programa} ${p.link_nome}`;
     const link = /\btap\b/i.test(prog) ? 'https://www.flytap.com/pt_br/passagens-milhas' : /aeroplan/i.test(prog) ? 'https://www.aircanada.com/aeroplan' : completo.link;
     return `<div class="pass-cal${compacto ? ' pass-cal-compacto' : ''}"${busca || compacto ? ` data-o="${esc(p.origem_iata)}" data-d="${esc(p.destino_iata)}" data-exe="${ehExecutiva(p.cabine) ? 1 : ''}" data-nome="${esc(nome)}" data-prog="${esc(`${p.link_nome || ''} ${p.programa || ''}`)}"${temVolta ? ' data-tem-volta="1"' : ''}` : ''}>
-        ${(!compacto && datasAbas(completo, !busca)) || `${datas('Datas de ida', completo.datas_ida, 'ida', busca)}${datas('Datas de volta', completo.datas_volta, 'volta', busca)}`}
+        ${(!compacto && datasAbas(completo, !busca, p.so_volta)) || `${datas(p.so_volta ? 'Datas da volta' : 'Datas de ida', completo.datas_ida, 'ida', busca)}${datas('Datas de volta', completo.datas_volta, 'volta', busca)}`}
         ${!busca && !compacto && (completo.datas_ida || []).length ? `<p class="pass-dica">Datas para consulta: entre na sua conta${nome ? ` na ${esc(nome)}` : ' no programa'} e pesquise essas datas.</p>` : ''}
         ${busca && (completo.datas_ida || []).length ? `<p class="pass-dica">${/\btap\b/i.test(`${p.programa} ${p.link_nome}`) ? 'Escolha as datas. Na TAP, entre na conta e selecione Pagar com milhas.' : 'Toque numa data de ida para abrir a busca já preenchida'}</p>` : ''}
         ${httpOk(link) ? `<a class="cta cta-a pass-link" href="${esc(link)}" data-orig="${esc(link)}" target="_blank" rel="noopener">Pesquisar${nome ? ` na ${esc(nome)}` : ' no programa'} ↗</a>` : '<p class="pass-dica">Este alerta não trouxe um link de pesquisa válido.</p>'}${compacto ? '<button type="button" class="pass-copiar-datas" data-pass-copiar>Copiar rota e datas</button><p class="pass-copia-status" role="status"></p>' : ''}
@@ -1750,7 +1750,7 @@
     // Cartão de embarque: a faixa do topo ganha a cor da nota do Termômetro.
     const FAIXA = { espetacular: ['nv-esp', '🔥 Espetacular'], 'muito bom': ['nv-top', 'Muito bom'], bom: ['nv-bom', 'Preço bom'], normal: ['nv-normal', 'Preço normal'], caro: ['nv-caro', 'Acima do normal'], 'péssimo': ['nv-caro', 'Acima do normal'] };
     const [nvClasse, nvTexto] = FAIXA[nivel] || ['nv-sem', 'Novo alerta'];
-    const urlTermo = esc(window.oammlNavegacao.url('termometro', { destino: p.destino_iata, cabine: ehExecutiva(p.cabine) ? 'exe' : 'eco' }));
+    const urlTermo = esc(window.oammlNavegacao.url('termometro', { destino: p.so_volta ? p.origem_iata : p.destino_iata, cabine: ehExecutiva(p.cabine) ? 'exe' : 'eco' }));
     return `<li class="pass-bilhete ${nvClasse}${ehExecutiva(p.cabine) ? ' exe' : ''}">
         <p class="pass-faixa"><span>✈ Cartão de embarque</span>${FAIXA[nivel] ? `<a data-viagem href="${urlTermo}" title="Nota pelo Termômetro de milhas">${esc(nvTexto)}</a>` : `<span>${esc(nvTexto)}</span>`}</p>
         <div class="pass-foto" aria-hidden="true">
@@ -1758,7 +1758,7 @@
           <span class="pf-destino" data-cidade="${esc(`${p.destino}|${p.destino_iata}`)}"></span>
           <svg viewBox="0 0 100 100" preserveAspectRatio="none"><line x1="56" y1="-2" x2="44" y2="102" vector-effect="non-scaling-stroke"/></svg>
         </div>
-        <p class="pass-meta"><time datetime="${esc(p.data)}">${haQuanto(agora - new Date(p.data))}</time><span class="pass-escopo">${ehNacional(p) ? 'Nacional' : 'Internacional'}</span>${p.cabine ? ` · ${esc(p.cabine)}` : ''}</p>
+        <p class="pass-meta"><time datetime="${esc(p.data)}">${haQuanto(agora - new Date(p.data))}</time><span class="pass-escopo">${ehNacional(p) ? 'Nacional' : 'Internacional'}</span>${p.so_volta ? ' · <b class="pass-sovolta">Só volta</b>' : ''}${p.cabine ? ` · ${esc(p.cabine)}` : ''}</p>
         <h3 class="pass-rota">
           <span><b>${esc(p.origem_iata)}</b>${esc(p.origem)}</span>
           <i aria-label="para">✈</i>
@@ -1766,12 +1766,12 @@
         </h3>
         <p class="pass-cia">${logosCia(p.companhia)}${esc(p.companhia)}${p.programa ? ` · <b>${esc(p.programa)}</b>` : ''}</p>
         <dl class="pass-valores">
-          <div><dt>Ida</dt><dd>${esc(p.ida)}</dd></div>
+          <div><dt>${p.so_volta ? 'Volta' : 'Ida'}</dt><dd>${esc(p.ida)}</dd></div>
           ${p.volta ? `<div><dt>Volta</dt><dd>${esc(p.volta)}</dd></div>` : ''}
         </dl>${custoHtml(p)}${milhasTrecho(p.ida) ? `<button type="button" class="pass-comparar" data-prog="${esc(p.programa || '')}" data-milhas="${milhasTrecho(p.ida)}" data-taxa="${taxaReais(p.ida) || ''}">🧮 Comparar com o preço em dinheiro</button>` : ''}
         <p class="pass-carteira" data-prog="${esc(p.programa || '')}" data-milhas="${(milhasTrecho(p.ida) || 0) + (p.volta ? milhasTrecho(p.volta) || 0 : 0)}" data-volta="${p.volta ? 1 : 0}" data-taxas="${Math.round(taxaReais(p.ida) + (p.volta ? taxaReais(p.volta) : 0)) || ''}" data-rota="${esc(`${p.origem_iata} ${p.origem} → ${p.destino_iata} ${p.destino}`)}" data-cabine="${esc(p.cabine || '')}" hidden></p>
         <a class="pass-hist" href="#rota/${esc(p.origem_iata)}-${esc(p.destino_iata)}-${slugCabine(p.cabine)}">📈 Histórico desta rota</a>
-        ${p.destino_iata ? `<p class="pass-epoca" data-iata="${esc(p.destino_iata)}" data-meses="${esc(mesesDe(p).join(','))}"></p>` : ''}
+        ${p.destino_iata && !p.so_volta ? `<p class="pass-epoca" data-iata="${esc(p.destino_iata)}" data-meses="${esc(mesesDe(p).join(','))}"></p>` : ''}
         <div class="pass-picote" aria-hidden="true"></div>
         ${completo && httpOk(completo.link) ? calendarioHtml(p, completo) : travaHtml()}
       </li>`;
@@ -2702,7 +2702,7 @@
     caixa.hidden = escolhidas.length < 3;
     const SELO = { espetacular: ['nv-esp', '🔥 Espetacular'], 'muito bom': ['nv-top', 'Muito bom'] };
     $('#vitrine-trilho').innerHTML = escolhidas.map(({ p, nv }) => `<button type="button" role="listitem" class="vit-cartao ${SELO[nv][0]}${ehExecutiva(p.cabine) ? ' exe' : ''}" data-vit-o="${esc(p.origem_iata)}" data-vit-d="${esc(p.destino_iata)}">
-        <span class="vit-selo"><span>${SELO[nv][1]}</span><time datetime="${esc(p.data)}">${haQuanto(agora - new Date(p.data)).replace(' dias', ' d')}</time></span>
+        <span class="vit-selo"><span>${SELO[nv][1]}</span><time datetime="${esc(p.data)}">${haQuanto(agora - new Date(p.data)).replace(' dias', ' d').replace(' min', 'min')}</time></span>
         <span class="vit-rota"><b>${esc(p.origem_iata)}</b><i aria-hidden="true">✈</i><b>${esc(p.destino_iata)}</b></span>
         <span class="vit-cidades">${esc(String(p.origem || '').split(/[,(]/)[0].trim())} → ${esc(String(p.destino || '').split(/[,(]/)[0].trim())}</span>
         <span class="vit-milhas">${esc(milhasVitrine(p.ida))}</span>
