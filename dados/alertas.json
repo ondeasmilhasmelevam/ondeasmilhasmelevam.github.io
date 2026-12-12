@@ -20334,24 +20334,6 @@
   ]
  },
  {
-  "id": "2008590742-17771",
-  "data": "2026-12-09T22:42:41Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Nova York",
-  "destino_iata": "JFK",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "40.090 milhas + Taxas",
-  "volta": "55.240 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "1290836068-8304",
   "data": "2026-12-09T22:11:55Z",
   "tipo": "promocao",
