@@ -22694,49 +22694,6 @@
   ]
  },
  {
-  "id": "3761373661-11508",
-  "data": "2026-12-09T17:45:45Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Palmas",
-  "destino_iata": "PMW",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "15.400 milhas + Taxas",
-  "volta": "15.400 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2008590742-17735",
-  "data": "2026-12-09T17:45:39Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "Lisboa",
-  "destino_iata": "LIS",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "83.000 milhas + Taxas",
-  "volta": "83.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "1290836068-8296",
   "data": "2026-12-09T16:20:32Z",
   "tipo": "promocao",
