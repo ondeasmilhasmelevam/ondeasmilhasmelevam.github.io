@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-12T00:21:26.845095Z",
+ "atualizado": "2026-12-12T00:29:59.016761Z",
  "dias": 30,
- "passagens": 5775,
+ "passagens": 5802,
  "promocoes": 320,
  "destinos": 184,
- "executiva": 1181,
+ "executiva": 1192,
  "destaques": [
   {
    "id": "2008590742-17120",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1603,
+  "passagens": 1631,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -1058,6 +1058,19 @@
     "regiao": "america-do-sul"
    },
    {
+    "id": "seats-aeroplan-BOG-MAO-exe",
+    "origem": "Bogotá",
+    "origem_iata": "BOG",
+    "destino": "Manaus",
+    "destino_iata": "MAO",
+    "cabine": "Executiva",
+    "programa": "Aeroplan",
+    "data": "2026-12-12T00:30:04.690513Z",
+    "milhas": 20000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
     "id": "2361370250-7594",
     "origem": "Hong Kong",
     "origem_iata": "HKG",
@@ -1082,6 +1095,19 @@
     "milhas": 38750,
     "nivel": "",
     "regiao": "america-do-sul"
+   },
+   {
+    "id": "seats-qatar-BOG-GRU-exe",
+    "origem": "Bogotá",
+    "origem_iata": "BOG",
+    "destino": "São Paulo",
+    "destino_iata": "GRU",
+    "cabine": "Executiva",
+    "programa": "Qatar Privilege Club",
+    "data": "2026-12-12T00:30:04.690513Z",
+    "milhas": 38750,
+    "nivel": "",
+    "regiao": "outros"
    },
    {
     "id": "3964615418-2167",
@@ -1119,19 +1145,6 @@
     "programa": "Aeroplan",
     "data": "2026-12-06T10:06:31Z",
     "milhas": 50000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
-    "id": "3964615418-2061",
-    "origem": "Madri",
-    "origem_iata": "MAD",
-    "destino": "São Paulo",
-    "destino_iata": "GRU",
-    "cabine": "Executiva",
-    "programa": "Iberia Club",
-    "data": "2026-12-09T21:01:23Z",
-    "milhas": 50500,
     "nivel": "",
     "regiao": "outros"
    },
@@ -1183,19 +1196,6 @@
     "cabine": "Executiva",
     "programa": "Flying Blue",
     "data": "2026-12-05T12:08:40Z",
-    "milhas": 63750,
-    "nivel": "",
-    "regiao": "europa"
-   },
-   {
-    "id": "2361370250-7503",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Amsterdã",
-    "destino_iata": "AMS",
-    "cabine": "Executiva",
-    "programa": "Flying Blue",
-    "data": "2026-12-05T12:29:51Z",
     "milhas": 63750,
     "nivel": "",
     "regiao": "europa"
