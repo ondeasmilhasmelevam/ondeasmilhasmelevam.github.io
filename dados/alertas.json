@@ -1,5 +1,23 @@
 [
  {
+  "id": "3761373661-11752",
+  "data": "2026-12-12T15:14:53Z",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "10.200 Milhas Smiles + Taxas",
+  "volta": "10.200 Milhas Smiles + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
   "id": "2008590742-18083",
   "data": "2026-12-12T15:09:24Z",
   "origem": "Palmas",
@@ -5713,27 +5731,6 @@
   ]
  },
  {
-  "id": "seats-smiles-MAO-BOG-exe",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Bogotá",
-  "destino_iata": "BOG",
-  "companhia": "Smiles",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "68.900 milhas + taxas",
-  "volta": "68.900 milhas + taxas",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "seats-smiles-GRU-EZE-exe",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -6418,6 +6415,30 @@
   "so_volta": true,
   "nivel": "bom",
   "meses": [
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "seats-smiles-BOG-MAO-exe",
+  "data": "2026-12-12T00:30:04.690513Z",
+  "fonte": "seats.aero",
+  "origem": "Bogotá",
+  "origem_iata": "BOG",
+  "destino": "Manaus",
+  "destino_iata": "MAO",
+  "companhia": "Smiles",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "68.900 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": true,
+  "nivel": "bom",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-07",
    "2027-08",
    "2027-09"
   ]
@@ -11808,7 +11829,7 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "27.500 milhas + taxas",
-  "volta": "19.500 milhas + taxas",
+  "volta": "20.000 milhas + taxas",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "muito bom",
@@ -11817,8 +11838,7 @@
    "2027-03",
    "2027-05",
    "2027-06",
-   "2027-09",
-   "2027-10"
+   "2027-09"
   ]
  },
  {
