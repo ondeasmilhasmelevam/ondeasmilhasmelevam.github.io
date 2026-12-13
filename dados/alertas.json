@@ -1,5 +1,31 @@
 [
  {
+  "id": "robo-LIM-MAD-iberia-economy",
+  "data": "2026-12-13T03:04:40.152273Z",
+  "fonte": "robo-alertas",
+  "origem": "Lima",
+  "origem_iata": "LIM",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "Iberia",
+  "cabine": "Econômica",
+  "programa": "Avios",
+  "ida": "20.000 Avios + taxas",
+  "volta": "20.000 Avios + taxas",
+  "link_nome": "Avios",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "seats-smiles-MAO-PVH-eco",
   "data": "2026-12-13T01:33:22.618790Z",
   "fonte": "seats.aero",
