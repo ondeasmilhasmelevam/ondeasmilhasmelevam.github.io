@@ -1,5 +1,75 @@
 [
  {
+  "id": "3761373661-11802",
+  "data": "2026-12-13T16:29:23Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "11.000 milhas + R$ 35,90 de taxas",
+  "volta": "11.400 milhas + R$ 33,44 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11801",
+  "data": "2026-12-13T16:29:10Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Goiânia",
+  "destino_iata": "GYN",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "10.300 milhas + R$ 35,75 de taxas",
+  "volta": "10.300 milhas + R$ 50,42 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3761373661-11800",
+  "data": "2026-12-13T16:29:00Z",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Goiânia",
+  "destino_iata": "GYN",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "10.300 milhas + R$ 64,25 de taxas",
+  "volta": "10.300 milhas + R$ 50,42 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
+  "id": "2361370250-7882",
+  "data": "2026-12-13T16:28:45Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Frankfurt",
+  "destino_iata": "FRA",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 milhas + USD 29,90 de taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "3761373661-11799",
   "data": "2026-12-13T15:56:46Z",
   "origem": "São Paulo",
@@ -19783,24 +19853,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17883",
-  "data": "2026-12-10T16:27:55Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "Orlando",
-  "destino_iata": "MCO",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "59.000 milhas + Taxas",
-  "volta": "59.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03"
   ]
  },
  {
