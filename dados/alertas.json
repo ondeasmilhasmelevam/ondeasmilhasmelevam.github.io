@@ -19596,41 +19596,6 @@
   ]
  },
  {
-  "id": "3964615418-2099",
-  "data": "2026-12-10T14:01:09Z",
-  "origem": "Londres",
-  "origem_iata": "LHR",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Air France (conexão em Paris CDG)",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "63.750 pontos + US$ 722,60 taxas",
-  "volta": "",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "3964615418-2098",
-  "data": "2026-12-10T14:00:23Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Londres",
-  "destino_iata": "LHR",
-  "companhia": "Air France (conexão em Paris CDG)",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "63.750 pontos + US$ 30,80 taxas",
-  "volta": "",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "1290836068-8305",
   "data": "2026-12-09T23:03:57Z",
   "tipo": "promocao",
