@@ -18433,23 +18433,6 @@
   "ate": ""
  },
  {
-  "id": "3964615418-2132",
-  "data": "2026-12-10T21:31:49Z",
-  "origem": "Porto",
-  "origem_iata": "OPO",
-  "destino": "Orlando",
-  "destino_iata": "MCO",
-  "companhia": "Smiles",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "159.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-smiles-GRU-AUA-eco",
   "data": "2026-12-10T02:50:00.746433Z",
   "fonte": "seats.aero",
