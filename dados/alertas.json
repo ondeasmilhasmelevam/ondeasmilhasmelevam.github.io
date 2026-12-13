@@ -18501,62 +18501,6 @@
   ]
  },
  {
-  "id": "2361370250-7787",
-  "data": "2026-12-10T21:03:38Z",
-  "origem": "Frankfurt",
-  "origem_iata": "FRA",
-  "destino": "Tóquio",
-  "destino_iata": "NRT",
-  "companhia": "Japan Airlines",
-  "cabine": "Executiva",
-  "programa": "AAdvantage",
-  "ida": "75.000 milhas + R$ 757,57",
-  "volta": "75.000 milhas + R$ 221,41",
-  "link_nome": "AAdvantage",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-08"
-  ]
- },
- {
-  "id": "3964615418-2130",
-  "data": "2026-12-10T21:00:48Z",
-  "origem": "Tóquio",
-  "origem_iata": "NRT",
-  "destino": "Frankfurt",
-  "destino_iata": "FRA",
-  "companhia": "Japan Airlines",
-  "cabine": "Executiva",
-  "programa": "AAdvantage",
-  "ida": "75.000 pontos + R$ 221,41 taxas",
-  "volta": "",
-  "link_nome": "AAdvantage",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
-  "id": "3964615418-2129",
-  "data": "2026-12-10T21:00:13Z",
-  "origem": "Frankfurt",
-  "origem_iata": "FRA",
-  "destino": "Tóquio",
-  "destino_iata": "NRT",
-  "companhia": "Japan Airlines",
-  "cabine": "Executiva",
-  "programa": "AAdvantage",
-  "ida": "75.000 pontos + R$ 757,57 taxas",
-  "volta": "",
-  "link_nome": "AAdvantage",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-08"
-  ]
- },
- {
   "id": "seats-smiles-GRU-AUA-eco",
   "data": "2026-12-10T02:50:00.746433Z",
   "fonte": "seats.aero",
