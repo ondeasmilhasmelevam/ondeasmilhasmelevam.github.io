@@ -1,5 +1,22 @@
 [
  {
+  "id": "3761373661-11807",
+  "data": "2026-12-13T18:35:58Z",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "11.400 milhas + R$ 64,25 de taxas",
+  "volta": "11.700 milhas + R$ 62,69 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-06"
+  ]
+ },
+ {
   "id": "2008590742-18123",
   "data": "2026-12-13T17:57:31Z",
   "origem": "Manaus",
@@ -6113,26 +6130,6 @@
   ]
  },
  {
-  "id": "seats-smiles-PUJ-GRU-eco",
-  "data": "2026-12-12T12:29:41.516084Z",
-  "fonte": "seats.aero",
-  "origem": "Punta Cana",
-  "origem_iata": "PUJ",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "66.500 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": true,
-  "nivel": "espetacular",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-flyingblue-GRU-ATL-exe",
   "data": "2026-12-12T12:13:53.301354Z",
   "fonte": "seats.aero",
@@ -8781,6 +8778,26 @@
   ]
  },
  {
+  "id": "seats-smiles-GRU-PUJ-eco",
+  "data": "2026-12-12T06:39:58.527682Z",
+  "fonte": "seats.aero",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Punta Cana",
+  "destino_iata": "PUJ",
+  "companhia": "American / Avianca / Copa",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "97.000 milhas + taxas",
+  "volta": "66.500 milhas + taxas",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "muito bom",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "azul-CNF-POA",
   "data": "2026-12-12T04:50:32.458000Z",
   "fonte": "azul-ofertas",
@@ -11201,26 +11218,6 @@
   ]
  },
  {
-  "id": "seats-smiles-BSB-CUN-eco",
-  "data": "2026-12-12T01:02:03.345346Z",
-  "fonte": "seats.aero",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Cancún",
-  "destino_iata": "CUN",
-  "companhia": "American / Avianca / Copa",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "89.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-azul-VCP-MAD-eco",
   "data": "2026-12-12T01:02:03.345346Z",
   "fonte": "seats.aero",
@@ -11951,7 +11948,7 @@
   "origem_iata": "GRU",
   "destino": "Nova York",
   "destino_iata": "JFK",
-  "companhia": "American",
+  "companhia": "Smiles",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "63.500 milhas + taxas",
@@ -11960,7 +11957,6 @@
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2026-12",
    "2027-06",
    "2027-09",
    "2027-11"
@@ -12059,7 +12055,7 @@
   "origem_iata": "GIG",
   "destino": "Miami",
   "destino_iata": "MIA",
-  "companhia": "Smiles",
+  "companhia": "American / Avianca / GOL",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "76.800 milhas + taxas",
@@ -12068,6 +12064,7 @@
   "so_volta": false,
   "nivel": "bom",
   "meses": [
+   "2026-12",
    "2027-02",
    "2027-03",
    "2027-11"
@@ -19059,130 +19056,23 @@
   ]
  },
  {
-  "id": "3761373661-11647",
-  "data": "2026-12-10T18:40:38Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul",
+  "id": "seats-smiles-GRU-AUA-eco",
+  "data": "2026-12-10T02:50:00.746433Z",
+  "fonte": "seats.aero",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Aruba",
+  "destino_iata": "AUA",
+  "companhia": "American / Avianca / Copa",
   "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "A partir de 15.000 milhas",
-  "volta": "A partir de 15.000 milhas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
-  "id": "3964615418-2118",
-  "data": "2026-12-10T18:39:08Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Assunção",
-  "destino_iata": "ASU",
-  "companhia": "LATAM Pass",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "27.439 pontos + BRL 103,76, ida e volta",
+  "programa": "Smiles",
+  "ida": "91.000 milhas + taxas",
   "volta": "",
-  "link_nome": "LATAM Pass",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "muito bom",
   "meses": [
    "2026-12"
-  ]
- },
- {
-  "id": "3761373661-11646",
-  "data": "2026-12-10T18:35:47Z",
-  "origem": "Foz do Iguaçu",
-  "origem_iata": "IGU",
-  "destino": "Vitória",
-  "destino_iata": "VIX",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "28.600 milhas + Taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17906",
-  "data": "2026-12-10T18:35:42Z",
-  "origem": "Foz do Iguaçu",
-  "origem_iata": "IGU",
-  "destino": "Santiago",
-  "destino_iata": "SCL",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "38.800 milhas + Taxas",
-  "volta": "38.800 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "2008590742-17905",
-  "data": "2026-12-10T18:35:39Z",
-  "origem": "Foz do Iguaçu",
-  "origem_iata": "IGU",
-  "destino": "Santa Cruz de La Sierra",
-  "destino_iata": "VVI",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "46.500 milhas + Taxas",
-  "volta": "46.500 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04",
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11645",
-  "data": "2026-12-10T18:35:34Z",
-  "origem": "Foz do Iguaçu",
-  "origem_iata": "IGU",
-  "destino": "Bonito",
-  "destino_iata": "BYO",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "11.600 milhas + Taxas",
-  "volta": "11.600 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
   ]
  },
  {
