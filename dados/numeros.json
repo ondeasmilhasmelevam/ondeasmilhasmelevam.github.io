@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-13T18:42:42.839785Z",
+ "atualizado": "2026-12-13T18:50:57.992057Z",
  "dias": 30,
- "passagens": 6060,
- "promocoes": 312,
+ "passagens": 6061,
+ "promocoes": 310,
  "destinos": 181,
  "executiva": 1204,
  "destaques": [
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2038,
+  "passagens": 2042,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -252,6 +252,19 @@
     "regiao": "caribe"
    },
    {
+    "id": "2008590742-18125",
+    "origem": "Fortaleza",
+    "origem_iata": "FOR",
+    "destino": "Miami",
+    "destino_iata": "MIA",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-13T18:45:39Z",
+    "milhas": 38520,
+    "nivel": "espetacular",
+    "regiao": "america-do-norte"
+   },
+   {
     "id": "2008590742-17653",
     "origem": "Rio de Janeiro",
     "origem_iata": "GIG",
@@ -276,19 +289,6 @@
     "milhas": 40400,
     "nivel": "espetacular",
     "regiao": "caribe"
-   },
-   {
-    "id": "2008590742-17632",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Miami",
-    "destino_iata": "MIA",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-08T18:12:39Z",
-    "milhas": 43317,
-    "nivel": "espetacular",
-    "regiao": "america-do-norte"
    },
    {
     "id": "2008590742-17757",
