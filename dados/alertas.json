@@ -18607,59 +18607,6 @@
   ]
  },
  {
-  "id": "3761373661-11652",
-  "data": "2026-12-10T19:42:33Z",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "João Pessoa",
-  "destino_iata": "JPA",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "12.390 milhas + Taxas",
-  "volta": "12.390 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "2008590742-17919",
-  "data": "2026-12-10T19:41:22Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Santiago",
-  "destino_iata": "SCL",
-  "companhia": "LATAM Airlines",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "46.390 milhas + Taxas",
-  "volta": "46.391 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-08",
-   "2027-09"
-  ]
- },
- {
-  "id": "2008590742-17918",
-  "data": "2026-12-10T19:41:12Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Cartagena",
-  "destino_iata": "CTG",
-  "companhia": "LATAM Airlines",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "40.271 milhas + Taxas",
-  "volta": "42.048 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-smiles-GRU-AUA-eco",
   "data": "2026-12-10T02:50:00.746433Z",
   "fonte": "seats.aero",
