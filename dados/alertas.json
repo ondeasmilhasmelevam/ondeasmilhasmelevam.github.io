@@ -1,5 +1,40 @@
 [
  {
+  "id": "2008590742-18119",
+  "data": "2026-12-13T15:30:06Z",
+  "origem": "Foz do Iguaçu",
+  "origem_iata": "IGU",
+  "destino": "Santa Cruz de La Sierra",
+  "destino_iata": "VVI",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "48.500 milhas + Taxas",
+  "volta": "48.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-06",
+   "2027-07"
+  ]
+ },
+ {
+  "id": "2008590742-18118",
+  "data": "2026-12-13T15:27:16Z",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "Santa Cruz de La Sierra",
+  "destino_iata": "VVI",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "41.500 milhas + Taxas",
+  "volta": "51.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
   "id": "2008590742-18117",
   "data": "2026-12-13T15:15:27Z",
   "origem": "Manaus",
@@ -19901,31 +19936,6 @@
   "validade": "válida somente hoje (10)",
   "links": [
    "https://www.voeazul.com.br/br/pt/programa-fidelidade"
-  ],
-  "ate": ""
- },
- {
-  "id": "1290836068-8314",
-  "data": "2026-12-10T15:26:49Z",
-  "tipo": "promocao",
-  "titulo": "LATAM Pass: 25% DE BÔNUS NA TRANSFERÊNCIA DE PONTOS DO PORTO BANK",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "LATAM Pass oferece 25% de milhas bônus nas transferências de pontos do Porto Bank. Clientes devem cadastrar CPF no site da campanha. Milhas extras serão creditadas em até 30 dias após término da promoção.",
-  "detalhes": [
-   "25% de bônus nas transferências de pontos do Porto Bank",
-   "Cadastro de CPF no site da campanha obrigatório",
-   "Milhas extras creditadas em até 30 dias após término da promoção",
-   "Oferta não cumulativa com milhas dos planos do Clube LATAM Pass",
-   "Pontos transferidos têm validade de 36 meses",
-   "Milhas para clientes elite não expiram",
-   "Milhas bônus não geram pontos qualificáveis",
-   "Milhas só podem ser transferidas para a conta LATAM Pass da mesma titularidade da conta Porto Bank"
-  ],
-  "parceiros": "LATAM Pass",
-  "validade": "até 30 dias corridos após o término da campanha",
-  "links": [
-   "https://latampass.latam.com/pt_br/"
   ],
   "ate": ""
  },
