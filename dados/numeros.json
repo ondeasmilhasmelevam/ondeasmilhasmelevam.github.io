@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-13T05:12:05.245587Z",
+ "atualizado": "2026-12-13T05:18:45.137470Z",
  "dias": 30,
- "passagens": 6128,
+ "passagens": 6129,
  "promocoes": 316,
  "destinos": 182,
- "executiva": 1207,
+ "executiva": 1208,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2109,
+  "passagens": 2110,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -1097,6 +1097,19 @@
     "regiao": "america-do-sul"
    },
    {
+    "id": "seats-aeroplan-BOG-GIG-exe",
+    "origem": "Bogotá",
+    "origem_iata": "BOG",
+    "destino": "Rio de Janeiro",
+    "destino_iata": "GIG",
+    "cabine": "Executiva",
+    "programa": "Aeroplan",
+    "data": "2026-12-13T05:18:51.704375Z",
+    "milhas": 35000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
     "id": "2361370250-7594",
     "origem": "Hong Kong",
     "origem_iata": "HKG",
@@ -1184,19 +1197,6 @@
     "programa": "Finnair Plus",
     "data": "2026-12-12T18:00:24Z",
     "milhas": 50000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
-    "id": "3964615418-2174",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Cairo",
-    "destino_iata": "CAI",
-    "cabine": "Executiva",
-    "programa": "Finnair Plus",
-    "data": "2026-12-11T19:00:33Z",
-    "milhas": 50500,
     "nivel": "",
     "regiao": "outros"
    }
