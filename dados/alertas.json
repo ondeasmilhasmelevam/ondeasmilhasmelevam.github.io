@@ -18310,30 +18310,6 @@
   ]
  },
  {
-  "id": "2361370250-7788",
-  "data": "2026-12-10T22:29:09Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Porto",
-  "destino_iata": "OPO",
-  "companhia": "TAP Air Portugal",
-  "cabine": "Executiva",
-  "programa": "TAP",
-  "ida": "135.000 milhas + R$ 408",
-  "volta": "135.000 milhas + R$ 211",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-08",
-   "2027-09",
-   "2027-11"
-  ]
- },
- {
   "id": "seats-smiles-GRU-AUA-eco",
   "data": "2026-12-10T02:50:00.746433Z",
   "fonte": "seats.aero",

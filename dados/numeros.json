@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T22:26:58.988876Z",
+ "atualizado": "2026-12-13T22:33:54.755015Z",
  "dias": 30,
  "passagens": 6029,
  "promocoes": 305,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2048,
+  "passagens": 2046,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -811,19 +811,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11203",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Navegantes",
-    "destino_iata": "NVT",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-06T22:29:18Z",
-    "milhas": 6200,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11697",
     "origem": "Campinas",
     "origem_iata": "VCP",
@@ -859,6 +846,19 @@
     "programa": "LATAM Pass",
     "data": "2026-12-11T11:39:59Z",
     "milhas": 6500,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11624",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Navegantes",
+    "destino_iata": "NVT",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-10T12:45:07Z",
+    "milhas": 6700,
     "nivel": "",
     "regiao": "brasil"
    },
@@ -1162,19 +1162,6 @@
     "regiao": "outros"
    },
    {
-    "id": "2361370250-7576",
-    "origem": "Manaus",
-    "origem_iata": "MAO",
-    "destino": "Fort Lauderdale",
-    "destino_iata": "FLL",
-    "cabine": "Executiva",
-    "programa": "Aeroplan",
-    "data": "2026-12-06T22:29:34Z",
-    "milhas": 50000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
     "id": "3964615418-2221",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -1183,6 +1170,19 @@
     "cabine": "Executiva",
     "programa": "Finnair Plus",
     "data": "2026-12-12T18:00:24Z",
+    "milhas": 50000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
+    "id": "2361370250-7880",
+    "origem": "Manaus",
+    "origem_iata": "MAO",
+    "destino": "Fort Lauderdale",
+    "destino_iata": "FLL",
+    "cabine": "Executiva",
+    "programa": "Aeroplan",
+    "data": "2026-12-13T15:03:50Z",
     "milhas": 50000,
     "nivel": "",
     "regiao": "outros"
