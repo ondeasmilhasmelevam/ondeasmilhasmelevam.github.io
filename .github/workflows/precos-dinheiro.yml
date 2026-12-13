@@ -37,14 +37,14 @@ jobs:
         run: python ferramentas/precos_dinheiro.py
       - name: Salvar se mudou
         run: |
-          git add -N dados/precos-dinheiro.json 2>/dev/null || true
-          if git diff --quiet -- dados/precos-dinheiro.json; then
+          git add -N dados/precos-dinheiro.json dados/cotacao.json 2>/dev/null || true
+          if git diff --quiet -- dados/precos-dinheiro.json dados/cotacao.json; then
             echo "Sem mudança nos preços."
             exit 0
           fi
           git config user.name "Onde as Milhas Me Levam"
           git config user.email "ondeasmilhasmelevam@users.noreply.github.com"
-          git add dados/precos-dinheiro.json
+          git add dados/precos-dinheiro.json dados/cotacao.json
           git commit -m "Preços em dinheiro atualizados"
           git pull --rebase
           git push

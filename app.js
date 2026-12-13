@@ -2406,7 +2406,19 @@
   }
   const brl0 = v => v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
   // Taxa em reais quando o alerta traz ("... + R$ 151,07 de taxas").
-  const taxaReais = t => { const m = String(t || '').match(/R\$\s*([\d.]+,\d{2})/); return m ? +m[1].replace(/\./g, '').replace(',', '.') : 0; };
+  // Aceita "R$ 151,07", "R$ 1.151,07" e também sem centavos ("R$ 310", "R$432").
+  const taxaReais = t => { const m = String(t || '').match(/R\$\s*(\d{1,3}(?:\.\d{3})*(?:,\d{2})?|\d+(?:,\d{2})?)(?![\d.,]*\d)/); return m ? +m[1].replace(/\./g, '').replace(',', '.') : 0; };
+  // Taxa em dólar ou euro ("US$ 479,10" ou "US$ 114.20"): convertida pela PTAX do Banco Central (dados/cotacao.json).
+  let cotacao = null;
+  const carregarCotacao = fetch('dados/cotacao.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => { cotacao = d; }).catch(() => {});
+  function taxaMoeda(t) {
+    const m = String(t || '').match(/(US\$|USD|€|EUR)\s*(\d[\d.,]*)/);
+    if (!m) return null;
+    let n = m[2].replace(/[.,]$/, '');
+    n = /[.,]\d{2}$/.test(n) ? n.slice(0, -3).replace(/[.,]/g, '') + '.' + n.slice(-2) : n.replace(/[.,]/g, '');
+    const moeda = /US|USD/.test(m[1]) ? 'USD' : 'EUR', c = cotacao && cotacao[moeda];
+    return c && +n ? { v: +n * c.venda, orig: m[0], data: c.data } : null;
+  }
   document.addEventListener('click', e => {
     const b = e.target.closest('.pass-comparar');
     if (b && window.oammlCompararDinheiro) window.oammlCompararDinheiro(b.dataset.prog, +b.dataset.milhas || 0, +b.dataset.taxa || 0);
@@ -2416,6 +2428,8 @@
   function taxaTrecho(de, para, texto, p) {
     const real = taxaReais(texto);
     if (real) return { v: real, est: false };
+    const fora = taxaMoeda(texto);
+    if (fora) return { v: fora.v, est: false, conv: fora };
     if (!historicoPub || !de || !para) return null;
     const cab = ehExecutiva(p.cabine) ? 'exe' : 'eco', prog = programaTermo(p.programa);
     if (!prog) return null;
@@ -2429,13 +2443,15 @@
     const ida = taxaTrecho(p.origem_iata, p.destino_iata, p.ida, p);
     const volta = p.volta ? taxaTrecho(p.destino_iata, p.origem_iata, p.volta, p) : null;
     if (!ida || (p.volta && !volta)) return null;
-    return { total: Math.round(ida.v + (volta ? volta.v : 0)), est: ida.est || (volta && volta.est), idaVolta: !!volta };
+    return { total: Math.round(ida.v + (volta ? volta.v : 0)), est: ida.est || (volta && volta.est), idaVolta: !!volta, conv: ida.conv || (volta && volta.conv) };
   }
   function taxaHtml(p) {
     const t = taxasDe(p);
     const dolar = !t && String(`${p.ida} ${p.volta || ''}`).match(/(US\$|USD|€|EUR)\s*[\d.,]+/);
     if (!t) return dolar ? `<span class="pass-taxa">Taxas: <b>${esc(dolar[0])}</b> <small>no alerta</small></span>` : '';
-    return `<span class="pass-taxa"${t.est ? ' title="Estimativa pela mediana das taxas de alertas parecidos (mesmo programa e cabine, saindo do mesmo lugar). O valor real aparece na hora de emitir."' : ''}>Taxas: <b>${t.est ? '≈ ' : ''}${esc(brl0(t.total))}</b> <small>${t.idaVolta ? 'ida e volta' : 'só ida'} · ${t.est ? 'estimativa pelo histórico' : 'no alerta'}</small></span>`;
+    const dataBR = d => d ? `${d.slice(8, 10)}/${d.slice(5, 7)}` : '';
+    const origem = t.est ? 'estimativa pelo histórico' : t.conv ? `${t.conv.orig} no alerta, convertido pela cotação do Banco Central de ${dataBR(t.conv.data)} (IOF do cartão à parte)` : 'no alerta';
+    return `<span class="pass-taxa"${t.est ? ' title="Estimativa pela mediana das taxas de alertas parecidos (mesmo programa e cabine, saindo do mesmo lugar). O valor real aparece na hora de emitir."' : ''}>Taxas: <b>${t.est || t.conv ? '≈ ' : ''}${esc(brl0(t.total))}</b> <small>${t.idaVolta ? 'ida e volta' : 'só ida'} · ${esc(origem)}</small></span>`;
   }
   // As taxas típicas vêm com as medianas: enquanto não chegam, o cartão guarda o lugar e preenche depois.
   let esperaTaxas = null;
@@ -2449,7 +2465,8 @@
     try {
       const v = custoReais(p), teto = tetoDe(p.programa);
       let taxa = taxaHtml(p);
-      if (!taxa && !historicoPub && p.id) {
+      // Taxa em dólar/euro espera a cotação chegar (vem junto com as medianas) para mostrar já em reais.
+      if ((!taxa || (!cotacao && /US\$|USD|€|EUR/.test(`${p.ida} ${p.volta || ''}`))) && !historicoPub && p.id) {
         taxa = `<span class="pass-taxa-vaga" data-id="${esc(p.id)}"></span>`;
         esperaTaxas = esperaTaxas || carregarHistoricoPub().then(() => setTimeout(preencherTaxas));
       }
@@ -2463,6 +2480,7 @@
   let historicoPub = null;
   async function carregarHistoricoPub() {
     if (historicoPub) return historicoPub;
+    await carregarCotacao;
     try {
       // O robô já publica as medianas prontas (dados/normais.json); a lista inteira fica só com ele.
       const r = await fetch('dados/normais.json', { cache: 'no-cache' });

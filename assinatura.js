@@ -1503,8 +1503,12 @@ async function desenharRota(forcar = false) {
     return { id, t: new Date(data + 'Z').getTime(), data, mi, r: teto ? Math.round(mi / 1000 * teto) : null, teto, prog: progRota(prog), tipo: volta ? 'ida e volta' : 'só ida' };
   }).sort((a, b) => b.t - a.t);
   // alerta muito fora do normal (tarifa cara que entrou no grupo) não entra nas contas nem no gráfico
-  const med = [...pts.map(p => p.mi)].sort((a, b) => a - b)[Math.floor((pts.length - 1) / 2)] || 0;
-  pts.forEach(p => { p.fora = pts.length >= 4 && p.mi > med * 2.5; });
+  // (medido dentro do próprio programa: 18 mil na Azul não é "fora" só porque a LATAM cobra 5 mil)
+  const porProg = {}; pts.forEach(p => { (porProg[p.prog] = porProg[p.prog] || []).push(p); });
+  Object.values(porProg).forEach(l => {
+    const med = l.map(p => p.mi).sort((a, b) => a - b)[Math.floor((l.length - 1) / 2)] || 0;
+    l.forEach(p => { p.fora = l.length >= 4 && p.mi > med * 2.5; });
+  });
   D.lista = pts;
   if (!pts.length && !R) { $('#rota-info').textContent = 'Ainda não há alertas desta rota no histórico.'; $('#rota-corpo').hidden = true; return; }
   $('#rota-info').textContent = '';
@@ -1573,24 +1577,38 @@ function rotaResumo() {
   const mediaR = comR.length ? Math.round(comR.reduce((s, a) => s + a.r, 0) / comR.length) : null;
   const rec = A[0];
   const card = (rot, mi, r, a, cls = '') => `<article class="${cls}"><b>${milHist(mi)} <small>milhas/trecho</small></b><span>${r ? brR(r) + ' em milhas' : ''}</span><em>${rot}</em>${a ? `<small>${escR(a.prog)} · ${diaBr(a.data)}</small>` : ''}</article>`;
-  $('#rota-cards').innerHTML = card('Menor custo já visto', menor.mi, menor.r, menor, 'ok') + card('Média do período', media, mediaR) + card('Alerta mais recente', rec.mi, rec.r, rec);
-  const rs = comR.map(a => a.r).sort((x, y) => x - y);
-  const tipico = rs.length ? rs[Math.floor((rs.length - 1) / 2)] : null;
-  const bom = rs.length >= 4 ? rs[Math.max(0, Math.floor(rs.length / 4) - 1)] : null;
-  const ultBom = bom ? ok.find(a => a.r && a.r <= bom) : null;
-  $('#rota-bom').innerHTML = `<div><b>${tipico ? brR(tipico) : '—'}</b><small>preço típico da rota</small></div>
-    <div class="ok"><b>${bom ? 'até ' + brR(bom) : '—'}</b><small>preço bom (25% mais baratos)</small></div>
+  const variosProgs = new Set(A.map(a => a.prog)).size > 1;
+  const cardMedia = variosProgs
+    ? `<article><b>${mediaR ? brR(mediaR) : '—'} <small>por trecho</small></b><span>média em reais (cada programa pelo seu milheiro)</span><em>Média do período</em></article>`
+    : card('Média do período', media, mediaR);
+  $('#rota-cards').innerHTML = card('Menor custo já visto', menor.mi, menor.r, menor, 'ok') + cardMedia + card('Alerta mais recente', rec.mi, rec.r, rec);
+  // Cada programa tem o seu valor de milha: preço típico e preço bom são calculados por programa, nunca misturando.
+  const faixas = l => { const rs = l.map(a => a.r).sort((x, y) => x - y); return { tipico: rs.length ? rs[Math.floor((rs.length - 1) / 2)] : null, bom: rs.length >= 4 ? rs[Math.max(0, Math.floor(rs.length / 4) - 1)] : null }; };
+  const progsA = [...new Set(A.map(a => a.prog))];
+  const multi = progsA.length > 1;
+  if (multi) {
+    const linhas = progsA.map(p => { const l = comR.filter(a => a.prog === p), f = faixas(l), ult = f.bom ? ok.find(a => a.prog === p && a.r && a.r <= f.bom) : null;
+      return `<tr><th>${escR(p)}</th><td data-l="Preço típico">${f.tipico ? brR(f.tipico) : '—'}</td><td class="ok" data-l="Preço bom">${f.bom ? 'até ' + brR(f.bom) : '—'}</td><td data-l="Último preço bom">${ult ? diaBr(ult.data) : '—'}</td><td data-l="Alertas">${A.filter(a => a.prog === p).length}</td></tr>`; }).join('');
+    $('#rota-bom').innerHTML = `<table class="rota-bom-progs"><caption>Cada programa tem a sua conta (milhas de programas diferentes valem diferente)</caption><thead><tr><th>Programa</th><th>Preço típico</th><th>Preço bom<small> (25% mais baratos)</small></th><th>Último preço bom</th><th>Alertas</th></tr></thead><tbody>${linhas}</tbody></table>`;
+  } else {
+    const f = faixas(comR), ultBom = f.bom ? ok.find(a => a.r && a.r <= f.bom) : null;
+    $('#rota-bom').innerHTML = `<div><b>${f.tipico ? brR(f.tipico) : '—'}</b><small>preço típico da rota</small></div>
+    <div class="ok"><b>${f.bom ? 'até ' + brR(f.bom) : '—'}</b><small>preço bom (25% mais baratos)</small></div>
     <div><b>${ultBom ? diaBr(ultBom.data) : '—'}</b><small>último preço bom</small></div>
-    <div><b>${new Set(A.map(a => a.prog)).size}</b><small>programa(s) com alerta</small></div>`;
+    <div><b>1</b><small>programa com alerta</small></div>`;
+  }
+  // O veredito compara o alerta mais recente só com o histórico do mesmo programa.
+  const { tipico, bom } = faixas(comR.filter(a => a.prog === rec.prog));
+  const doProg = multi ? ` no ${escR(rec.prog)}` : '';
   const v = $('#rota-veredito');
   if (!bom || !rec.r) {
-    v.className = 'rota-veredito'; v.innerHTML = `<span>📊</span><div><b>Ainda poucos alertas para dizer</b><p>Com ${A.length} ${A.length === 1 ? 'alerta' : 'alertas'} aqui, os números ainda não são confiáveis. Veja todos os programas juntos ou volte daqui a alguns dias.</p></div>`;
+    v.className = 'rota-veredito'; v.innerHTML = `<span>📊</span><div><b>Ainda poucos alertas para dizer</b><p>Com poucos alertas${doProg} nesta rota, os números ainda não são confiáveis. Volte daqui a alguns dias.</p></div>`;
   } else if (rec.r <= bom) {
-    v.className = 'rota-veredito bom'; v.innerHTML = `<span>✅</span><div><b>O alerta mais recente está em preço bom</b><p>${brR(rec.r)} em milhas por trecho, entre os 25% mais baratos que já apareceram nesta rota.</p></div>`;
+    v.className = 'rota-veredito bom'; v.innerHTML = `<span>✅</span><div><b>O alerta mais recente está em preço bom</b><p>${brR(rec.r)} em milhas por trecho, entre os 25% mais baratos que já apareceram${doProg} nesta rota.</p></div>`;
   } else if (rec.r <= tipico) {
-    v.className = 'rota-veredito'; v.innerHTML = `<span>🤔</span><div><b>Abaixo do típico, mas ainda não é preço bom</b><p>O alerta mais recente (${brR(rec.r)}) está ${Math.round((rec.r / bom - 1) * 100)}% acima do preço bom. Se aparecer até ${brR(bom)}, vale emitir.</p></div>`;
+    v.className = 'rota-veredito'; v.innerHTML = `<span>🤔</span><div><b>Abaixo do típico, mas ainda não é preço bom</b><p>O alerta mais recente${doProg} (${brR(rec.r)}) está ${Math.round((rec.r / bom - 1) * 100)}% acima do preço bom. Se aparecer até ${brR(bom)}, vale emitir.</p></div>`;
   } else {
-    v.className = 'rota-veredito caro'; v.innerHTML = `<span>⏳</span><div><b>Acima do normal: vale esperar</b><p>O alerta mais recente (${brR(rec.r)}) está ${Math.round((rec.r / tipico - 1) * 100)}% acima do típico desta rota. Preço bom aqui é até ${brR(bom)}; ative o aviso para saber quando aparecer.</p></div>`;
+    v.className = 'rota-veredito caro'; v.innerHTML = `<span>⏳</span><div><b>Acima do normal: vale esperar</b><p>O alerta mais recente${doProg} (${brR(rec.r)}) está ${Math.round((rec.r / tipico - 1) * 100)}% acima do típico. Preço bom${doProg} aqui é até ${brR(bom)}; ative o aviso para saber quando aparecer.</p></div>`;
   }
 }
 function rotaGrafico() {
@@ -1608,8 +1626,13 @@ function rotaGrafico() {
   $('#rota-graf-nota').textContent = `Cada ponto é um alerta da rota (por trecho, sem taxas). Passe o mouse ou toque para ver os detalhes.${fora ? ` ${fora} ${fora === 1 ? 'alerta muito acima do normal ficou' : 'alertas muito acima do normal ficaram'} fora do gráfico e das contas.` : ''}`;
   if (!pts.length) { svg.innerHTML = ''; $('#rota-graf-ultimo').innerHTML = ''; $('#rota-graf-leg').innerHTML = ''; return; }
   const vs = pts.map(val), lo = Math.min(...vs), hi = Math.max(...vs), pad = (hi - lo) * 0.18 || hi * 0.1;
-  const ord = [...vs].sort((a, b) => a - b);
-  const bom = ord.length >= 4 ? ord[Math.max(0, Math.floor(ord.length / 4) - 1)] : null; // faixa de preço bom: os 25% mais baratos
+  // Vários programas na rota: uma linha por programa, sem faixa de preço bom misturada (milha de cada um vale diferente).
+  const progsG = [...new Set(pts.map(d => d.prog))];
+  const multi = progsG.length > 1;
+  const COR = ['#e2b458', '#4fc3e8', '#c58cff', '#ff7a59', '#6fdc9c', '#f2f2f2'];
+  const cor = p => COR[progsG.indexOf(p) % COR.length];
+  const bomDe = l => { const o = l.map(val).sort((a, b) => a - b); return o.length >= 4 ? o[Math.max(0, Math.floor(o.length / 4) - 1)] : null; };
+  const bom = multi ? null : bomDe(pts); // faixa de preço bom: os 25% mais baratos
   const y0 = Math.max(0, lo - pad), y1 = hi + pad;
   const t0 = pts[0].t, t1 = pts[pts.length - 1].t;
   const X = t => pts.length === 1 ? (L + W - Rm) / 2 : L + (t - t0) / (t1 - t0 || 1) * (W - L - Rm);
@@ -1622,33 +1645,47 @@ function rotaGrafico() {
     const yb = Y(bom), ym = Math.min(Y(lo) + 6, H - B);
     s += `<rect class="faixa" x="${L}" y="${yb}" width="${W - Rm - L}" height="${Math.max(ym - yb, 4)}"/><line class="faixa-top" x1="${L}" x2="${W - Rm}" y1="${yb}" y2="${yb}"/>`;
   }
-  const linha = pts.map((d, i) => (i ? 'L' : 'M') + X(d.t).toFixed(1) + ' ' + Y(val(d)).toFixed(1)).join(' ');
-  if (pts.length > 1) s += `<path class="area" d="${linha} L${X(t1).toFixed(1)} ${H - B} L${X(t0).toFixed(1)} ${H - B} Z"/>`;
-  s += `<path class="ln" d="${linha}"/>`;
+  const linhaDe = l => l.map((d, i) => (i ? 'L' : 'M') + X(d.t).toFixed(1) + ' ' + Y(val(d)).toFixed(1)).join(' ');
+  if (multi) {
+    progsG.forEach(p => { const l = pts.filter(d => d.prog === p); if (l.length > 1) s += `<path class="ln" style="stroke:${cor(p)}" d="${linhaDe(l)}"/>`; });
+  } else {
+    const linha = linhaDe(pts);
+    if (pts.length > 1) s += `<path class="area" d="${linha} L${X(t1).toFixed(1)} ${H - B} L${X(t0).toFixed(1)} ${H - B} Z"/>`;
+    s += `<path class="ln" d="${linha}"/>`;
+  }
   // datas no eixo: a do menor preço em destaque; as outras sem encostar nela
   const xm = X(melhor.t);
   let ult = -99;
-  pts.forEach(d => { const x = X(d.t); if (x - ult > 58 && Math.abs(x - xm) > 46) { s += `<text class="ax" x="${x}" y="${H - 9}" text-anchor="middle">${diaBr(d.data).slice(0, 5)}</text>`; ult = x; } });
-  s += `<text class="ax forte" x="${xm}" y="${H - 9}" text-anchor="middle">${diaBr(melhor.data).slice(0, 5)}</text><line class="guia" x1="${xm}" x2="${xm}" y1="${Y(val(melhor)) + 9}" y2="${H - B}"/>`;
+  pts.forEach(d => { const x = X(d.t); if (x - ult > 58 && (multi || Math.abs(x - xm) > 46)) { s += `<text class="ax" x="${x}" y="${H - 9}" text-anchor="middle">${diaBr(d.data).slice(0, 5)}</text>`; ult = x; } });
+  if (!multi) s += `<text class="ax forte" x="${xm}" y="${H - 9}" text-anchor="middle">${diaBr(melhor.data).slice(0, 5)}</text><line class="guia" x1="${xm}" x2="${xm}" y1="${Y(val(melhor)) + 9}" y2="${H - B}"/>`;
   s += `<line class="cruz" y1="${T}" y2="${H - B}" visibility="hidden"/>`;
-  pts.forEach((d, i) => { const [x, y] = xy(d); s += `<circle class="pt${d === melhor ? ' best' : ''}${d === ultimo ? ' ult' : ''}" cx="${x}" cy="${y}" r="${d === melhor ? 6.5 : d === ultimo ? 5.5 : 4}" data-i="${i}"/>`; });
+  pts.forEach((d, i) => { const best = !multi && d === melhor; const [x, y] = xy(d); s += `<circle class="pt${best ? ' best' : ''}${d === ultimo ? ' ult' : ''}" cx="${x}" cy="${y}" r="${best ? 6.5 : d === ultimo ? 5.5 : 4}" data-i="${i}"${multi ? ` style="fill:${cor(d.prog)}"` : ''}/>`; });
   // etiqueta do menor preço (caixa dourada) e valor do último alerta
   const [mx, my] = xy(melhor), rot = curto(val(melhor)), larg = rot.length * 7.4 + 16;
   const bx = Math.min(Math.max(mx - larg / 2, L), W - Rm - larg), by = my + 14 + 22 <= H - B ? my + 14 : my - 36;
-  s += `<rect class="etq" x="${bx}" y="${by}" width="${larg}" height="22" rx="6"/><text class="etq-t" x="${bx + larg / 2}" y="${by + 15}" text-anchor="middle">${rot}</text>`;
-  if (ultimo !== melhor) { const [ux, uy] = xy(ultimo); s += `<text class="val" x="${Math.min(ux, W - Rm - 4)}" y="${uy - 11}" text-anchor="${ux > W - 70 ? 'end' : 'middle'}">${curto(val(ultimo))}</text>`; }
+  if (!multi) s += `<rect class="etq" x="${bx}" y="${by}" width="${larg}" height="22" rx="6"/><text class="etq-t" x="${bx + larg / 2}" y="${by + 15}" text-anchor="middle">${rot}</text>`;
+  if (multi || ultimo !== melhor) { const [ux, uy] = xy(ultimo); s += `<text class="val" x="${Math.min(ux, W - Rm - 4)}" y="${uy - 11}" text-anchor="${ux > W - 70 ? 'end' : 'middle'}">${curto(val(ultimo))}</text>`; }
   svg.innerHTML = s;
   // cabeçalho: último alerta e quanto está acima do menor; legenda embaixo
   const dif = val(melhor) ? Math.round((val(ultimo) / val(melhor) - 1) * 100) : 0;
-  $('#rota-graf-ultimo').innerHTML = `<small>Último alerta</small><b>${txt(val(ultimo))}</b><span class="${dif <= 0 ? 'ok' : ''}">${dif <= 0 ? 'é o menor do período' : `+${dif}% do menor`}</span>`;
-  $('#rota-graf-leg').innerHTML = `<span><i class="lg-ln"></i>Preço de cada alerta</span><span><i class="lg-pt"></i>Menor do período</span>${bom != null ? `<span><i class="lg-fx"></i>Preço bom: até ${txt(bom)} (os 25% mais baratos)</span>` : ''}`;
+  if (multi) {
+    // último alerta comparado com o menor do mesmo programa
+    const doUlt = pts.filter(d => d.prog === ultimo.prog), menorP = Math.min(...doUlt.map(val));
+    const difP = menorP ? Math.round((val(ultimo) / menorP - 1) * 100) : 0;
+    $('#rota-graf-ultimo').innerHTML = `<small>Último alerta · ${escR(ultimo.prog)}</small><b>${txt(val(ultimo))}</b><span class="${difP <= 0 ? 'ok' : ''}">${difP <= 0 ? 'é o menor deste programa' : `+${difP}% do menor deste programa`}</span>`;
+    $('#rota-graf-leg').innerHTML = progsG.map(p => { const l = pts.filter(d => d.prog === p), b = bomDe(l), m = Math.min(...l.map(val));
+      return `<span><i class="lg-ln" style="background:${cor(p)}"></i><b>${escR(p)}</b>: menor ${txt(m)}${b != null ? ` · preço bom até ${txt(b)}` : ' · poucos alertas para preço bom'}</span>`; }).join('');
+  } else {
+    $('#rota-graf-ultimo').innerHTML = `<small>Último alerta</small><b>${txt(val(ultimo))}</b><span class="${dif <= 0 ? 'ok' : ''}">${dif <= 0 ? 'é o menor do período' : `+${dif}% do menor`}</span>`;
+    $('#rota-graf-leg').innerHTML = `<span><i class="lg-ln"></i>Preço de cada alerta</span><span><i class="lg-pt"></i>Menor do período</span>${bom != null ? `<span><i class="lg-fx"></i>Preço bom: até ${txt(bom)} (os 25% mais baratos)</span>` : ''}`;
+  }
   const cruz = svg.querySelector('.cruz');
   const mostrar = k => {
     const d = pts[k], [x, y] = xy(d);
     cruz.setAttribute('visibility', 'visible'); cruz.setAttribute('x1', x); cruz.setAttribute('x2', x);
     svg.querySelectorAll('.pt').forEach(p => p.classList.toggle('on', +p.dataset.i === k));
     const outro = rotaUn === 'mi' ? (d.r ? brR(d.r) + ' em milhas' : '') : milHist(d.mi) + ' milhas';
-    tip.innerHTML = `<b>${txt(val(d))}</b><span>${outro} · por trecho</span><span>${escR(d.prog)} · ${d.tipo}</span><small>${diaBr(d.data)} às ${d.data.slice(11, 16)}</small>${d === melhor ? `<em>⭐ ${rotaUn === 'mi' ? 'menos milhas' : 'menor custo'} do período</em>` : bom != null && val(d) <= bom ? '<em>✅ na faixa de preço bom</em>' : ''}`;
+    tip.innerHTML = `<b>${txt(val(d))}</b><span>${outro} · por trecho</span><span>${escR(d.prog)} · ${d.tipo}</span><small>${diaBr(d.data)} às ${d.data.slice(11, 16)}</small>${!multi && d === melhor ? `<em>⭐ ${rotaUn === 'mi' ? 'menos milhas' : 'menor custo'} do período</em>` : (multi ? bomDe(pts.filter(x => x.prog === d.prog)) : bom) != null && val(d) <= (multi ? bomDe(pts.filter(x => x.prog === d.prog)) : bom) ? `<em>✅ na faixa de preço bom${multi ? ' do ' + escR(d.prog) : ''}</em>` : ''}`;
     tip.hidden = false;
     const tw = tip.offsetWidth;
     tip.style.left = Math.min(Math.max(x - tw / 2, 4), W - tw - 4) + 'px';

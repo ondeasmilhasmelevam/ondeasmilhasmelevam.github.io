@@ -3219,3 +3219,23 @@ details.menu-grupo[open]>summary::after{transform:rotate(45deg)}
 .pass-dinheiro .pd-nota a{color:inherit;text-decoration:underline}
 /* O aviso "Tenha o site como app" fica por cima do rodapé: abre espaço para nada ficar escondido. */
 body:has(.app-aviso.on){padding-bottom:calc(104px + env(safe-area-inset-bottom))}
+/* Rota com vários programas: tabela com a conta de cada um */
+.rota-bom-progs{width:100%;border-collapse:collapse;font-size:13px;grid-column:1/-1}
+.rota-bom-progs caption{caption-side:top;text-align:left;padding:0 0 8px;font-size:12px;color:var(--ash-dim)}
+.rota-bom-progs th,.rota-bom-progs td{padding:9px 10px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+.rota-bom-progs thead th{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ash-dim)}
+.rota-bom-progs thead small{text-transform:none;letter-spacing:0}
+.rota-bom-progs tbody th{color:var(--rice);font-weight:700}
+.rota-bom-progs td{color:var(--ash);font-variant-numeric:tabular-nums}
+.rota-bom-progs td.ok{color:var(--verde)}
+#rota-bom:has(.rota-bom-progs){display:block;overflow-x:auto}
+.rota-bom-progs td.ok,.rota-bom-progs th{border-bottom:1px solid var(--line)!important;background:none!important;box-shadow:none!important}
+@media (max-width:560px){
+  .rota-bom-progs caption{white-space:normal;display:block;width:100%}
+  .rota-bom-progs thead{display:none}
+  .rota-bom-progs,.rota-bom-progs tbody,.rota-bom-progs tr{display:block}
+  .rota-bom-progs tr{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .rota-bom-progs tbody th{grid-column:1/-1;padding:0;border:0!important;font-size:14px}
+  .rota-bom-progs td{padding:0;border:0!important;white-space:normal}
+  .rota-bom-progs td::before{content:attr(data-l);display:block;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ash-dim)}
+}
