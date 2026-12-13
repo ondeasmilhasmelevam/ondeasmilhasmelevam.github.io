@@ -2131,29 +2131,6 @@
   ]
  },
  {
-  "id": "seats-smiles-CGH-CNF-eco",
-  "data": "2026-12-13T01:17:27.623306Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "9.000 milhas + taxas",
-  "volta": "7.900 milhas + taxas",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "robo-GRU-MAD-british-economy",
   "data": "2026-12-13T00:13:55.674284Z",
   "fonte": "robo-alertas",
@@ -9304,15 +9281,13 @@
   "companhia": "Smiles",
   "cabine": "Econômica",
   "programa": "Smiles",
-  "ida": "17.600 milhas + taxas",
+  "ida": "18.200 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2027-04",
-   "2027-05",
-   "2027-06"
+   "2027-04"
   ]
  },
  {
@@ -10967,7 +10942,7 @@
   "cabine": "Executiva",
   "programa": "Aeroplan",
   "ida": "35.000 pontos + taxas",
-  "volta": "35.000 pontos + taxas",
+  "volta": "",
   "link_nome": "Aeroplan",
   "so_volta": false,
   "nivel": "bom",
@@ -11799,7 +11774,7 @@
   "companhia": "Smiles",
   "cabine": "Econômica",
   "programa": "Smiles",
-  "ida": "106.400 milhas + taxas",
+  "ida": "106.900 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "so_volta": true,
@@ -11807,8 +11782,7 @@
   "meses": [
    "2027-02",
    "2027-03",
-   "2027-04",
-   "2027-05"
+   "2027-04"
   ]
  },
  {
@@ -17998,7 +17972,6 @@
   "so_volta": false,
   "nivel": "muito bom",
   "meses": [
-   "2026-12",
    "2027-03",
    "2027-04",
    "2027-05"
@@ -18474,30 +18447,6 @@
   "link_nome": "Smiles",
   "meses": [
    "2026-12"
-  ]
- },
- {
-  "id": "3964615418-2131",
-  "data": "2026-12-10T21:16:07Z",
-  "origem": "Paris",
-  "origem_iata": "CDG",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "Air France",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "90.800 pontos + R$ 741,24 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-08",
-   "2027-09"
   ]
  },
  {
