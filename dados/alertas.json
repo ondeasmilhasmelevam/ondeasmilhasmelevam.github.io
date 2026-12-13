@@ -1,5 +1,135 @@
 [
  {
+  "id": "2008590742-18114",
+  "data": "2026-12-13T15:08:59Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Barcelona",
+  "destino_iata": "BCN",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "69.720 milhas + Taxas",
+  "volta": "69.720 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3761373661-11796",
+  "data": "2026-12-13T15:05:58Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Foz do Iguaçu",
+  "destino_iata": "IGU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "14.800 milhas + Taxas",
+  "volta": "10.600 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
+  "id": "2361370250-7881",
+  "data": "2026-12-13T15:04:51Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Milão",
+  "destino_iata": "MXP",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 milhas + USD 29,90 de taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3761373661-11795",
+  "data": "2026-12-13T15:04:04Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "SDU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "11.200 milhas + R$ 34,54 de taxas",
+  "volta": "11.200 milhas + R$ 62,62 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "2361370250-7880",
+  "data": "2026-12-13T15:03:50Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Fort Lauderdale",
+  "destino_iata": "FLL",
+  "companhia": "Copa",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "50.000 milhas + CAD 125,30 de taxas",
+  "volta": "",
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-06",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11794",
+  "data": "2026-12-13T15:03:18Z",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "8.400 milhas + R$ 64,25 de taxas",
+  "volta": "8.400 milhas + R$ 48,63 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3761373661-11793",
+  "data": "2026-12-13T15:02:21Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "8.500 milhas + R$ 35,75 de taxas",
+  "volta": "8.500 milhas + R$ 48,63 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "3761373661-11792",
   "data": "2026-12-13T14:59:08Z",
   "origem": "Brasília",
@@ -19806,45 +19936,6 @@
   "link_nome": "LATAM Pass, Flying Blue",
   "meses": [
    "2026-12"
-  ]
- },
- {
-  "id": "2361370250-7774",
-  "data": "2026-12-10T15:04:04Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Dar es Salaam",
-  "destino_iata": "DAR",
-  "companhia": "South African Airways",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "292.400 milhas + R$ 556,71",
-  "volta": "292.400 milhas + R$ 751,41",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-07",
-   "2027-11"
-  ]
- },
- {
-  "id": "3964615418-2102",
-  "data": "2026-12-10T15:01:19Z",
-  "origem": "Dar es Salaam",
-  "origem_iata": "DAR",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "South African (conexão em Joanesburgo JNB)",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "292.400 pontos + R$ 751,41 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-07"
   ]
  },
  {
