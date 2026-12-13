@@ -19186,41 +19186,6 @@
   ]
  },
  {
-  "id": "3964615418-2117",
-  "data": "2026-12-10T18:33:04Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Amsterdam",
-  "destino_iata": "AMS",
-  "companhia": "LATAM Pass",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "69.092 pontos + R$ 104,52 taxas, ida e volta",
-  "volta": "",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
-  "id": "2008590742-17904",
-  "data": "2026-12-10T18:31:49Z",
-  "origem": "Belém",
-  "origem_iata": "BEL",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "A partir de 75.409 milhas",
-  "volta": "A partir de 75.409 milhas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "1290836068-8305",
   "data": "2026-12-09T23:03:57Z",
   "tipo": "promocao",
