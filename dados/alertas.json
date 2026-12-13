@@ -1,5 +1,60 @@
 [
  {
+  "id": "3761373661-11798",
+  "data": "2026-12-13T15:38:39Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "8.500 milhas + R$ 35,15 de taxas",
+  "volta": "8.500 milhas + R$ 35,75 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
+  "id": "3761373661-11797",
+  "data": "2026-12-13T15:38:18Z",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "9.600 milhas + R$ 33,44 de taxas",
+  "volta": "10.200 milhas + R$ 34,54 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
+  "id": "2008590742-18120",
+  "data": "2026-12-13T15:31:25Z",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Curaçao",
+  "destino_iata": "CUR",
+  "companhia": "Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "45.200 milhas Smiles + Taxas",
+  "volta": "45.200 milhas Smiles + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "2008590742-18119",
   "data": "2026-12-13T15:30:06Z",
   "origem": "Foz do Iguaçu",
