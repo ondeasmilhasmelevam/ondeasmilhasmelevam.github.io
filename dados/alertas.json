@@ -42,26 +42,6 @@
   ]
  },
  {
-  "id": "seats-azul-CGH-SSA-eco",
-  "data": "2026-12-13T23:21:44.209274Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "12.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-smiles-CGH-CWB-eco",
   "data": "2026-12-13T23:21:44.209274Z",
   "fonte": "seats.aero",
@@ -186,6 +166,26 @@
   "nivel": "bom",
   "meses": [
    "2027-03"
+  ]
+ },
+ {
+  "id": "seats-azul-CGH-SSA-eco",
+  "data": "2026-12-13T23:21:44.209274Z",
+  "fonte": "seats.aero",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "12.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-02"
   ]
  },
  {
@@ -2593,27 +2593,6 @@
   "so_volta": false,
   "nivel": "muito bom",
   "meses": [
-   "2027-03"
-  ]
- },
- {
-  "id": "seats-azul-VCP-SSA-eco",
-  "data": "2026-12-12T23:18:18.693773Z",
-  "fonte": "seats.aero",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "13.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-02",
    "2027-03"
   ]
  },
