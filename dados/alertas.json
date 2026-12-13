@@ -1,5 +1,40 @@
 [
  {
+  "id": "3761373661-11790",
+  "data": "2026-12-13T14:36:37Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "10.560 milhas + Taxas",
+  "volta": "10.560 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
+  "id": "2008590742-18108",
+  "data": "2026-12-13T14:34:35Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Nova York",
+  "destino_iata": "JFK",
+  "companhia": "American Airlines",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "74.400 milhas + Taxas",
+  "volta": "81.700 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
   "id": "3761373661-11789",
   "data": "2026-12-13T14:27:20Z",
   "origem": "Cuiabá",
@@ -19966,61 +20001,6 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "85.800 milhas + Taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-05"
-  ]
- },
- {
-  "id": "3761373661-11634",
-  "data": "2026-12-10T14:39:21Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "18.000 milhas + Taxas",
-  "volta": "9.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-05"
-  ]
- },
- {
-  "id": "2008590742-17870",
-  "data": "2026-12-10T14:39:16Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "37.000 milhas + Taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
-  "id": "2008590742-17869",
-  "data": "2026-12-10T14:39:11Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Santa Cruz de la Sierra",
-  "destino_iata": "VVI",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "27.500 milhas + Taxas",
   "volta": "",
   "link_nome": "Smiles",
   "meses": [
