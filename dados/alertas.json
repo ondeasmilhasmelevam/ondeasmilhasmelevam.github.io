@@ -138,27 +138,6 @@
   ]
  },
  {
-  "id": "seats-smiles-BSB-THE-eco",
-  "data": "2026-12-13T17:19:42.851754Z",
-  "fonte": "seats.aero",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Teresina",
-  "destino_iata": "THE",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "16.200 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
   "id": "seats-smiles-MCZ-GIG-eco",
   "data": "2026-12-13T17:19:42.851754Z",
   "fonte": "seats.aero",
@@ -6895,7 +6874,6 @@
   "nivel": "muito bom",
   "meses": [
    "2026-12",
-   "2027-01",
    "2027-02",
    "2027-04",
    "2027-10"
@@ -9589,28 +9567,6 @@
   ]
  },
  {
-  "id": "seats-smiles-BSB-FLN-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Florianópolis",
-  "destino_iata": "FLN",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "10.400 milhas + taxas",
-  "volta": "10.400 milhas + taxas",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "seats-azul-IGU-CGH-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -10220,26 +10176,6 @@
   ]
  },
  {
-  "id": "seats-azul-THE-REC-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Teresina",
-  "origem_iata": "THE",
-  "destino": "Recife",
-  "destino_iata": "REC",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "13.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-azul-FOR-BEL-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -10299,9 +10235,7 @@
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2027-02",
-   "2027-05",
-   "2027-06"
+   "2027-02"
   ]
  },
  {
@@ -11521,26 +11455,6 @@
   "meses": [
    "2027-08",
    "2027-09"
-  ]
- },
- {
-  "id": "seats-smiles-OPO-GRU-eco",
-  "data": "2026-12-12T00:30:04.690513Z",
-  "fonte": "seats.aero",
-  "origem": "Porto",
-  "origem_iata": "OPO",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "99.700 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": true,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-01"
   ]
  },
  {
@@ -19376,52 +19290,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "2361370250-7776",
-  "data": "2026-12-10T18:18:57Z",
-  "origem": "Doha",
-  "origem_iata": "DOH",
-  "destino": "Brisbane",
-  "destino_iata": "BNE",
-  "companhia": "Qatar Airways",
-  "cabine": "Executiva",
-  "programa": "Privilege Club Qatar",
-  "ida": "70.000 ~ 94.500 AVIOS + R$ 270",
-  "volta": "70.000 ~ 94.500 AVIOS + R$ 274",
-  "link_nome": "Privilege Club",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11",
-   "2027-12"
-  ]
- },
- {
-  "id": "3964615418-2116",
-  "data": "2026-12-10T18:16:10Z",
-  "origem": "Barcelona",
-  "origem_iata": "BCN",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "TAP Air Portugal (conexão em Lisboa LIS)",
-  "cabine": "Econômica",
-  "programa": "TAP Miles&Go",
-  "ida": "38.000 pontos + R$ 527,42 taxas",
-  "volta": "",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2027-01",
-   "2027-02"
   ]
  },
  {
