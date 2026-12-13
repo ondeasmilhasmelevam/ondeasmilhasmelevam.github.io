@@ -2929,45 +2929,6 @@
   ]
  },
  {
-  "id": "1290836068-8346",
-  "data": "2026-12-12T16:35:34Z",
-  "tipo": "promocao",
-  "titulo": "CLUBE LIVELO PREMIUM: UPGRADE COM ATÉ 382.000 PONTOS EM 12 MESES",
-  "ultimo_dia": true,
-  "selo": "Milheiro Normal",
-  "resumo": "Faça upgrade para o Clube Livelo Premium 20.000 e acumule até 382.000 pontos em 1 ano, com milheiro a partir de R$ 24,55.",
-  "detalhes": [
-   "Anual: 240.000 pts do plano + 102.000 pts extras + 40.000 pts de permanência (382.000 pts no total).",
-   "Mensal: 240.000 pts do plano + 97.000 pts extras + 40.000 pts de permanência (377.000 pts no total)."
-  ],
-  "parceiros": "Livelo",
-  "validade": "somente hoje, 12/12",
-  "links": [
-   "https://www.livelo.com.br/clube"
-  ],
-  "ate": "2026-12-12T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8345",
-  "data": "2026-12-12T16:35:12Z",
-  "tipo": "promocao",
-  "titulo": "UAU CAIXA E AZUL FIDELIDADE: TRANSFERÊNCIA COM ATÉ 100% DE BÔNUS",
-  "ultimo_dia": true,
-  "selo": "Milheiro Normal",
-  "resumo": "Transfira pontos Uau CAIXA para o Azul Fidelidade e ganhe até 100% de bônus com milheiro a partir de R$ 14,00 via Pontos + Dinheiro.",
-  "detalhes": [
-   "40% de bônus: demais clientes.",
-   "70% de bônus: assinantes do Clube Azul.",
-   "75% a 100% de bônus: adicional por tempo de Clube Azul ."
-  ],
-  "parceiros": "Uau CAIXA, Azul Fidelidade",
-  "validade": "12/12",
-  "links": [
-   "https://www.voeazul.com.br/br/pt/ofertas/caixa"
-  ],
-  "ate": "2026-12-12T23:59:59-03:00"
- },
- {
   "id": "1290836068-8344",
   "data": "2026-12-12T16:35:09Z",
   "tipo": "promocao",
@@ -10462,26 +10423,6 @@
    "2027-05",
    "2027-06"
   ]
- },
- {
-  "id": "1290836068-8339",
-  "data": "2026-12-11T23:54:20Z",
-  "tipo": "promocao",
-  "titulo": "TRANSFIRA PONTOS CAIXA PARA A SMILES COM ATÉ 80% DE BÔNUS E MILHAS EXTRAS",
-  "ultimo_dia": true,
-  "selo": "Milheiro Normal",
-  "resumo": "Transfira pontos CAIXA para a Smiles e garanta até 80% de bônus mais 1.000 milhas extras na primeira transferência.",
-  "detalhes": [
-   "80% de bônus: Assinantes do Clube Smiles e/ou clientes Diamante ou Magno.",
-   "40% de bônus: Demais clientes Smiles.",
-   "1.000 milhas bônus adicionais: Para a primeira transferência durante a campanha."
-  ],
-  "parceiros": "CAIXA, Smiles",
-  "validade": "12/12/2026",
-  "links": [
-   "https://www.smiles.com.br/portal/campanhas/bancos-caixa-12-2026"
-  ],
-  "ate": "2026-12-12T23:59:59-03:00"
  },
  {
   "id": "azul-CGH-BSB",
@@ -24037,28 +23978,6 @@
   "ate": "2026-12-15T23:59:59-03:00"
  },
  {
-  "id": "1290836068-8278",
-  "data": "2026-12-08T15:11:52Z",
-  "tipo": "promocao",
-  "titulo": "ATÉ 80 MIL PONTOS DE BÔNUS AO PEDIR CARTÃO AZUL ITAÚ",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "A promoção oferece até 80 mil pontos de bônus ao solicitar o cartão Azul Itaú. Para atingir o valor máximo, é preciso cumprir três requisitos: ativar o cartão e fazer a primeira compra, atingir a meta de gastos nos três primeiros meses e assinar ou fazer upgrade do Clube Azul. Os pontos são creditados em até 60 dias após o pagamento integral da terceira fatura.",
-  "detalhes": [
-   "Solicitar cartão até 12/12/2026",
-   "Ativar cartão e fazer primeira compra até 31/12/2026",
-   "Alcançar meta de gastos nos 3 primeiros meses",
-   "Assinar ou fazer upgrade de plano do Clube Azul até 15/01/2027",
-   "Pontos creditados em até 60 dias após pagamento integral da terceira fatura"
-  ],
-  "parceiros": "Azul Fidelidade",
-  "validade": "até 12/12/2026",
-  "links": [
-   "https://www.voeazul.com.br"
-  ],
-  "ate": "2026-12-12T23:59:59-03:00"
- },
- {
   "id": "seats-azul-REC-MAD-eco",
   "data": "2026-12-08T01:58:08.838985Z",
   "fonte": "seats.aero",
@@ -24365,26 +24284,6 @@
    "https://www.smiles.com.br/portal/campanha/clubesmiles/assineja/"
   ],
   "ate": "2026-12-31T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8153",
-  "data": "2026-11-30T19:12:35Z",
-  "tipo": "promocao",
-  "titulo": "ATÉ 80.000 PONTOS BÔNUS NA CONTRATAÇÃO DOS CARTÕES AZUL ITAÚ: Acumule até 80 mil pontos Azul Fidelidade",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Contrate um novo cartão Azul Itaú até 12/12/2026 e aproveite a campanha para acumular pontos bônus através de ativação, gastos nas três primeiras faturas e adesão ou upgrade do Clube Azul.",
-  "detalhes": [
-   "Azul Itaú Visa Infinite / Mastercard Skyline: 10.000 pontos na ativação e primeira compra até 31/12/2026; 40.000 pontos com gastos de R$ 20.000 por fatura nas 3 primeiras faturas; +30.000 pontos com nova adesão ou upgrade do Clube Azul até 15/01/2027 (Total: 80.000 pontos bônus)",
-   "Azul Itaú Platinum: 5.000 pontos na ativação e primeira compra até 31/12/2026; 16.000 pontos com gastos de R$ 4.000 por fatura nas 3 primeiras faturas; +9.000 pontos com nova adesão ou upgrade do Clube Azul até 15/01/2027 (Total: 30.000 pontos bônus)",
-   "Azul Itaú Gold: 3.000 pontos na ativação e primeira compra até 31/12/2026; 6.000 pontos com gastos de R$ 2.000 por fatura nas 3 primeiras faturas; +6.000 pontos com adesão ao Clube Azul até 15/01/2027 (Total: 15.000 pontos bônus)"
-  ],
-  "parceiros": "Azul Fidelidade e Itaú",
-  "validade": "12/12/2026",
-  "links": [
-   "https://www.voeazul.com.br/br/pt/ofertas/bonus-verao-azul-itau"
-  ],
-  "ate": "2026-12-12T23:59:59-03:00"
  },
  {
   "id": "seats-qatar-GRU-LHR-eco",
