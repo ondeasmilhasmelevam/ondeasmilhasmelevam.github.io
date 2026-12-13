@@ -1640,7 +1640,7 @@
   "origem_iata": "CNF",
   "destino": "Cidade do Panamá",
   "destino_iata": "PTY",
-  "companhia": "American / Avianca / Copa",
+  "companhia": "Avianca / Copa / GOL",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "66.000 milhas + taxas",
@@ -5290,7 +5290,7 @@
   "origem_iata": "GRU",
   "destino": "Buenos Aires",
   "destino_iata": "AEP",
-  "companhia": "Avianca / GOL",
+  "companhia": "Smiles",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "36.500 milhas + taxas",
@@ -5299,7 +5299,6 @@
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2026-12",
    "2027-01",
    "2027-02"
   ]
@@ -19752,45 +19751,6 @@
   "validade": "até 13 de dezembro ou enquanto durarem os cupons",
   "links": [],
   "ate": ""
- },
- {
-  "id": "2008590742-17856",
-  "data": "2026-12-10T13:07:42Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Barcelona",
-  "destino_iata": "BCN",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "70.300 milhas + Taxas",
-  "volta": "70.300 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
-  "id": "3964615418-2096",
-  "data": "2026-12-10T13:00:51Z",
-  "origem": "Cidade do Cabo",
-  "origem_iata": "CPT",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "South African",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "188.100 pontos + R$ 232,27 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
  },
  {
   "id": "1290836068-8305",
