@@ -1,5 +1,23 @@
 [
  {
+  "id": "3761373661-11799",
+  "data": "2026-12-13T15:56:46Z",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Florianópolis",
+  "destino_iata": "FLN",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "8.500 milhas + R$ 64,25 de taxas",
+  "volta": "8.500 milhas + R$ 56,99 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "3761373661-11798",
   "data": "2026-12-13T15:38:39Z",
   "origem": "Belo Horizonte",
@@ -19910,40 +19928,6 @@
    "2027-03",
    "2027-04",
    "2027-05"
-  ]
- },
- {
-  "id": "3964615418-2106",
-  "data": "2026-12-10T16:01:19Z",
-  "origem": "Nova York",
-  "origem_iata": "JFK",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "American Airlines",
-  "cabine": "Executiva",
-  "programa": "Finnair Plus",
-  "ida": "55.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Finnair Plus",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "3964615418-2105",
-  "data": "2026-12-10T16:00:18Z",
-  "origem": "Buenos Aires",
-  "origem_iata": "EZE",
-  "destino": "Nova York",
-  "destino_iata": "JFK",
-  "companhia": "American Airlines",
-  "cabine": "Executiva",
-  "programa": "Finnair Plus",
-  "ida": "55.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Finnair Plus",
-  "meses": [
-   "2026-12"
   ]
  },
  {
