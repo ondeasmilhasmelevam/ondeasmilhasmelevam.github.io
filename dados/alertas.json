@@ -20,27 +20,6 @@
   ]
  },
  {
-  "id": "seats-smiles-CGH-IGU-eco",
-  "data": "2026-12-13T20:24:07.465335Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Foz do Iguaçu",
-  "destino_iata": "IGU",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "16.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-02",
-   "2027-04"
-  ]
- },
- {
   "id": "seats-smiles-BSB-BOG-eco",
   "data": "2026-12-13T20:24:07.465335Z",
   "fonte": "seats.aero",
@@ -18628,26 +18607,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11653",
-  "data": "2026-12-10T20:30:48Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "GOL Linhas Aéreas",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "13.000 milhas + R$ 35,75 de taxas",
-  "volta": "13.000 milhas + R$ 55,62 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-09"
   ]
  },
  {
