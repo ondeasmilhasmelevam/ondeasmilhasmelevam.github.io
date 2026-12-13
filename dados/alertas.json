@@ -1,5 +1,56 @@
 [
  {
+  "id": "2008590742-18117",
+  "data": "2026-12-13T15:15:27Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Orlando",
+  "destino_iata": "MCO",
+  "companhia": "AVIANCA",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "46.700 milhas + Taxas",
+  "volta": "46.700 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-09"
+  ]
+ },
+ {
+  "id": "2008590742-18116",
+  "data": "2026-12-13T15:15:03Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Lisboa",
+  "destino_iata": "LIS",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "71.980 milhas + Taxas",
+  "volta": "67.410 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2008590742-18115",
+  "data": "2026-12-13T15:14:01Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Cidade do Panamá",
+  "destino_iata": "PTY",
+  "companhia": "COPA",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "57.500 milhas + Taxas",
+  "volta": "57.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
   "id": "2008590742-18114",
   "data": "2026-12-13T15:08:59Z",
   "origem": "Recife",
@@ -10321,26 +10372,6 @@
   ]
  },
  {
-  "id": "seats-smiles-GIG-COR-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Córdoba",
-  "destino_iata": "COR",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "32.500 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-01"
-  ]
- },
- {
   "id": "seats-aeroplan-GIG-BOG-exe",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -19897,46 +19928,6 @@
    "https://latampass.latam.com/pt_br/"
   ],
   "ate": ""
- },
- {
-  "id": "3964615418-2104",
-  "data": "2026-12-10T15:16:04Z",
-  "origem": "Atlanta",
-  "origem_iata": "ATL",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Flying Blue",
-  "cabine": "Econômica",
-  "programa": "Flying Blue",
-  "ida": "32.000 pontos + US$ 33,50 taxas",
-  "volta": "",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-08",
-   "2027-09"
-  ]
- },
- {
-  "id": "3964615418-2103",
-  "data": "2026-12-10T15:15:22Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Atlanta",
-  "destino_iata": "ATL",
-  "companhia": "Delta Air Lines",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass, Flying Blue",
-  "ida": "32.000 pontos + US$ 54,09 taxas",
-  "volta": "",
-  "link_nome": "LATAM Pass, Flying Blue",
-  "meses": [
-   "2026-12"
-  ]
  },
  {
   "id": "1290836068-8305",
