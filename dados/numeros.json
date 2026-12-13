@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-13T17:53:57.544649Z",
+ "atualizado": "2026-12-13T18:01:20.653786Z",
  "dias": 30,
- "passagens": 6074,
+ "passagens": 6077,
  "promocoes": 312,
  "destinos": 181,
  "executiva": 1204,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2033,
+  "passagens": 2037,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -265,6 +265,19 @@
     "regiao": "america-do-norte"
    },
    {
+    "id": "2008590742-18123",
+    "origem": "Manaus",
+    "origem_iata": "MAO",
+    "destino": "Cancún",
+    "destino_iata": "CUN",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-13T17:57:31Z",
+    "milhas": 40400,
+    "nivel": "espetacular",
+    "regiao": "caribe"
+   },
+   {
     "id": "2008590742-17632",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -341,19 +354,6 @@
     "milhas": 27500,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
-   },
-   {
-    "id": "2008590742-17715",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Cancún",
-    "destino_iata": "CUN",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-09T16:04:34Z",
-    "milhas": 58900,
-    "nivel": "muito bom",
-    "regiao": "caribe"
    },
    {
     "id": "2008590742-17595",
