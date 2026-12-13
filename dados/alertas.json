@@ -527,6 +527,28 @@
   ]
  },
  {
+  "id": "seats-azul-CGH-IGU-eco",
+  "data": "2026-12-12T23:18:18.693773Z",
+  "fonte": "seats.aero",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Foz do Iguaçu",
+  "destino_iata": "IGU",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "14.000 pontos + taxas",
+  "volta": "14.000 pontos + taxas",
+  "link_nome": "Azul Fidelidade",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
   "id": "seats-azul-VCP-BSB-eco",
   "data": "2026-12-12T23:18:18.693773Z",
   "fonte": "seats.aero",
@@ -8114,29 +8136,6 @@
   "so_volta": false,
   "nivel": "muito bom",
   "meses": [
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
-  "id": "seats-azul-IGU-CGH-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Foz do Iguaçu",
-  "origem_iata": "IGU",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "11.000 pontos + taxas",
-  "volta": "14.000 pontos + taxas",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2026-12",
-   "2027-02",
    "2027-03",
    "2027-04"
   ]
