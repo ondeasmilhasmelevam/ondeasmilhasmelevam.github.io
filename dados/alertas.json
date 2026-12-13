@@ -1,5 +1,28 @@
 [
  {
+  "id": "2008590742-18105",
+  "data": "2026-12-13T13:46:42Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "5.840 milhas + Taxas",
+  "volta": "5.840 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
   "id": "2008590742-18104",
   "data": "2026-12-13T13:40:03Z",
   "origem": "Porto Velho",
@@ -7645,29 +7668,6 @@
   ]
  },
  {
-  "id": "seats-smiles-VIX-GRU-eco",
-  "data": "2026-12-12T01:43:22.749589Z",
-  "fonte": "seats.aero",
-  "origem": "Vitória",
-  "origem_iata": "VIX",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "9.500 milhas + taxas",
-  "volta": "9.500 milhas + taxas",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-05"
-  ]
- },
- {
   "id": "seats-smiles-GYN-GRU-eco",
   "data": "2026-12-12T01:43:22.749589Z",
   "fonte": "seats.aero",
@@ -8584,6 +8584,28 @@
   ]
  },
  {
+  "id": "seats-smiles-GRU-VIX-eco",
+  "data": "2026-12-12T01:34:38.199145Z",
+  "fonte": "seats.aero",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Vitória",
+  "destino_iata": "VIX",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "9.500 milhas + taxas",
+  "volta": "9.500 milhas + taxas",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-04"
+  ]
+ },
+ {
   "id": "seats-smiles-CGH-VIX-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -8601,8 +8623,7 @@
   "nivel": "bom",
   "meses": [
    "2027-01",
-   "2027-02",
-   "2027-03"
+   "2027-02"
   ]
  },
  {
