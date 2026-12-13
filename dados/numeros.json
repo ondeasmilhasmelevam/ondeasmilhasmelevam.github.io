@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T10:03:44.627189Z",
+ "atualizado": "2026-12-13T10:11:23.612084Z",
  "dias": 30,
  "passagens": 6127,
  "promocoes": 316,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2072,
+  "passagens": 2068,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -1162,19 +1162,6 @@
     "regiao": "outros"
    },
    {
-    "id": "2361370250-7531",
-    "origem": "Belo Horizonte",
-    "origem_iata": "CNF",
-    "destino": "Orlando",
-    "destino_iata": "MCO",
-    "cabine": "Executiva",
-    "programa": "Aeroplan",
-    "data": "2026-12-06T10:06:31Z",
-    "milhas": 50000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
     "id": "2361370250-7571",
     "origem": "Belém",
     "origem_iata": "BEL",
@@ -1197,6 +1184,19 @@
     "programa": "Finnair Plus",
     "data": "2026-12-12T18:00:24Z",
     "milhas": 50000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
+    "id": "3964615418-2174",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Cairo",
+    "destino_iata": "CAI",
+    "cabine": "Executiva",
+    "programa": "Finnair Plus",
+    "data": "2026-12-11T19:00:33Z",
+    "milhas": 50500,
     "nivel": "",
     "regiao": "outros"
    }
