@@ -10196,26 +10196,6 @@
   ]
  },
  {
-  "id": "seats-aeroplan-BOG-MAO-exe",
-  "data": "2026-12-12T00:30:04.690513Z",
-  "fonte": "seats.aero",
-  "origem": "Bogotá",
-  "origem_iata": "BOG",
-  "destino": "Manaus",
-  "destino_iata": "MAO",
-  "companhia": "Aeroplan",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "20.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Aeroplan",
-  "so_volta": true,
-  "nivel": "bom",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-smiles-MIA-GRU-eco",
   "data": "2026-12-12T00:30:04.690513Z",
   "fonte": "seats.aero",
@@ -16448,28 +16428,6 @@
    "2027-02",
    "2027-03",
    "2027-04"
-  ]
- },
- {
-  "id": "seats-aeroplan-MAO-BOG-exe",
-  "data": "2026-12-11T01:46:18.482052Z",
-  "fonte": "seats.aero",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Bogotá",
-  "destino_iata": "BOG",
-  "companhia": "Aeroplan",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "20.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Aeroplan",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-11"
   ]
  },
  {
