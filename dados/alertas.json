@@ -18557,40 +18557,6 @@
   ]
  },
  {
-  "id": "3761373661-11656",
-  "data": "2026-12-10T20:47:24Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Belém",
-  "destino_iata": "BEL",
-  "companhia": "LATAM Airlines Brasil",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "6.622 milhas + R$ 59,96",
-  "volta": "5.341 milhas + R$ 54,45",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-01"
-  ]
- },
- {
-  "id": "3761373661-11655",
-  "data": "2026-12-10T20:47:18Z",
-  "origem": "Teresina",
-  "origem_iata": "THE",
-  "destino": "Navegantes",
-  "destino_iata": "NVT",
-  "companhia": "LATAM Airlines Brasil",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "14.165 milhas + R$ 50,65",
-  "volta": "14.165 milhas + R$ 50,57",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
   "id": "seats-smiles-GRU-AUA-eco",
   "data": "2026-12-10T02:50:00.746433Z",
   "fonte": "seats.aero",
