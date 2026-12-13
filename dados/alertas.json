@@ -1,5 +1,40 @@
 [
  {
+  "id": "2008590742-18100",
+  "data": "2026-12-13T13:22:47Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "GOL + parceira",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "16.900 milhas + Taxas",
+  "volta": "33.400 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11778",
+  "data": "2026-12-13T13:22:17Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Foz do Iguaçu",
+  "destino_iata": "IGU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "6.000 milhas + Taxas",
+  "volta": "6.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "seats-aeroplan-BOG-GIG-exe",
   "data": "2026-12-13T05:18:51.704375Z",
   "fonte": "seats.aero",
