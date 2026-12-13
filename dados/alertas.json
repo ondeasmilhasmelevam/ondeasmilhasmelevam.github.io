@@ -1372,8 +1372,6 @@
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2027-06",
-   "2027-08",
    "2027-10"
   ]
  },
@@ -9160,7 +9158,7 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "17.600 milhas + taxas",
-  "volta": "17.600 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
@@ -9734,8 +9732,6 @@
   "nivel": "muito bom",
   "meses": [
    "2027-02",
-   "2027-03",
-   "2027-04",
    "2027-05",
    "2027-06"
   ]
@@ -10666,29 +10662,6 @@
   ]
  },
  {
-  "id": "seats-smiles-REC-CGH-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "22.500 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-10"
-  ]
- },
- {
   "id": "seats-smiles-GIG-JPA-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -10706,6 +10679,28 @@
   "nivel": "bom",
   "meses": [
    "2027-03",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "seats-smiles-REC-CGH-eco",
+  "data": "2026-12-12T01:34:38.199145Z",
+  "fonte": "seats.aero",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "23.800 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-04",
+   "2027-05",
    "2027-06"
   ]
  },
@@ -18414,50 +18409,6 @@
   "link_nome": "Smiles",
   "meses": [
    "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "3964615418-2128",
-  "data": "2026-12-10T20:15:56Z",
-  "origem": "Casablanca",
-  "origem_iata": "CMN",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Finnair Plus",
-  "cabine": "Econômica",
-  "programa": "Finnair Plus",
-  "ida": "17.500 pontos + taxas",
-  "volta": "",
-  "link_nome": "Finnair Plus",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3964615418-2127",
-  "data": "2026-12-10T20:15:18Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Casablanca",
-  "destino_iata": "CMN",
-  "companhia": "Royal Air Maroc",
-  "cabine": "Econômica",
-  "programa": "Finnair Plus",
-  "ida": "17.500 pontos + taxas",
-  "volta": "",
-  "link_nome": "Finnair Plus",
-  "meses": [
-   "2027-02",
    "2027-05",
    "2027-06",
    "2027-07",
