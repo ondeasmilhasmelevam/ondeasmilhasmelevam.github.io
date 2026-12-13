@@ -1,5 +1,52 @@
 [
  {
+  "id": "3761373661-11779",
+  "data": "2026-12-13T13:34:44Z",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "18.200 milhas + Taxas",
+  "volta": "18.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2008590742-18101",
+  "data": "2026-12-13T13:32:58Z",
+  "origem": "Vitória",
+  "origem_iata": "VIX",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "9.400 milhas + Taxas",
+  "volta": "9.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08"
+  ]
+ },
+ {
   "id": "2008590742-18100",
   "data": "2026-12-13T13:22:47Z",
   "origem": "Sinop",
@@ -19589,76 +19636,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17858",
-  "data": "2026-12-10T13:32:59Z",
-  "origem": "Uberlândia",
-  "origem_iata": "UDI",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "61.400 milhas + Taxas",
-  "volta": "61.400 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "3761373661-11627",
-  "data": "2026-12-10T13:32:54Z",
-  "origem": "Uberlândia",
-  "origem_iata": "UDI",
-  "destino": "Palmas",
-  "destino_iata": "PMW",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "19.500 milhas + Taxas",
-  "volta": "19.500 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "2008590742-17857",
-  "data": "2026-12-10T13:32:48Z",
-  "origem": "Uberlândia",
-  "origem_iata": "UDI",
-  "destino": "Cidade do Cabo",
-  "destino_iata": "CPT",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "83.100 milhas + Taxas",
-  "volta": "83.100 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
   ]
  },
  {
