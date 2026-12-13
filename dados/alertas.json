@@ -1616,7 +1616,7 @@
   "origem_iata": "BSB",
   "destino": "Cidade do Panamá",
   "destino_iata": "PTY",
-  "companhia": "Smiles",
+  "companhia": "American / Avianca / Copa",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "48.700 milhas + taxas",
@@ -1625,6 +1625,7 @@
   "so_volta": false,
   "nivel": "espetacular",
   "meses": [
+   "2026-12",
    "2027-08",
    "2027-09",
    "2027-10",
@@ -19789,47 +19790,6 @@
    "2027-08",
    "2027-09",
    "2027-10"
-  ]
- },
- {
-  "id": "3964615418-2095",
-  "data": "2026-12-10T13:00:17Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Cidade do Cabo",
-  "destino_iata": "CPT",
-  "companhia": "South African",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "188.100 pontos + R$ 108,61 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-05",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "2008590742-17855",
-  "data": "2026-12-10T12:57:51Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "24.300 milhas + Taxas",
-  "volta": "24.300 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-10",
-   "2027-11"
   ]
  },
  {
