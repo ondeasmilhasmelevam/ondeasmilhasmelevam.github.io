@@ -11760,26 +11760,6 @@
   ]
  },
  {
-  "id": "seats-qatar-GIG-LHR-eco",
-  "data": "2026-12-11T23:49:35.014271Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Londres",
-  "destino_iata": "LHR",
-  "companhia": "Qatar Privilege Club",
-  "cabine": "Econômica",
-  "programa": "Qatar Privilege Club",
-  "ida": "38.500 Avios + taxas",
-  "volta": "",
-  "link_nome": "Qatar Privilege Club",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-11"
-  ]
- },
- {
   "id": "seats-smiles-MAO-MIA-eco",
   "data": "2026-12-11T23:49:35.014271Z",
   "fonte": "seats.aero",
@@ -17443,7 +17423,7 @@
   "origem_iata": "GRU",
   "destino": "Bogotá",
   "destino_iata": "BOG",
-  "companhia": "LATAM / Qatar Airways",
+  "companhia": "LATAM",
   "cabine": "Executiva",
   "programa": "Qatar Privilege Club",
   "ida": "38.750 Avios + taxas",
@@ -19216,7 +19196,7 @@
   "parceiros": "Smiles, GOL",
   "validade": "",
   "links": [
-   "https://www.smiles.com.br/"
+   "https://link.dia23.com.br/r/KFBTRnq"
   ],
   "ate": ""
  },
@@ -19891,46 +19871,6 @@
   ]
  },
  {
-  "id": "2008590742-17880",
-  "data": "2026-12-10T16:13:11Z",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "Boston",
-  "destino_iata": "BOS",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "60.000 milhas + Taxas",
-  "volta": "60.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "2008590742-17879",
-  "data": "2026-12-10T16:13:06Z",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "Milão",
-  "destino_iata": "MXP",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "67.000 milhas + Taxas",
-  "volta": "67.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "1290836068-8305",
   "data": "2026-12-09T23:03:57Z",
   "tipo": "promocao",
@@ -19942,7 +19882,7 @@
   "parceiros": "",
   "validade": "reservas até 20/12/2026 e hospedagens até 22/01/2027",
   "links": [
-   "https://all.accor.com/a/pt-br/offers/50m-loyalty-reward-points.html"
+   "https://link.dia23.com.br/r/K9ifqaN"
   ],
   "ate": "2026-12-20T23:59:59-03:00"
  },
@@ -20031,7 +19971,7 @@
   "parceiros": "ALL Accor",
   "validade": "até 22/01/2027",
   "links": [
-   "https://all.accor.com/a/pt-br/offers/50m-loyalty-reward-points.html"
+   "https://link.dia23.com.br/r/K9ifqaN"
   ],
   "ate": "2027-01-22T23:59:59-03:00"
  },
@@ -20210,7 +20150,7 @@
   "parceiros": "Azul Fidelidade",
   "validade": "até 15/09",
   "links": [
-   "https://www.voeazul.com.br/br/pt/programa-fidelidade"
+   "https://link.dia23.com.br/r/jhThoXj"
   ],
   "ate": "2027-09-15T23:59:59-03:00"
  },
@@ -20339,7 +20279,7 @@
   "parceiros": "Azul Fidelidade",
   "validade": "até 30/11/2027",
   "links": [
-   "https://www.azulviagens.com.br/"
+   "https://link.dia23.com.br/r/59hQAh0"
   ],
   "ate": "2027-11-30T23:59:59-03:00"
  },
@@ -20400,7 +20340,7 @@
   "parceiros": "Bradesco",
   "validade": "Contratação até 30/12/2026",
   "links": [
-   "https://publish-p128342-e1259725.adobeaemcloud.com/content/dam/assets-pub/8628-cartoes/pdf/regulamento/TERMOS_E_CONDICOES_DA_ACAO_COMERCIAL_GASTE_E_NAO_PAGUE_ANUIDADE.pdf"
+   "https://link.dia23.com.br/r/NkBcBuG"
   ],
   "ate": "2026-12-30T23:59:59-03:00"
  }
