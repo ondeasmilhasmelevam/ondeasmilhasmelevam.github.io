@@ -18591,25 +18591,6 @@
   ]
  },
  {
-  "id": "3761373661-11654",
-  "data": "2026-12-10T20:42:19Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "GOL Linhas Aéreas",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "16.400 milhas + R$ 124,21",
-  "volta": "16.900 milhas + R$ 124,21",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
   "id": "seats-smiles-GRU-AUA-eco",
   "data": "2026-12-10T02:50:00.746433Z",
   "fonte": "seats.aero",
