@@ -18660,57 +18660,6 @@
   ]
  },
  {
-  "id": "2008590742-17917",
-  "data": "2026-12-10T19:41:02Z",
-  "origem": "Goiânia",
-  "origem_iata": "GYN",
-  "destino": "Cartagena",
-  "destino_iata": "CTG",
-  "companhia": "LATAM Airlines",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "62.973 milhas + Taxas",
-  "volta": "62.973 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "2008590742-17916",
-  "data": "2026-12-10T19:40:53Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Cartagena",
-  "destino_iata": "CTG",
-  "companhia": "LATAM Airlines",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "85.279 milhas + Taxas",
-  "volta": "82.714 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "2361370250-7778",
-  "data": "2026-12-10T19:40:48Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Caracas",
-  "destino_iata": "CCS",
-  "companhia": "Avianca",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "218.800 milhas + Taxas",
-  "volta": "367.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01"
-  ]
- },
- {
   "id": "seats-smiles-GRU-AUA-eco",
   "data": "2026-12-10T02:50:00.746433Z",
   "fonte": "seats.aero",
