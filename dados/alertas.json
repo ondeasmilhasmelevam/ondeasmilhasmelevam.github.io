@@ -14062,7 +14062,7 @@
   "parceiros": "LATAM",
   "validade": "",
   "links": [
-   "https://link.dia23.com.br/r/00kORHR"
+   "https://latampass.latam.com/pt_br/"
   ],
   "ate": ""
  },
@@ -19594,67 +19594,6 @@
   "meses": [
    "2026-12",
    "2027-01"
-  ]
- },
- {
-  "id": "2008590742-17893",
-  "data": "2026-12-10T17:11:28Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "Barcelona",
-  "destino_iata": "BCN",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "96.000 milhas + Taxas",
-  "volta": "96.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-08",
-   "2027-09"
-  ]
- },
- {
-  "id": "2008590742-17892",
-  "data": "2026-12-10T17:10:54Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "Cidade do Cabo",
-  "destino_iata": "CPT",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "93.000 milhas + Taxas",
-  "volta": "93.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
-  "id": "2008590742-17891",
-  "data": "2026-12-10T17:05:54Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "64.000 milhas + Taxas",
-  "volta": "64.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03"
   ]
  },
  {
