@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-13T15:48:22.664652Z",
+ "atualizado": "2026-12-13T15:54:59.860358Z",
  "dias": 30,
- "passagens": 6093,
+ "passagens": 6092,
  "promocoes": 316,
  "destinos": 181,
  "executiva": 1202,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2039,
+  "passagens": 2038,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -473,14 +473,14 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-17431",
+    "id": "seats-smiles-GIG-ASU-eco",
     "origem": "Rio de Janeiro",
     "origem_iata": "GIG",
     "destino": "Assunção",
     "destino_iata": "ASU",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-12-06T15:54:51Z",
+    "data": "2026-12-12T01:34:38.199145Z",
     "milhas": 36500,
     "nivel": "bom",
     "regiao": "america-do-sul"
