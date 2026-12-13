@@ -1,7 +1,7 @@
 [
   {
     "mes": "2026-12",
-    "conferido": "2026-12-12",
+    "conferido": "2026-12-13",
     "itens": [
       {
         "cartao": "Banco do Brasil Altus",
@@ -22,6 +22,21 @@
         "cartao": "Banescard Visa Infinite",
         "texto": "2,7 pontos por US$. Anuidade de 12x R$ 91,30, isenta gastando a partir de R$ 12 mil por mês no crédito ou com R$ 150 mil investidos no Banestes.",
         "link": "https://banescard.com.br/"
+      },
+      {
+        "cartao": "Bradesco Elo Nanquim",
+        "texto": "1,8 ponto por US$ no Brasil e 2,5 no exterior. Anuidade agora de 12x R$ 119 (R$ 1.428).",
+        "link": "https://soliciteseucartao.bradesco/home/cartoes/cartao-elo-nanquim"
+      },
+      {
+        "cartao": "BTG Ultrablue",
+        "texto": "3 pontos por US$ no Brasil e 3,5 no exterior, ou cashback de 1,5% no Brasil e 1,7% no exterior.",
+        "link": "https://banking.btgpactual.com/cartao-de-credito/cartao-ultrablue"
+      },
+      {
+        "cartao": "Santander AAdvantage Black",
+        "texto": "2 milhas AAdvantage por US$ e 1 milha extra em compras em moeda estrangeira. Anuidade de 12x R$ 136.",
+        "link": "https://www.santander.com.br/cartao-de-credito/aadvantage/black"
       }
     ]
   }

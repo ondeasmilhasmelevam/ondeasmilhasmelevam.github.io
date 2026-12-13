@@ -9,9 +9,10 @@
    - obsTroca: trechos das observações da planilha que mudaram: [[texto antigo, texto novo], ...]
      (se o colega mudar o texto, a troca simplesmente não acontece).
    Conferido em 31/10/2026 nos sites dos bancos e em sites de cartões; Altus, Altus Liv, Caixa Ícone e
-   Caixa Elo Diners conferidos de novo em 10/11/2026 nas páginas oficiais do BB e da Caixa. */
+   Caixa Elo Diners conferidos de novo em 10/11/2026 nas páginas oficiais do BB e da Caixa.
+   Conferido em 13/12/2026 pelo assistente dos cartões nas páginas oficiais (Santander, BTG, Bradesco, Nubank, Nomad, Itaú). */
 window.CORRECOES = {
-  conferido: '2026-11-10',
+  conferido: '2026-12-13',
   cartoes: {
     // bb.com.br/site/private/cartoes/altus: R$ 4.000 (12x R$ 333,33) desde 13/07/2026; 50% a partir de R$ 25 mil; isenção a partir de R$ 40 mil.
     'BANCO DO BRASIL ALTUS': {
@@ -46,7 +47,13 @@ window.CORRECOES = {
         ['Valor da anuidade de volta em crédito da fatura gastando a partir de 10.000 por mês. Fatura de 5.000 tem 50% de desconto.',
           'Anuidade de R$ 1.440 (12x R$ 120), de volta na fatura gastando a partir de R$ 14 mil por mês; a partir de R$ 7 mil, 50% de desconto.']
       ]
-    }
+    },
+    // soliciteseucartao.bradesco/home/cartoes/cartao-elo-nanquim (13/12/2026): 1,8 ponto por US$ no Brasil e 2,5 no exterior; anuidade 12x R$ 119 (R$ 1.428).
+    'BRADESCO ELO NANQUIM': { exterior: 2.5, mensal: [[0, 119]] },
+    // banking.btgpactual.com/cartao-de-credito/cartao-ultrablue (13/12/2026): 3 pontos por US$ no Brasil e 3,5 no exterior.
+    'BTG ULTRABLUE': { exterior: 3.5 },
+    // santander.com.br/cartao-de-credito/aadvantage/black (13/12/2026): 2 milhas por US$ e 1 extra em moeda estrangeira; 12x R$ 136.
+    'SANTANDER AADVANTAGE': { exterior: 3 }
   },
   // Cartões que saem da lista do site.
   fora: ['BANESE BANESE CARD'],
