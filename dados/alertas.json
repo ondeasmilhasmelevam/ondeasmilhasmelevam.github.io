@@ -7510,7 +7510,7 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "9.500 milhas + taxas",
-  "volta": "9.100 milhas + taxas",
+  "volta": "9.500 milhas + taxas",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "muito bom",
@@ -9082,26 +9082,6 @@
   ]
  },
  {
-  "id": "seats-smiles-POA-IGU-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Foz do Iguaçu",
-  "destino_iata": "IGU",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "16.500 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-06"
-  ]
- },
- {
   "id": "seats-smiles-CGH-FOR-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -9452,7 +9432,7 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "37.000 milhas + taxas",
-  "volta": "36.500 milhas + taxas",
+  "volta": "37.000 milhas + taxas",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
@@ -16524,26 +16504,6 @@
    "2027-02",
    "2027-03",
    "2027-04"
-  ]
- },
- {
-  "id": "seats-smiles-POA-FLN-eco",
-  "data": "2026-12-11T01:46:18.482052Z",
-  "fonte": "seats.aero",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Florianópolis",
-  "destino_iata": "FLN",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "6.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-06"
   ]
  },
  {
