@@ -5,7 +5,7 @@ name: Preços em dinheiro
 
 on:
   schedule:
-    - cron: '41 10,22 * * *'   # 7h40 e 19h40 (Brasília)
+    - cron: '0 2,10,18 * * *'   # 7h, 15h e 23h (Brasília)
   workflow_dispatch:
 
 permissions:
