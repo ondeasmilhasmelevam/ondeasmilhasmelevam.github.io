@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-13T15:16:21.919112Z",
+ "atualizado": "2026-12-13T15:23:30.560335Z",
  "dias": 30,
- "passagens": 6092,
+ "passagens": 6091,
  "promocoes": 316,
  "destinos": 181,
  "executiva": 1204,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2044,
+  "passagens": 2043,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -1162,14 +1162,14 @@
     "regiao": "outros"
    },
    {
-    "id": "2361370250-7571",
-    "origem": "Belém",
-    "origem_iata": "BEL",
+    "id": "2361370250-7576",
+    "origem": "Manaus",
+    "origem_iata": "MAO",
     "destino": "Fort Lauderdale",
     "destino_iata": "FLL",
     "cabine": "Executiva",
     "programa": "Aeroplan",
-    "data": "2026-12-06T15:22:41Z",
+    "data": "2026-12-06T22:29:34Z",
     "milhas": 50000,
     "nivel": "",
     "regiao": "outros"
