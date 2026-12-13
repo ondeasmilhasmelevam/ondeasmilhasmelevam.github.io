@@ -7457,7 +7457,7 @@
   "origem_iata": "GRU",
   "destino": "Nova York",
   "destino_iata": "JFK",
-  "companhia": "American",
+  "companhia": "American / Avianca",
   "cabine": "Executiva",
   "programa": "Smiles",
   "ida": "209.500 milhas + taxas",
@@ -10859,7 +10859,7 @@
   "origem_iata": "GRU",
   "destino": "Dallas",
   "destino_iata": "DFW",
-  "companhia": "American / Air Canada / AM",
+  "companhia": "Smiles",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "89.300 milhas + taxas",
@@ -10868,7 +10868,6 @@
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2026-12",
    "2027-02"
   ]
  },
@@ -16324,7 +16323,7 @@
   "origem_iata": "MAO",
   "destino": "Cidade do Panamá",
   "destino_iata": "PTY",
-  "companhia": "Smiles",
+  "companhia": "Avianca / Copa",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "27.800 milhas + taxas",
@@ -16333,6 +16332,7 @@
   "so_volta": false,
   "nivel": "espetacular",
   "meses": [
+   "2026-12",
    "2027-05",
    "2027-06"
   ]
@@ -16512,7 +16512,9 @@
   "nivel": "bom",
   "meses": [
    "2026-12",
-   "2027-01"
+   "2027-01",
+   "2027-02",
+   "2027-03"
   ]
  },
  {
@@ -24158,6 +24160,7 @@
   "nivel": "bom",
   "meses": [
    "2026-12",
+   "2027-01",
    "2027-02",
    "2027-03",
    "2027-05"
