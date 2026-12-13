@@ -1,0 +1,50 @@
+# Preço de referência em dinheiro dos alertas (cache da Aviasales, via Travelpayouts).
+# O programa (ferramentas/precos_dinheiro.py) fica no repositório privado oamml-privado.
+# Enquanto o segredo TRAVELPAYOUTS_TOKEN não existir, não faz nada.
+name: Preços em dinheiro
+
+on:
+  schedule:
+    - cron: '41 10,22 * * *'   # 7h40 e 19h40 (Brasília)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: precos-dinheiro
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buscar o programa no repositório privado
+        uses: actions/checkout@v4
+        with:
+          repository: ondeasmilhasmelevam/oamml-privado
+          token: ${{ secrets.PRIVADO_TOKEN }}
+          path: .privado
+      - run: cp -r .privado/ferramentas .
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Buscar preços
+        env:
+          TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
+        run: python ferramentas/precos_dinheiro.py
+      - name: Salvar se mudou
+        run: |
+          git add -N dados/precos-dinheiro.json 2>/dev/null || true
+          if git diff --quiet -- dados/precos-dinheiro.json; then
+            echo "Sem mudança nos preços."
+            exit 0
+          fi
+          git config user.name "Onde as Milhas Me Levam"
+          git config user.email "ondeasmilhasmelevam@users.noreply.github.com"
+          git add dados/precos-dinheiro.json
+          git commit -m "Preços em dinheiro atualizados"
+          git pull --rebase
+          git push

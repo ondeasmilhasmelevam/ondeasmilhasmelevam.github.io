@@ -1797,6 +1797,7 @@
           ${p.volta ? `<div><dt>Volta</dt><dd>${esc(p.volta)}</dd></div>` : ''}
         </dl>${custoHtml(p)}${milhasTrecho(p.ida) ? `<button type="button" class="pass-comparar" data-prog="${esc(p.programa || '')}" data-milhas="${milhasTrecho(p.ida)}" data-taxa="${taxaReais(p.ida) || ''}">🧮 Comparar com o preço em dinheiro</button>` : ''}
         <p class="pass-carteira" data-prog="${esc(p.programa || '')}" data-milhas="${(milhasTrecho(p.ida) || 0) + (p.volta ? milhasTrecho(p.volta) || 0 : 0)}" data-volta="${p.volta ? 1 : 0}" data-taxas="${Math.round(taxaReais(p.ida) + (p.volta ? taxaReais(p.volta) : 0)) || ''}" data-rota="${esc(`${p.origem_iata} ${p.origem} → ${p.destino_iata} ${p.destino}`)}" data-cabine="${esc(p.cabine || '')}" hidden></p>
+        ${chaveDinheiro(p) ? `<p class="pass-dinheiro" data-k="${esc(chaveDinheiro(p))}" data-id="${esc(p.id || '')}"></p>` : ''}
         <a class="pass-hist" href="#rota/${esc(p.origem_iata)}-${esc(p.destino_iata)}-${slugCabine(p.cabine)}">📈 Histórico desta rota</a>
         ${p.destino_iata && !p.so_volta ? `<p class="pass-epoca" data-iata="${esc(p.destino_iata)}" data-meses="${esc(mesesDe(p).join(','))}"></p>` : ''}
         <div class="pass-picote" aria-hidden="true"></div>
@@ -1965,8 +1966,44 @@
     if (lista.length < 15) lista = lista.concat(await buscar(''));
     return [...new Set(lista)];
   }
+  // Preço de referência em dinheiro (dados/precos-dinheiro.json, do cache da Aviasales via Travelpayouts):
+  // só classe econômica, mesma rota, primeiro mês do alerta e mesmo tipo de viagem. Sem preço, a linha some.
+  const MES_CURTO = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+  function chaveDinheiro(p) {
+    if (!p || p.titulo || !p.origem_iata || !p.destino_iata) return '';
+    if (/execut|primeir|premium|first|business/i.test(p.cabine || '')) return '';
+    const mes = mesesDe(p).filter(m => m >= mesAtual()).sort()[0];
+    if (!mes) return '';
+    const [o, d] = p.so_volta ? [p.destino_iata, p.origem_iata] : [p.origem_iata, p.destino_iata];
+    return `${o}-${d}|${mes}|${p.volta ? 'iv' : 'so'}`;
+  }
+  const MARCADOR_AVIASALES = '750663'; // ID de parceiro da Travelpayouts (público; vai no link)
+  let precosDinheiro = null;
+  const carregarDinheiro = () => precosDinheiro || (precosDinheiro = fetch('dados/precos-dinheiro.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).then(d => d.rotas || {}).catch(() => ({})));
+  function pintarDinheiro() {
+    if (!document.querySelector('.pass-dinheiro[data-k]:empty')) return;
+    carregarDinheiro().then(rotas => document.querySelectorAll('.pass-dinheiro[data-k]:empty').forEach(el => {
+      const r = rotas[el.dataset.k];
+      if (!r || !r.p) { el.remove(); return; }
+      const [, mes, tipo] = el.dataset.k.split('|');
+      const quando = `${MES_CURTO[+mes.slice(5, 7) - 1]}/${mes.slice(2, 4)}`;
+      // Valor por milheiro só com taxa real do alerta (nada de estimativa).
+      const p = passagens.find(x => x.id === el.dataset.id);
+      let milheiro = '';
+      if (p) {
+        const milhas = (milhasTrecho(p.ida) || 0) + (p.volta ? milhasTrecho(p.volta) || 0 : 0);
+        const t = taxasDe(p);
+        if (milhas && t && !t.est && r.p > t.total) milheiro = ` · suas milhas valem <b>≈ ${esc(brl0((r.p - t.total) / milhas * 1000))}</b> o milheiro aqui`;
+      }
+      // Sem o ID de parceiro, o link não gera comissão: só aparece quando MARCADOR_AVIASALES estiver preenchido.
+      const link = MARCADOR_AVIASALES && /^\/search\//.test(r.link || '') ? `https://www.aviasales.com${r.link}&marker=${MARCADOR_AVIASALES}` : '';
+      el.innerHTML = `<span>💵 Em dinheiro: a partir de <b>${esc(brl0(r.p))}</b> <small>${tipo === 'iv' ? 'ida e volta' : 'só ida'} · ${quando} · econômica</small>${milheiro}</span>`
+        + `<small class="pd-nota">Referência do cache da Aviasales; pode ter mudado.${link ? ` <a href="${esc(link)}" target="_blank" rel="noopener sponsored">Conferir ↗</a>` : ''}</small>`;
+    }));
+  }
   async function buscarFotos() {
     carregarEpocas.then(pintarEpocas);
+    pintarDinheiro();
     await carregarFixas;
     pintarFotos();
     const faltam = [...new Set([...document.querySelectorAll('#lista-passagens .pass-foto [data-cidade], #inicio-passagens .pass-foto [data-cidade], #inicio-destaque .pass-foto [data-cidade]')].map(el => el.dataset.cidade)
