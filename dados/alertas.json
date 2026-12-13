@@ -1,5 +1,23 @@
 [
  {
+  "id": "3761373661-11808",
+  "data": "2026-12-13T19:33:45Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "SDU",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "10.000 milhas + R$ 62,62 de taxas",
+  "volta": "9.900 milhas + R$ 64,25 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "2008590742-18128",
   "data": "2026-12-13T18:46:20Z",
   "origem": "Manaus",
@@ -18690,83 +18708,6 @@
   "link_nome": "Smiles",
   "meses": [
    "2027-01"
-  ]
- },
- {
-  "id": "3761373661-11651",
-  "data": "2026-12-10T19:29:28Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Juazeiro do Norte",
-  "destino_iata": "JDO",
-  "companhia": "LATAM Airlines Brasil",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "3.332 milhas + R$ 59,96 Taxas",
-  "volta": "3.392 milhas + R$ 51,06 Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "2008590742-17914",
-  "data": "2026-12-10T19:29:22Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Orlando",
-  "destino_iata": "MCO",
-  "companhia": "Copa Airlines",
-  "cabine": "Econômica",
-  "programa": "Azul pelo Mundo",
-  "ida": "88.500 milhas + R$ 372,73 Taxas",
-  "volta": "",
-  "link_nome": "Azul pelo Mundo",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17913",
-  "data": "2026-12-10T19:29:20Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Curaçao",
-  "destino_iata": "CUR",
-  "companhia": "Copa Airlines",
-  "cabine": "Econômica",
-  "programa": "Azul pelo Mundo",
-  "ida": "75.500 milhas + R$ 94,72 Taxas",
-  "volta": "",
-  "link_nome": "Azul pelo Mundo",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11650",
-  "data": "2026-12-10T19:29:10Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Cuiabá",
-  "destino_iata": "CGB",
-  "companhia": "LATAM Airlines Brasil",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "11.951 milhas + R$ 59,96 Taxas",
-  "volta": "11.951 milhas + R$ 48,75 Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-05"
   ]
  },
  {
