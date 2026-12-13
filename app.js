@@ -1795,9 +1795,8 @@
         <dl class="pass-valores">
           <div><dt>${p.so_volta ? 'Volta' : 'Ida'}</dt><dd>${esc(p.ida)}</dd></div>
           ${p.volta ? `<div><dt>Volta</dt><dd>${esc(p.volta)}</dd></div>` : ''}
-        </dl>${custoHtml(p)}${milhasTrecho(p.ida) ? `<button type="button" class="pass-comparar" data-prog="${esc(p.programa || '')}" data-milhas="${milhasTrecho(p.ida)}" data-taxa="${taxaReais(p.ida) || ''}">🧮 Comparar com o preço em dinheiro</button>` : ''}
+        </dl>${custoHtml(p)}${chaveDinheiro(p) ? `<p class="pass-dinheiro" data-k="${esc(chaveDinheiro(p))}" data-id="${esc(p.id || '')}"></p>` : ''}${milhasTrecho(p.ida) ? `<button type="button" class="pass-comparar" data-prog="${esc(p.programa || '')}" data-milhas="${milhasTrecho(p.ida)}" data-taxa="${taxaReais(p.ida) || ''}">🧮 Comparar com o preço em dinheiro</button>` : ''}
         <p class="pass-carteira" data-prog="${esc(p.programa || '')}" data-milhas="${(milhasTrecho(p.ida) || 0) + (p.volta ? milhasTrecho(p.volta) || 0 : 0)}" data-volta="${p.volta ? 1 : 0}" data-taxas="${Math.round(taxaReais(p.ida) + (p.volta ? taxaReais(p.volta) : 0)) || ''}" data-rota="${esc(`${p.origem_iata} ${p.origem} → ${p.destino_iata} ${p.destino}`)}" data-cabine="${esc(p.cabine || '')}" hidden></p>
-        ${chaveDinheiro(p) ? `<p class="pass-dinheiro" data-k="${esc(chaveDinheiro(p))}" data-id="${esc(p.id || '')}"></p>` : ''}
         <a class="pass-hist" href="#rota/${esc(p.origem_iata)}-${esc(p.destino_iata)}-${slugCabine(p.cabine)}">📈 Histórico desta rota</a>
         ${p.destino_iata && !p.so_volta ? `<p class="pass-epoca" data-iata="${esc(p.destino_iata)}" data-meses="${esc(mesesDe(p).join(','))}"></p>` : ''}
         <div class="pass-picote" aria-hidden="true"></div>
@@ -1997,8 +1996,9 @@
       }
       // Sem o ID de parceiro, o link não gera comissão: só aparece quando MARCADOR_AVIASALES estiver preenchido.
       const link = MARCADOR_AVIASALES && /^\/search\//.test(r.link || '') ? `https://www.aviasales.com${r.link}&marker=${MARCADOR_AVIASALES}` : '';
-      el.innerHTML = `<span>💵 Em dinheiro: a partir de <b>${esc(brl0(r.p))}</b> <small>${tipo === 'iv' ? 'ida e volta' : 'só ida'} · ${quando} · econômica</small>${milheiro}</span>`
-        + `<small class="pd-nota">Referência do cache da Aviasales; pode ter mudado.${link ? ` <a href="${esc(link)}" target="_blank" rel="noopener sponsored">Conferir ↗</a>` : ''}</small>`;
+      el.innerHTML = `<span>Em dinheiro</span><b>a partir de ${esc(brl0(r.p))}</b>`
+        + `<small>${tipo === 'iv' ? 'ida e volta' : 'só ida'} · ${quando} · econômica${milheiro}</small>`
+        + `<small class="pd-nota">Preço visto na Aviasales nas últimas 48 h; pode ter mudado.${link ? ` <a href="${esc(link)}" target="_blank" rel="noopener sponsored">Ver passagens ↗</a> (abre em inglês, preços em dólar).` : ''} Prefira comprar no site da companhia aérea.</small>`;
     }));
   }
   async function buscarFotos() {

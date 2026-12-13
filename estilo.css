@@ -3208,10 +3208,14 @@ details.menu-grupo[open]>summary::after{transform:rotate(45deg)}
 .mc-antigo{padding:14px 22px}
 .mc-antigo summary{cursor:pointer;font-weight:700;font-size:15px;color:var(--rice)}
 .mc-antigo[open] summary{margin-bottom:10px}
-/* Preço de referência em dinheiro no cartão da passagem */
-.pass-dinheiro{margin:10px 0 2px;padding:10px 12px;border-radius:12px;font-size:13px;line-height:1.45;color:var(--ash);background:rgba(120,180,255,.07)}
+/* Preço de referência em dinheiro: mesmo formato e alinhamento do "Valor das milhas" */
+.pass-dinheiro{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px;margin:4px 0 12px;padding-top:10px;border-top:1px dashed var(--line);font-size:13px;color:var(--ash)}
 .pass-dinheiro:empty{display:none}
-.pass-dinheiro b{color:var(--rice)}
-.pass-dinheiro small{opacity:.8}
-.pass-dinheiro .pd-nota{display:block;margin-top:3px;font-size:11.5px;opacity:.7}
+.pass-dinheiro span{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ouro)}
+.pass-dinheiro b{font-size:17px;color:var(--rice)}
+.pass-dinheiro small{display:block;flex-basis:100%;font-size:11.5px;line-height:1.45}
+.pass-dinheiro small b{font-size:12.5px}
+.pass-dinheiro .pd-nota{opacity:.75}
 .pass-dinheiro .pd-nota a{color:inherit;text-decoration:underline}
+/* O aviso "Tenha o site como app" fica por cima do rodapé: abre espaço para nada ficar escondido. */
+body:has(.app-aviso.on){padding-bottom:calc(104px + env(safe-area-inset-bottom))}
