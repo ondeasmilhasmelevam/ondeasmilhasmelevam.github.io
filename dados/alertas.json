@@ -20087,46 +20087,6 @@
   ]
  },
  {
-  "id": "3761373661-11623",
-  "data": "2026-12-10T12:27:41Z",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Pato Branco",
-  "destino_iata": "PTO",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "25.000 milhas + Taxas",
-  "volta": "25.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-06",
-   "2027-07",
-   "2027-08"
-  ]
- },
- {
-  "id": "3761373661-11622",
-  "data": "2026-12-10T12:24:46Z",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "26.300 milhas + Taxas",
-  "volta": "26.300 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
   "id": "1290836068-8305",
   "data": "2026-12-09T23:03:57Z",
   "tipo": "promocao",
