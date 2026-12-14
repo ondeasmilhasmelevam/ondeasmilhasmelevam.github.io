@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-14T14:22:56.183453Z",
+ "atualizado": "2026-12-14T14:30:50.977978Z",
  "dias": 30,
- "passagens": 6175,
+ "passagens": 6177,
  "promocoes": 305,
- "destinos": 180,
+ "destinos": 181,
  "executiva": 1227,
  "destaques": [
   {
@@ -512,6 +512,19 @@
     "regiao": "america-do-sul"
    },
    {
+    "id": "3964615418-2273",
+    "origem": "Rio de Janeiro",
+    "origem_iata": "GIG",
+    "destino": "St. Martin",
+    "destino_iata": "SXM",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-14T14:30:19Z",
+    "milhas": 67000,
+    "nivel": "bom",
+    "regiao": "caribe"
+   },
+   {
     "id": "2008590742-17954",
     "origem": "Vitória",
     "origem_iata": "VIX",
@@ -590,14 +603,14 @@
     "regiao": "brasil"
    },
    {
-    "id": "2008590742-17471",
+    "id": "3761373661-11577",
     "origem": "Porto Alegre",
     "origem_iata": "POA",
     "destino": "Pelotas",
     "destino_iata": "PET",
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
-    "data": "2026-12-07T14:26:32Z",
+    "data": "2026-12-09T21:42:13Z",
     "milhas": 4000,
     "nivel": "",
     "regiao": "brasil"
@@ -926,19 +939,6 @@
     "milhas": 7000,
     "nivel": "",
     "regiao": "outros"
-   },
-   {
-    "id": "3761373661-11713",
-    "origem": "Recife",
-    "origem_iata": "REC",
-    "destino": "Aracaju",
-    "destino_iata": "AJU",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-11T15:41:29Z",
-    "milhas": 7000,
-    "nivel": "",
-    "regiao": "brasil"
    },
    {
     "id": "2361370250-7752",
