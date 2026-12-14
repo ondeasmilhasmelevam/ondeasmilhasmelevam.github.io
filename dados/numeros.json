@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-14T21:52:41.890737Z",
+ "atualizado": "2026-12-14T22:00:22.580402Z",
  "dias": 30,
- "passagens": 6263,
+ "passagens": 6265,
  "promocoes": 312,
  "destinos": 181,
- "executiva": 1249,
+ "executiva": 1250,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2246,
+  "passagens": 2248,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -103,15 +103,15 @@
     "foto": "img/rotas/FOR-JDO.jpg"
    },
    {
-    "id": "latam-CWB-LDB-2027-03-17",
+    "id": "3761373661-11896",
     "origem": "Curitiba",
     "origem_iata": "CWB",
     "destino": "Londrina",
     "destino_iata": "LDB",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-12-12T01:11:21Z",
-    "milhas": 3503,
+    "data": "2026-12-14T21:56:50Z",
+    "milhas": 3500,
     "nivel": "",
     "grupo": "Nacional",
     "foto": "img/rotas/CWB-LDB.jpg"
@@ -590,15 +590,15 @@
     "regiao": "brasil"
    },
    {
-    "id": "latam-CWB-LDB-2027-03-17",
+    "id": "3761373661-11896",
     "origem": "Curitiba",
     "origem_iata": "CWB",
     "destino": "Londrina",
     "destino_iata": "LDB",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-12-12T01:11:21Z",
-    "milhas": 3503,
+    "data": "2026-12-14T21:56:50Z",
+    "milhas": 3500,
     "nivel": "",
     "regiao": "brasil"
    },
