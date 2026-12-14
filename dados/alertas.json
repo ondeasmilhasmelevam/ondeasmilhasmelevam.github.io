@@ -1,5 +1,126 @@
 [
  {
+  "id": "2008590742-18169",
+  "data": "2026-12-14T10:34:10Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "Santiago",
+  "destino_iata": "SCL",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "43.900 milhas + Taxas",
+  "volta": "43.900 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2361370250-7917",
+  "data": "2026-12-14T10:33:24Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Roma",
+  "destino_iata": "FCO",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "135.000 milhas",
+  "volta": "135.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2008590742-18168",
+  "data": "2026-12-14T10:32:47Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Roma",
+  "destino_iata": "FCO",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Econômica",
+  "programa": "TAP Miles&Go",
+  "ida": "38.000 milhas",
+  "volta": "38.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2008590742-18167",
+  "data": "2026-12-14T10:30:26Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "Assunção",
+  "destino_iata": "ASU",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "38.900 milhas + Taxas",
+  "volta": "38.900 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "2361370250-7916",
+  "data": "2026-12-14T10:29:03Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Londres",
+  "destino_iata": "LHR",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "135.000 milhas",
+  "volta": "135.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "3761373661-11817",
   "data": "2026-12-14T10:27:19Z",
   "origem": "Sinop",
@@ -18719,25 +18840,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "3964615418-2146",
-  "data": "2026-12-11T10:30:15Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "American Airlines",
-  "cabine": "Executiva",
-  "programa": "Finnair Plus",
-  "ida": "55.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Finnair Plus",
-  "meses": [
-   "2027-01",
-   "2027-03",
-   "2027-07"
   ]
  },
  {
