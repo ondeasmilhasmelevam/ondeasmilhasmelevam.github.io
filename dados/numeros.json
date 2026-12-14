@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-14T17:49:02.692557Z",
+ "atualizado": "2026-12-14T17:56:49.356124Z",
  "dias": 30,
- "passagens": 6217,
+ "passagens": 6218,
  "promocoes": 307,
  "destinos": 181,
- "executiva": 1237,
+ "executiva": 1238,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2230,
+  "passagens": 2232,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -1084,6 +1084,19 @@
     "regiao": "america-do-sul"
    },
    {
+    "id": "2361370250-7960",
+    "origem": "Rio de Janeiro",
+    "origem_iata": "GIG",
+    "destino": "Buenos Aires",
+    "destino_iata": "EZE",
+    "cabine": "Executiva",
+    "programa": "Executive Club British",
+    "data": "2026-12-14T17:52:30Z",
+    "milhas": 30000,
+    "nivel": "",
+    "regiao": "america-do-sul"
+   },
+   {
     "id": "seats-aeroplan-BOG-GIG-exe",
     "origem": "Bogotá",
     "origem_iata": "BOG",
@@ -1173,19 +1186,6 @@
     "milhas": 50500,
     "nivel": "",
     "regiao": "outros"
-   },
-   {
-    "id": "3964615418-2106",
-    "origem": "Nova York",
-    "origem_iata": "JFK",
-    "destino": "Buenos Aires",
-    "destino_iata": "EZE",
-    "cabine": "Executiva",
-    "programa": "Finnair Plus",
-    "data": "2026-12-10T16:01:19Z",
-    "milhas": 55000,
-    "nivel": "",
-    "regiao": "america-do-sul"
    },
    {
     "id": "3964615418-2268",
