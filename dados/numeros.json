@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-14T13:36:15.126277Z",
+ "atualizado": "2026-12-14T13:44:07.957597Z",
  "dias": 30,
- "passagens": 6142,
+ "passagens": 6148,
  "promocoes": 302,
  "destinos": 180,
  "executiva": 1224,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2162,
+  "passagens": 2168,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -434,6 +434,19 @@
     "regiao": "europa"
    },
    {
+    "id": "2008590742-18209",
+    "origem": "Curitiba",
+    "origem_iata": "CWB",
+    "destino": "Amsterdã",
+    "destino_iata": "AMS",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-14T13:36:41Z",
+    "milhas": 64184,
+    "nivel": "muito bom",
+    "regiao": "europa"
+   },
+   {
     "id": "2008590742-17976",
     "origem": "Florianópolis",
     "origem_iata": "FLN",
@@ -443,19 +456,6 @@
     "programa": "LATAM Pass",
     "data": "2026-12-11T16:20:03Z",
     "milhas": 69000,
-    "nivel": "muito bom",
-    "regiao": "europa"
-   },
-   {
-    "id": "3964615418-2117",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Amsterdam",
-    "destino_iata": "AMS",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-10T18:33:04Z",
-    "milhas": 69092,
     "nivel": "muito bom",
     "regiao": "europa"
    },
