@@ -2542,6 +2542,7 @@
   "ida": "26.710 milhas + R$ 227,75",
   "volta": "",
   "link_nome": "LATAM Pass",
+  "so_volta": false,
   "meses": [
    "2027-05"
   ]
@@ -11515,6 +11516,7 @@
   "ida": "3.503 milhas + R$ 48,63",
   "volta": "",
   "link_nome": "LATAM Pass",
+  "so_volta": false,
   "meses": [
    "2027-03"
   ]
@@ -11567,6 +11569,7 @@
   "ida": "23.893 milhas + R$ 117,24",
   "volta": "",
   "link_nome": "LATAM Pass",
+  "so_volta": false,
   "meses": [
    "2027-05"
   ]
@@ -11626,6 +11629,7 @@
   "ida": "8.399 milhas + R$ 48,75",
   "volta": "",
   "link_nome": "LATAM Pass",
+  "so_volta": false,
   "meses": [
    "2027-03"
   ]
@@ -11644,6 +11648,7 @@
   "ida": "64.397 milhas + R$ 464,82",
   "volta": "",
   "link_nome": "LATAM Pass",
+  "so_volta": false,
   "meses": [
    "2027-02"
   ]
@@ -11662,6 +11667,7 @@
   "ida": "49.778 milhas + R$ 199,49",
   "volta": "",
   "link_nome": "LATAM Pass",
+  "so_volta": false,
   "meses": [
    "2027-03"
   ]
