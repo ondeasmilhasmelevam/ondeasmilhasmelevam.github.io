@@ -11272,42 +11272,6 @@
   ]
  },
  {
-  "id": "azul-SAO-RIO",
-  "data": "2026-12-12T22:47:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "São Paulo",
-  "origem_iata": "SAO",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "RIO",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "16.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
-  "id": "azul-FOR-VCP",
-  "data": "2026-12-12T22:45:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "30.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "3964615418-2230",
   "data": "2026-12-12T22:11:00Z",
   "origem": "São Paulo",
@@ -18488,23 +18452,6 @@
   "link_nome": "LATAM Pass",
   "meses": [
    "2027-01"
-  ]
- },
- {
-  "id": "3761373661-11740",
-  "data": "2026-12-11T22:47:07Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "São Luís",
-  "destino_iata": "SLZ",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "23.300 milhas + Taxas",
-  "volta": "27.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02"
   ]
  },
  {
