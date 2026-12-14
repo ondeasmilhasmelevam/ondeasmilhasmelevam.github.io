@@ -8042,26 +8042,6 @@
   ]
  },
  {
-  "id": "seats-smiles-BPS-SSA-eco",
-  "data": "2026-12-12T11:23:43.064910Z",
-  "fonte": "seats.aero",
-  "origem": "Porto Seguro",
-  "origem_iata": "BPS",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "19.100 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-01"
-  ]
- },
- {
   "id": "seats-smiles-GRU-AEP-eco",
   "data": "2026-12-12T11:23:43.064910Z",
   "fonte": "seats.aero",
