@@ -1,5 +1,30 @@
 [
  {
+  "id": "robo-EZE-MAD-iberia-business",
+  "data": "2026-12-14T03:03:20.828851Z",
+  "fonte": "robo-alertas",
+  "origem": "Buenos Aires",
+  "origem_iata": "EZE",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "Iberia",
+  "cabine": "Executiva",
+  "programa": "Avios",
+  "ida": "60.500 Avios + taxas",
+  "volta": "60.500 Avios + taxas",
+  "link_nome": "Avios",
+  "meses": [
+   "2027-01",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "2361370250-7885",
   "data": "2026-12-14T02:23:00Z",
   "origem": "Belém",
@@ -1734,27 +1759,6 @@
    "https://latampass.latam.com/br/pt/parceiros/premmia"
   ],
   "ate": "2026-12-15T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8351",
-  "data": "2026-12-13T14:23:02Z",
-  "tipo": "promocao",
-  "titulo": "LIVELO & SAM’S CLUB: ASSINE E GANHE ATÉ 100 PONTOS POR REAL + 1.000 PONTOS EXTRAS E 50% OFF NA ANUIDADE",
-  "ultimo_dia": true,
-  "selo": "Milheiro Normal",
-  "resumo": "Assine o Sam's Club com 50% de desconto na anuidade e acumule até 100 pontos Livelo por real gasto, além de 1.000 pontos extras ao incluir um sócio adicional.",
-  "detalhes": [
-   "100 pontos por real sobre o valor da anuidade do Plano Club (R$ 47).",
-   "14 pontos por real sobre o valor da anuidade do Plano Plus (R$ 87).",
-   "+1.000 pontos Livelo ao incluir gratuitamente 1 sócio adicional em qualquer plano.",
-   "50% OFF na anuidade do primeiro ano em ambos os planos."
-  ],
-  "parceiros": "Livelo, Sam's Club",
-  "validade": "13/12/2026",
-  "links": [
-   "https://sejasocio.samsclub.com.br/index.php/parceria-livelo"
-  ],
-  "ate": "2026-12-13T23:59:59-03:00"
  },
  {
   "id": "3761373661-11787",
@@ -14605,27 +14609,6 @@
   ]
  },
  {
-  "id": "1290836068-8331",
-  "data": "2026-12-11T15:51:26Z",
-  "tipo": "promocao",
-  "titulo": "BANRISUL E AZUL FIDELIDADE: TRANSFIRA COM ATÉ 100% DE BÔNUS + 3.000 PONTOS EXTRAS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Transfira pontos Banrisul para o Azul Fidelidade e garanta até 100% de bônus mais 3.000 pontos extras na primeira transferência.",
-  "detalhes": [
-   "40% de bônus: Demais clientes Azul.",
-   "70% de bônus: Clube Azul.",
-   "Até 100% de bônus conforme tempo de permanência no Clube Azul.",
-   "+ 3.000 pontos extras na 1ª transferência Banrisul  x  Azul."
-  ],
-  "parceiros": "Banrisul, Azul Fidelidade",
-  "validade": "13/12/2026",
-  "links": [
-   "https://www.voeazul.com.br/br/pt/ofertas/banrisul"
-  ],
-  "ate": "2026-12-13T23:59:59-03:00"
- },
- {
   "id": "3761373661-11713",
   "data": "2026-12-11T15:41:29Z",
   "origem": "Recife",
@@ -16871,25 +16854,6 @@
    "2027-01",
    "2027-03",
    "2027-07"
-  ]
- },
- {
-  "id": "robo-GIG-MAD-iberia-business",
-  "data": "2026-12-11T03:04:05.702286Z",
-  "fonte": "robo-alertas",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "Iberia",
-  "cabine": "Executiva",
-  "programa": "Avios",
-  "ida": "74.000 Avios + taxas",
-  "volta": "50.500 Avios + taxas",
-  "link_nome": "Avios",
-  "meses": [
-   "2027-10",
-   "2027-11"
   ]
  },
  {
