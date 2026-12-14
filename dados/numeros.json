@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-14T13:28:48.247243Z",
+ "atualizado": "2026-12-14T13:36:15.126277Z",
  "dias": 30,
- "passagens": 6136,
+ "passagens": 6142,
  "promocoes": 302,
  "destinos": 180,
- "executiva": 1222,
+ "executiva": 1224,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2161,
+  "passagens": 2162,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -473,6 +473,19 @@
     "regiao": "europa"
    },
    {
+    "id": "2008590742-18207",
+    "origem": "Recife",
+    "origem_iata": "REC",
+    "destino": "Porto",
+    "destino_iata": "OPO",
+    "cabine": "Econômica",
+    "programa": "Azul pelo Mundo",
+    "data": "2026-12-14T13:33:21Z",
+    "milhas": 105000,
+    "nivel": "muito bom",
+    "regiao": "europa"
+   },
+   {
     "id": "latam-CWB-SCL-2027-05-15",
     "origem": "Curitiba",
     "origem_iata": "CWB",
@@ -549,19 +562,6 @@
     "milhas": 97500,
     "nivel": "bom",
     "regiao": "america-do-norte"
-   },
-   {
-    "id": "seats-azul-VCP-OPO-eco",
-    "origem": "Campinas",
-    "origem_iata": "VCP",
-    "destino": "Porto",
-    "destino_iata": "OPO",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-08T01:58:08.838985Z",
-    "milhas": 150000,
-    "nivel": "bom",
-    "regiao": "europa"
    },
    {
     "id": "2008590742-17741",

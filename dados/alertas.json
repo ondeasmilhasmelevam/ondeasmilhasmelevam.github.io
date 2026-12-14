@@ -1,5 +1,107 @@
 [
  {
+  "id": "2361370250-7950",
+  "data": "2026-12-14T13:35:58Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Fort Lauderdale",
+  "destino_iata": "FLL",
+  "companhia": "Copa",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "50.000 milhas + CAD 118,60 de taxas",
+  "volta": "",
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "2361370250-7949",
+  "data": "2026-12-14T13:33:38Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Orlando",
+  "destino_iata": "MCO",
+  "companhia": "GOL",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "305.000 pontos + R$ 309,51",
+  "volta": "310.000 pontos + R$ 192,31",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-18208",
+  "data": "2026-12-14T13:33:25Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Mendoza",
+  "destino_iata": "MDZ",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "44.849 milhas + R$ 103,16",
+  "volta": "44.849 milhas + R$ 444,30",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
+  "id": "2008590742-18207",
+  "data": "2026-12-14T13:33:21Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Porto",
+  "destino_iata": "OPO",
+  "companhia": "TAP Portugal",
+  "cabine": "Econômica",
+  "programa": "Azul pelo Mundo",
+  "ida": "105.000 pontos + R$ 105,27",
+  "volta": "105.000 pontos + R$ 182,84",
+  "link_nome": "Azul pelo Mundo",
+  "meses": [
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11837",
+  "data": "2026-12-14T13:33:11Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "13.102 milhas + R$ 59,96",
+  "volta": "10.572 milhas + R$ 35,75",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3964615418-2267",
+  "data": "2026-12-14T13:30:12Z",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Orlando",
+  "destino_iata": "MCO",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "97.000 pontos + R$ 298,14 taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
   "id": "2361370250-7947",
   "data": "2026-12-14T13:25:25Z",
   "origem": "São Paulo",
@@ -19285,66 +19387,6 @@
   "link_nome": "Smiles",
   "meses": [
    "2027-02",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11701",
-  "data": "2026-12-11T13:34:19Z",
-  "origem": "Aracaju",
-  "origem_iata": "AJU",
-  "destino": "Sinop",
-  "destino_iata": "OPS",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "35.500 milhas + Taxas",
-  "volta": "35.500 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11700",
-  "data": "2026-12-11T13:34:15Z",
-  "origem": "Aracaju",
-  "origem_iata": "AJU",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "SDU",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "26.900 milhas + Taxas",
-  "volta": "26.900 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "3761373661-11699",
-  "data": "2026-12-11T13:34:10Z",
-  "origem": "Aracaju",
-  "origem_iata": "AJU",
-  "destino": "Fernando de Noronha",
-  "destino_iata": "FEN",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "48.400 milhas + Taxas",
-  "volta": "48.400 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04",
    "2027-05",
    "2027-06"
   ]
