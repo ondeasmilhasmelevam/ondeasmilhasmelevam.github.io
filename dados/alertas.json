@@ -1,5 +1,22 @@
 [
  {
+  "id": "3761373661-11885",
+  "data": "2026-12-14T20:30:42Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "A partir de 10.600 milhas",
+  "volta": "A partir de 10.600 milhas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "seats-smiles-FLN-BSB-eco",
   "data": "2026-12-14T20:24:43.747257Z",
   "fonte": "seats.aero",
@@ -16830,13 +16847,12 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "14.400 milhas + taxas",
-  "volta": "14.400 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
   "meses": [
    "2027-08",
-   "2027-09",
    "2027-10",
    "2027-11"
   ]
@@ -19286,7 +19302,7 @@
   "fonte": "seats.aero",
   "origem": "São Paulo",
   "origem_iata": "GRU",
-  "destino": "Punta del Este",
+  "destino": "Punta Del Este",
   "destino_iata": "PDP",
   "companhia": "Azul Fidelidade",
   "cabine": "Econômica",
