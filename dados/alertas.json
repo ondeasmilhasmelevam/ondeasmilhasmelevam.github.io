@@ -9463,42 +9463,6 @@
   ]
  },
  {
-  "id": "azul-BPS-SAO",
-  "data": "2026-12-12T01:59:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Porto Seguro",
-  "origem_iata": "BPS",
-  "destino": "São Paulo",
-  "destino_iata": "SAO",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "25.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-05"
-  ]
- },
- {
-  "id": "azul-CWB-LDB",
-  "data": "2026-12-12T01:55:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Londrina",
-  "destino_iata": "LDB",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "12.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-04"
-  ]
- },
- {
   "id": "seats-smiles-SSA-FOR-eco",
   "data": "2026-12-12T01:43:22.749589Z",
   "fonte": "seats.aero",
