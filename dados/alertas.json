@@ -11470,26 +11470,7 @@
   "volta": "",
   "link_nome": "Azul",
   "meses": [
-   "2027-03",
    "2027-06"
-  ]
- },
- {
-  "id": "azul-POA-GRU",
-  "data": "2026-12-12T22:12:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "12.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02"
   ]
  },
  {
@@ -11508,24 +11489,6 @@
   "meses": [
    "2026-12",
    "2027-01"
-  ]
- },
- {
-  "id": "azul-SSA-SAO",
-  "data": "2026-12-12T22:10:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "São Paulo",
-  "destino_iata": "SAO",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "26.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-04"
   ]
  },
  {
@@ -18796,67 +18759,6 @@
   "volta": "20.400 milhas + Taxas",
   "link_nome": "Smiles",
   "meses": [
-   "2027-06"
-  ]
- },
- {
-  "id": "3964615418-2188",
-  "data": "2026-12-11T22:16:38Z",
-  "origem": "Lisboa",
-  "origem_iata": "LIS",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "LATAM Pass",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "59.733 pontos + R$ 245,23 taxas",
-  "volta": "",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "3964615418-2187",
-  "data": "2026-12-11T22:15:43Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Lisboa",
-  "destino_iata": "LIS",
-  "companhia": "LATAM Pass",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "59.733 pontos + R$ 111,74 taxas",
-  "volta": "",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "3761373661-11738",
-  "data": "2026-12-11T22:15:21Z",
-  "origem": "Goiânia",
-  "origem_iata": "GYN",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "AZUL",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "16.000 milhas + Taxas",
-  "volta": "16.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
    "2027-06"
   ]
  },
