@@ -9440,24 +9440,6 @@
   ]
  },
  {
-  "id": "azul-CNF-POA",
-  "data": "2026-12-12T04:50:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "30.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-04"
-  ]
- },
- {
   "id": "robo-GRU-MAD-british-premium",
   "data": "2026-12-12T03:01:32.906718Z",
   "fonte": "robo-alertas",
