@@ -506,9 +506,10 @@
   "seats-smiles-BEL-MIA-exe"
  ],
  "ultimo_em": "2026-12-14T11:05:05.817971+00:00",
- "ultimo_tipo": "passagem",
+ "ultimo_tipo": "promocao",
  "lotes_stories": [
-  "08:00"
+  "08:00",
+  "12:30"
  ],
  "horarios_feed": [
   "09:00"
