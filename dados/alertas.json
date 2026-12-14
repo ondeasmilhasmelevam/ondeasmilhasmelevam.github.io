@@ -11606,24 +11606,6 @@
   ]
  },
  {
-  "id": "azul-PNZ-VCP",
-  "data": "2026-12-12T00:59:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Petrolina",
-  "origem_iata": "PNZ",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "20.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "latam-UDI-LIM-2027-03-18",
   "data": "2026-12-12T00:51:34Z",
   "fonte": "olheiro-latam",
