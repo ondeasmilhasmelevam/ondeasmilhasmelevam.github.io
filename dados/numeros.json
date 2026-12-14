@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-14T10:35:24.468223Z",
+ "atualizado": "2026-12-14T10:42:32.616653Z",
  "dias": 30,
  "passagens": 6067,
  "promocoes": 302,
  "destinos": 180,
- "executiva": 1215,
+ "executiva": 1214,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2131,
+  "passagens": 2134,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -837,19 +837,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11212",
-    "origem": "Recife",
-    "origem_iata": "REC",
-    "destino": "Petrolina",
-    "destino_iata": "PNZ",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-07T10:38:13Z",
-    "milhas": 6400,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11669",
     "origem": "São Paulo",
     "origem_iata": "CGH",
@@ -859,6 +846,19 @@
     "programa": "LATAM Pass",
     "data": "2026-12-11T11:39:59Z",
     "milhas": 6500,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11494",
+    "origem": "Recife",
+    "origem_iata": "REC",
+    "destino": "Petrolina",
+    "destino_iata": "PNZ",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-09T16:11:37Z",
+    "milhas": 6668,
     "nivel": "",
     "regiao": "brasil"
    },
