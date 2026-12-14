@@ -1,5 +1,25 @@
 [
  {
+  "id": "seats-smiles-SLZ-BSB-eco",
+  "data": "2026-12-14T21:38:19.368560Z",
+  "fonte": "seats.aero",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "23.300 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
   "id": "3761373661-11894",
   "data": "2026-12-14T21:28:15Z",
   "origem": "Salvador",
@@ -8921,28 +8941,6 @@
    "2027-01",
    "2027-02",
    "2027-04"
-  ]
- },
- {
-  "id": "seats-smiles-BSB-SLZ-eco",
-  "data": "2026-12-13T20:24:07.465335Z",
-  "fonte": "seats.aero",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "São Luís",
-  "destino_iata": "SLZ",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "23.300 milhas + taxas",
-  "volta": "23.300 milhas + taxas",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03"
   ]
  },
  {
