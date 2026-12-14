@@ -1,5 +1,97 @@
 [
  {
+  "id": "2008590742-18218",
+  "data": "2026-12-14T13:55:18Z",
+  "origem": "Aracaju",
+  "origem_iata": "AJU",
+  "destino": "Buenos Aires",
+  "destino_iata": "AEP",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "44.200 milhas + Taxas",
+  "volta": "44.200 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2008590742-18217",
+  "data": "2026-12-14T13:55:14Z",
+  "origem": "Aracaju",
+  "origem_iata": "AJU",
+  "destino": "Lima",
+  "destino_iata": "LIM",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "69.700 milhas + Taxas",
+  "volta": "69.700 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11845",
+  "data": "2026-12-14T13:55:09Z",
+  "origem": "Aracaju",
+  "origem_iata": "AJU",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "13.600 milhas + Taxas",
+  "volta": "13.600 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2008590742-18216",
+  "data": "2026-12-14T13:52:36Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Montevidéu",
+  "destino_iata": "MVD",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "37.700 milhas + Taxas",
+  "volta": "37.700 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
   "id": "3761373661-11844",
   "data": "2026-12-14T13:47:02Z",
   "origem": "Brasília",
@@ -8590,7 +8682,6 @@
   "volta": "",
   "link_nome": "Azul",
   "meses": [
-   "2027-02",
    "2027-03"
   ]
  },
@@ -8957,7 +9048,6 @@
   "link_nome": "Azul",
   "meses": [
    "2027-02",
-   "2027-03",
    "2027-04"
   ]
  },
@@ -8976,9 +9066,7 @@
   "volta": "",
   "link_nome": "Azul",
   "meses": [
-   "2027-02",
-   "2027-04",
-   "2027-05"
+   "2027-02"
   ]
  },
  {
@@ -8996,8 +9084,7 @@
   "volta": "",
   "link_nome": "Azul",
   "meses": [
-   "2027-04",
-   "2027-05"
+   "2027-04"
   ]
  },
  {
@@ -9233,8 +9320,7 @@
   "link_nome": "Azul",
   "meses": [
    "2027-02",
-   "2027-03",
-   "2027-04"
+   "2027-03"
   ]
  },
  {
@@ -11169,62 +11255,6 @@
   "meses": [
    "2027-03",
    "2027-04"
-  ]
- },
- {
-  "id": "azul-THE-REC",
-  "data": "2026-12-12T13:58:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Teresina",
-  "origem_iata": "THE",
-  "destino": "Recife",
-  "destino_iata": "REC",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "26.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-06"
-  ]
- },
- {
-  "id": "azul-IGU-CWB",
-  "data": "2026-12-12T13:58:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Foz do Iguaçu",
-  "origem_iata": "IGU",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "12.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "azul-SAO-FOR",
-  "data": "2026-12-12T13:52:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "São Paulo",
-  "origem_iata": "SAO",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "34.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02"
   ]
  },
  {
@@ -19532,117 +19562,6 @@
    "2027-09",
    "2027-10",
    "2027-11"
-  ]
- },
- {
-  "id": "3761373661-11703",
-  "data": "2026-12-11T13:58:30Z",
-  "origem": "Uberlândia",
-  "origem_iata": "UDI",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "14.500 milhas + Taxas",
-  "volta": "14.500 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11702",
-  "data": "2026-12-11T13:58:25Z",
-  "origem": "Uberlândia",
-  "origem_iata": "UDI",
-  "destino": "Campo Grande",
-  "destino_iata": "CGR",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "18.800 milhas + Taxas",
-  "volta": "18.800 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02"
-  ]
- },
- {
-  "id": "3964615418-2156",
-  "data": "2026-12-11T13:55:23Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Washington",
-  "destino_iata": "IAD",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Executiva",
-  "programa": "Azul Fidelidade",
-  "ida": "202.000 pontos + R$ 175,20 taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "2008590742-17954",
-  "data": "2026-12-11T13:53:50Z",
-  "origem": "Vitória",
-  "origem_iata": "VIX",
-  "destino": "Washington",
-  "destino_iata": "IAD",
-  "companhia": "Azul + parceira",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "84.000 milhas + Taxas",
-  "volta": "84.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
-  "id": "2008590742-17953",
-  "data": "2026-12-11T13:53:48Z",
-  "origem": "Vitória",
-  "origem_iata": "VIX",
-  "destino": "Santa Cruz de La Sierra",
-  "destino_iata": "VVI",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "51.500 milhas + Taxas",
-  "volta": "51.500 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "2008590742-17952",
-  "data": "2026-12-11T13:53:42Z",
-  "origem": "Vitória",
-  "origem_iata": "VIX",
-  "destino": "Milão",
-  "destino_iata": "MXP",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "73.000 milhas + Taxas",
-  "volta": "73.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
   ]
  },
  {
