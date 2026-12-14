@@ -3066,26 +3066,6 @@
   ]
  },
  {
-  "id": "seats-azul-CGH-IOS-eco",
-  "data": "2026-12-14T14:30:55.947528Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Ilhéus",
-  "destino_iata": "IOS",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "8.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "3964615418-2273",
   "data": "2026-12-14T14:30:19Z",
   "origem": "Rio de Janeiro",
