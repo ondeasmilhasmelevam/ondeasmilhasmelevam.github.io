@@ -1,5 +1,255 @@
 [
  {
+  "id": "2008590742-18225",
+  "data": "2026-12-14T14:46:12Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "Punta Cana",
+  "destino_iata": "PUJ",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "67.100 milhas + Taxas",
+  "volta": "67.100 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "3761373661-11854",
+  "data": "2026-12-14T14:46:10Z",
+  "origem": "Sinop",
+  "origem_iata": "OPS",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "28.100 milhas + Taxas",
+  "volta": "28.100 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-18224",
+  "data": "2026-12-14T14:45:31Z",
+  "origem": "Uberlândia",
+  "origem_iata": "UDI",
+  "destino": "Bogotá",
+  "destino_iata": "BOG",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "63.500 milhas + Taxas",
+  "volta": "63.500 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "1290836068-8367",
+  "data": "2026-12-14T14:44:13Z",
+  "tipo": "promocao",
+  "titulo": "LIVELO: COMPRE PONTOS COM 55% OFF + 10% DE BÔNUS + 2% OFF ADICIONAL NO PIX!",
+  "ultimo_dia": true,
+  "selo": "Milheiro Normal",
+  "resumo": "Compre pontos na Livelo com 55% de desconto, 10% de bônus e mais 2% de desconto no Pix.",
+  "detalhes": [
+   "55% OFF para assinantes do Clube Livelo",
+   "10% de bônus sobre a quantidade adquirida (limite de 15.000 pontos)",
+   "2% OFF adicional no pagamento via Pix"
+  ],
+  "parceiros": "Livelo",
+  "validade": "14/12/2026",
+  "links": [
+   "https://www.livelo.com.br/compra-de-pontos/produto/LIVCompraDePontos"
+  ],
+  "ate": "2026-12-14T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8366",
+  "data": "2026-12-14T14:44:10Z",
+  "tipo": "promocao",
+  "titulo": "ITAÚ & SMILES: TRANSFIRA SEUS PONTOS E GANHE ATÉ 80% DE BÔNUS!",
+  "ultimo_dia": true,
+  "selo": "",
+  "resumo": "Transfira pontos dos cartões e programas do Banco Itaú para a Smiles com até 80% de bônus.",
+  "detalhes": [
+   "80% de bônus para assinantes do Clube Smiles e/ou clientes Diamante ou Magno",
+   "40% de bônus para demais clientes Smiles"
+  ],
+  "parceiros": "Banco Itaú e Smiles",
+  "validade": "15/12/2026",
+  "links": [
+   "https://www.smiles.com.br/portal/campanhas/bancos-itau-12-2026"
+  ],
+  "ate": "2026-12-15T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8365",
+  "data": "2026-12-14T14:44:07Z",
+  "tipo": "promocao",
+  "titulo": "TAP MILES&GO: ASSINE OU RENOVE OS PLANOS CLUB E ACUMULE ATÉ 170.000 MILHAS EM 12 MESES!",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Assine ou renove os planos do Club TAP Miles&Go e acumule até 170.000 milhas bônus em 12 meses.",
+  "detalhes": [
+   "Club Top: 60.000 milhas totais",
+   "Club Platinum: 120.000 milhas totais",
+   "Club Platinum+: 170.000 milhas totais"
+  ],
+  "parceiros": "TAP Miles&Go",
+  "validade": "16/12/2026",
+  "links": [
+   "https://www.flytap.com/pt-br/miles-and-go/club"
+  ],
+  "ate": "2026-12-16T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8364",
+  "data": "2026-12-14T14:44:01Z",
+  "tipo": "promocao",
+  "titulo": "PREMMIA & AZUL FIDELIDADE: RESGATE PONTOS AZUL COM ATÉ 120% DE BÔNUS!",
+  "ultimo_dia": true,
+  "selo": "Milheiro Normal",
+  "resumo": "Resgate pontos Azul pelo aplicativo Petrobras Premmia com até 120% de bônus.",
+  "detalhes": [
+   "80% de bônus para demais clientes Azul Fidelidade",
+   "120% de bônus para assinantes do Clube Azul"
+  ],
+  "parceiros": "Petrobras Premmia e Azul Fidelidade",
+  "validade": "15/12/2026",
+  "links": [
+   "https://www.voeazul.com.br/br/pt/ofertas/premmia"
+  ],
+  "ate": "2026-12-15T23:59:59-03:00"
+ },
+ {
+  "id": "2008590742-18223",
+  "data": "2026-12-14T14:43:48Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Orlando",
+  "destino_iata": "MCO",
+  "companhia": "Latam",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "A partir de 44.849 milhas",
+  "volta": "A partir de 44.849 milhas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3761373661-11853",
+  "data": "2026-12-14T14:43:43Z",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Latam",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "A partir de 10.570 milhas",
+  "volta": "A partir de 10.570 milhas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "3761373661-11852",
+  "data": "2026-12-14T14:43:41Z",
+  "origem": "Teresina",
+  "origem_iata": "THE",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "Latam / Gol",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "A partir de 16.200 milhas",
+  "volta": "A partir de 16.200 milhas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11851",
+  "data": "2026-12-14T14:43:33Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Parintins",
+  "destino_iata": "PIN",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "A partir de 12.350 milhas",
+  "volta": "A partir de 12.350 milhas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11850",
+  "data": "2026-12-14T14:43:30Z",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Porto Alegre",
+  "destino_iata": "POA",
+  "companhia": "Latam / Gol",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "A partir de 16.600 milhas",
+  "volta": "A partir de 16.600 milhas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "3964615418-2274",
   "data": "2026-12-14T14:30:58Z",
   "origem": "St. Martin",
@@ -7101,25 +7351,6 @@
    "https://sejasocio.samsclub.com.br/index.php/parceria-azul-dez/"
   ],
   "ate": "2026-12-31T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8353",
-  "data": "2026-12-13T14:23:10Z",
-  "tipo": "promocao",
-  "titulo": "PREMMIA & AZUL FIDELIDADE: RESGATE PONTOS AZUL COM ATÉ 120% DE BÔNUS",
-  "ultimo_dia": false,
-  "selo": "Milheiro Normal",
-  "resumo": "Troque seus pontos Premmia por pontos Azul Fidelidade com até 120% de bônus e milheiro a partir de R$ 15,32.",
-  "detalhes": [
-   "120% de bônus para assinantes do Clube Azul.",
-   "80% de bônus para demais clientes."
-  ],
-  "parceiros": "Premmia, Azul",
-  "validade": "15/12/2026",
-  "links": [
-   "https://www.voeazul.com.br/br/pt/ofertas/premmia"
-  ],
-  "ate": "2026-12-15T23:59:59-03:00"
  },
  {
   "id": "1290836068-8352",
@@ -19462,206 +19693,6 @@
   ]
  },
  {
-  "id": "2008590742-17970",
-  "data": "2026-12-11T14:45:50Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Montevidéu",
-  "destino_iata": "MVD",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "57.000 milhas + Taxas",
-  "volta": "57.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17969",
-  "data": "2026-12-11T14:45:48Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Mendoza",
-  "destino_iata": "MDZ",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "59.000 milhas + Taxas",
-  "volta": "59.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "2008590742-17968",
-  "data": "2026-12-11T14:42:50Z",
-  "origem": "Goiânia",
-  "origem_iata": "GYN",
-  "destino": "Maiquetía",
-  "destino_iata": "CCS",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "63.000 milhas + Taxas",
-  "volta": "63.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02"
-  ]
- },
- {
-  "id": "2008590742-17967",
-  "data": "2026-12-11T14:41:52Z",
-  "origem": "Goiânia",
-  "origem_iata": "GYN",
-  "destino": "Orlando",
-  "destino_iata": "MCO",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "59.000 milhas + Taxas",
-  "volta": "59.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "2008590742-17966",
-  "data": "2026-12-11T14:41:44Z",
-  "origem": "Goiânia",
-  "origem_iata": "GYN",
-  "destino": "Milão",
-  "destino_iata": "MXP",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "85.000 milhas + Taxas",
-  "volta": "85.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "2008590742-17965",
-  "data": "2026-12-11T14:41:33Z",
-  "origem": "Goiânia",
-  "origem_iata": "GYN",
-  "destino": "Barcelona",
-  "destino_iata": "BCN",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "83.000 milhas + Taxas",
-  "volta": "83.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "3761373661-11710",
-  "data": "2026-12-11T14:40:15Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Fernando de Noronha",
-  "destino_iata": "FEN",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "22.200 milhas + Taxas",
-  "volta": "22.200 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2008590742-17964",
-  "data": "2026-12-11T14:40:05Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Roma",
-  "destino_iata": "FCO",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "63.120 milhas + Taxas",
-  "volta": "63.120 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "3761373661-11709",
-  "data": "2026-12-11T14:40:01Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "15.700 milhas + Taxas",
-  "volta": "15.700 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17963",
-  "data": "2026-12-11T14:39:51Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "63.120 milhas + Taxas",
-  "volta": "63.120 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "seats-qatar-GRU-BOG-exe",
   "data": "2026-12-11T01:55:25.565442Z",
   "fonte": "seats.aero",
@@ -20153,24 +20184,6 @@
    "https://all.accor.com/a/pt-br/offers/50m-loyalty-reward-points.html"
   ],
   "ate": "2027-01-22T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8257",
-  "data": "2026-12-07T15:19:02Z",
-  "tipo": "promocao",
-  "titulo": "TAP MILES&GO: ATÉ 170.000 MILHAS EM 12 MESES NA ASSINATURA OU RENOVAÇÃO!",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Assine ou renove os planos Club do TAP Miles&Go e acumule até 170.000 milhas em 12 meses até 16/12/2026.",
-  "detalhes": [
-   "Club Top, Platinum e Platinum+ com bônus promocionais."
-  ],
-  "parceiros": "TAP Miles&Go",
-  "validade": "16/12/2026",
-  "links": [
-   "https://www.flytap.com/pt-br/miles-and-go/club"
-  ],
-  "ate": "2026-12-16T23:59:59-03:00"
  },
  {
   "id": "seats-qatar-BSB-LIM-eco",
