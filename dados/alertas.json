@@ -14507,7 +14507,7 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "14.400 milhas + taxas",
-  "volta": "14.400 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
@@ -19521,104 +19521,6 @@
    "2026-12",
    "2027-01",
    "2027-03"
-  ]
- },
- {
-  "id": "2008590742-17949",
-  "data": "2026-12-11T13:14:00Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Bogotá",
-  "destino_iata": "BOG",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "44.700 milhas + Taxas",
-  "volta": "44.700 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "2008590742-17948",
-  "data": "2026-12-11T13:13:47Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Lisboa",
-  "destino_iata": "LIS",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "73.000 milhas + Taxas",
-  "volta": "73.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "3761373661-11692",
-  "data": "2026-12-11T13:07:12Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "Sinop",
-  "destino_iata": "OPS",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "16.000 milhas + Taxas",
-  "volta": "16.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "3761373661-11691",
-  "data": "2026-12-11T13:07:10Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "Fernando de Noronha",
-  "destino_iata": "FEN",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "43.700 milhas + Taxas",
-  "volta": "43.700 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "3761373661-11690",
-  "data": "2026-12-11T13:07:05Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "Macapá",
-  "destino_iata": "MCP",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "22.000 milhas + Taxas",
-  "volta": "22.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-09",
-   "2027-10",
-   "2027-11"
   ]
  },
  {
