@@ -9409,42 +9409,6 @@
   ]
  },
  {
-  "id": "azul-FLN-VCP",
-  "data": "2026-12-12T02:55:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "20.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
-  "id": "azul-POA-CGH",
-  "data": "2026-12-12T02:54:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "14.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-smiles-GRU-JFK-exe",
   "data": "2026-12-12T02:22:29.261322Z",
   "fonte": "seats.aero",

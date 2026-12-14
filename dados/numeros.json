@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T02:51:42.012857Z",
+ "atualizado": "2026-12-14T02:58:44.231012Z",
  "dias": 30,
  "passagens": 6042,
  "promocoes": 302,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2057,
+  "passagens": 2052,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -460,19 +460,6 @@
     "regiao": "europa"
    },
    {
-    "id": "seats-qatar-BSB-LIM-eco",
-    "origem": "Brasília",
-    "origem_iata": "BSB",
-    "destino": "Lima",
-    "destino_iata": "LIM",
-    "cabine": "Econômica",
-    "programa": "Qatar Privilege Club",
-    "data": "2026-12-07T02:56:19.092735Z",
-    "milhas": 11000,
-    "nivel": "bom",
-    "regiao": "america-do-sul"
-   },
-   {
     "id": "latam-CWB-SCL-2027-05-15",
     "origem": "Curitiba",
     "origem_iata": "CWB",
@@ -495,6 +482,19 @@
     "programa": "Smiles",
     "data": "2026-12-12T01:34:38.199145Z",
     "milhas": 36500,
+    "nivel": "bom",
+    "regiao": "america-do-sul"
+   },
+   {
+    "id": "2008590742-17975",
+    "origem": "Florianópolis",
+    "origem_iata": "FLN",
+    "destino": "Lima",
+    "destino_iata": "LIM",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-11T16:15:29Z",
+    "milhas": 38000,
     "nivel": "bom",
     "regiao": "america-do-sul"
    },
