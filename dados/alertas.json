@@ -1,5 +1,107 @@
 [
  {
+  "id": "seats-azul-VCP-FLN-eco",
+  "data": "2026-12-14T11:29:18.076214Z",
+  "fonte": "seats.aero",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Florianópolis",
+  "destino_iata": "FLN",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "9.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "so_volta": false,
+  "nivel": "espetacular",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2361370250-7934",
+  "data": "2026-12-14T11:28:39Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Amsterdã",
+  "destino_iata": "AMS",
+  "companhia": "Air France + KLM",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "628.500 milhas (597.000 no Clube Smiles)",
+  "volta": "679.000 milhas (645.000 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "2008590742-18183",
+  "data": "2026-12-14T11:27:45Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "24.517 milhas",
+  "volta": "24.517 milhas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2361370250-7933",
+  "data": "2026-12-14T11:25:58Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Cidade do Panamá",
+  "destino_iata": "PTY",
+  "companhia": "Copa Airlines",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "70.500 milhas (67.000 no Clube Smiles)",
+  "volta": "70.500 milhas (67.000 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2361370250-7932",
+  "data": "2026-12-14T11:23:16Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "515.800 milhas (490.000 no Clube Smiles)",
+  "volta": "515.800 milhas (490.000 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-06",
+   "2027-09"
+  ]
+ },
+ {
   "id": "seats-smiles-VIX-CGH-eco",
   "data": "2026-12-14T11:22:06.080187Z",
   "fonte": "seats.aero",
@@ -13,26 +115,6 @@
   "ida": "9.900 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "seats-azul-THE-CNF-eco",
-  "data": "2026-12-14T11:22:06.080187Z",
-  "fonte": "seats.aero",
-  "origem": "Teresina",
-  "origem_iata": "THE",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "12.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
   "so_volta": false,
   "nivel": "muito bom",
   "meses": [
@@ -134,6 +216,26 @@
    "2027-04",
    "2027-05",
    "2027-06"
+  ]
+ },
+ {
+  "id": "seats-azul-THE-CNF-eco",
+  "data": "2026-12-14T11:22:06.080187Z",
+  "fonte": "seats.aero",
+  "origem": "Teresina",
+  "origem_iata": "THE",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "12.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-02"
   ]
  },
  {
@@ -19526,51 +19628,6 @@
   "link_nome": "LATAM Pass",
   "meses": [
    "2027-04"
-  ]
- },
- {
-  "id": "3761373661-11667",
-  "data": "2026-12-11T11:27:54Z",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "7.650 milhas + Taxas",
-  "volta": "7.650 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "3761373661-11666",
-  "data": "2026-12-11T11:24:49Z",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "19.600 milhas + Taxas",
-  "volta": "19.600 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
   ]
  },
  {
