@@ -2401,7 +2401,9 @@
   }
   const milhasTrecho = t => numeroMilhas(t) || numeroMilhas(`${t} milhas`);
   function custoReais(p) {
-    const milhas = milhasTrecho(p.ida), teto = tetoDe(p.programa);
+    // Ida e volta soma os dois trechos (Felipe, 14/12/2026): o valor bate com as taxas, que também são da viagem toda.
+    const ida = milhasTrecho(p.ida), volta = p.volta ? milhasTrecho(p.volta) : 0;
+    const milhas = ida && (volta || !p.volta) ? ida + volta : ida, teto = tetoDe(p.programa);
     return milhas && teto ? Math.round(milhas / 1000 * teto) : null;
   }
   const brl0 = v => v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
@@ -2482,7 +2484,7 @@
         esperaTaxas = esperaTaxas || carregarHistoricoPub().then(() => setTimeout(preencherTaxas));
       }
       if (!v) return taxa ? `<p class="pass-custo">${taxa}</p>` : '';
-      return `<p class="pass-custo" title="Quanto custariam essas milhas se você comprasse cada 1.000 por R$ ${teto} (um bom preço). As taxas são à parte."><span>Valor das milhas</span><b>≈ ${esc(brl0(v))}</b><small>comprando cada 1.000 milhas por R$ ${esc(String(teto))}${taxa ? '' : ' · taxas à parte'}</small>${taxa}</p>`;
+      return `<p class="pass-custo" title="Quanto custariam essas milhas se você comprasse cada 1.000 por R$ ${teto} (um bom preço). As taxas são à parte."><span>Valor das milhas</span><b>≈ ${esc(brl0(v))}</b><small>${p.volta && milhasTrecho(p.volta) ? 'ida e volta · ' : ''}comprando cada 1.000 milhas por R$ ${esc(String(teto))}${taxa ? '' : ' · taxas à parte'}</small>${taxa}</p>`;
     } catch (e) { return ''; }
   }
 
