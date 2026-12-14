@@ -14,6 +14,10 @@
   "volta": "35.000 Avios + taxas",
   "link_nome": "Qatar Privilege Club",
   "so_volta": false,
+  "temporada": {
+   "ida": "baixa",
+   "volta": "baixa"
+  },
   "nivel": "muito bom",
   "meses": [
    "2027-01",
@@ -38,6 +42,10 @@
   "volta": "35.000 Avios + taxas",
   "link_nome": "Qatar Privilege Club",
   "so_volta": false,
+  "temporada": {
+   "ida": "baixa",
+   "volta": "baixa"
+  },
   "nivel": "muito bom",
   "meses": [
    "2027-01",
@@ -62,6 +70,10 @@
   "volta": "70.000 Avios + taxas",
   "link_nome": "Qatar Privilege Club",
   "so_volta": false,
+  "temporada": {
+   "ida": "alta e baixa",
+   "volta": "baixa"
+  },
   "nivel": "muito bom",
   "meses": [
    "2027-01",
@@ -109,6 +121,10 @@
   "volta": "",
   "link_nome": "Qatar Privilege Club",
   "so_volta": true,
+  "temporada": {
+   "ida": "alta",
+   "volta": ""
+  },
   "nivel": "bom",
   "meses": [
    "2027-01"
@@ -129,6 +145,10 @@
   "volta": "35.000 Avios + taxas",
   "link_nome": "Qatar Privilege Club",
   "so_volta": false,
+  "temporada": {
+   "ida": "baixa",
+   "volta": "baixa"
+  },
   "nivel": "muito bom",
   "meses": [
    "2027-02",
