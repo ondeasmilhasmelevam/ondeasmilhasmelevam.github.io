@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-14T05:32:01.264131Z",
+ "atualizado": "2026-12-14T05:38:59.284436Z",
  "dias": 30,
- "passagens": 6067,
+ "passagens": 6071,
  "promocoes": 302,
  "destinos": 181,
- "executiva": 1211,
+ "executiva": 1213,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2075,
+  "passagens": 2078,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -187,15 +187,15 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "3964615418-2100",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Madri",
+    "id": "seats-iberia-FOR-MAD-eco",
+    "origem": "Fortaleza",
+    "origem_iata": "FOR",
+    "destino": "Madrid",
     "destino_iata": "MAD",
     "cabine": "Econômica",
     "programa": "Iberia Plus",
-    "data": "2026-12-10T14:15:12Z",
-    "milhas": 20000,
+    "data": "2026-12-14T05:39:04.125574Z",
+    "milhas": 16000,
     "nivel": "espetacular",
     "regiao": "europa"
    },

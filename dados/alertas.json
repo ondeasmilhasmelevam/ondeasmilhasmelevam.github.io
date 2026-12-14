@@ -1,5 +1,40 @@
 [
  {
+  "id": "seats-iberia-FOR-MAD-eco",
+  "data": "2026-12-14T05:39:04.125574Z",
+  "fonte": "seats.aero",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "Iberia",
+  "cabine": "Econômica",
+  "programa": "Iberia Plus",
+  "ida": "16.000 Avios + taxas",
+  "volta": "16.000 Avios + taxas",
+  "link_nome": "Iberia Plus",
+  "so_volta": false,
+  "temporada": {
+   "ida": "alta e baixa",
+   "volta": "alta e baixa"
+  },
+  "nivel": "muito bom",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "seats-iberia-GRU-MAD-eco",
   "data": "2026-12-14T05:17:54.738664Z",
   "fonte": "seats.aero",
@@ -17615,6 +17650,40 @@
   ]
  },
  {
+  "id": "seats-iberia-REC-MAD-eco",
+  "data": "2026-12-11T01:46:18.482052Z",
+  "fonte": "seats.aero",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "Iberia",
+  "cabine": "Econômica",
+  "programa": "Iberia Plus",
+  "ida": "16.000 Avios + taxas",
+  "volta": "16.000 Avios + taxas",
+  "link_nome": "Iberia Plus",
+  "so_volta": false,
+  "temporada": {
+   "ida": "alta e baixa",
+   "volta": "alta e baixa"
+  },
+  "nivel": "muito bom",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "seats-smiles-MAO-BOG-eco",
   "data": "2026-12-11T01:46:18.482052Z",
   "fonte": "seats.aero",
@@ -17896,6 +17965,32 @@
   "ate": "2027-01-04T23:59:59-03:00"
  },
  {
+  "id": "seats-iberia-FOR-MAD-exe",
+  "data": "2026-12-08T01:58:08.838985Z",
+  "fonte": "seats.aero",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "Iberia",
+  "cabine": "Executiva",
+  "programa": "Iberia Plus",
+  "ida": "40.500 Avios + taxas",
+  "volta": "40.500 Avios + taxas",
+  "link_nome": "Iberia Plus",
+  "so_volta": false,
+  "temporada": {
+   "ida": "alta e baixa",
+   "volta": "baixa"
+  },
+  "nivel": "muito bom",
+  "meses": [
+   "2026-12",
+   "2027-07",
+   "2027-11"
+  ]
+ },
+ {
   "id": "seats-azul-REC-MAD-eco",
   "data": "2026-12-08T01:58:08.838985Z",
   "fonte": "seats.aero",
@@ -18110,6 +18205,34 @@
   "nivel": "espetacular",
   "meses": [
    "2026-12"
+  ]
+ },
+ {
+  "id": "seats-iberia-REC-MAD-exe",
+  "data": "2026-12-07T02:49:30.083255Z",
+  "fonte": "seats.aero",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "Iberia",
+  "cabine": "Executiva",
+  "programa": "Iberia Plus",
+  "ida": "40.500 Avios + taxas",
+  "volta": "40.500 Avios + taxas",
+  "link_nome": "Iberia Plus",
+  "so_volta": false,
+  "temporada": {
+   "ida": "alta e baixa",
+   "volta": "alta e baixa"
+  },
+  "nivel": "muito bom",
+  "meses": [
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-11"
   ]
  },
  {
