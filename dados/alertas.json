@@ -1,5 +1,25 @@
 [
  {
+  "id": "3761373661-11816",
+  "data": "2026-12-14T03:41:15Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "15.000 milhas + R$ 59,96 de taxas",
+  "volta": "15.000 milhas + R$ 33,44 de taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-06"
+  ]
+ },
+ {
   "id": "3761373661-11815",
   "data": "2026-12-14T03:15:53Z",
   "origem": "São Paulo",
