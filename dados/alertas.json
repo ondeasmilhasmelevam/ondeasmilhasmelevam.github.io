@@ -1,5 +1,74 @@
 [
  {
+  "id": "2008590742-18191",
+  "data": "2026-12-14T12:29:47Z",
+  "origem": "Natal",
+  "origem_iata": "NAT",
+  "destino": "Montevidéu",
+  "destino_iata": "MVD",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "35.900 milhas + Taxas",
+  "volta": "35.900 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11829",
+  "data": "2026-12-14T12:29:43Z",
+  "origem": "Natal",
+  "origem_iata": "NAT",
+  "destino": "Ribeirão Preto",
+  "destino_iata": "RAO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "23.000 milhas + Taxas",
+  "volta": "23.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3761373661-11828",
+  "data": "2026-12-14T12:29:41Z",
+  "origem": "Natal",
+  "origem_iata": "NAT",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "23.400 milhas + Taxas",
+  "volta": "23.400 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "3964615418-2262",
   "data": "2026-12-14T12:20:14Z",
   "origem": "São Paulo",
@@ -19399,88 +19468,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11682",
-  "data": "2026-12-11T12:29:05Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "6.000 milhas + Taxas",
-  "volta": "6.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "2008590742-17945",
-  "data": "2026-12-11T12:27:55Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "85.800 milhas + Taxas",
-  "volta": "85.800 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
-  "id": "3761373661-11681",
-  "data": "2026-12-11T12:27:49Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Fernando de Noronha",
-  "destino_iata": "FEN",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "28.800 milhas + Taxas",
-  "volta": "28.800 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "2008590742-17944",
-  "data": "2026-12-11T12:27:44Z",
-  "origem": "Maceió",
-  "origem_iata": "MCZ",
-  "destino": "Montevidéu",
-  "destino_iata": "MVD",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "36.440 milhas + Taxas",
-  "volta": "36.440 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
   ]
  },
  {
