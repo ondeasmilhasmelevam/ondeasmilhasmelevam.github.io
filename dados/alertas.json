@@ -17254,23 +17254,6 @@
   ]
  },
  {
-  "id": "3761373661-11665",
-  "data": "2026-12-11T01:41:36Z",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "7.000 milhas + R$ 64,25 de taxas",
-  "volta": "7.000 milhas + R$ 62,69 de taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-smiles-GRU-AUA-eco",
   "data": "2026-12-10T02:50:00.746433Z",
   "fonte": "seats.aero",
