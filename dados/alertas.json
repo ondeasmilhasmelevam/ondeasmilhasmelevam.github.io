@@ -1,5 +1,23 @@
 [
  {
+  "id": "3761373661-11814",
+  "data": "2026-12-14T01:06:55Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "11.300 milhas + R$ 63,34 de taxas",
+  "volta": "11.300 milhas + R$ 55,62 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "seats-smiles-MAO-MIA-exe",
   "data": "2026-12-14T00:35:01.156486Z",
   "fonte": "seats.aero",
