@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T02:01:01.713901Z",
+ "atualizado": "2026-12-14T02:08:35.137073Z",
  "dias": 30,
  "passagens": 6040,
  "promocoes": 302,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2057,
+  "passagens": 2056,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -876,19 +876,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11209",
-    "origem": "Campinas",
-    "origem_iata": "VCP",
-    "destino": "Campo Grande",
-    "destino_iata": "CGR",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-07T02:07:32Z",
-    "milhas": 7000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11449",
     "origem": "Salvador",
     "origem_iata": "SSA",
@@ -900,6 +887,19 @@
     "milhas": 7000,
     "nivel": "",
     "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11555",
+    "origem": "São Paulo",
+    "origem_iata": "SAO",
+    "destino": "Campo Grande",
+    "destino_iata": "CGR",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-09T21:16:10Z",
+    "milhas": 7000,
+    "nivel": "",
+    "regiao": "outros"
    },
    {
     "id": "3761373661-11564",
