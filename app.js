@@ -1667,7 +1667,7 @@
     const nome = p.link_nome || p.programa || '', datas = compacto ? datasCompactas : datasHtml;
     const prog = `${p.programa} ${p.link_nome}`;
     const link = /\btap\b/i.test(prog) ? 'https://www.flytap.com/pt_br/passagens-milhas' : /aeroplan/i.test(prog) ? 'https://www.aircanada.com/aeroplan' : completo.link;
-    return `<div class="pass-cal${compacto ? ' pass-cal-compacto' : ''}"${busca || compacto ? ` data-o="${esc(p.origem_iata)}" data-d="${esc(p.destino_iata)}" data-exe="${ehExecutiva(p.cabine) ? 1 : ''}" data-nome="${esc(nome)}" data-prog="${esc(`${p.link_nome || ''} ${p.programa || ''}`)}"${temVolta ? ' data-tem-volta="1"' : ''}` : ''}>
+    return `<div class="pass-cal${compacto ? ' pass-cal-compacto' : ''}"${busca || compacto ? ` data-o="${esc(p.origem_iata)}" data-d="${esc(p.destino_iata)}" data-exe="${ehExecutiva(p.cabine) ? 1 : ''}" data-nome="${esc(nome)}" data-prog="${esc(`${p.link_nome || ''} ${p.programa || ''}`)}"${temVolta ? ' data-tem-volta="1"' : ''}${completo.precos_ida ? ` data-pi="${esc(JSON.stringify(completo.precos_ida))}"` : ''}${completo.precos_volta ? ` data-pv="${esc(JSON.stringify(completo.precos_volta))}"` : ''}` : ''}>
         ${(!compacto && datasAbas(completo, !busca, p.so_volta)) || `${datas(p.so_volta ? 'Datas da volta' : 'Datas de ida', completo.datas_ida, 'ida', busca)}${datas('Datas de volta', completo.datas_volta, 'volta', busca)}`}
         ${!busca && !compacto && (completo.datas_ida || []).length ? `<p class="pass-dica">Datas para consulta: entre na sua conta${nome ? ` na ${esc(nome)}` : ' no programa'} e pesquise essas datas.</p>` : ''}
         ${busca && (completo.datas_ida || []).length ? `<p class="pass-dica">${/\btap\b/i.test(`${p.programa} ${p.link_nome}`) ? 'Escolha as datas. Na TAP, entre na conta e selecione Pagar com milhas.' : 'Toque numa data de ida para abrir a busca já preenchida'}</p>` : ''}
@@ -1675,6 +1675,38 @@
       </div>`;
   }
   const dm = dt => `${dt.slice(8, 10)}/${dt.slice(5, 7)}`;
+  // Preço da data escolhida (Felipe, 14/12/2026): o alerta mostra o menor preço; datas mais caras vêm em
+  // precos_ida/precos_volta ({"24250": "20270103 20270104"}). Ao escolher as datas, o cartão mostra o preço
+  // de cada trecho e o valor das milhas do que foi escolhido (só ida, ou ida e volta somadas).
+  function precoDia(cal, chave, dt, base) {
+    if (!dt || !cal.dataset[chave]) return base;
+    try {
+      const k = dt.replace(/-/g, '');
+      for (const [m, ds] of Object.entries(JSON.parse(cal.dataset[chave]))) if (ds.split(' ').includes(k)) return +m;
+    } catch (e) { /* sem tabela: fica o preço do alerta */ }
+    return base;
+  }
+  const milBR = n => n.toLocaleString('pt-BR');
+  function precoDasDatas(cal, ida, volta) {
+    const card = cal.closest('.pass-bilhete');
+    if (!card) return;
+    const val = {};
+    card.querySelectorAll('.pass-val').forEach(s => {
+      if (!s.dataset.txt) s.dataset.txt = s.textContent;
+      const base = +s.dataset.base, dt = s.dataset.k === 'ida' ? ida : volta;
+      const m = base ? precoDia(cal, s.dataset.k === 'ida' ? 'pi' : 'pv', dt, base) : 0;
+      val[s.dataset.k] = m;
+      s.textContent = base && m !== base ? s.dataset.txt.replace(milBR(base), milBR(m)) : s.dataset.txt;
+    });
+    const c = card.querySelector('.pass-custo[data-teto]'), b = c && c.querySelector('b'), tipo = c && c.querySelector('.pass-custo-tipo');
+    if (!b || !val.ida) return;
+    if (!c.dataset.orig) c.dataset.orig = JSON.stringify([b.textContent, tipo ? tipo.textContent : '']);
+    const [bOrig, tOrig] = JSON.parse(c.dataset.orig), teto = +c.dataset.teto;
+    if (!ida) { b.textContent = bOrig; if (tipo) tipo.textContent = tOrig; return; }
+    const comVolta = !!(volta && val.volta);
+    b.textContent = `≈ ${brl0(Math.round((val.ida + (comVolta ? val.volta : 0)) / 1000 * teto))}`;
+    if (tipo) tipo.textContent = `${comVolta ? 'ida e volta' : 'só ida'} nas datas escolhidas · `;
+  }
   function atualizarCal(cal) {
     const ida = cal.dataset.ida || '', volta = cal.dataset.volta || '', hoje = hojeIso();
     cal.querySelectorAll('.pass-dia').forEach(b => {
@@ -1690,6 +1722,7 @@
       const mes = [...seletorVolta.options].find(o => [...caixaVolta.querySelectorAll(`[data-cal-grupo="${o.value}"] .pass-dia`)].some(b => !b.disabled));
       if (mes) { seletorVolta.value = mes.value; caixaVolta.querySelectorAll('[data-cal-grupo]').forEach(g => { g.hidden = g.dataset.calGrupo !== mes.value; }); }
     }
+    precoDasDatas(cal, ida, volta);
     const a = cal.querySelector('.pass-link'), dica = cal.querySelector('.pass-dica');
     if (!a) return;
     const fazer = buscaDe({ programa: cal.dataset.prog });
@@ -1793,8 +1826,8 @@
         </h3>
         <p class="pass-cia">${logosCia(p.companhia)}${esc(p.companhia)}${p.programa ? ` · <b>${esc(p.programa)}</b>` : ''}</p>
         <dl class="pass-valores">
-          <div><dt>${p.so_volta ? 'Volta' : 'Ida'}</dt><dd>${esc(p.ida)}${epocaTxt(p.temporada && p.temporada.ida)}</dd></div>
-          ${p.volta ? `<div><dt>Volta</dt><dd>${esc(p.volta)}${epocaTxt(p.temporada && p.temporada.volta)}</dd></div>` : ''}
+          <div><dt>${p.so_volta ? 'Volta' : 'Ida'}</dt><dd><span class="pass-val" data-k="ida" data-base="${milhasTrecho(p.ida) || ''}">${esc(p.ida)}</span>${epocaTxt(p.temporada && p.temporada.ida)}</dd></div>
+          ${p.volta ? `<div><dt>Volta</dt><dd><span class="pass-val" data-k="volta" data-base="${milhasTrecho(p.volta) || ''}">${esc(p.volta)}</span>${epocaTxt(p.temporada && p.temporada.volta)}</dd></div>` : ''}
         </dl>${custoHtml(p)}${chaveDinheiro(p) ? `<p class="pass-dinheiro" data-k="${esc(chaveDinheiro(p))}" data-id="${esc(p.id || '')}"></p>` : ''}${milhasTrecho(p.ida) ? `<button type="button" class="pass-comparar" data-prog="${esc(p.programa || '')}" data-milhas="${milhasTrecho(p.ida)}" data-taxa="${taxaReais(p.ida) || ''}">🧮 Comparar com o preço em dinheiro</button>` : ''}
         <p class="pass-carteira" data-prog="${esc(p.programa || '')}" data-milhas="${(milhasTrecho(p.ida) || 0) + (p.volta ? milhasTrecho(p.volta) || 0 : 0)}" data-volta="${p.volta ? 1 : 0}" data-taxas="${Math.round(taxaReais(p.ida) + (p.volta ? taxaReais(p.volta) : 0)) || ''}" data-rota="${esc(`${p.origem_iata} ${p.origem} → ${p.destino_iata} ${p.destino}`)}" data-cabine="${esc(p.cabine || '')}" hidden></p>
         <a class="pass-hist" href="#rota/${esc(p.origem_iata)}-${esc(p.destino_iata)}-${slugCabine(p.cabine)}">📈 Histórico desta rota</a>
@@ -2484,7 +2517,7 @@
         esperaTaxas = esperaTaxas || carregarHistoricoPub().then(() => setTimeout(preencherTaxas));
       }
       if (!v) return taxa ? `<p class="pass-custo">${taxa}</p>` : '';
-      return `<p class="pass-custo" title="Quanto custariam essas milhas se você comprasse cada 1.000 por R$ ${teto} (um bom preço). As taxas são à parte."><span>Valor das milhas</span><b>≈ ${esc(brl0(v))}</b><small>${p.volta && milhasTrecho(p.volta) ? 'ida e volta · ' : ''}comprando cada 1.000 milhas por R$ ${esc(String(teto))}${taxa ? '' : ' · taxas à parte'}</small>${taxa}</p>`;
+      return `<p class="pass-custo" data-teto="${teto}" title="Quanto custariam essas milhas se você comprasse cada 1.000 por R$ ${teto} (um bom preço). As taxas são à parte."><span>Valor das milhas</span><b>≈ ${esc(brl0(v))}</b><small><i class="pass-custo-tipo">${p.volta && milhasTrecho(p.volta) ? 'ida e volta · ' : ''}</i>comprando cada 1.000 milhas por R$ ${esc(String(teto))}${taxa ? '' : ' · taxas à parte'}</small>${taxa}</p>`;
     } catch (e) { return ''; }
   }
 

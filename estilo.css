@@ -3241,3 +3241,4 @@ body:has(.app-aviso.on){padding-bottom:calc(104px + env(safe-area-inset-bottom))
   .rota-bom-progs td{padding:0;border:0!important;white-space:normal}
   .rota-bom-progs td::before{content:attr(data-l);display:block;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ash-dim)}
 }
+.pass-custo-tipo{font-style:normal}
