@@ -1,5 +1,29 @@
 [
  {
+  "id": "2361370250-7885",
+  "data": "2026-12-14T02:23:00Z",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Fort Lauderdale",
+  "destino_iata": "FLL",
+  "companhia": "Avianca",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "50.000 milhas + CAD 123,30 de taxas",
+  "volta": "",
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-07",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
   "id": "seats-smiles-MCZ-BSB-eco",
   "data": "2026-12-14T02:22:39.872773Z",
   "fonte": "seats.aero",
