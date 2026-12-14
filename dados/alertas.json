@@ -1,5 +1,24 @@
 [
  {
+  "id": "3964615418-2299",
+  "data": "2026-12-14T18:45:48Z",
+  "origem": "Punta del Este",
+  "origem_iata": "PDP",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "14.550 pontos + R$ 488,85 taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "2361370250-7964",
   "data": "2026-12-14T18:16:31Z",
   "origem": "Nova York",
@@ -19390,26 +19409,6 @@
    "2027-06",
    "2027-10",
    "2027-11"
-  ]
- },
- {
-  "id": "3761373661-11729",
-  "data": "2026-12-11T18:44:27Z",
-  "origem": "Natal",
-  "origem_iata": "NAT",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "15.400 milhas + Taxas",
-  "volta": "15.400 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
   ]
  },
  {
