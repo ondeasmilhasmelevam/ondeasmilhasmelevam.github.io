@@ -1,5 +1,42 @@
 [
  {
+  "id": "3964615418-2303",
+  "data": "2026-12-14T19:15:50Z",
+  "origem": "Zurique",
+  "origem_iata": "ZRH",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "TAP Air Portugal (conexão em Lisboa LIS)",
+  "cabine": "Econômica",
+  "programa": "TAP Miles&Go",
+  "ida": "38.000 pontos + R$ 613,14 taxas",
+  "volta": "",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3964615418-2302",
+  "data": "2026-12-14T19:15:14Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Zurique",
+  "destino_iata": "ZRH",
+  "companhia": "TAP Air Portugal (conexão em Lisboa LIS)",
+  "cabine": "Econômica",
+  "programa": "TAP Miles&Go",
+  "ida": "38.000 pontos + R$ 278,87 taxas",
+  "volta": "",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
   "id": "3964615418-2301",
   "data": "2026-12-14T19:01:40Z",
   "origem": "Tóquio",
