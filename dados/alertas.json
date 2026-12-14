@@ -10798,46 +10798,6 @@
   ]
  },
  {
-  "id": "azul-PMW-GYN",
-  "data": "2026-12-12T13:01:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "Goiânia",
-  "destino_iata": "GYN",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "28.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "azul-BPS-VCP",
-  "data": "2026-12-12T12:59:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Porto Seguro",
-  "origem_iata": "BPS",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "18.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "2008590742-18069",
   "data": "2026-12-12T12:46:45Z",
   "origem": "São Paulo",
@@ -13392,6 +13352,29 @@
   ]
  },
  {
+  "id": "seats-azul-MCZ-CNF-eco",
+  "data": "2026-12-12T01:43:22.749589Z",
+  "fonte": "seats.aero",
+  "origem": "Maceió",
+  "origem_iata": "MCZ",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "12.000 pontos + taxas",
+  "volta": "12.000 pontos + taxas",
+  "link_nome": "Azul Fidelidade",
+  "so_volta": false,
+  "nivel": "muito bom",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "seats-smiles-SSA-FOR-eco",
   "data": "2026-12-12T01:43:22.749589Z",
   "fonte": "seats.aero",
@@ -13930,29 +13913,6 @@
   "nivel": "muito bom",
   "meses": [
    "2027-02",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "seats-azul-CNF-MCZ-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Maceió",
-  "destino_iata": "MCZ",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "12.000 pontos + taxas",
-  "volta": "12.000 pontos + taxas",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-02",
-   "2027-03",
    "2027-04",
    "2027-05"
   ]
@@ -19659,44 +19619,6 @@
    "2027-09",
    "2027-10",
    "2027-11"
-  ]
- },
- {
-  "id": "3964615418-2152",
-  "data": "2026-12-11T13:00:50Z",
-  "origem": "Amsterdam",
-  "origem_iata": "AMS",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "KLM",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "63.750 pontos + US$ 480,40 taxas",
-  "volta": "",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "3964615418-2151",
-  "data": "2026-12-11T13:00:13Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Amsterdam",
-  "destino_iata": "AMS",
-  "companhia": "KLM",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "63.750 pontos + US$ 12,00 taxas",
-  "volta": "",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2027-02",
-   "2027-03"
   ]
  },
  {
