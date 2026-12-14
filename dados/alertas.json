@@ -1,5 +1,168 @@
 [
  {
+  "id": "2361370250-7929",
+  "data": "2026-12-14T11:14:25Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "593.700 milhas (564.000 no Clube Smiles)",
+  "volta": "593.700 milhas (564.000 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "2008590742-18182",
+  "data": "2026-12-14T11:14:11Z",
+  "origem": "Aracaju",
+  "origem_iata": "AJU",
+  "destino": "Santiago",
+  "destino_iata": "SCL",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "39.900 milhas + Taxas",
+  "volta": "39.900 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2361370250-7928",
+  "data": "2026-12-14T11:11:22Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Dallas",
+  "destino_iata": "DFW",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "288.500 milhas (274.000 no Clube Smiles)",
+  "volta": "",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
+  "id": "2008590742-18181",
+  "data": "2026-12-14T11:10:13Z",
+  "origem": "Aracaju",
+  "origem_iata": "AJU",
+  "destino": "Assunção",
+  "destino_iata": "ASU",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "38.900 milhas + Taxas",
+  "volta": "38.900 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2361370250-7927",
+  "data": "2026-12-14T11:08:58Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "Ethiopian Airlines",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "73.700 milhas (70.000 no Clube Smiles)",
+  "volta": "133.700 milhas (127.000 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-03",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "2008590742-18180",
+  "data": "2026-12-14T11:08:25Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "Air Canada",
+  "cabine": "Econômica",
+  "programa": "GOL Smiles",
+  "ida": "73.700 milhas (70.000 no Clube Smiles)",
+  "volta": "73.700 milhas (70.000 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-03",
+   "2027-04",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11820",
+  "data": "2026-12-14T11:07:05Z",
+  "origem": "Aracaju",
+  "origem_iata": "AJU",
+  "destino": "Fortaleza",
+  "destino_iata": "FOR",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "20.700 milhas + Taxas",
+  "volta": "20.700 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11819",
+  "data": "2026-12-14T11:07:03Z",
+  "origem": "Aracaju",
+  "origem_iata": "AJU",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "17.000 milhas + Taxas",
+  "volta": "17.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "2361370250-7926",
   "data": "2026-12-14T10:59:57Z",
   "origem": "São Paulo",
