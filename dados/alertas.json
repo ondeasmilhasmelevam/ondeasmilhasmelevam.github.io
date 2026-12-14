@@ -1,5 +1,25 @@
 [
  {
+  "id": "3964615418-2274",
+  "data": "2026-12-14T14:30:58Z",
+  "origem": "St. Martin",
+  "origem_iata": "SXM",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "Copa Airlines (conexão em Panamá PTY)",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "63.000 pontos + R$ 478,00 taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
   "id": "seats-azul-CGH-IOS-eco",
   "data": "2026-12-14T14:30:55.947528Z",
   "fonte": "seats.aero",
@@ -14,7 +34,7 @@
   "volta": "",
   "link_nome": "Azul Fidelidade",
   "so_volta": false,
-  "nivel": "muito bom",
+  "nivel": "bom",
   "meses": [
    "2027-02"
   ]
