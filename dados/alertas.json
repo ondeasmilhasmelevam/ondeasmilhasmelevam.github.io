@@ -1,5 +1,82 @@
 [
  {
+  "id": "2361370250-7957",
+  "data": "2026-12-14T17:36:05Z",
+  "origem": "Buenos Aires",
+  "origem_iata": "EZE",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "170.000 milhas + R$ 725,33",
+  "volta": "187.600 milhas + R$ 232,30",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-08"
+  ]
+ },
+ {
+  "id": "2008590742-18259",
+  "data": "2026-12-14T17:33:46Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "American Airlines",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "A partir de 76.800 milhas",
+  "volta": "A partir de 59.800 milhas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3964615418-2291",
+  "data": "2026-12-14T17:33:28Z",
+  "origem": "Caldas Novas",
+  "origem_iata": "CLV",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "LATAM Pass",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "10.062 pontos + BRL 68,31 taxas",
+  "volta": "",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3964615418-2290",
+  "data": "2026-12-14T17:33:27Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Caldas Novas",
+  "destino_iata": "CLV",
+  "companhia": "LATAM Pass",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "6.593 pontos + BRL 35,75 taxas",
+  "volta": "",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "3964615418-2289",
   "data": "2026-12-14T17:30:56Z",
   "origem": "Miami",
