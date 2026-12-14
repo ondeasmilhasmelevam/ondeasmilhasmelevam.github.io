@@ -11428,24 +11428,6 @@
   ]
  },
  {
-  "id": "azul-PMW-SAO",
-  "data": "2026-12-12T20:01:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "São Paulo",
-  "destino_iata": "SAO",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "32.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
   "id": "3964615418-2224",
   "data": "2026-12-12T20:01:06Z",
   "origem": "Madri",
@@ -19005,24 +18987,6 @@
    "2027-02",
    "2027-03",
    "2027-04"
-  ]
- },
- {
-  "id": "2361370250-7809",
-  "data": "2026-12-11T20:02:06Z",
-  "origem": "Vancouver",
-  "origem_iata": "YVR",
-  "destino": "Sydney",
-  "destino_iata": "SYD",
-  "companhia": "Qantas",
-  "cabine": "Executiva",
-  "programa": "AAdvantage",
-  "ida": "80.000 milhas + R$ 398,71",
-  "volta": "",
-  "link_nome": "AAdvantage",
-  "meses": [
-   "2026-12",
-   "2027-01"
   ]
  },
  {
