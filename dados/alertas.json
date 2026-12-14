@@ -1,5 +1,26 @@
 [
  {
+  "id": "1290836068-8380",
+  "data": "2026-12-14T21:47:21Z",
+  "tipo": "promocao",
+  "titulo": "NOVO CLUBE LATAM Pass COM QUATRO PLANOS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "O LATAM Pass lançou um novo Clube de assinatura com quatro planos: Start, Plus, Pro e Max. Os planos oferecem acúmulo de Pontos Qualificáveis a partir do Plus, transferências gratuitas de milhas entre contas e benefícios adicionais conforme tempo de permanência. Clientes atuais devem migrar em até 90 dias para manter o preço da assinatura congelado por 12 meses.",
+  "detalhes": [
+   "acúmulo de Pontos Qualificáveis a partir do plano Plus",
+   "transferências gratuitas de milhas entre contas",
+   "benefícios adicionais conforme tempo de permanência no Clube",
+   "preço da assinatura mantido sem reajustes por 12 meses para quem migra dentro do prazo"
+  ],
+  "parceiros": "LATAM Pass",
+  "validade": "até 90 dias",
+  "links": [
+   "https://latampass.latam.com/pt_br/"
+  ],
+  "ate": ""
+ },
+ {
   "id": "seats-smiles-SLZ-BSB-eco",
   "data": "2026-12-14T21:38:19.368560Z",
   "fonte": "seats.aero",
@@ -11713,97 +11734,6 @@
   "link_nome": "Azul",
   "meses": [
    "2027-06"
-  ]
- },
- {
-  "id": "azul-REC-BSB",
-  "data": "2026-12-12T21:51:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "31.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
-  "id": "azul-CNF-BPS",
-  "data": "2026-12-12T21:50:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Porto Seguro",
-  "destino_iata": "BPS",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "24.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
-  "id": "azul-VCP-FLN",
-  "data": "2026-12-12T21:49:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Florianópolis",
-  "destino_iata": "FLN",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "18.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "azul-VCP-IGU",
-  "data": "2026-12-12T21:49:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Foz do Iguaçu",
-  "destino_iata": "IGU",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "26.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "azul-VCP-BSB",
-  "data": "2026-12-12T21:49:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "28.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-05"
   ]
  },
  {
