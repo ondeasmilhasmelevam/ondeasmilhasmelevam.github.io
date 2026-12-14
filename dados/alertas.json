@@ -1,5 +1,49 @@
 [
  {
+  "id": "3964615418-2283",
+  "data": "2026-12-14T17:01:03Z",
+  "origem": "Joanesburgo",
+  "origem_iata": "JNB",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "South African",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "220.300 pontos + R$ 229,04 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "3964615418-2282",
+  "data": "2026-12-14T17:00:19Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Joanesburgo",
+  "destino_iata": "JNB",
+  "companhia": "South African",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "220.300 pontos + R$ 108,61 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-11"
+  ]
+ },
+ {
   "id": "3761373661-11871",
   "data": "2026-12-14T16:53:32Z",
   "origem": "Foz do Iguaçu",
@@ -11462,24 +11506,6 @@
   ]
  },
  {
-  "id": "azul-PNZ-SAO",
-  "data": "2026-12-12T16:59:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Petrolina",
-  "origem_iata": "PNZ",
-  "destino": "São Paulo",
-  "destino_iata": "SAO",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "20.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
   "id": "3761373661-11768",
   "data": "2026-12-12T16:59:00Z",
   "origem": "Cuiabá",
@@ -11493,25 +11519,6 @@
   "volta": "11.660 milhas + Taxas",
   "link_nome": "LATAM Pass",
   "meses": [
-   "2027-03"
-  ]
- },
- {
-  "id": "azul-THE-BSB",
-  "data": "2026-12-12T16:58:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Teresina",
-  "origem_iata": "THE",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "40.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02",
    "2027-03"
   ]
  },
@@ -19675,61 +19682,6 @@
    "2027-08",
    "2027-10",
    "2027-11"
-  ]
- },
- {
-  "id": "3964615418-2171",
-  "data": "2026-12-11T17:00:44Z",
-  "origem": "Bogotá",
-  "origem_iata": "BOG",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Avianca",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "182.800 pontos + R$ 554,22 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
-  "id": "3964615418-2170",
-  "data": "2026-12-11T17:00:12Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Bogotá",
-  "destino_iata": "BOG",
-  "companhia": "avianca",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "182.800 pontos + R$ 194,62 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
-  "id": "2008590742-17989",
-  "data": "2026-12-11T16:59:57Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "Boston",
-  "destino_iata": "BOS",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "81.000 milhas + Taxas",
-  "volta": "81.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04"
   ]
  },
  {
