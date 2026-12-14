@@ -1,5 +1,22 @@
 [
  {
+  "id": "2008590742-18262",
+  "data": "2026-12-14T20:33:21Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Assunção",
+  "destino_iata": "ASU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "40.000 milhas + Taxas",
+  "volta": "40.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "3761373661-11885",
   "data": "2026-12-14T20:30:42Z",
   "origem": "São Paulo",
