@@ -1,5 +1,26 @@
 [
  {
+  "id": "2361370250-7977",
+  "data": "2026-12-14T22:00:48Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "Emirates",
+  "cabine": "Executiva",
+  "programa": "Azul pelo Mundo",
+  "ida": "172.500 milhas TudoAzul + R$ 63,59",
+  "volta": "",
+  "link_nome": "Azul pelo Mundo",
+  "meses": [
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
   "id": "3761373661-11896",
   "data": "2026-12-14T21:56:50Z",
   "origem": "Curitiba",
@@ -11508,42 +11529,6 @@
   ]
  },
  {
-  "id": "azul-POA-CWB",
-  "data": "2026-12-12T22:04:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "10.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-04"
-  ]
- },
- {
-  "id": "azul-GRU-POA",
-  "data": "2026-12-12T22:01:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "12.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "3964615418-2228",
   "data": "2026-12-12T22:01:03Z",
   "origem": "Amsterdam",
@@ -11562,42 +11547,6 @@
    "2027-03",
    "2027-04",
    "2027-05"
-  ]
- },
- {
-  "id": "azul-VCP-SDU",
-  "data": "2026-12-12T22:00:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "SDU",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "24.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
-  "id": "azul-MGF-CWB",
-  "data": "2026-12-12T22:00:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Maringá",
-  "origem_iata": "MGF",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "22.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02"
   ]
  },
  {
@@ -18903,69 +18852,6 @@
   "ida": "16.000 milhas + Taxas",
   "volta": "16.000 milhas + Taxas",
   "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2361370250-7810",
-  "data": "2026-12-11T22:04:08Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Porto",
-  "destino_iata": "OPO",
-  "companhia": "Azul",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "80.000 milhas + Taxas",
-  "volta": "",
-  "link_nome": "Aeroplan",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3964615418-2186",
-  "data": "2026-12-11T22:02:36Z",
-  "origem": "Porto",
-  "origem_iata": "OPO",
-  "destino": "Recife",
-  "destino_iata": "REC",
-  "companhia": "Azul",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "80.000 pontos + CAD 86.20 taxas",
-  "volta": "",
-  "link_nome": "Aeroplan",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3964615418-2185",
-  "data": "2026-12-11T22:01:13Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Porto",
-  "destino_iata": "OPO",
-  "companhia": "Aeroplan",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "80.000 pontos + CAD 65.40 taxas",
-  "volta": "",
-  "link_nome": "Aeroplan",
   "meses": [
    "2027-02",
    "2027-03",
