@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-14T17:14:27.755601Z",
+ "atualizado": "2026-12-14T17:23:14.178579Z",
  "dias": 30,
- "passagens": 6199,
+ "passagens": 6203,
  "promocoes": 307,
  "destinos": 181,
  "executiva": 1230,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2216,
+  "passagens": 2220,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -499,15 +499,15 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-17975",
-    "origem": "Florianópolis",
-    "origem_iata": "FLN",
+    "id": "3964615418-2286",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
     "destino": "Lima",
     "destino_iata": "LIM",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-12-11T16:15:29Z",
-    "milhas": 38000,
+    "data": "2026-12-14T17:19:54Z",
+    "milhas": 35481,
     "nivel": "bom",
     "regiao": "america-do-sul"
    },
