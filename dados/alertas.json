@@ -1,5 +1,70 @@
 [
  {
+  "id": "3761373661-11891",
+  "data": "2026-12-14T21:05:16Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "14.700 milhas + Taxas",
+  "volta": "14.700 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
+  "id": "2361370250-7975",
+  "data": "2026-12-14T21:04:35Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Zurique",
+  "destino_iata": "ZRH",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "135.000 milhas + R$ 278,87",
+  "volta": "135.000 milhas + R$ 574,31",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11",
+   "2027-12"
+  ]
+ },
+ {
+  "id": "2008590742-18268",
+  "data": "2026-12-14T21:02:20Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Cidade do Panamá",
+  "destino_iata": "PTY",
+  "companhia": "Copa Airlines",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "28.600 milhas + Taxas",
+  "volta": "28.600 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
   "id": "2008590742-18267",
   "data": "2026-12-14T21:00:53Z",
   "origem": "Brasília",
