@@ -1,5 +1,43 @@
 [
  {
+  "id": "2008590742-18261",
+  "data": "2026-12-14T19:58:11Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Cidade do Panamá",
+  "destino_iata": "PTY",
+  "companhia": "COPA Airlines",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "59.600 milhas + Taxas",
+  "volta": "58.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "3761373661-11880",
+  "data": "2026-12-14T19:58:06Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Porto Seguro",
+  "destino_iata": "BPS",
+  "companhia": "LATAM Airlines",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "11.774 milhas + R$ 49,73",
+  "volta": "18.747 milhas + R$ 38,84",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
   "id": "2361370250-7972",
   "data": "2026-12-14T19:50:29Z",
   "origem": "São Paulo",
@@ -10861,8 +10899,7 @@
   "volta": "",
   "link_nome": "Azul",
   "meses": [
-   "2027-02",
-   "2027-04"
+   "2027-02"
   ]
  },
  {
@@ -11445,78 +11482,6 @@
    "2027-07",
    "2027-11",
    "2027-12"
-  ]
- },
- {
-  "id": "azul-FOR-REC",
-  "data": "2026-12-12T19:56:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Recife",
-  "destino_iata": "REC",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "16.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-05"
-  ]
- },
- {
-  "id": "azul-BEL-MAO",
-  "data": "2026-12-12T19:56:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Belém",
-  "origem_iata": "BEL",
-  "destino": "Manaus",
-  "destino_iata": "MAO",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "20.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "azul-BEL-REC",
-  "data": "2026-12-12T19:56:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Belém",
-  "origem_iata": "BEL",
-  "destino": "Recife",
-  "destino_iata": "REC",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "32.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "azul-CWB-VCP",
-  "data": "2026-12-12T19:55:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "18.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-04"
   ]
  },
  {
@@ -19058,49 +19023,6 @@
   "meses": [
    "2026-12",
    "2027-01"
-  ]
- },
- {
-  "id": "3964615418-2178",
-  "data": "2026-12-11T20:00:28Z",
-  "origem": "Vancouver",
-  "origem_iata": "YVR",
-  "destino": "Sydney",
-  "destino_iata": "SYD",
-  "companhia": "Qantas Airways",
-  "cabine": "Executiva",
-  "programa": "AAdvantage",
-  "ida": "80.000 pontos + R$ 398,71 taxas",
-  "volta": "",
-  "link_nome": "AAdvantage",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
-  "id": "2008590742-18012",
-  "data": "2026-12-11T19:59:16Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Nova York",
-  "destino_iata": "JFK",
-  "companhia": "American Airlines",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "64.200 milhas + Taxas",
-  "volta": "68.200 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
   ]
  },
  {
