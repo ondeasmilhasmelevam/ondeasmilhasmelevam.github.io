@@ -4803,8 +4803,7 @@
   "volta": "",
   "link_nome": "Azul",
   "meses": [
-   "2027-04",
-   "2027-05"
+   "2027-04"
   ]
  },
  {
@@ -5558,7 +5557,6 @@
   "volta": "",
   "link_nome": "Azul",
   "meses": [
-   "2027-02",
    "2027-03"
   ]
  },
@@ -9334,43 +9332,6 @@
   "link_nome": "Azul",
   "meses": [
    "2027-02"
-  ]
- },
- {
-  "id": "azul-SSA-BPS",
-  "data": "2026-12-12T03:55:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Porto Seguro",
-  "destino_iata": "BPS",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "28.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-05"
-  ]
- },
- {
-  "id": "azul-BSB-THE",
-  "data": "2026-12-12T03:54:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Teresina",
-  "destino_iata": "THE",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "40.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-04",
-   "2027-05"
   ]
  },
  {
