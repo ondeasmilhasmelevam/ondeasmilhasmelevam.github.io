@@ -1,12 +1,9 @@
 {
  "dia": "2026-12-14",
- "hoje": 0,
+ "hoje": 3,
  "token_renovado": "2026-12-10T21:50:56.367739+00:00",
  "token_vence": "2027-02-08T18:12:12.367739+00:00",
  "postados": [
-  "seats-smiles-MAO-BOG-eco",
-  "2008590742-15267",
-  "seats-azul-VCP-MAD-eco",
   "seats-azul-REC-OPO-eco",
   "2008590742-15329",
   "seats-smiles-GIG-MIA-eco",
@@ -503,9 +500,12 @@
   "2008590742-18115",
   "2008590742-18122",
   "2008590742-18128",
-  "2008590742-18123"
+  "2008590742-18123",
+  "seats-smiles-MAO-MIA-exe",
+  "seats-iberia-GIG-MAD-exe",
+  "seats-smiles-BEL-MIA-exe"
  ],
- "ultimo_em": "2026-12-13T22:35:08.695337+00:00",
+ "ultimo_em": "2026-12-14T11:05:05.817971+00:00",
  "ultimo_tipo": "passagem",
  "lotes_stories": [
   "08:00"
