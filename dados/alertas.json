@@ -213,29 +213,6 @@
   ]
  },
  {
-  "id": "seats-smiles-CNF-BSB-eco",
-  "data": "2026-12-13T23:21:44.209274Z",
-  "fonte": "seats.aero",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "7.800 milhas + taxas",
-  "volta": "8.100 milhas + taxas",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "seats-smiles-CGH-FLN-eco",
   "data": "2026-12-13T23:21:44.209274Z",
   "fonte": "seats.aero",
@@ -7173,6 +7150,30 @@
   "meses": [
    "2027-04",
    "2027-05"
+  ]
+ },
+ {
+  "id": "seats-smiles-BSB-CNF-eco",
+  "data": "2026-12-12T11:23:43.064910Z",
+  "fonte": "seats.aero",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "8.100 milhas + taxas",
+  "volta": "7.800 milhas + taxas",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "espetacular",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-07"
   ]
  },
  {
