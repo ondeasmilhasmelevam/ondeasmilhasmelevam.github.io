@@ -1,5 +1,22 @@
 [
  {
+  "id": "2361370250-7972",
+  "data": "2026-12-14T19:50:29Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Barcelona",
+  "destino_iata": "BCN",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 milhas + USD 29,90 de taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "3761373661-11878",
   "data": "2026-12-14T19:30:05Z",
   "origem": "Belo Horizonte",
@@ -10583,7 +10600,6 @@
   "link_nome": "Azul",
   "meses": [
    "2027-02",
-   "2027-03",
    "2027-04"
   ]
  },
@@ -11504,42 +11520,6 @@
   ]
  },
  {
-  "id": "azul-RIO-POA",
-  "data": "2026-12-12T19:53:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "RIO",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "18.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-06"
-  ]
- },
- {
-  "id": "azul-SDU-CGH",
-  "data": "2026-12-12T19:52:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "SDU",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "20.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
   "id": "3761373661-11775",
   "data": "2026-12-12T19:52:13Z",
   "origem": "Salvador",
@@ -11558,25 +11538,6 @@
    "2027-03",
    "2027-04",
    "2027-05"
-  ]
- },
- {
-  "id": "azul-VCP-GIG",
-  "data": "2026-12-12T19:49:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "16.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-03",
-   "2027-04"
   ]
  },
  {
