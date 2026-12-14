@@ -1,5 +1,63 @@
 [
  {
+  "id": "1290836068-8376",
+  "data": "2026-12-14T18:11:15Z",
+  "tipo": "promocao",
+  "titulo": "CONVERTA CASHBACK DO MÉLIUZ EM PONTOS AZUL FIDELIDADE COM ATÉ 60% DE BÔNUS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Converta cashback do Méliuz em pontos do Azul Fidelidade com até 60% de bônus para assinantes do Clube Azul e 30% para demais clientes.",
+  "detalhes": [
+   "Bônus de até 60% para assinantes do Clube Azul.",
+   "Bônus de 30% para demais clientes.",
+   "Pontos bônus válidos por 6 meses.",
+   "Troca disponível exclusivamente para usuários com conta ativa no Méliuz e cadastro válido no Azul Fidelidade."
+  ],
+  "parceiros": "Méliuz, Azul Fidelidade",
+  "validade": "18/12/2026",
+  "links": [
+   "https://www.voeazul.com.br/br/pt/ofertas/meliuz"
+  ],
+  "ate": "2026-12-18T23:59:59-03:00"
+ },
+ {
+  "id": "3761373661-11877",
+  "data": "2026-12-14T18:06:24Z",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Goiânia",
+  "destino_iata": "GYN",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "10.300 milhas + R$ 64,25 de taxas",
+  "volta": "10.300 milhas + R$ 50,42 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
+  "id": "1290836068-8375",
+  "data": "2026-12-14T18:05:20Z",
+  "tipo": "promocao",
+  "titulo": "SACO ORGANIZADOR A VÁCUO 40X60 PARA VIAGEM MALA E GUARDA-ROUPA",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Saco organizador a vácuo 40x60 por R$ 22,78 na Shopee",
+  "detalhes": [
+   "Milheiro de R$ 28,64",
+   "Parcelamento em 12x",
+   "Preço: R$ 22,78"
+  ],
+  "parceiros": "Shopee",
+  "validade": "Até durar o estoque",
+  "links": [
+   "https://shopee.com.br/opaanlp/1197100667/58203715365?mmp_pid=an_18387661078&utm_medium=affiliates&utm_source=an_18387661078"
+  ],
+  "ate": ""
+ },
+ {
   "id": "2361370250-7963",
   "data": "2026-12-14T18:03:17Z",
   "origem": "Campinas",
