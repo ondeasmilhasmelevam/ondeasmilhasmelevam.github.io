@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-14T17:56:49.356124Z",
+ "atualizado": "2026-12-14T18:04:35.309344Z",
  "dias": 30,
- "passagens": 6218,
+ "passagens": 6221,
  "promocoes": 307,
  "destinos": 181,
- "executiva": 1238,
+ "executiva": 1241,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2232,
+  "passagens": 2228,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -330,14 +330,14 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-17494",
+    "id": "2008590742-17727",
     "origem": "Manaus",
     "origem_iata": "MAO",
     "destino": "Bogotá",
     "destino_iata": "BOG",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-12-07T18:01:52Z",
+    "data": "2026-12-09T17:21:45Z",
     "milhas": 18400,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
@@ -1188,17 +1188,17 @@
     "regiao": "outros"
    },
    {
-    "id": "3964615418-2268",
-    "origem": "Paris",
-    "origem_iata": "CDG",
-    "destino": "Abu Dhabi",
-    "destino_iata": "AUH",
-    "cabine": "Primeira",
-    "programa": "AAdvantage",
-    "data": "2026-12-14T13:45:19Z",
-    "milhas": 62500,
+    "id": "3964615418-2294",
+    "origem": "Nova York",
+    "origem_iata": "JFK",
+    "destino": "Zurique",
+    "destino_iata": "ZRH",
+    "cabine": "Executiva",
+    "programa": "Aeroplan",
+    "data": "2026-12-14T18:00:29Z",
+    "milhas": 60000,
     "nivel": "",
-    "regiao": "outros"
+    "regiao": "europa"
    }
   ]
  }
