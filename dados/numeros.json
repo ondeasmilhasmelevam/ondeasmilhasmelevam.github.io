@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-14T11:14:31.988469Z",
+ "atualizado": "2026-12-14T11:22:01.539744Z",
  "dias": 30,
- "passagens": 6073,
+ "passagens": 6085,
  "promocoes": 302,
  "destinos": 180,
- "executiva": 1211,
+ "executiva": 1215,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2147,
+  "passagens": 2152,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -616,19 +616,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11220",
-    "origem": "Vitória",
-    "origem_iata": "VIX",
-    "destino": "Rio de Janeiro",
-    "destino_iata": "GIG",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-07T11:17:59Z",
-    "milhas": 4300,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11595",
     "origem": "São Paulo",
     "origem_iata": "CGH",
@@ -746,14 +733,14 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11218",
-    "origem": "Porto Alegre",
-    "origem_iata": "POA",
+    "id": "3761373661-11275",
+    "origem": "Brasília",
+    "origem_iata": "BSB",
     "destino": "São Paulo",
     "destino_iata": "GRU",
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
-    "data": "2026-12-07T11:14:54Z",
+    "data": "2026-12-07T14:04:13Z",
     "milhas": 6000,
     "nivel": "",
     "regiao": "brasil"
@@ -846,6 +833,19 @@
     "programa": "LATAM Pass",
     "data": "2026-12-11T11:39:59Z",
     "milhas": 6500,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11313",
+    "origem": "Curitiba",
+    "origem_iata": "CWB",
+    "destino": "Rio de Janeiro",
+    "destino_iata": "GIG",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-08T11:23:58Z",
+    "milhas": 6600,
     "nivel": "",
     "regiao": "brasil"
    },
