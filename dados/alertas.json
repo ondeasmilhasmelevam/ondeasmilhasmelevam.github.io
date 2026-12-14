@@ -1,5 +1,27 @@
 [
  {
+  "id": "1290836068-8373",
+  "data": "2026-12-14T16:20:10Z",
+  "tipo": "promocao",
+  "titulo": "LATAM Pass: PASSAGENS PARA CABO FRIO POR 5.221 MILHAS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "LATAM Pass oferece voos para Cabo Frio por 5.221 milhas por trecho. Saídas do Aeroporto de Guarulhos, em São Paulo. Viagens disponíveis entre março e junho de 2027.",
+  "detalhes": [
+   "5.221 milhas por trecho + taxas",
+   "saídas do Aeroporto de Guarulhos (GRU)",
+   "viagens disponíveis entre março e junho de 2027",
+   "São Paulo (GRU) x Cabo Frio (CFR) a partir de 5.221 milhas o trecho",
+   "Períodos de viagem: entre março e junho de 2027"
+  ],
+  "parceiros": "LATAM Pass",
+  "validade": "",
+  "links": [
+   "https://latampass.latam.com"
+  ],
+  "ate": ""
+ },
+ {
   "id": "seats-smiles-VVI-GRU-eco",
   "data": "2026-12-14T16:17:03.866672Z",
   "fonte": "seats.aero",
@@ -19968,26 +19990,6 @@
   "link_nome": "Azul Fidelidade",
   "meses": [
    "2027-01"
-  ]
- },
- {
-  "id": "2008590742-17976",
-  "data": "2026-12-11T16:20:03Z",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "Barcelona",
-  "destino_iata": "BCN",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "69.000 milhas + Taxas",
-  "volta": "69.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
   ]
  },
  {
