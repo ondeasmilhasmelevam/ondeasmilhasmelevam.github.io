@@ -1,5 +1,23 @@
 [
  {
+  "id": "2008590742-18205",
+  "data": "2026-12-14T12:58:37Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Orlando",
+  "destino_iata": "MCO",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "63.536 milhas",
+  "volta": "63.536 milhas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "2008590742-18204",
   "data": "2026-12-14T12:49:01Z",
   "origem": "Florianópolis",
@@ -9703,9 +9721,7 @@
   "volta": "",
   "link_nome": "Azul",
   "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05"
+   "2027-04"
   ]
  },
  {
@@ -10819,43 +10835,6 @@
   "link_nome": "Azul",
   "meses": [
    "2027-02"
-  ]
- },
- {
-  "id": "azul-BEL-CNF",
-  "data": "2026-12-12T12:56:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Belém",
-  "origem_iata": "BEL",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "40.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-06"
-  ]
- },
- {
-  "id": "azul-CWB-POA",
-  "data": "2026-12-12T12:55:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "10.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02",
-   "2027-03"
   ]
  },
  {
@@ -19718,70 +19697,6 @@
   "meses": [
    "2027-02",
    "2027-03"
-  ]
- },
- {
-  "id": "3761373661-11689",
-  "data": "2026-12-11T12:58:40Z",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "12.200 milhas + Taxas",
-  "volta": "12.200 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17947",
-  "data": "2026-12-11T12:55:44Z",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "44.800 milhas + Taxas",
-  "volta": "44.800 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "2008590742-17946",
-  "data": "2026-12-11T12:52:43Z",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Lima",
-  "destino_iata": "LIM",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "47.800 milhas + Taxas",
-  "volta": "47.800 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-09",
-   "2027-10",
-   "2027-11"
   ]
  },
  {
