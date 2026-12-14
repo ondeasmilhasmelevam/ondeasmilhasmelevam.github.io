@@ -1,0 +1,65 @@
+/* Prévia do visual novo (só em previa-site.html; não vai para o site).
+   Claro e limpo, uma fonte só, dourado da marca nos botões. */
+:root[data-visual="novo"]{
+  --display:"Manrope","Segoe UI",system-ui,sans-serif;
+}
+:root[data-visual="novo"][data-theme="light"]{
+  --ink:#F6F7F9; --ink-2:#FFFFFF; --ink-3:#F1F3F6; --line:#E4E7EC;
+  --rice:#0F172A; --ash:#475569; --ash-dim:#8A94A6;
+  --ouro:#9A6B12; --ouro-lt:#E2B458; --ouro-dk:#7E5A12;
+  --verde:#15803D; --alerta:#C2410C; --barra:#FFFFFF; --sobre-ouro:#1A1300;
+}
+:root[data-visual="novo"]:not([data-theme="light"]){
+  --ink:#0E1116; --ink-2:#161A21; --ink-3:#1D222B; --line:#2A303B;
+  --rice:#E8EAEE; --ash:#A4ACB9; --ash-dim:#727B8A; --barra:#0E1116;
+}
+
+/* Sem maiúsculas espaçadas, sem brilho, sem degradê */
+:root[data-visual="novo"] *{text-transform:none!important;letter-spacing:normal!important;text-shadow:none!important}
+:root[data-visual="novo"] *:not(input):not(select):not(textarea){box-shadow:none!important}
+:root[data-visual="novo"] h1,:root[data-visual="novo"] h2{letter-spacing:-.02em!important;font-weight:700!important}
+:root[data-visual="novo"] h3{letter-spacing:-.01em!important}
+:root[data-visual="novo"] .bar-mark b,:root[data-visual="novo"] .foot-name,
+:root[data-visual="novo"] [style*="background-clip"],:root[data-visual="novo"] .hero h1 span{
+  background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;
+  color:var(--rice)!important;-webkit-text-fill-color:currentColor!important}
+:root[data-visual="novo"] h1 *{background:none!important;-webkit-text-fill-color:currentColor!important;color:inherit!important}
+:root[data-visual="novo"] .eyebrow,:root[data-visual="novo"] .kana{display:none!important}
+:root[data-visual="novo"] .bar{backdrop-filter:none!important;background:var(--barra)!important}
+:root[data-visual="novo"] .bar-mark img,:root[data-visual="novo"] .menu-marca img{box-shadow:none!important}
+
+/* Fundo do topo sem foto escura e sem véu */
+:root[data-visual="novo"] .hero,:root[data-visual="novo"] .hero::before,:root[data-visual="novo"] .hero::after{background-image:none!important}
+:root[data-visual="novo"] body{background:var(--ink)!important}
+
+/* Botões: dourado da marca, chapado */
+:root[data-visual="novo"] .cta-a{background:#E2B458!important;color:#1A1300!important;border:0}
+:root[data-visual="novo"] .cta-a:hover{background:#D4A443!important;transform:none!important}
+:root[data-visual="novo"] .cta-b{background:var(--ink-2)!important;border:1px solid var(--line)!important;color:var(--rice)!important}
+:root[data-visual="novo"] .cta-b:hover{transform:none!important;border-color:#D4A443!important;color:var(--rice)!important}
+:root[data-visual="novo"] .cta{border-radius:8px!important}
+:root[data-visual="novo"] .tabs a[aria-current="true"]{background:#E2B458!important;color:#1A1300!important}
+
+/* Cartões: borda fina, sem moldura dentro de moldura */
+:root[data-visual="novo"] .pass-bilhete{border:1px solid var(--line)!important;border-radius:12px!important;background:var(--ink-2)!important}
+:root[data-visual="novo"] .pass-faixa{background:transparent!important;color:var(--ash)!important;border-bottom:1px solid var(--line)}
+:root[data-visual="novo"] .pass-faixa a,:root[data-visual="novo"] .pass-faixa span{color:inherit!important;background:none!important}
+:root[data-visual="novo"] .pass-bilhete.nv-esp .pass-faixa a,:root[data-visual="novo"] .pass-bilhete.nv-top .pass-faixa a{color:var(--verde)!important;font-weight:700}
+:root[data-visual="novo"] .pass-rota b{font-family:var(--body)!important}
+:root[data-visual="novo"] .pass-escopo{border:0!important;padding:0!important}
+:root[data-visual="novo"] .pass-foto svg{display:none}
+:root[data-visual="novo"] .hero::before,:root[data-visual="novo"] .hero::after,:root[data-visual="novo"] .vencedor::after{display:none!important}
+:root[data-visual="novo"] .aba-banner{background:var(--ink-2)!important;border:1px solid var(--line)!important;min-height:0!important}
+:root[data-visual="novo"] .aba-banner::before,:root[data-visual="novo"] .aba-banner::after{display:none!important}
+:root[data-visual="novo"] .aba-banner *{color:var(--rice)!important}
+:root[data-visual="novo"] .vit-selo{background:transparent!important;color:var(--verde)!important;border-bottom:1px solid var(--line)}
+:root[data-visual="novo"] .vit-cartao{border:1px solid var(--line)!important;background:var(--ink-2)!important}
+:root[data-visual="novo"] body{background-image:none!important}
+:root[data-visual="novo"] body::before,:root[data-visual="novo"] body::after{display:none!important}
+:root[data-visual="novo"] .tabs{background-image:none!important;background-color:var(--ink-2)!important;border-right:1px solid var(--line)}
+:root[data-visual="novo"] .tabs a{color:var(--ash)!important}
+:root[data-visual="novo"] .tabs .menu-topo{border-bottom-color:var(--line)!important}
+:root[data-visual="novo"] .tabs a[aria-current="true"]{color:#1A1300!important}
+:root[data-visual="novo"] .menu-grupo-btn{color:var(--ash-dim)!important}
+:root[data-visual="novo"] .menu-grupo-btn::before{display:none}
+:root[data-visual="novo"] .menu-marca b,:root[data-visual="novo"] .menu-marca b+b{font-family:var(--body)!important;color:var(--rice)!important}
