@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-14T13:14:10.127655Z",
+ "atualizado": "2026-12-14T13:21:27.554950Z",
  "dias": 30,
- "passagens": 6131,
+ "passagens": 6133,
  "promocoes": 302,
  "destinos": 180,
  "executiva": 1221,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2156,
+  "passagens": 2158,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -317,15 +317,15 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-17829",
-    "origem": "Florianópolis",
-    "origem_iata": "FLN",
+    "id": "3964615418-2266",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
     "destino": "Buenos Aires",
     "destino_iata": "EZE",
     "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-10T10:50:24Z",
-    "milhas": 17770,
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-14T13:15:20Z",
+    "milhas": 16500,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
    },
