@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-14T00:12:08.291723Z",
+ "atualizado": "2026-12-14T00:19:06.194668Z",
  "dias": 30,
- "passagens": 6032,
+ "passagens": 6042,
  "promocoes": 302,
  "destinos": 181,
- "executiva": 1197,
+ "executiva": 1198,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2050,
+  "passagens": 2058,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -460,6 +460,19 @@
     "regiao": "europa"
    },
    {
+    "id": "seats-qatar-BSB-LIM-eco",
+    "origem": "Brasília",
+    "origem_iata": "BSB",
+    "destino": "Lima",
+    "destino_iata": "LIM",
+    "cabine": "Econômica",
+    "programa": "Qatar Privilege Club",
+    "data": "2026-12-07T02:56:19.092735Z",
+    "milhas": 11000,
+    "nivel": "bom",
+    "regiao": "america-do-sul"
+   },
+   {
     "id": "latam-CWB-SCL-2027-05-15",
     "origem": "Curitiba",
     "origem_iata": "CWB",
@@ -482,19 +495,6 @@
     "programa": "Smiles",
     "data": "2026-12-12T01:34:38.199145Z",
     "milhas": 36500,
-    "nivel": "bom",
-    "regiao": "america-do-sul"
-   },
-   {
-    "id": "2008590742-17975",
-    "origem": "Florianópolis",
-    "origem_iata": "FLN",
-    "destino": "Lima",
-    "destino_iata": "LIM",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-11T16:15:29Z",
-    "milhas": 38000,
     "nivel": "bom",
     "regiao": "america-do-sul"
    },
@@ -549,6 +549,19 @@
     "milhas": 97500,
     "nivel": "bom",
     "regiao": "america-do-norte"
+   },
+   {
+    "id": "seats-azul-VCP-OPO-eco",
+    "origem": "Campinas",
+    "origem_iata": "VCP",
+    "destino": "Porto",
+    "destino_iata": "OPO",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-08T01:58:08.838985Z",
+    "milhas": 150000,
+    "nivel": "bom",
+    "regiao": "europa"
    },
    {
     "id": "2008590742-17741",
@@ -926,19 +939,6 @@
     "milhas": 7000,
     "nivel": "",
     "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-11283",
-    "origem": "Belém",
-    "origem_iata": "BEL",
-    "destino": "Marabá",
-    "destino_iata": "MAB",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-07T16:06:08Z",
-    "milhas": 8000,
-    "nivel": "",
-    "regiao": "outros"
    },
    {
     "id": "2361370250-7752",

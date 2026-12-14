@@ -1,5 +1,51 @@
 [
  {
+  "id": "robo-SCL-LHR-british-business",
+  "data": "2026-12-14T00:12:37.200469Z",
+  "fonte": "robo-alertas",
+  "origem": "Santiago",
+  "origem_iata": "SCL",
+  "destino": "Londres",
+  "destino_iata": "LHR",
+  "companhia": "British Airways",
+  "cabine": "Executiva",
+  "programa": "Executive Club",
+  "ida": "77.000 Avios + taxas",
+  "volta": "77.000 Avios + taxas",
+  "link_nome": "Executive Club",
+  "meses": [
+   "2026-12",
+   "2027-04",
+   "2027-05",
+   "2027-09",
+   "2027-10",
+   "2027-11",
+   "2027-12"
+  ]
+ },
+ {
+  "id": "robo-SCL-LHR-british-premium",
+  "data": "2026-12-14T00:12:37.200469Z",
+  "fonte": "robo-alertas",
+  "origem": "Santiago",
+  "origem_iata": "SCL",
+  "destino": "Londres",
+  "destino_iata": "LHR",
+  "companhia": "British Airways",
+  "cabine": "Premium Economy",
+  "programa": "Executive Club",
+  "ida": "60.500 Avios + taxas",
+  "volta": "",
+  "link_nome": "Executive Club",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-11",
+   "2027-12"
+  ]
+ },
+ {
   "id": "3761373661-11813",
   "data": "2026-12-13T23:42:06Z",
   "origem": "Campinas",
@@ -370,7 +416,7 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "9.900 milhas + taxas",
-  "volta": "9.500 milhas + taxas",
+  "volta": "9.700 milhas + taxas",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
@@ -2360,7 +2406,6 @@
   "volta": "36.750 Avios + taxas",
   "link_nome": "Executive Club",
   "meses": [
-   "2026-12",
    "2027-01",
    "2027-02",
    "2027-03",
@@ -6528,7 +6573,7 @@
   "cabine": "Executiva",
   "programa": "Smiles",
   "ida": "254.000 milhas + taxas",
-  "volta": "225.000 milhas + taxas",
+  "volta": "234.000 milhas + taxas",
   "link_nome": "Smiles",
   "meses": [
    "2026-12",
@@ -11243,7 +11288,7 @@
   "companhia": "Smiles",
   "cabine": "Econômica",
   "programa": "Smiles",
-  "ida": "48.700 milhas + taxas",
+  "ida": "50.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "so_volta": true,
@@ -11251,8 +11296,7 @@
   "meses": [
    "2027-03",
    "2027-04",
-   "2027-05",
-   "2027-06"
+   "2027-05"
   ]
  },
  {
