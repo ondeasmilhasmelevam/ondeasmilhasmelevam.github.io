@@ -10265,27 +10265,6 @@
   ]
  },
  {
-  "id": "seats-smiles-LDB-CGH-eco",
-  "data": "2026-12-13T14:18:00.880032Z",
-  "fonte": "seats.aero",
-  "origem": "Londrina",
-  "origem_iata": "LDB",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "8.200 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "seats-smiles-CWB-GIG-eco",
   "data": "2026-12-13T14:18:00.880032Z",
   "fonte": "seats.aero",
@@ -10301,6 +10280,27 @@
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "muito bom",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "seats-smiles-LDB-CGH-eco",
+  "data": "2026-12-13T14:18:00.880032Z",
+  "fonte": "seats.aero",
+  "origem": "Londrina",
+  "origem_iata": "LDB",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "8.200 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
   "meses": [
    "2027-02",
    "2027-03"
