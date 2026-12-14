@@ -1,5 +1,22 @@
 [
  {
+  "id": "3761373661-11878",
+  "data": "2026-12-14T19:30:05Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "7.600 milhas + R$ 35,15 de taxas",
+  "volta": "8.700 milhas + R$ 64,25 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
   "id": "3964615418-2303",
   "data": "2026-12-14T19:15:50Z",
   "origem": "Zurique",
@@ -1910,7 +1927,7 @@
   "parceiros": "Iberia Plus",
   "validade": "",
   "links": [
-   "https://www.iberia.com"
+   "https://link.dia23.com.br/r/eUY9BXM"
   ],
   "ate": ""
  },
