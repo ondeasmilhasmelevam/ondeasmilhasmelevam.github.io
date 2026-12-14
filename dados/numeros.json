@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-14T18:56:17.549386Z",
+ "atualizado": "2026-12-14T19:03:19.657206Z",
  "dias": 30,
- "passagens": 6225,
+ "passagens": 6227,
  "promocoes": 309,
  "destinos": 181,
- "executiva": 1242,
+ "executiva": 1244,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2210,
+  "passagens": 2212,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -1123,6 +1123,32 @@
     "regiao": "outros"
    },
    {
+    "id": "3964615418-2301",
+    "origem": "Tóquio",
+    "origem_iata": "HND",
+    "destino": "Bangkok",
+    "destino_iata": "BKK",
+    "cabine": "Primeira",
+    "programa": "AAdvantage",
+    "data": "2026-12-14T19:01:40Z",
+    "milhas": 40000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
+    "id": "3964615418-2300",
+    "origem": "Bangkok",
+    "origem_iata": "BKK",
+    "destino": "Tóquio",
+    "destino_iata": "HND",
+    "cabine": "Primeira",
+    "programa": "AAdvantage",
+    "data": "2026-12-14T19:00:42Z",
+    "milhas": 40000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
     "id": "3964615418-2167",
     "origem": "Madri",
     "origem_iata": "MAD",
@@ -1173,32 +1199,6 @@
     "milhas": 50000,
     "nivel": "",
     "regiao": "outros"
-   },
-   {
-    "id": "3964615418-2174",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Cairo",
-    "destino_iata": "CAI",
-    "cabine": "Executiva",
-    "programa": "Finnair Plus",
-    "data": "2026-12-11T19:00:33Z",
-    "milhas": 50500,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
-    "id": "3964615418-2294",
-    "origem": "Nova York",
-    "origem_iata": "JFK",
-    "destino": "Zurique",
-    "destino_iata": "ZRH",
-    "cabine": "Executiva",
-    "programa": "Aeroplan",
-    "data": "2026-12-14T18:00:29Z",
-    "milhas": 60000,
-    "nivel": "",
-    "regiao": "europa"
    }
   ]
  }
