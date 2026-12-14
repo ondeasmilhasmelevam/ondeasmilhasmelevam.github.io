@@ -1,5 +1,170 @@
 [
  {
+  "id": "seats-azul-FOR-BEL-eco",
+  "data": "2026-12-14T20:16:27.584046Z",
+  "fonte": "seats.aero",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Belém",
+  "destino_iata": "BEL",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "12.000 pontos + taxas",
+  "volta": "10.000 pontos + taxas",
+  "link_nome": "Azul Fidelidade",
+  "so_volta": false,
+  "nivel": "muito bom",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-04",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2361370250-7974",
+  "data": "2026-12-14T20:14:57Z",
+  "origem": "Dallas",
+  "origem_iata": "DFW",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "221.900 milhas + R$ 230",
+  "volta": "221.900 milhas + R$ 230",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
+  "id": "2361370250-7973",
+  "data": "2026-12-14T20:14:30Z",
+  "origem": "Joanesburgo",
+  "origem_iata": "JNB",
+  "destino": "Perth",
+  "destino_iata": "PER",
+  "companhia": "South African Airways",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "115.000 milhas + R$ 2044,86",
+  "volta": "115.000 milhas + R$ 2056,80",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-06",
+   "2027-07"
+  ]
+ },
+ {
+  "id": "3761373661-11884",
+  "data": "2026-12-14T20:12:55Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "12.866 milhas + R$ 63,34 Taxas",
+  "volta": "14.756 milhas + R$ 64,25 Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11883",
+  "data": "2026-12-14T20:12:49Z",
+  "origem": "Petrolina",
+  "origem_iata": "PNZ",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "6.668 milhas + R$ 49,73 Taxas",
+  "volta": "6.668 milhas + R$ 63,34 Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11882",
+  "data": "2026-12-14T20:12:47Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Petrolina",
+  "destino_iata": "PNZ",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "13.900 milhas + R$ 105,35 Taxas",
+  "volta": "16.100 milhas + R$ 105,35 Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11881",
+  "data": "2026-12-14T20:12:40Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Pato Branco",
+  "destino_iata": "PTO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "16.000 milhas + R$ 118,53 Taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
+  "id": "1290836068-8378",
+  "data": "2026-12-14T20:12:22Z",
+  "tipo": "promocao",
+  "titulo": "PASSAGENS NACIONAIS SMILES A PARTIR DE 6.700 MILHAS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Emissões nacionais com Smiles a partir de 6.700 milhas + taxas. Destinos listados com datas de reserva. Valores por trecho e por passageiro.",
+  "detalhes": [
+   "valor por trecho",
+   "por passageiro",
+   "taxas adicionais",
+   "valores menores disponíveis em cada mês",
+   "valores podem mudar",
+   "São Paulo (CGH) x Navegantes (NVT) a partir de 6.700 milhas o trecho",
+   "Macapá (MCP) x Belém (BEL) a partir de 6.800 milhas o trecho",
+   "Florianópolis (FLN) x Porto Alegre (POA) a partir de 7.300 milhas o trecho"
+  ],
+  "parceiros": "Smiles",
+  "validade": "",
+  "links": [
+   "https://www.smiles.com.br/"
+  ],
+  "ate": ""
+ },
+ {
   "id": "2008590742-18261",
   "data": "2026-12-14T19:58:11Z",
   "origem": "Porto Alegre",
@@ -2445,7 +2610,7 @@
   "cabine": "Econômica",
   "programa": "Azul Fidelidade",
   "ida": "7.000 pontos + taxas",
-  "volta": "7.000 pontos + taxas",
+  "volta": "",
   "link_nome": "Azul Fidelidade",
   "so_volta": false,
   "nivel": "muito bom",
@@ -10161,16 +10326,12 @@
   "cabine": "Econômica",
   "programa": "Azul Fidelidade",
   "ida": "10.000 pontos + taxas",
-  "volta": "12.000 pontos + taxas",
+  "volta": "",
   "link_nome": "Azul Fidelidade",
   "so_volta": false,
   "nivel": "muito bom",
   "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
+   "2027-02"
   ]
  },
  {
@@ -11278,15 +11439,14 @@
   "companhia": "Smiles",
   "cabine": "Econômica",
   "programa": "Smiles",
-  "ida": "6.100 milhas + taxas",
-  "volta": "6.100 milhas + taxas",
+  "ida": "7.700 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
-  "nivel": "espetacular",
+  "nivel": "muito bom",
   "meses": [
    "2026-12",
    "2027-01",
-   "2027-03",
    "2027-05"
   ]
  },
@@ -15465,26 +15625,6 @@
   ]
  },
  {
-  "id": "seats-azul-IOS-SSA-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Ilhéus",
-  "origem_iata": "IOS",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "7.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "espetacular",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-azul-CNF-VCP-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -16514,7 +16654,6 @@
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2027-02",
    "2027-03"
   ]
  },
@@ -18949,44 +19088,6 @@
   "link_nome": "LATAM Pass",
   "meses": [
    "2027-03"
-  ]
- },
- {
-  "id": "3964615418-2180",
-  "data": "2026-12-11T20:16:18Z",
-  "origem": "Punta Cana",
-  "origem_iata": "PUJ",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "Copa Airlines (conexão em Panamá PTY)",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "71.500 pontos + R$ 433,89 taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "3964615418-2179",
-  "data": "2026-12-11T20:15:32Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Punta Cana",
-  "destino_iata": "PUJ",
-  "companhia": "Copa Airlines (conexão em Panamá PTY)",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "75.500 pontos + R$ 352,16 taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04"
   ]
  },
  {

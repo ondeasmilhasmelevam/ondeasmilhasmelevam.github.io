@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-14T20:08:31.428220Z",
+ "atualizado": "2026-12-14T20:16:21.429670Z",
  "dias": 30,
- "passagens": 6231,
- "promocoes": 309,
+ "passagens": 6236,
+ "promocoes": 310,
  "destinos": 181,
- "executiva": 1245,
+ "executiva": 1247,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2215,
+  "passagens": 2221,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -889,6 +889,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "3761373661-11883",
+    "origem": "Petrolina",
+    "origem_iata": "PNZ",
+    "destino": "Recife",
+    "destino_iata": "REC",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-14T20:12:49Z",
+    "milhas": 6668,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-11624",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -926,19 +939,6 @@
     "milhas": 7000,
     "nivel": "",
     "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-11555",
-    "origem": "São Paulo",
-    "origem_iata": "SAO",
-    "destino": "Campo Grande",
-    "destino_iata": "CGR",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-09T21:16:10Z",
-    "milhas": 7000,
-    "nivel": "",
-    "regiao": "outros"
    },
    {
     "id": "2361370250-7752",
