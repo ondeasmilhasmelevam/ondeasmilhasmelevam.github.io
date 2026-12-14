@@ -11401,42 +11401,6 @@
   ]
  },
  {
-  "id": "azul-GRU-SDU",
-  "data": "2026-12-12T22:31:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "SDU",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "29.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-04"
-  ]
- },
- {
-  "id": "azul-RIO-CWB",
-  "data": "2026-12-12T22:27:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "RIO",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "14.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "3964615418-2230",
   "data": "2026-12-12T22:11:00Z",
   "origem": "São Paulo",
@@ -18670,23 +18634,6 @@
   "ida": "255.500 pontos",
   "volta": "",
   "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "3964615418-2190",
-  "data": "2026-12-11T22:25:12Z",
-  "origem": "Toronto",
-  "origem_iata": "YYZ",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "Air Canada",
-  "cabine": "Executiva",
-  "programa": "Azul",
-  "ida": "209.500 pontos + R$ 317,27 taxas",
-  "volta": "",
-  "link_nome": "Azul",
   "meses": [
    "2026-12"
   ]
