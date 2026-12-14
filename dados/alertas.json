@@ -1,5 +1,350 @@
 [
  {
+  "id": "2008590742-18243",
+  "data": "2026-12-14T15:11:17Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "GOL Linhas Aéreas",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "24.500 milhas + R$ 507,89 Taxas",
+  "volta": "36.500 milhas + R$ 507,89 Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "3761373661-11860",
+  "data": "2026-12-14T15:11:14Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Florianópolis",
+  "destino_iata": "FLN",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "16.000 milhas + R$ 92,74 Taxas",
+  "volta": "6.600 milhas + R$ 92,74 Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2008590742-18242",
+  "data": "2026-12-14T15:11:12Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "GOL Linhas Aéreas",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "31.500 milhas + R$ 552,47 Taxas",
+  "volta": "35.500 milhas + R$ 552,47 Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "2361370250-7954",
+  "data": "2026-12-14T15:10:57Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Bogotá",
+  "destino_iata": "BOG",
+  "companhia": "Avianca",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "69.500 milhas + R$ 516,61 Taxas",
+  "volta": "69.500 milhas + R$ 516,61 Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2008590742-18241",
+  "data": "2026-12-14T15:10:53Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Cartagena",
+  "destino_iata": "CTG",
+  "companhia": "COPA Airlines",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "40.600 milhas + R$ 824,76 Taxas",
+  "volta": "30.600 milhas + R$ 824,76 Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-09"
+  ]
+ },
+ {
+  "id": "2008590742-18240",
+  "data": "2026-12-14T15:10:49Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "San Andrés",
+  "destino_iata": "ADZ",
+  "companhia": "COPA Airlines",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "40.700 milhas + R$ 548,16 Taxas",
+  "volta": "40.700 milhas + R$ 548,16 Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-09"
+  ]
+ },
+ {
+  "id": "2008590742-18239",
+  "data": "2026-12-14T15:10:44Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Fort Lauderdale",
+  "destino_iata": "FLL",
+  "companhia": "Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "43.800 milhas + R$ 990,21 Taxas",
+  "volta": "45.800 milhas + R$ 990,21 Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "2361370250-7953",
+  "data": "2026-12-14T15:10:34Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Fort Lauderdale",
+  "destino_iata": "FLL",
+  "companhia": "Avianca",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "166.700 milhas + R$ 571,05 Taxas",
+  "volta": "166.700 milhas + R$ 571,05 Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "2008590742-18238",
+  "data": "2026-12-14T15:10:30Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Curaçao",
+  "destino_iata": "CUR",
+  "companhia": "COPA Airlines",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "48.700 milhas + R$ 429,56 Taxas",
+  "volta": "48.700 milhas + R$ 429,56 Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-06",
+   "2027-07"
+  ]
+ },
+ {
+  "id": "2361370250-7952",
+  "data": "2026-12-14T15:10:25Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Curaçao",
+  "destino_iata": "CUR",
+  "companhia": "COPA Airlines",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "101.900 milhas + R$ 429,56 Taxas",
+  "volta": "101.900 milhas + R$ 429,56 Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-06",
+   "2027-07"
+  ]
+ },
+ {
+  "id": "2008590742-18237",
+  "data": "2026-12-14T15:10:01Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Mendoza",
+  "destino_iata": "MDZ",
+  "companhia": "LATAM Airlines Brasil",
+  "cabine": "Econômica",
+  "programa": "LATAM",
+  "ida": "33.487 milhas + R$ 68,61 Taxas",
+  "volta": "33.488 milhas + R$ 444,30 Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11859",
+  "data": "2026-12-14T15:09:56Z",
+  "origem": "Imperatriz",
+  "origem_iata": "IMP",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "LATAM Airlines Brasil",
+  "cabine": "Econômica",
+  "programa": "LATAM",
+  "ida": "12.276 milhas + R$ 49,73 Taxas",
+  "volta": "12.337 milhas + R$ 35,75 Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2008590742-18236",
+  "data": "2026-12-14T15:09:48Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Mendoza",
+  "destino_iata": "MDZ",
+  "companhia": "LATAM Airlines Brasil",
+  "cabine": "Econômica",
+  "programa": "LATAM",
+  "ida": "38.869 milhas + R$ 119,03 Taxas",
+  "volta": "38.869 milhas + R$ 480,05 Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-18235",
+  "data": "2026-12-14T15:09:38Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Mendoza",
+  "destino_iata": "MDZ",
+  "companhia": "LATAM Airlines Brasil",
+  "cabine": "Econômica",
+  "programa": "LATAM",
+  "ida": "44.849 milhas + R$ 131,30 Taxas",
+  "volta": "44.849 milhas + R$ 444,30 Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-18234",
+  "data": "2026-12-14T15:09:29Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Mendoza",
+  "destino_iata": "MDZ",
+  "companhia": "LATAM Airlines Brasil",
+  "cabine": "Econômica",
+  "programa": "LATAM",
+  "ida": "42.258 milhas + R$ 117,24 Taxas",
+  "volta": "42.258 milhas + R$ 444,30 Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-18233",
+  "data": "2026-12-14T15:09:24Z",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Mendoza",
+  "destino_iata": "MDZ",
+  "companhia": "LATAM Airlines Brasil",
+  "cabine": "Econômica",
+  "programa": "LATAM",
+  "ida": "47.839 milhas + R$ 123,06 Taxas",
+  "volta": "47.839 milhas + R$ 480,05 Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-18232",
+  "data": "2026-12-14T15:09:14Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Mendoza",
+  "destino_iata": "MDZ",
+  "companhia": "LATAM Airlines Brasil",
+  "cabine": "Econômica",
+  "programa": "LATAM",
+  "ida": "39.467 milhas + R$ 128,57 Taxas",
+  "volta": "39.467 milhas + R$ 480,05 Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-18231",
+  "data": "2026-12-14T15:09:05Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Mendoza",
+  "destino_iata": "MDZ",
+  "companhia": "LATAM Airlines Brasil",
+  "cabine": "Econômica",
+  "programa": "LATAM",
+  "ida": "40.065 milhas + R$ 131,95 Taxas",
+  "volta": "40.065 milhas + R$ 480,05 Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11858",
+  "data": "2026-12-14T15:02:23Z",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Campo Grande",
+  "destino_iata": "CGR",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "7.000 milhas + R$ 33,44 de taxas",
+  "volta": "7.000 milhas + R$ 40,17 de taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "3761373661-11857",
   "data": "2026-12-14T14:59:21Z",
   "origem": "Curitiba",
@@ -15075,26 +15420,6 @@
   ]
  },
  {
-  "id": "seats-azul-POA-IGU-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Foz do Iguaçu",
-  "destino_iata": "IGU",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "13.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-smiles-SSA-GRU-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -15561,6 +15886,26 @@
    "2027-02",
    "2027-03",
    "2027-04"
+  ]
+ },
+ {
+  "id": "seats-azul-POA-IGU-eco",
+  "data": "2026-12-12T01:34:38.199145Z",
+  "fonte": "seats.aero",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Foz do Iguaçu",
+  "destino_iata": "IGU",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "13.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-02"
   ]
  },
  {
