@@ -1,5 +1,78 @@
 [
  {
+  "id": "2008590742-18264",
+  "data": "2026-12-14T20:42:22Z",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Fort Lauderdale",
+  "destino_iata": "FLL",
+  "companhia": "Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "55.600 milhas + Taxas",
+  "volta": "55.600 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2008590742-18263",
+  "data": "2026-12-14T20:41:20Z",
+  "origem": "Maceió",
+  "origem_iata": "MCZ",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "40.500 milhas + Taxas",
+  "volta": "41.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08"
+  ]
+ },
+ {
+  "id": "3761373661-11887",
+  "data": "2026-12-14T20:40:09Z",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "10.700 milhas + R$ 64,25 de taxas",
+  "volta": "11.000 milhas + R$ 34,54 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3761373661-11886",
+  "data": "2026-12-14T20:39:28Z",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Florianópolis",
+  "destino_iata": "FLN",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "8.300 milhas + R$ 64,25 de taxas",
+  "volta": "8.300 milhas + R$ 56,99 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "2008590742-18262",
   "data": "2026-12-14T20:33:21Z",
   "origem": "Goiânia",
