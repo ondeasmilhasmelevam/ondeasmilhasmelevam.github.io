@@ -1,5 +1,131 @@
 [
  {
+  "id": "3964615418-2289",
+  "data": "2026-12-14T17:30:56Z",
+  "origem": "Miami",
+  "origem_iata": "MIA",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "Finnair Plus",
+  "ida": "55.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Finnair Plus",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "2008590742-18257",
+  "data": "2026-12-14T17:30:29Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Montevidéu",
+  "destino_iata": "MVD",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "40.400 milhas + Taxas",
+  "volta": "40.400 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11873",
+  "data": "2026-12-14T17:30:26Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "23.100 milhas + Taxas",
+  "volta": "23.100 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "3964615418-2288",
+  "data": "2026-12-14T17:30:23Z",
+  "origem": "Buenos Aires",
+  "origem_iata": "EZE",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "Finnair Plus",
+  "ida": "55.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Finnair Plus",
+  "meses": [
+   "2026-12",
+   "2027-08"
+  ]
+ },
+ {
+  "id": "2008590742-18256",
+  "data": "2026-12-14T17:30:20Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Buenos Aires",
+  "destino_iata": "AEP",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "43.000 milhas + Taxas",
+  "volta": "43.000 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08"
+  ]
+ },
+ {
+  "id": "3761373661-11872",
+  "data": "2026-12-14T17:24:43Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "8.100 milhas + R$ 35,15 de taxas",
+  "volta": "8.300 milhas + R$ 34,54 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
   "id": "3964615418-2287",
   "data": "2026-12-14T17:20:22Z",
   "origem": "Belo Horizonte",
