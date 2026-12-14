@@ -1,5 +1,26 @@
 [
  {
+  "id": "seats-smiles-MCZ-BSB-eco",
+  "data": "2026-12-14T02:22:39.872773Z",
+  "fonte": "seats.aero",
+  "origem": "Maceió",
+  "origem_iata": "MCZ",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "23.300 milhas + taxas",
+  "volta": "23.300 milhas + taxas",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2026-12",
+   "2027-02"
+  ]
+ },
+ {
   "id": "3761373661-11814",
   "data": "2026-12-14T01:06:55Z",
   "origem": "Recife",
@@ -561,14 +582,13 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "23.300 milhas + taxas",
-  "volta": "23.300 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
   "meses": [
    "2027-02",
-   "2027-03",
-   "2027-04"
+   "2027-03"
   ]
  },
  {
@@ -1939,26 +1959,6 @@
   "nivel": "bom",
   "meses": [
    "2027-10"
-  ]
- },
- {
-  "id": "seats-smiles-FOR-AEP-eco",
-  "data": "2026-12-13T14:18:00.880032Z",
-  "fonte": "seats.aero",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "44.500 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2026-12"
   ]
  },
  {
@@ -10694,28 +10694,6 @@
   ]
  },
  {
-  "id": "seats-smiles-POA-BSB-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "13.500 milhas + taxas",
-  "volta": "14.700 milhas + taxas",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
   "id": "seats-azul-CNF-GYN-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -10801,6 +10779,27 @@
   ]
  },
  {
+  "id": "seats-smiles-POA-BSB-eco",
+  "data": "2026-12-12T01:34:38.199145Z",
+  "fonte": "seats.aero",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "14.700 milhas + taxas",
+  "volta": "14.700 milhas + taxas",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
   "id": "seats-smiles-BSB-PMW-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -10821,27 +10820,6 @@
    "2027-03",
    "2027-04",
    "2027-06"
-  ]
- },
- {
-  "id": "seats-azul-REC-CWB-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "16.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-03",
-   "2027-04"
   ]
  },
  {
