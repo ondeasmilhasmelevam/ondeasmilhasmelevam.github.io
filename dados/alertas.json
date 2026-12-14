@@ -1,5 +1,47 @@
 [
  {
+  "id": "3761373661-11857",
+  "data": "2026-12-14T14:59:21Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Foz do Iguaçu",
+  "destino_iata": "IGU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "6.000 milhas + R$ 48,63 de taxas",
+  "volta": "6.000 milhas + R$ 49,18 de taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "1290836068-8368",
+  "data": "2026-12-14T14:56:46Z",
+  "tipo": "promocao",
+  "titulo": "IBERIA CLUB MILHAS SÃO PAULO-DUBLIN",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Iberia Club oferece voos de São Paulo a Dublin com parada em Madri a partir de 26 mil pontos por trecho. A tarifa inclui taxas aeroportuárias e está disponível nos meses de outubro e novembro de 2027. É possível emitir apenas ida ou volta pagando o mesmo valor por trecho.",
+  "detalhes": [
+   "26 mil pontos por trecho",
+   "tarifa inclui taxas aeroportuárias",
+   "disponível nos meses de outubro e novembro de 2027",
+   "pode emitir apenas ida ou volta pagando o mesmo valor por trecho",
+   "transferência 2 Esfera pontos para 1 Iberia Club ponto",
+   "até 30% de bônus em transferências",
+   "acúmulo via cartões Santander, compra direta, varejo e Clube Esfera",
+   "valores são para viagem de ida e volta"
+  ],
+  "parceiros": "Iberia Plus",
+  "validade": "",
+  "links": [
+   "https://www.iberia.com"
+  ],
+  "ate": ""
+ },
+ {
   "id": "2008590742-18230",
   "data": "2026-12-14T14:53:54Z",
   "origem": "Recife",
@@ -11447,24 +11489,6 @@
   ]
  },
  {
-  "id": "azul-PMW-VCP",
-  "data": "2026-12-12T15:01:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "20.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-06"
-  ]
- },
- {
   "id": "2008590742-18081",
   "data": "2026-12-12T14:59:49Z",
   "origem": "Foz do Iguaçu",
@@ -11480,78 +11504,6 @@
   "meses": [
    "2027-02",
    "2027-03"
-  ]
- },
- {
-  "id": "azul-BPS-SSA",
-  "data": "2026-12-12T14:59:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Porto Seguro",
-  "origem_iata": "BPS",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "10.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "azul-CWB-SAO",
-  "data": "2026-12-12T14:55:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "São Paulo",
-  "destino_iata": "SAO",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "10.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "azul-FLN-CNF",
-  "data": "2026-12-12T14:55:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "30.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-04"
-  ]
- },
- {
-  "id": "azul-BSB-REC",
-  "data": "2026-12-12T14:54:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Recife",
-  "destino_iata": "REC",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "38.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02"
   ]
  },
  {
@@ -19707,25 +19659,6 @@
    "2027-02",
    "2027-03",
    "2027-08",
-   "2027-09"
-  ]
- },
- {
-  "id": "3761373661-11711",
-  "data": "2026-12-11T14:56:31Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "11.600 milhas + Taxas",
-  "volta": "11.600 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-05",
-   "2027-06",
    "2027-09"
   ]
  },
