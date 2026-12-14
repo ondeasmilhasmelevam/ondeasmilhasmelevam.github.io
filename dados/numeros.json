@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-14T15:51:14.452507Z",
+ "atualizado": "2026-12-14T16:00:03.345512Z",
  "dias": 30,
  "passagens": 6206,
- "promocoes": 312,
+ "promocoes": 305,
  "destinos": 181,
  "executiva": 1230,
  "destaques": [
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2222,
+  "passagens": 2221,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -1097,19 +1097,6 @@
     "regiao": "outros"
    },
    {
-    "id": "2361370250-7594",
-    "origem": "Hong Kong",
-    "origem_iata": "HKG",
-    "destino": "Seul",
-    "destino_iata": "ICN",
-    "cabine": "Executiva",
-    "programa": "Smiles",
-    "data": "2026-12-07T15:58:15Z",
-    "milhas": 37600,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
     "id": "seats-qatar-BOG-GRU-exe",
     "origem": "Bogotá",
     "origem_iata": "BOG",
@@ -1199,6 +1186,19 @@
     "milhas": 55000,
     "nivel": "",
     "regiao": "america-do-sul"
+   },
+   {
+    "id": "3964615418-2268",
+    "origem": "Paris",
+    "origem_iata": "CDG",
+    "destino": "Abu Dhabi",
+    "destino_iata": "AUH",
+    "cabine": "Primeira",
+    "programa": "AAdvantage",
+    "data": "2026-12-14T13:45:19Z",
+    "milhas": 62500,
+    "nivel": "",
+    "regiao": "outros"
    }
   ]
  }
