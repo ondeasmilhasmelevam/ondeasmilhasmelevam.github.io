@@ -6649,7 +6649,6 @@
   "volta": "",
   "link_nome": "Azul",
   "meses": [
-   "2027-02",
    "2027-04"
   ]
  },
@@ -10003,24 +10002,6 @@
    "2027-09",
    "2027-10",
    "2027-11"
-  ]
- },
- {
-  "id": "azul-SLZ-IMP",
-  "data": "2026-12-12T08:58:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "São Luís",
-  "origem_iata": "SLZ",
-  "destino": "Imperatriz",
-  "destino_iata": "IMP",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "16.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-03"
   ]
  },
  {
