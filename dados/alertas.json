@@ -11226,9 +11226,7 @@
   "volta": "",
   "link_nome": "Azul",
   "meses": [
-   "2027-02",
-   "2027-05",
-   "2027-06"
+   "2027-02"
   ]
  },
  {
@@ -11862,78 +11860,6 @@
   "link_nome": "Azul",
   "meses": [
    "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "azul-CNF-RIO",
-  "data": "2026-12-12T15:50:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "RIO",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "26.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-04"
-  ]
- },
- {
-  "id": "azul-CNF-VIX",
-  "data": "2026-12-12T15:50:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Vitória",
-  "destino_iata": "VIX",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "28.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "azul-VCP-RIO",
-  "data": "2026-12-12T15:49:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "RIO",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "16.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-05"
-  ]
- },
- {
-  "id": "azul-VCP-FOR",
-  "data": "2026-12-12T15:49:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "30.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
    "2027-03"
   ]
  },
