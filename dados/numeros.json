@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-14T10:42:32.616653Z",
+ "atualizado": "2026-12-14T10:49:36.060621Z",
  "dias": 30,
- "passagens": 6067,
+ "passagens": 6070,
  "promocoes": 302,
  "destinos": 180,
  "executiva": 1214,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2134,
+  "passagens": 2136,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -1006,19 +1006,6 @@
     "regiao": "america-do-norte"
    },
    {
-    "id": "2361370250-7584",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Chicago",
-    "destino_iata": "ORD",
-    "cabine": "Executiva",
-    "programa": "Azul pelo Mundo",
-    "data": "2026-12-07T10:47:42Z",
-    "milhas": 222500,
-    "nivel": "bom",
-    "regiao": "america-do-norte"
-   },
-   {
     "id": "2361370250-7683",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -1199,6 +1186,19 @@
     "milhas": 50500,
     "nivel": "",
     "regiao": "outros"
+   },
+   {
+    "id": "3964615418-2106",
+    "origem": "Nova York",
+    "origem_iata": "JFK",
+    "destino": "Buenos Aires",
+    "destino_iata": "EZE",
+    "cabine": "Executiva",
+    "programa": "Finnair Plus",
+    "data": "2026-12-10T16:01:19Z",
+    "milhas": 55000,
+    "nivel": "",
+    "regiao": "america-do-sul"
    }
   ]
  }
