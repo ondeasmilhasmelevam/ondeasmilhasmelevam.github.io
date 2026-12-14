@@ -1,5 +1,71 @@
 [
  {
+  "id": "3964615418-2270",
+  "data": "2026-12-14T14:01:10Z",
+  "origem": "Roma",
+  "origem_iata": "FCO",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Air France (conexão em Paris CDG)",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 pontos + US$ 404,90 taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "3964615418-2269",
+  "data": "2026-12-14T14:00:24Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Roma",
+  "destino_iata": "FCO",
+  "companhia": "Air France (conexão em Paris CDG)",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "85.000 pontos + US$ 29,90 taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "2361370250-7951",
+  "data": "2026-12-14T13:59:55Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Roma",
+  "destino_iata": "FCO",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 milhas + USD 29,90 de taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-02"
+  ]
+ },
+ {
   "id": "2008590742-18218",
   "data": "2026-12-14T13:55:18Z",
   "origem": "Aracaju",
@@ -11221,43 +11287,6 @@
   ]
  },
  {
-  "id": "azul-LDB-VCP",
-  "data": "2026-12-12T14:00:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Londrina",
-  "origem_iata": "LDB",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "16.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-05"
-  ]
- },
- {
-  "id": "azul-BPS-CGH",
-  "data": "2026-12-12T13:59:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Porto Seguro",
-  "origem_iata": "BPS",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "40.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
   "id": "2008590742-18070",
   "data": "2026-12-12T13:42:50Z",
   "origem": "São Paulo",
@@ -19426,142 +19455,6 @@
    "2027-02",
    "2027-03",
    "2027-05"
-  ]
- },
- {
-  "id": "3761373661-11705",
-  "data": "2026-12-11T14:06:50Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Maceió",
-  "destino_iata": "MCZ",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "A partir de 12.000 milhas",
-  "volta": "A partir de 12.000 milhas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2008590742-17956",
-  "data": "2026-12-11T14:02:39Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "22.700 milhas + Taxas",
-  "volta": "22.700 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "3964615418-2158",
-  "data": "2026-12-11T14:01:01Z",
-  "origem": "Cidade do México",
-  "origem_iata": "MEX",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Aeromexico",
-  "cabine": "Executiva",
-  "programa": "LATAM Pass",
-  "ida": "162.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2361370250-7795",
-  "data": "2026-12-11T14:00:06Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Washington",
-  "destino_iata": "IAD",
-  "companhia": "United Airlines",
-  "cabine": "Executiva",
-  "programa": "Azul pelo Mundo",
-  "ida": "202.000 milhas + R$ 175,20",
-  "volta": "",
-  "link_nome": "Azul pelo Mundo",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "2008590742-17955",
-  "data": "2026-12-11T13:59:40Z",
-  "origem": "Uberlândia",
-  "origem_iata": "UDI",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "37.000 milhas + Taxas",
-  "volta": "37.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "3761373661-11704",
-  "data": "2026-12-11T13:59:36Z",
-  "origem": "Uberlândia",
-  "origem_iata": "UDI",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "6.800 milhas + Taxas",
-  "volta": "6.800 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
   ]
  },
  {
