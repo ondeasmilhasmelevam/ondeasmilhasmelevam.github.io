@@ -1793,8 +1793,8 @@
         </h3>
         <p class="pass-cia">${logosCia(p.companhia)}${esc(p.companhia)}${p.programa ? ` · <b>${esc(p.programa)}</b>` : ''}</p>
         <dl class="pass-valores">
-          <div><dt>${p.so_volta ? 'Volta' : 'Ida'}</dt><dd>${esc(p.ida)}</dd></div>
-          ${p.volta ? `<div><dt>Volta</dt><dd>${esc(p.volta)}</dd></div>` : ''}
+          <div><dt>${p.so_volta ? 'Volta' : 'Ida'}</dt><dd>${esc(p.ida)}${epocaTxt(p.temporada && p.temporada.ida)}</dd></div>
+          ${p.volta ? `<div><dt>Volta</dt><dd>${esc(p.volta)}${epocaTxt(p.temporada && p.temporada.volta)}</dd></div>` : ''}
         </dl>${custoHtml(p)}${chaveDinheiro(p) ? `<p class="pass-dinheiro" data-k="${esc(chaveDinheiro(p))}" data-id="${esc(p.id || '')}"></p>` : ''}${milhasTrecho(p.ida) ? `<button type="button" class="pass-comparar" data-prog="${esc(p.programa || '')}" data-milhas="${milhasTrecho(p.ida)}" data-taxa="${taxaReais(p.ida) || ''}">🧮 Comparar com o preço em dinheiro</button>` : ''}
         <p class="pass-carteira" data-prog="${esc(p.programa || '')}" data-milhas="${(milhasTrecho(p.ida) || 0) + (p.volta ? milhasTrecho(p.volta) || 0 : 0)}" data-volta="${p.volta ? 1 : 0}" data-taxas="${Math.round(taxaReais(p.ida) + (p.volta ? taxaReais(p.volta) : 0)) || ''}" data-rota="${esc(`${p.origem_iata} ${p.origem} → ${p.destino_iata} ${p.destino}`)}" data-cabine="${esc(p.cabine || '')}" hidden></p>
         <a class="pass-hist" href="#rota/${esc(p.origem_iata)}-${esc(p.destino_iata)}-${slugCabine(p.cabine)}">📈 Histórico desta rota</a>
@@ -2461,6 +2461,12 @@
       el.outerHTML = p ? taxaHtml(p) : '';
     });
   }
+  // Tabela fixa por época (Qatar/Doha, British/Londres): diz se as datas são de alta ou baixa temporada.
+  function epocaTxt(t) {
+    if (!t) return '';
+    return ` <small class="pass-temporada${t === 'baixa' ? ' baixa' : ''}">${esc(t[0].toUpperCase() + t.slice(1))} temporada</small>`;
+  }
+
   function custoHtml(p) {
     try {
       const v = custoReais(p), teto = tetoDe(p.programa);
