@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-14T12:44:39.429616Z",
+ "atualizado": "2026-12-14T12:51:47.437904Z",
  "dias": 30,
- "passagens": 6124,
+ "passagens": 6130,
  "promocoes": 302,
  "destinos": 180,
  "executiva": 1221,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2166,
+  "passagens": 2168,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -304,6 +304,19 @@
     "regiao": "caribe"
    },
    {
+    "id": "2008590742-18202",
+    "origem": "Curitiba",
+    "origem_iata": "CWB",
+    "destino": "Assunção",
+    "destino_iata": "ASU",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-14T12:48:48Z",
+    "milhas": 12200,
+    "nivel": "muito bom",
+    "regiao": "america-do-sul"
+   },
+   {
     "id": "2008590742-17829",
     "origem": "Florianópolis",
     "origem_iata": "FLN",
@@ -469,19 +482,6 @@
     "programa": "LATAM Pass",
     "data": "2026-12-12T01:05:48Z",
     "milhas": 23893,
-    "nivel": "bom",
-    "regiao": "america-do-sul"
-   },
-   {
-    "id": "seats-smiles-GIG-ASU-eco",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Assunção",
-    "destino_iata": "ASU",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-12T01:34:38.199145Z",
-    "milhas": 36500,
     "nivel": "bom",
     "regiao": "america-do-sul"
    },

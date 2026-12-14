@@ -1,5 +1,120 @@
 [
  {
+  "id": "2008590742-18204",
+  "data": "2026-12-14T12:49:01Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Assunção",
+  "destino_iata": "ASU",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "40.800 milhas + Taxas",
+  "volta": "40.800 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
+  "id": "2008590742-18203",
+  "data": "2026-12-14T12:48:54Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Assunção",
+  "destino_iata": "ASU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "13.000 milhas + Taxas",
+  "volta": "13.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-18202",
+  "data": "2026-12-14T12:48:48Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Assunção",
+  "destino_iata": "ASU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "12.200 milhas + Taxas",
+  "volta": "12.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11835",
+  "data": "2026-12-14T12:48:14Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "12.200 milhas + Taxas",
+  "volta": "12.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-18201",
+  "data": "2026-12-14T12:48:05Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Assunção",
+  "destino_iata": "ASU",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "39.700 milhas + Taxas",
+  "volta": "39.700 milhas + Taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3761373661-11834",
+  "data": "2026-12-14T12:45:06Z",
+  "origem": "João Pessoa",
+  "origem_iata": "JPA",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "A partir de 13.014 milhas",
+  "volta": "A partir de 13.014 milhas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "2008590742-18200",
   "data": "2026-12-14T12:43:30Z",
   "origem": "Porto Alegre",
