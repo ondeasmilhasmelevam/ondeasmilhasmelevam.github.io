@@ -1,5 +1,60 @@
 [
  {
+  "id": "3964615418-2277",
+  "data": "2026-12-14T15:15:14Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Nova York",
+  "destino_iata": "JFK",
+  "companhia": "Delta Air Lines",
+  "cabine": "Econômica",
+  "programa": "Flying Blue",
+  "ida": "33.000 pontos + US$ 53,99 taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2361370250-7955",
+  "data": "2026-12-14T15:14:28Z",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "Avianca",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "50.000 milhas + CAD 123,30 de taxas",
+  "volta": "",
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "2008590742-18243",
   "data": "2026-12-14T15:11:17Z",
   "origem": "Rio de Janeiro",
@@ -7177,7 +7232,6 @@
    "2027-02",
    "2027-03",
    "2027-04",
-   "2027-05",
    "2027-06"
   ]
  },
@@ -14850,13 +14904,11 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "18.200 milhas + taxas",
-  "volta": "18.400 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2027-01",
-   "2027-02",
    "2027-04"
   ]
  },
@@ -16201,6 +16253,27 @@
    "2027-06",
    "2027-09",
    "2027-10"
+  ]
+ },
+ {
+  "id": "seats-smiles-FOR-SSA-eco",
+  "data": "2026-12-12T01:34:38.199145Z",
+  "fonte": "seats.aero",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "18.600 milhas + taxas",
+  "volta": "18.200 milhas + taxas",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-03",
+   "2027-04"
   ]
  },
  {
@@ -19947,64 +20020,6 @@
    "2027-03",
    "2027-04",
    "2027-05"
-  ]
- },
- {
-  "id": "2008590742-17973",
-  "data": "2026-12-11T15:19:34Z",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "Joanesburgo",
-  "destino_iata": "JNB",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "A partir de 58.339 milhas",
-  "volta": "A partir de 58.339 milhas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "3964615418-2165",
-  "data": "2026-12-11T15:16:38Z",
-  "origem": "Orlando",
-  "origem_iata": "MCO",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "American Airlines (conexão em Miami MIA)",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "63.200 pontos + R$ 257,89 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-08",
-   "2027-09"
-  ]
- },
- {
-  "id": "3964615418-2164",
-  "data": "2026-12-11T15:16:00Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Orlando",
-  "destino_iata": "MCO",
-  "companhia": "American Airlines (conexão em Miami MIA)",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "81.200 pontos + R$ 407,29 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-08",
-   "2027-09"
   ]
  },
  {
