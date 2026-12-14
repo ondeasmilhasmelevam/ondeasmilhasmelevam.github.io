@@ -1,5 +1,26 @@
 [
  {
+  "id": "2361370250-7926",
+  "data": "2026-12-14T10:59:57Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "608.500 milhas (578.000 no Clube Smiles)",
+  "volta": "608.500 milhas (578.000 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08"
+  ]
+ },
+ {
   "id": "2361370250-7925",
   "data": "2026-12-14T10:56:42Z",
   "origem": "Brasília",
@@ -10308,43 +10329,6 @@
   ]
  },
  {
-  "id": "azul-LDB-CWB",
-  "data": "2026-12-12T11:00:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Londrina",
-  "origem_iata": "LDB",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "12.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02",
-   "2027-04"
-  ]
- },
- {
-  "id": "azul-MGF-SAO",
-  "data": "2026-12-12T11:00:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Maringá",
-  "origem_iata": "MGF",
-  "destino": "São Paulo",
-  "destino_iata": "SAO",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "18.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "2361370250-7845",
   "data": "2026-12-12T10:59:45Z",
   "origem": "São Paulo",
@@ -19235,25 +19219,6 @@
    "2027-09",
    "2027-10",
    "2027-11"
-  ]
- },
- {
-  "id": "3964615418-2147",
-  "data": "2026-12-11T11:00:53Z",
-  "origem": "Genebra",
-  "origem_iata": "GVA",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "LATAM Pass",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "74.468 pontos + R$ 222,43 taxas",
-  "volta": "",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-04",
-   "2027-05",
-   "2027-06"
   ]
  },
  {
