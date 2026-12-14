@@ -1,5 +1,107 @@
 [
  {
+  "id": "1290836068-8363",
+  "data": "2026-12-14T14:13:55Z",
+  "tipo": "promocao",
+  "titulo": "BÔNUS DE ATÉ 35% EM TRANSFERÊNCIA DE PONTOS DO NUBANK ULTRAVIOLETA PARA LATAM Pass",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Ative o modo LATAM Pass e ganhe até 35% de bônus na primeira transferência automática de pontos do Nubank Ultravioleta para LATAM Pass. Inclui 10% de bônus em milhas e 25% adicional na primeira transferência.",
+  "detalhes": [
+   "Bônus de até 35% na primeira transferência automática de pontos.",
+   "10% de bônus em milhas LATAM Pass nas transferências automáticas.",
+   "25% de bônus adicional em milhas na primeira transferência."
+  ],
+  "parceiros": "Nubank Ultravioleta, LATAM Pass",
+  "validade": "20/12/2026",
+  "links": [
+   "https://latampass.latam.com/pt_br/baixe-o-app"
+  ],
+  "ate": "2026-12-20T23:59:59-03:00"
+ },
+ {
+  "id": "1290836068-8362",
+  "data": "2026-12-14T14:12:09Z",
+  "tipo": "promocao",
+  "titulo": "AADVANTAGE: 100 MILHAS GRÁTIS + 3.000 BÔNUS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "American Airlines oferece 100 milhas gratuitas ao se cadastrar. Clientes podem ganhar até 3.000 milhas adicionais ao concluir duas atividades diferentes. A promoção termina em 10 de janeiro de 2027.",
+  "detalhes": [
+   "Cadastro na promoção concede 100 milhas",
+   "Concluir duas atividades diferentes concede 1.000 milhas cada",
+   "Atividades concluídas até 28 de fevereiro de 2027",
+   "Cadastro até 10 de janeiro de 2027",
+   "Atividades elegíveis: voo, hotel, carro, compras, jantar"
+  ],
+  "parceiros": "AAdvantage, American Airlines",
+  "validade": "até 10 de janeiro de 2027, às 23h59 (horário central dos Estados Unidos)",
+  "links": [],
+  "ate": ""
+ },
+ {
+  "id": "1290836068-8361",
+  "data": "2026-12-14T14:12:05Z",
+  "tipo": "promocao",
+  "titulo": "100 MILHAS GRÁTIS NO AADVANTAGE",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "American Airlines oferece 100 milhas gratuitas no programa AAdvantage ao se cadastrar. Além disso, é possível acumular até 3.000 milhas adicionais completando duas atividades diferentes. As milhas não contam para status elite e expiram após 24 meses sem atividade.",
+  "detalhes": [
+   "Cadastro na promoção: 100 milhas bônus",
+   "Primeira atividade concluída: 1.000 milhas bônus",
+   "Bônus por completar as duas atividades: 1.000 milhas bônus",
+   "Total máximo: 3.100 milhas bônus",
+   "Cadastro deve ser feito até 10 de janeiro de 2027",
+   "Atividades devem ser concluídas até 28 de fevereiro de 2027"
+  ],
+  "parceiros": "AAdvantage, American Airlines",
+  "validade": "até 28 de fevereiro de 2027",
+  "links": [],
+  "ate": ""
+ },
+ {
+  "id": "2008590742-18219",
+  "data": "2026-12-14T14:10:41Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "Latam",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "A partir de 72.357 milhas",
+  "volta": "A partir de 72.357 milhas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11846",
+  "data": "2026-12-14T14:10:37Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Florianópolis",
+  "destino_iata": "FLN",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "A partir de 10.500 milhas",
+  "volta": "A partir de 10.500 milhas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
   "id": "3964615418-2270",
   "data": "2026-12-14T14:01:10Z",
   "origem": "Roma",
@@ -19391,70 +19493,6 @@
    "2027-02",
    "2027-03",
    "2027-04"
-  ]
- },
- {
-  "id": "3761373661-11708",
-  "data": "2026-12-11T14:10:51Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "Manaus",
-  "destino_iata": "MAO",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "22.500 milhas LATAM Pass + Taxas",
-  "volta": "22.500 milhas LATAM Pass + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "3761373661-11707",
-  "data": "2026-12-11T14:10:49Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "Palmas",
-  "destino_iata": "PMW",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "33.500 milhas Smiles + Taxas",
-  "volta": "33.500 milhas Smiles + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "3761373661-11706",
-  "data": "2026-12-11T14:10:46Z",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "Goiânia",
-  "destino_iata": "GYN",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "21.300 milhas Smiles + Taxas",
-  "volta": "21.300 milhas Smiles + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-05"
   ]
  },
  {
