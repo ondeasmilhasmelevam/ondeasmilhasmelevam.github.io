@@ -9299,42 +9299,6 @@
   ]
  },
  {
-  "id": "azul-SLZ-BEL",
-  "data": "2026-12-12T03:58:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "São Luís",
-  "origem_iata": "SLZ",
-  "destino": "Belém",
-  "destino_iata": "BEL",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "24.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-04"
-  ]
- },
- {
-  "id": "azul-MCZ-CNF",
-  "data": "2026-12-12T03:57:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Maceió",
-  "origem_iata": "MCZ",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "24.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "robo-GRU-MAD-british-premium",
   "data": "2026-12-12T03:01:32.906718Z",
   "fonte": "robo-alertas",
