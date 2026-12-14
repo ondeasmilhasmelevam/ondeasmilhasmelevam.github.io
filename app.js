@@ -1785,7 +1785,7 @@
           <span class="pf-destino" data-cidade="${esc(`${p.destino}|${p.destino_iata}`)}"></span>
           <svg viewBox="0 0 100 100" preserveAspectRatio="none"><line x1="56" y1="-2" x2="44" y2="102" vector-effect="non-scaling-stroke"/></svg>
         </div>
-        <p class="pass-meta"><time datetime="${esc(p.data)}">${haQuanto(agora - new Date(p.data))}</time><span class="pass-escopo">${ehNacional(p) ? 'Nacional' : 'Internacional'}</span>${p.so_volta ? ' · <b class="pass-sovolta">Só volta</b>' : ''}${p.cabine ? ` · ${esc(p.cabine)}` : ''}</p>
+        <p class="pass-meta"><time datetime="${esc(p.data)}">${haQuanto(agora - new Date(p.data))}</time><span class="pass-escopo">${ehNacional(p) ? 'Nacional' : 'Internacional'}</span>${` · <b class="pass-sovolta">${tipoViagem(p)}</b>`}${p.cabine ? ` · ${esc(p.cabine)}` : ''}</p>
         <h3 class="pass-rota">
           <span><b>${esc(p.origem_iata)}</b>${esc(p.origem)}</span>
           <i aria-label="para">✈</i>
@@ -2461,6 +2461,11 @@
       el.outerHTML = p ? taxaHtml(p) : '';
     });
   }
+  // Sempre diz o tipo do trecho (Felipe, 14/12/2026).
+  function tipoViagem(p) {
+    return p.so_volta ? 'Só volta' : p.volta ? 'Ida e volta' : 'Só ida';
+  }
+
   // Tabela fixa por época (Qatar/Doha, British/Londres): diz se as datas são de alta ou baixa temporada.
   function epocaTxt(t) {
     if (!t) return '';
@@ -2877,7 +2882,7 @@
         <span class="vit-cidades">${esc(String(p.origem || '').split(/[,(]/)[0].trim())} → ${esc(String(p.destino || '').split(/[,(]/)[0].trim())}</span>
         <span class="vit-milhas">${esc(milhasVitrine(p.ida))}</span>
         <span class="vit-info">${esc(p.programa || '')}${p.cabine ? ` · ${esc(p.cabine)}` : ''}</span>
-        <span class="vit-tag">${p.volta ? 'Ida e volta' : 'Só ida'}${ehNacional(p) ? ' · Nacional' : ''}</span>
+        <span class="vit-tag">${tipoViagem(p)}${ehNacional(p) ? ' · Nacional' : ''}</span>
       </button>`).join('');
   }
   document.addEventListener('termometro-pronto', () => mostrarVitrine()); // o nível depende do Termômetro
