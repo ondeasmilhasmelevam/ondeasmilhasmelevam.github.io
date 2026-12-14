@@ -10368,7 +10368,6 @@
   "volta": "",
   "link_nome": "Azul",
   "meses": [
-   "2027-02",
    "2027-03"
   ]
  },
@@ -10462,9 +10461,7 @@
   "volta": "",
   "link_nome": "Azul",
   "meses": [
-   "2027-02",
-   "2027-04",
-   "2027-05"
+   "2027-02"
   ]
  },
  {
@@ -10891,8 +10888,6 @@
   "volta": "",
   "link_nome": "Azul",
   "meses": [
-   "2027-02",
-   "2027-03",
    "2027-06"
   ]
  },
@@ -10949,8 +10944,7 @@
   "volta": "",
   "link_nome": "Azul",
   "meses": [
-   "2027-02",
-   "2027-03"
+   "2027-02"
   ]
  },
  {
@@ -11440,7 +11434,6 @@
   "volta": "",
   "link_nome": "Azul",
   "meses": [
-   "2027-02",
    "2027-03"
   ]
  },
@@ -11602,99 +11595,6 @@
   "meses": [
    "2027-06",
    "2027-07"
-  ]
- },
- {
-  "id": "azul-POA-IGU",
-  "data": "2026-12-12T18:54:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Foz do Iguaçu",
-  "destino_iata": "IGU",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "34.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "azul-RIO-CGH",
-  "data": "2026-12-12T18:53:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "RIO",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "20.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "azul-SAO-BSB",
-  "data": "2026-12-12T18:52:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "São Paulo",
-  "origem_iata": "SAO",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "24.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-04"
-  ]
- },
- {
-  "id": "azul-REC-FOR",
-  "data": "2026-12-12T18:51:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "18.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "azul-REC-SSA",
-  "data": "2026-12-12T18:51:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "26.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-03",
-   "2027-05"
   ]
  },
  {
