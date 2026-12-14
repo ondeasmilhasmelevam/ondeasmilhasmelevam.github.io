@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-14T21:23:31.597617Z",
+ "atualizado": "2026-12-14T21:30:55.361759Z",
  "dias": 30,
- "passagens": 6261,
+ "passagens": 6262,
  "promocoes": 311,
  "destinos": 181,
- "executiva": 1250,
+ "executiva": 1249,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2244,
+  "passagens": 2246,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -824,6 +824,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "3761373661-11894",
+    "origem": "Salvador",
+    "origem_iata": "SSA",
+    "destino": "Rio de Janeiro",
+    "destino_iata": "GIG",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-14T21:28:15Z",
+    "milhas": 6250,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-11697",
     "origem": "Campinas",
     "origem_iata": "VCP",
@@ -861,19 +874,6 @@
     "milhas": 6593,
     "nivel": "",
     "regiao": "outros"
-   },
-   {
-    "id": "3761373661-11313",
-    "origem": "Curitiba",
-    "origem_iata": "CWB",
-    "destino": "Rio de Janeiro",
-    "destino_iata": "GIG",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-08T11:23:58Z",
-    "milhas": 6600,
-    "nivel": "",
-    "regiao": "brasil"
    },
    {
     "id": "3761373661-11494",
