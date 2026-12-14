@@ -9000,7 +9000,7 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "8.000 milhas + taxas",
-  "volta": "7.800 milhas + taxas",
+  "volta": "8.300 milhas + taxas",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
@@ -11434,43 +11434,6 @@
   "link_nome": "Azul",
   "meses": [
    "2027-02"
-  ]
- },
- {
-  "id": "azul-VCP-BPS",
-  "data": "2026-12-12T22:23:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Porto Seguro",
-  "destino_iata": "BPS",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "18.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "azul-VIX-VCP",
-  "data": "2026-12-12T22:19:32.458000Z",
-  "fonte": "azul-ofertas",
-  "origem": "Vitória",
-  "origem_iata": "VIX",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "20.000 pontos ida e volta + taxas",
-  "volta": "",
-  "link_nome": "Azul",
-  "meses": [
-   "2027-06"
   ]
  },
  {
@@ -18726,40 +18689,6 @@
   "link_nome": "Azul",
   "meses": [
    "2026-12"
-  ]
- },
- {
-  "id": "3964615418-2189",
-  "data": "2026-12-11T22:18:01Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Nova Iorque",
-  "destino_iata": "JFK",
-  "companhia": "American Airlines",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "206.600 pontos",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "3761373661-11739",
-  "data": "2026-12-11T22:17:07Z",
-  "origem": "Rio Branco",
-  "origem_iata": "RBR",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "20.400 milhas + Taxas",
-  "volta": "20.400 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-06"
   ]
  },
  {
