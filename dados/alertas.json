@@ -7635,6 +7635,26 @@
   ]
  },
  {
+  "id": "seats-azul-THE-CNF-eco",
+  "data": "2026-12-14T11:22:06.080187Z",
+  "fonte": "seats.aero",
+  "origem": "Teresina",
+  "origem_iata": "THE",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "12.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "so_volta": false,
+  "nivel": "muito bom",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "seats-qatar-BOG-DOH-exe",
   "data": "2026-12-14T11:22:06.080187Z",
   "fonte": "seats.aero",
@@ -7681,26 +7701,6 @@
   "nivel": "bom",
   "meses": [
    "2027-05"
-  ]
- },
- {
-  "id": "seats-azul-THE-CNF-eco",
-  "data": "2026-12-14T11:22:06.080187Z",
-  "fonte": "seats.aero",
-  "origem": "Teresina",
-  "origem_iata": "THE",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "12.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02"
   ]
  },
  {
@@ -12764,27 +12764,6 @@
    "2027-07",
    "2027-11",
    "2027-12"
-  ]
- },
- {
-  "id": "3761373661-11775",
-  "data": "2026-12-12T19:52:13Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "A partir de 12.000 milhas",
-  "volta": "A partir de 12.000 milhas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
   ]
  },
  {
