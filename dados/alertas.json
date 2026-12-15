@@ -1,5 +1,26 @@
 [
  {
+  "id": "1290836068-8381",
+  "data": "2026-12-15T10:00:04Z",
+  "tipo": "promocao",
+  "titulo": "IPIRANGA KMV: 8% DE CASHBACK NO IPIMAX TODA TERÇA",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Hoje, terça-feira 15/12, quem abastece com a linha Ipimax nos postos Ipiranga e paga pelo app KMV troca 1.000 pontos KMV por 8% de cashback.",
+  "detalhes": [
+   "Abasteça com um combustível da linha Ipimax.",
+   "No app KMV, troque 1.000 pontos pela oferta de 8% de cashback.",
+   "Pague o abastecimento pelo app KMV.",
+   "O cashback fica no app para usar no próximo abastecimento."
+  ],
+  "parceiros": "Ipiranga, KMV",
+  "validade": "Hoje, 15/12",
+  "links": [
+   "https://www.ipiranga.com.br/wps/portal/pt-br/ipiranga/km-de-vantagens"
+  ],
+  "ate": "2026-12-15T23:59:59-03:00"
+ },
+ {
   "id": "seats-azul-VCP-OPO-eco",
   "data": "2026-12-15T09:22:29.734499Z",
   "fonte": "seats.aero",
@@ -15383,88 +15404,6 @@
    "2027-09",
    "2027-10",
    "2027-11"
-  ]
- },
- {
-  "id": "2361370250-7828",
-  "data": "2026-12-12T10:01:55Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Viena",
-  "destino_iata": "VIE",
-  "companhia": "TAP Air Portugal",
-  "cabine": "Executiva",
-  "programa": "TAP Miles&Go",
-  "ida": "135.000 milhas",
-  "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "2008590742-18042",
-  "data": "2026-12-12T10:01:26Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Viena",
-  "destino_iata": "VIE",
-  "companhia": "TAP Air Portugal",
-  "cabine": "Econômica",
-  "programa": "TAP Miles&Go",
-  "ida": "38.000 milhas",
-  "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "2361370250-7827",
-  "data": "2026-12-12T09:59:01Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Frankfurt",
-  "destino_iata": "FRA",
-  "companhia": "TAP Air Portugal",
-  "cabine": "Executiva",
-  "programa": "TAP Miles&Go",
-  "ida": "135.000 milhas",
-  "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
   ]
  },
  {
