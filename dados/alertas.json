@@ -1,5 +1,46 @@
 [
  {
+  "id": "3964615418-2337",
+  "data": "2026-12-15T12:15:56Z",
+  "origem": "Dar es Salaam",
+  "origem_iata": "DAR",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "South African (conexão em Joanesburgo JNB)",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "119.700 pontos + R$ 759,00 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "3964615418-2336",
+  "data": "2026-12-15T12:15:13Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Dar es Salaam",
+  "destino_iata": "DAR",
+  "companhia": "South African (conexão em Joanesburgo JNB)",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "119.700 pontos + R$ 559,00 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "robo-GIG-JFK-smiles-economy",
   "data": "2026-12-15T12:07:39.185900Z",
   "fonte": "robo-alertas",
@@ -13130,25 +13171,6 @@
   "link_nome": "Flying Blue",
   "so_volta": false,
   "nivel": "bom",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "2361370250-7868",
-  "data": "2026-12-12T12:11:34Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Nova York",
-  "destino_iata": "JFK",
-  "companhia": "Avianca",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "208.500 milhas (198.000 no Clube Smiles)",
-  "volta": "329.500 milhas (313.000 no Clube Smiles)",
-  "link_nome": "GOL Smiles",
   "meses": [
    "2027-01",
    "2027-02",
