@@ -1,5 +1,43 @@
 [
  {
+  "id": "3964615418-2329",
+  "data": "2026-12-15T11:00:54Z",
+  "origem": "Miami",
+  "origem_iata": "MIA",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Finnair Plus",
+  "cabine": "Econômica",
+  "programa": "Finnair Plus",
+  "ida": "23.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Finnair Plus",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "3964615418-2328",
+  "data": "2026-12-15T11:00:15Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "American Airlines",
+  "cabine": "Econômica",
+  "programa": "Finnair Plus",
+  "ida": "23.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Finnair Plus",
+  "meses": [
+   "2027-02",
+   "2027-11"
+  ]
+ },
+ {
   "id": "3964615418-2327",
   "data": "2026-12-15T10:31:20Z",
   "origem": "Casablanca",
@@ -14425,162 +14463,6 @@
   ]
  },
  {
-  "id": "2361370250-7847",
-  "data": "2026-12-12T11:05:46Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Roma",
-  "destino_iata": "FCO",
-  "companhia": "TAP Air Portugal",
-  "cabine": "Executiva",
-  "programa": "TAP Miles&Go",
-  "ida": "135.000 milhas",
-  "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2008590742-18061",
-  "data": "2026-12-12T11:04:49Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Roma",
-  "destino_iata": "FCO",
-  "companhia": "TAP Air Portugal",
-  "cabine": "Econômica",
-  "programa": "TAP Miles&Go",
-  "ida": "38.000 milhas",
-  "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "2361370250-7846",
-  "data": "2026-12-12T11:02:40Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Frankfurt",
-  "destino_iata": "FRA",
-  "companhia": "TAP Air Portugal",
-  "cabine": "Executiva",
-  "programa": "TAP Miles&Go",
-  "ida": "135.000 milhas",
-  "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "2008590742-18060",
-  "data": "2026-12-12T11:02:08Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Frankfurt",
-  "destino_iata": "FRA",
-  "companhia": "TAP Air Portugal",
-  "cabine": "Econômica",
-  "programa": "TAP Miles&Go",
-  "ida": "38.000 milhas",
-  "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "2361370250-7845",
-  "data": "2026-12-12T10:59:45Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Frankfurt",
-  "destino_iata": "FRA",
-  "companhia": "TAP Air Portugal",
-  "cabine": "Executiva",
-  "programa": "TAP Miles&Go",
-  "ida": "135.000 milhas",
-  "volta": "135.000 milhas",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "2008590742-18059",
-  "data": "2026-12-12T10:59:06Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Frankfurt",
-  "destino_iata": "FRA",
-  "companhia": "TAP Air Portugal",
-  "cabine": "Econômica",
-  "programa": "TAP Miles&Go",
-  "ida": "38.000 milhas",
-  "volta": "38.000 milhas",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
   "id": "seats-smiles-GRU-PUJ-eco",
   "data": "2026-12-12T06:39:58.527682Z",
   "fonte": "seats.aero",
@@ -14588,14 +14470,34 @@
   "origem_iata": "GRU",
   "destino": "Punta Cana",
   "destino_iata": "PUJ",
-  "companhia": "American / Avianca / GOL",
+  "companhia": "Avianca / Copa / GOL",
   "cabine": "Econômica",
   "programa": "Smiles",
-  "ida": "111.000 milhas + taxas",
+  "ida": "97.000 milhas + taxas",
   "volta": "66.500 milhas + taxas",
   "link_nome": "Smiles",
   "so_volta": false,
-  "nivel": "bom",
+  "nivel": "muito bom",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "seats-smiles-GRU-JFK-exe",
+  "data": "2026-12-12T02:22:29.261322Z",
+  "fonte": "seats.aero",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Nova York",
+  "destino_iata": "JFK",
+  "companhia": "American",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "248.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "espetacular",
   "meses": [
    "2026-12"
   ]
@@ -14937,7 +14839,7 @@
   "origem_iata": "GRU",
   "destino": "Cidade do Panamá",
   "destino_iata": "PTY",
-  "companhia": "Smiles",
+  "companhia": "American / AM / Avianca",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "54.100 milhas + taxas",
@@ -14946,6 +14848,7 @@
   "so_volta": false,
   "nivel": "espetacular",
   "meses": [
+   "2026-12",
    "2027-06",
    "2027-07",
    "2027-08",
@@ -17443,7 +17346,9 @@
   "meses": [
    "2026-12",
    "2027-01",
-   "2027-02"
+   "2027-02",
+   "2027-03",
+   "2027-04"
   ]
  },
  {
