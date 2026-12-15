@@ -1,5 +1,40 @@
 [
  {
+  "id": "2361370250-7984",
+  "data": "2026-12-15T13:02:49Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Amsterdã",
+  "destino_iata": "AMS",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 milhas + USD 29,70 de taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3964615418-2338",
+  "data": "2026-12-15T13:00:45Z",
+  "origem": "Abu Dhabi",
+  "origem_iata": "AUH",
+  "destino": "Toronto",
+  "destino_iata": "YYZ",
+  "companhia": "Etihad Airways",
+  "cabine": "Primeira",
+  "programa": "AAdvantage",
+  "ida": "115.000 pontos + R$ 211,00 taxas",
+  "volta": "",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "2361370250-7983",
   "data": "2026-12-15T12:43:48Z",
   "origem": "São Paulo",
