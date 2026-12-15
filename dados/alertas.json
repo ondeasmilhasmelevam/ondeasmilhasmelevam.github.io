@@ -17538,14 +17538,13 @@
   "companhia": "Smiles",
   "cabine": "Econômica",
   "programa": "Smiles",
-  "ida": "43.500 milhas + taxas",
-  "volta": "42.000 milhas + taxas",
+  "ida": "44.000 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2027-01",
-   "2027-02"
+   "2027-01"
   ]
  },
  {
