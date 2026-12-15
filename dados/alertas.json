@@ -1,5 +1,74 @@
 [
  {
+  "id": "robo-GIG-JFK-smiles-economy",
+  "data": "2026-12-15T12:07:39.185900Z",
+  "fonte": "robo-alertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Nova York",
+  "destino_iata": "JFK",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "79.000 milhas + taxas",
+  "volta": "84.000 milhas + taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3964615418-2335",
+  "data": "2026-12-15T12:01:53Z",
+  "origem": "Buenos Aires",
+  "origem_iata": "AEP",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "39.500 pontos + R$ 494,52 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3964615418-2334",
+  "data": "2026-12-15T12:00:49Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Buenos Aires",
+  "destino_iata": "AEP",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "39.000 pontos + R$ 68,61 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-03",
+   "2027-04",
+   "2027-06",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
   "id": "2361370250-7982",
   "data": "2026-12-15T11:41:33Z",
   "origem": "Recife",
@@ -11098,11 +11167,11 @@
   "cabine": "Executiva",
   "programa": "AAdvantage",
   "ida": "99.000 milhas + taxas",
-  "volta": "82.500 milhas + taxas",
+  "volta": "71.500 milhas + taxas",
   "link_nome": "AAdvantage",
   "meses": [
    "2026-12",
-   "2027-02"
+   "2027-04"
   ]
  },
  {
@@ -13081,236 +13150,6 @@
   "volta": "329.500 milhas (313.000 no Clube Smiles)",
   "link_nome": "GOL Smiles",
   "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "2361370250-7867",
-  "data": "2026-12-12T12:08:23Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "Avianca",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "316.800 milhas (301.000 no Clube Smiles)",
-  "volta": "192.500 milhas (183.000 no Clube Smiles)",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
-  "id": "robo-GIG-DFW-smiles-business",
-  "data": "2026-12-12T12:06:21.658597Z",
-  "fonte": "robo-alertas",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Dallas",
-  "destino_iata": "DFW",
-  "companhia": "GOL",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "254.000 milhas + taxas",
-  "volta": "234.000 milhas + taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
-  "id": "robo-GRU-PUJ-american-business",
-  "data": "2026-12-12T12:06:21.658597Z",
-  "fonte": "robo-alertas",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Punta Cana",
-  "destino_iata": "PUJ",
-  "companhia": "American Airlines",
-  "cabine": "Executiva",
-  "programa": "AAdvantage",
-  "ida": "99.000 milhas + taxas",
-  "volta": "82.500 milhas + taxas",
-  "link_nome": "AAdvantage",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "robo-GRU-PTY-smiles-economy",
-  "data": "2026-12-12T12:06:21.658597Z",
-  "fonte": "robo-alertas",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Cidade do Panamá",
-  "destino_iata": "PTY",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "67.000 milhas + taxas",
-  "volta": "54.000 milhas + taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "2361370250-7866",
-  "data": "2026-12-12T12:05:53Z",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Fort Lauderdale",
-  "destino_iata": "FLL",
-  "companhia": "Azul",
-  "cabine": "Executiva",
-  "programa": "Azul Fidelidade",
-  "ida": "405.000 ~ 410.000 milhas + R$432",
-  "volta": "405.000 ~ 410.000 milhas + R$326",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "2361370250-7865",
-  "data": "2026-12-12T12:05:34Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Bogotá",
-  "destino_iata": "BOG",
-  "companhia": "GOL + Avianca",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "228.500 milhas (217.000 no Clube Smiles)",
-  "volta": "153.700 milhas (146.000 no Clube Smiles)",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-09"
-  ]
- },
- {
-  "id": "2361370250-7864",
-  "data": "2026-12-12T12:03:15Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Atlanta",
-  "destino_iata": "ATL",
-  "companhia": "Delta Air Lines",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "92.000 milhas + US$ 53,99",
-  "volta": "92.000 milhas + US$ 33,50",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-06"
-  ]
- },
- {
-  "id": "2361370250-7863",
-  "data": "2026-12-12T12:03:08Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "Air France",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "593.700 milhas (564.000 no Clube Smiles)",
-  "volta": "593.700 milhas (564.000 no Clube Smiles)",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "3964615418-2212",
-  "data": "2026-12-12T12:01:08Z",
-  "origem": "Atlanta",
-  "origem_iata": "ATL",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Delta Air Lines",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "92.000 pontos + US$ 33.50 taxas",
-  "volta": "",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2027-02",
-   "2027-06"
-  ]
- },
- {
-  "id": "2361370250-7862",
-  "data": "2026-12-12T12:00:40Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "Air France",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "515.800 milhas (490.000 no Clube Smiles)",
-  "volta": "",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09"
-  ]
- },
- {
-  "id": "3964615418-2211",
-  "data": "2026-12-12T12:00:30Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Atlanta",
-  "destino_iata": "ATL",
-  "companhia": "Delta Air Lines",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "92.000 pontos + US$ 53,99 taxas",
-  "volta": "",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-12",
    "2027-01",
    "2027-02",
    "2027-03"
