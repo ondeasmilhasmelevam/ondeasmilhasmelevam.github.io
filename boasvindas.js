@@ -31,17 +31,24 @@
   function caminhos(n) {
     const exemplo = n.smiles ? `Exemplo: um trecho de 30 mil milhas Smiles, com o milheiro no preço bom de hoje (R$ ${n.smiles}), sai por cerca de <b>R$ ${fmt(30 * n.smiles)}</b> + taxas.` : '';
     const bonusTxt = n.bonusQtd ? `Nos últimos 90 dias, avisamos <b>${n.bonusQtd} vezes</b> de bônus de transferência, de até <b>${n.bonusMax}%</b>. Com ${n.bonusComum}% de bônus, 10 mil pontos viram <b>${fmt(10000 * (1 + n.bonusComum / 100))} milhas</b> (numa transferência de 1 para 1).` : 'De tempos em tempos, os programas dão bônus de transferência: os mesmos pontos viram bem mais milhas.';
+    const real = v => `R$ ${Number.isInteger(v) ? v : v.toFixed(2).replace('.', ',')}`;
+    const custoFinal = n.livelo && n.bonusComum && n.smiles
+      ? `Exemplo: Livelo comprada a ${real(n.livelo)} o milheiro e transferida com ${n.bonusComum}% de bônus sai por cerca de <b>${real(n.livelo / (1 + n.bonusComum / 100))}</b> cada mil milhas. Se o programa estiver vendendo milhas por menos que isso (a Smiles, no preço bom, sai até ${real(n.smiles)}), comprar direto compensa mais.`
+      : '';
+    // Como achar o milheiro: valor pago ÷ milhas recebidas × 1.000 (exemplo com o preço bom de hoje da Smiles).
+    const contaMilheiro = n.smiles ? `<b>Como saber o seu milheiro</b><span class="bv-formula">valor pago ÷ milhas recebidas × 1.000</span>
+      <small>Exemplo: pagou <b>R$ ${fmt(50 * n.smiles)}</b> por <b>50.000 milhas</b> Smiles → ${fmt(50 * n.smiles)} ÷ 50.000 × 1.000 = <b>R$ ${n.smiles}</b> o milheiro. Está no limite do preço bom: abaixo disso, ótimo; acima, espere uma promoção.</small>` : '';
     const precos = [['Smiles', n.smiles], ['LATAM Pass', n.latam], ['Azul', n.azul]].filter(([, v]) => v).map(([p, v]) => `${p} até <b>R$ ${v}</b>`).join(' · ');
     const passoCadastro = { ico: '📝', t: 'Abra conta nos programas antes de precisar', d: 'Muita promoção só vale para quem já é cadastrado, e alguns programas levam um tempo para liberar a conta. A passagem boa para o seu destino pode estar justamente no programa que você ainda não tem.', b: botao('Marcar meus cadastros', '#perfil') };
     const passoBonus = { ico: '🔁', t: 'Transfira só com bônus', d: bonusTxt, b: botao('Ver quando tem bônus', '#bonus') };
-    const passoPreco = { ico: '🌡️', t: 'Saiba o preço bom antes de comprar', d: `Cada programa tem um preço justo por mil milhas. Acima dele, não compensa.${precos ? ` Hoje: ${precos}.` : ''}`, b: botao('Ver o preço bom', '#termometro') };
+    const passoPreco = { ico: '🌡️', t: 'Saiba o preço bom antes de comprar', d: `Cada programa tem um preço justo por mil milhas. Acima dele, não compensa.${precos ? ` Hoje: ${precos}.` : ''}`, conta: contaMilheiro, b: botao('Ver o preço bom', '#termometro') };
     const passoAlerta = { ico: '🔔', t: 'A passagem boa some em horas', d: 'Por isso a gente avisa. Receba as melhores toda semana no e-mail, de graça, ou vigie a rota da sua viagem.', b: botao('Receber o alerta grátis', '#gratis') };
     const passoFim = { ico: '✈', t: 'Pronto! Agora monte seu perfil', d: 'Conte onde tem cadastro, seus cartões e seus pontos. Leva 2 minutos, e o site passa a mostrar primeiro o que serve para você.', b: botao('Montar meu perfil', '#perfil'), fim: true };
     return {
       compra: [
         { ico: '💡', t: 'Milha não vem só do cartão: também se compra', d: `Quem viaja 1 ou 2 vezes por ano não precisa gastar muito no cartão. Dá para comprar pontos e milhas, e o segredo é comprar na hora certa, em promoção. ${exemplo}` },
         passoCadastro,
-        { ico: '🏦', t: 'O caminho mais barato: comprar no banco e transferir', d: `Compre pontos Livelo ou Esfera quando estiverem em promoção e guarde. Quando aparecer um bônus de transferência para a companhia, transfira. ${n.bonusQtd ? bonusTxt : ''}`, b: botao('Ver transferências', '#transferencias') },
+        { ico: '🏦', t: 'Pontos ou milhas: compre onde o milheiro sair mais barato', d: `Dá para comprar pontos Livelo ou Esfera em promoção e transferir com bônus, ou comprar milhas direto no programa da companhia. O que decide é quanto custa, no fim, cada mil milhas. ${custoFinal}`, b: botao('Calcular o melhor caminho', '#calculadoras') },
         passoPreco, passoAlerta, passoFim
       ],
       cartao: [
@@ -106,6 +113,7 @@
         <div class="bv-ico" aria-hidden="true">${t.ico}</div>
         <h2>${esc(t.t)}</h2>
         ${t.d ? `<p class="bv-texto">${t.d}</p>` : ''}
+        ${t.conta ? `<div class="bv-conta">${t.conta}</div>` : ''}
         ${t.mapa ? `<div class="bv-mapa">${t.mapa.map(([n, h]) => `<button type="button" data-bv="${h}">${esc(n)}</button>`).join('')}</div>` : ''}
         ${t.b ? `<button type="button" class="bv-acao${t.fim ? ' cta cta-a' : ''}" data-bv="${t.b.href}">${esc(t.b.txt)} →</button>` : ''}
       </div>

@@ -33,3 +33,8 @@
 .bv-pontos i.on{width:22px;border-radius:99px;background:var(--ouro)}
 .topo-ajuda{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ouro);font:inherit;font-weight:900;font-size:16px;cursor:pointer}
 @media (max-width:420px){.bv-corpo{padding:26px 18px 14px}.bv h2{font-size:20px}.bv-mapa{grid-template-columns:1fr}}
+.bv-conta{display:grid;gap:6px;margin:0 auto 16px;max-width:44ch;padding:12px 14px;border-radius:14px;border:1px dashed rgba(226,180,88,.55);background:rgba(226,180,88,.07);text-align:left}
+.bv-conta>b{font-size:13.5px;color:var(--rice)}
+.bv-formula{display:block;padding:8px 10px;border-radius:10px;background:var(--ink);font-weight:800;font-size:14.5px;color:var(--ouro-lt);text-align:center}
+.bv-conta small{font-size:13px;line-height:1.5;color:var(--ash)}
+.bv-conta small b{color:var(--rice)}
