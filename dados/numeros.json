@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T19:37:37.895314Z",
+ "atualizado": "2026-12-15T19:44:31.620532Z",
  "dias": 30,
  "passagens": 6325,
  "promocoes": 314,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2067,
+  "passagens": 2054,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -642,19 +642,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11406",
-    "origem": "Salvador",
-    "origem_iata": "SSA",
-    "destino": "Porto Seguro",
-    "destino_iata": "BPS",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-08T19:38:11Z",
-    "milhas": 4750,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11427",
     "origem": "São Paulo",
     "origem_iata": "SAO",
@@ -939,6 +926,19 @@
     "milhas": 7000,
     "nivel": "",
     "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11555",
+    "origem": "São Paulo",
+    "origem_iata": "SAO",
+    "destino": "Campo Grande",
+    "destino_iata": "CGR",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-09T21:16:10Z",
+    "milhas": 7000,
+    "nivel": "",
+    "regiao": "outros"
    },
    {
     "id": "2361370250-7752",
