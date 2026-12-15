@@ -1,5 +1,47 @@
 [
  {
+  "id": "seats-smiles-CGB-GRU-eco",
+  "data": "2026-12-15T01:29:14.469029Z",
+  "fonte": "seats.aero",
+  "origem": "Cuiabá",
+  "origem_iata": "CGB",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "11.400 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "muito bom",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "seats-smiles-GIG-CWB-eco",
+  "data": "2026-12-15T01:29:14.469029Z",
+  "fonte": "seats.aero",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "11.100 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-06"
+  ]
+ },
+ {
   "id": "3761373661-11900",
   "data": "2026-12-15T01:00:35Z",
   "origem": "Campina Grande",
@@ -29,7 +71,7 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "8.000 milhas + taxas",
-  "volta": "8.300 milhas + taxas",
+  "volta": "8.400 milhas + taxas",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
@@ -6123,26 +6165,6 @@
   ]
  },
  {
-  "id": "seats-smiles-EZE-FOR-eco",
-  "data": "2026-12-14T11:22:06.080187Z",
-  "fonte": "seats.aero",
-  "origem": "Buenos Aires",
-  "origem_iata": "EZE",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "45.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": true,
-  "nivel": "bom",
-  "meses": [
-   "2027-05"
-  ]
- },
- {
   "id": "2361370250-7931",
   "data": "2026-12-14T11:20:36Z",
   "origem": "São Paulo",
@@ -9476,7 +9498,6 @@
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2027-02",
    "2027-03",
    "2027-05"
   ]
@@ -9753,13 +9774,12 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "11.400 milhas + taxas",
-  "volta": "11.700 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "espetacular",
   "meses": [
-   "2027-02",
-   "2027-03"
+   "2027-02"
   ]
  },
  {
@@ -10659,27 +10679,6 @@
   "nivel": "espetacular",
   "meses": [
    "2027-01",
-   "2027-03"
-  ]
- },
- {
-  "id": "seats-smiles-CWB-GIG-eco",
-  "data": "2026-12-13T14:18:00.880032Z",
-  "fonte": "seats.aero",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "11.100 milhas + taxas",
-  "volta": "11.100 milhas + taxas",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-02",
    "2027-03"
   ]
  },
@@ -11713,7 +11712,6 @@
   "so_volta": false,
   "nivel": "muito bom",
   "meses": [
-   "2026-12",
    "2027-01",
    "2027-05",
    "2027-06",
