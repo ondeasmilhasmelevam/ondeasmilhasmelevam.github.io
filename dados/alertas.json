@@ -1236,26 +1236,6 @@
   ]
  },
  {
-  "id": "seats-smiles-GRU-REC-eco",
-  "data": "2026-12-15T02:32:40.744498Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Recife",
-  "destino_iata": "REC",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "17.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-smiles-AEP-GIG-eco",
   "data": "2026-12-15T02:32:40.744498Z",
   "fonte": "seats.aero",
@@ -12673,7 +12653,6 @@
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2027-01",
    "2027-02"
   ]
  },
