@@ -13191,28 +13191,6 @@
   ]
  },
  {
-  "id": "2008590742-18070",
-  "data": "2026-12-12T13:42:50Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "American Airlines",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "75.100 milhas + Taxas",
-  "volta": "69.400 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-08",
-   "2027-09",
-   "2027-11"
-  ]
- },
- {
   "id": "seats-flyingblue-GRU-ATL-exe",
   "data": "2026-12-12T12:13:53.301354Z",
   "fonte": "seats.aero",
