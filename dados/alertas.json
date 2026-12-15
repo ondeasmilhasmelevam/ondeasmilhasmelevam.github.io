@@ -1,5 +1,27 @@
 [
  {
+  "id": "3964615418-2354",
+  "data": "2026-12-15T17:00:12Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "535.800 pontos + R$ 103,59 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-07",
+   "2027-08",
+   "2027-10"
+  ]
+ },
+ {
   "id": "seats-smiles-GRU-JNB-eco",
   "data": "2026-12-15T16:57:50.974532Z",
   "fonte": "seats.aero",
@@ -12632,44 +12654,6 @@
   "meses": [
    "2027-08",
    "2027-09"
-  ]
- },
- {
-  "id": "3761373661-11769",
-  "data": "2026-12-12T17:01:50Z",
-  "origem": "Macapá",
-  "origem_iata": "MCP",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "26.900 milhas + Taxas",
-  "volta": "23.700 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11768",
-  "data": "2026-12-12T16:59:00Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "11.660 milhas + Taxas",
-  "volta": "11.660 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03"
   ]
  },
  {
