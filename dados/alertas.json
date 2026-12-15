@@ -12569,46 +12569,6 @@
   ]
  },
  {
-  "id": "3964615418-2228",
-  "data": "2026-12-12T22:01:03Z",
-  "origem": "Amsterdam",
-  "origem_iata": "AMS",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "KLM",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "63.750 pontos + US$ 479,10 taxas",
-  "volta": "",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "3964615418-2227",
-  "data": "2026-12-12T22:00:24Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Amsterdam",
-  "destino_iata": "AMS",
-  "companhia": "KLM",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "63.750 pontos + US$ 12,00 taxas",
-  "volta": "",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "seats-smiles-BSB-PTY-eco",
   "data": "2026-12-12T20:19:35.788570Z",
   "fonte": "seats.aero",
