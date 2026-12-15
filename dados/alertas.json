@@ -17801,25 +17801,6 @@
   ]
  },
  {
-  "id": "latam-UDI-LIM-2027-03-18",
-  "data": "2026-12-12T00:51:34Z",
-  "fonte": "olheiro-latam",
-  "origem": "Uberlândia",
-  "origem_iata": "UDI",
-  "destino": "Lima",
-  "destino_iata": "LIM",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "49.778 milhas + R$ 199,49",
-  "volta": "",
-  "link_nome": "LATAM Pass",
-  "so_volta": false,
-  "meses": [
-   "2027-03"
-  ]
- },
- {
   "id": "seats-smiles-MIA-GRU-exe",
   "data": "2026-12-12T00:30:04.690513Z",
   "fonte": "seats.aero",
