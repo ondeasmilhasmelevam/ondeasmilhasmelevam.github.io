@@ -1,5 +1,22 @@
 [
  {
+  "id": "2361370250-7983",
+  "data": "2026-12-15T12:43:48Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Milão",
+  "destino_iata": "MXP",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 milhas + USD 29,90 de taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "3964615418-2337",
   "data": "2026-12-15T12:15:56Z",
   "origem": "Dar es Salaam",
