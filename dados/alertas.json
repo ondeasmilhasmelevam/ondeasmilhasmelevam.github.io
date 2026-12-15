@@ -1,5 +1,79 @@
 [
  {
+  "id": "3964615418-2358",
+  "data": "2026-12-15T17:20:19Z",
+  "origem": "Curaçao",
+  "origem_iata": "CUR",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "TudoAzul",
+  "cabine": "Econômica",
+  "programa": "TudoAzul",
+  "ida": "57.000 pontos + R$ 400,46 taxas",
+  "volta": "",
+  "link_nome": "TudoAzul",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "3964615418-2357",
+  "data": "2026-12-15T17:20:18Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Curaçao",
+  "destino_iata": "CUR",
+  "companhia": "TudoAzul",
+  "cabine": "Econômica",
+  "programa": "TudoAzul",
+  "ida": "98.000 pontos + R$ 189,44 taxas",
+  "volta": "",
+  "link_nome": "TudoAzul",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "3964615418-2356",
+  "data": "2026-12-15T17:18:22Z",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "16.700 pontos, ida e volta",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3964615418-2355",
+  "data": "2026-12-15T17:15:14Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Ibiza",
+  "destino_iata": "IBZ",
+  "companhia": "Iberia (conexão em Madri MAD)",
+  "cabine": "Econômica",
+  "programa": "Iberia Club",
+  "ida": "23.500 pontos + US$ 95,00 taxas",
+  "volta": "",
+  "link_nome": "Iberia Club",
+  "meses": [
+   "2027-04",
+   "2027-07",
+   "2027-08",
+   "2027-10",
+   "2027-11",
+   "2027-12"
+  ]
+ },
+ {
   "id": "3964615418-2354",
   "data": "2026-12-15T17:00:12Z",
   "origem": "Rio de Janeiro",
