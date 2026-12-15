@@ -10208,26 +10208,6 @@
   ]
  },
  {
-  "id": "seats-smiles-GYN-GRU-eco",
-  "data": "2026-12-13T20:24:07.465335Z",
-  "fonte": "seats.aero",
-  "origem": "Goiânia",
-  "origem_iata": "GYN",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "9.800 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-smiles-CGH-JOI-eco",
   "data": "2026-12-13T20:24:07.465335Z",
   "fonte": "seats.aero",
@@ -10265,6 +10245,26 @@
   "nivel": "bom",
   "meses": [
    "2027-05"
+  ]
+ },
+ {
+  "id": "seats-smiles-GYN-GRU-eco",
+  "data": "2026-12-13T20:24:07.465335Z",
+  "fonte": "seats.aero",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "9.800 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-02"
   ]
  },
  {
@@ -12708,78 +12708,6 @@
    "https://latampass.latam.com/pt_br/"
   ],
   "ate": ""
- },
- {
-  "id": "3761373661-11771",
-  "data": "2026-12-12T18:21:36Z",
-  "origem": "Juazeiro do Norte",
-  "origem_iata": "JDO",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "16.000 milhas + Taxas",
-  "volta": "16.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "2008590742-18093",
-  "data": "2026-12-12T18:21:34Z",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "Santa Cruz de la Sierra",
-  "destino_iata": "VVI",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "47.000 milhas + Taxas",
-  "volta": "47.500 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3761373661-11770",
-  "data": "2026-12-12T18:20:13Z",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "LATAM Airlines",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "7.465 milhas + R$ 55,62",
-  "volta": "7.465 milhas + R$ 35,75",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
-  "id": "2008590742-18092",
-  "data": "2026-12-12T18:20:08Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Assunção",
-  "destino_iata": "ASU",
-  "companhia": "GOL Linhas Aéreas",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "38.000 milhas + R$ 302,83",
-  "volta": "38.000 milhas + R$ 302,83",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-10"
-  ]
  },
  {
   "id": "seats-smiles-DFW-GIG-exe",
