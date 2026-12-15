@@ -17527,26 +17527,6 @@
   ]
  },
  {
-  "id": "seats-smiles-GIG-ASU-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Assunção",
-  "destino_iata": "ASU",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "37.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-smiles-CNF-EZE-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
