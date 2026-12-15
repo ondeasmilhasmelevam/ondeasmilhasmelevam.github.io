@@ -55,7 +55,28 @@
   const ROTULO = { termometro: 'Termômetro', quanto: 'Tabela por destino', bonus: 'Quando tem bônus', comprar: 'Preço do milheiro', salas: 'Salas VIP', restaurantes: 'Restaurantes VIP' };
   const grupos = {};
   document.querySelectorAll('section[data-pagina][id], div.hero[data-pagina][id]').forEach(s => { if (ROTULO[s.id]) (grupos[s.dataset.pagina] = grupos[s.dataset.pagina] || []).push(s); });
-  Object.values(grupos).filter(g => g.length > 1).forEach(g => {
+  // "No aeroporto": Salas VIP e Restaurantes VIP viram abas; aparece só a escolhida (o endereço diz qual: #salas ou #restaurantes).
+  const SEPARADAS = new Set(['salas']);
+  Object.values(grupos).filter(g => g.length > 1 && SEPARADAS.has(g[0].dataset.pagina)).forEach(g => {
+    const navs = g.map(s => {
+      const nav = document.createElement('nav'); nav.className = 'sub-abas abas'; nav.setAttribute('aria-label', 'Escolha');
+      nav.innerHTML = g.map(x => `<a href="#${x.id}">${ROTULO[x.id]}</a>`).join('');
+      const banner = s.querySelector(':scope > .aba-banner');
+      banner ? banner.after(nav) : s.prepend(nav);
+      return nav;
+    });
+    const mostrar = () => {
+      const id = location.hash.slice(1);
+      if (!g.some(s => s.id === id) && !g[0].isConnected) return;
+      const atual = g.find(s => s.id === id) || (g.some(s => !s.classList.contains('aba-fora')) && !g.some(s => s.id === id) ? null : g[0]);
+      if (!atual) return;
+      g.forEach(s => s.classList.toggle('aba-fora', s !== atual));
+      navs.forEach(n => n.querySelectorAll('a').forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === '#' + atual.id ? 'page' : 'false')));
+    };
+    addEventListener('hashchange', mostrar);
+    mostrar();
+  });
+  Object.values(grupos).filter(g => g.length > 1 && !SEPARADAS.has(g[0].dataset.pagina)).forEach(g => {
     const nav = document.createElement('nav'); nav.className = 'sub-abas'; nav.setAttribute('aria-label', 'Nesta página');
     nav.innerHTML = '<span>Nesta página</span>' + g.map(s => `<a href="#${s.id}">${ROTULO[s.id]}</a>`).join('');
     const alvo = g[0].querySelector('.sec-head') || g[0].querySelector('.wrap > *:first-child');
