@@ -1,5 +1,41 @@
 [
  {
+  "id": "3964615418-2349",
+  "data": "2026-12-15T16:00:49Z",
+  "origem": "Bogotá",
+  "origem_iata": "BOG",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "avianca",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "182.800 pontos + R$ 556,80 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "3964615418-2348",
+  "data": "2026-12-15T16:00:13Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Bogotá",
+  "destino_iata": "BOG",
+  "companhia": "Avianca",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "182.800 pontos + R$ 195,13 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
   "id": "3761373661-11905",
   "data": "2026-12-15T15:41:45Z",
   "origem": "Campinas",
@@ -12869,54 +12905,6 @@
   "link_nome": "LATAM Pass",
   "meses": [
    "2026-12"
-  ]
- },
- {
-  "id": "3761373661-11759",
-  "data": "2026-12-12T16:03:59Z",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Uberlândia",
-  "destino_iata": "UDI",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "25.000 milhas + Taxas",
-  "volta": "22.100 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09"
-  ]
- },
- {
-  "id": "3964615418-2216",
-  "data": "2026-12-12T16:00:53Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Londres",
-  "destino_iata": "LHR",
-  "companhia": "British Airways",
-  "cabine": "Executiva",
-  "programa": "Avios",
-  "ida": "110.000 pontos + R$ 64,56 taxas",
-  "volta": "",
-  "link_nome": "Avios",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
   ]
  },
  {
