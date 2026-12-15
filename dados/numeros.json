@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T08:15:35.808261Z",
+ "atualizado": "2026-12-15T08:22:09.451683Z",
  "dias": 30,
  "passagens": 6288,
  "promocoes": 312,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2265,
+  "passagens": 2264,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -1032,19 +1032,6 @@
     "regiao": "europa"
    },
    {
-    "id": "3964615418-2029",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Santiago",
-    "destino_iata": "SCL",
-    "cabine": "Executiva",
-    "programa": "Avios Finnair",
-    "data": "2026-12-08T08:16:17Z",
-    "milhas": 20000,
-    "nivel": "",
-    "regiao": "america-do-sul"
-   },
-   {
     "id": "seats-aeroplan-MAO-BOG-exe",
     "origem": "Manaus",
     "origem_iata": "MAO",
@@ -1080,6 +1067,19 @@
     "programa": "Finnair AVIOS",
     "data": "2026-12-12T14:29:27Z",
     "milhas": 20000,
+    "nivel": "",
+    "regiao": "america-do-sul"
+   },
+   {
+    "id": "seats-qatar-GRU-SCL-exe",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Santiago",
+    "destino_iata": "SCL",
+    "cabine": "Executiva",
+    "programa": "Qatar Privilege Club",
+    "data": "2026-12-11T01:46:18.482052Z",
+    "milhas": 22000,
     "nivel": "",
     "regiao": "america-do-sul"
    },
