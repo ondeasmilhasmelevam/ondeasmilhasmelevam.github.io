@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-15T20:13:03.203819Z",
+ "atualizado": "2026-12-15T20:19:59.615203Z",
  "dias": 30,
- "passagens": 6328,
+ "passagens": 6330,
  "promocoes": 314,
  "destinos": 183,
- "executiva": 1280,
+ "executiva": 1282,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2033,
+  "passagens": 2035,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -145,18 +145,18 @@
     "foto": "img/rotas/POA-MVD.jpg"
    },
    {
-    "id": "2361370250-7752",
-    "origem": "Manaus",
-    "origem_iata": "MAO",
+    "id": "3964615418-2375",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
     "destino": "Miami",
     "destino_iata": "MIA",
-    "cabine": "Executiva",
-    "programa": "GOL Smiles",
-    "data": "2026-12-10T11:04:20Z",
-    "milhas": 131500,
+    "cabine": "Premium Economy",
+    "programa": "Smiles",
+    "data": "2026-12-15T20:15:14Z",
+    "milhas": 116700,
     "nivel": "espetacular",
     "grupo": "Executiva",
-    "foto": "img/rotas/MAO-MIA.jpg"
+    "foto": "img/rotas/GRU-MIA.jpg"
    }
   ],
   "candidatas": [
@@ -941,15 +941,15 @@
     "regiao": "outros"
    },
    {
-    "id": "2361370250-7752",
-    "origem": "Manaus",
-    "origem_iata": "MAO",
+    "id": "3964615418-2375",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
     "destino": "Miami",
     "destino_iata": "MIA",
-    "cabine": "Executiva",
-    "programa": "GOL Smiles",
-    "data": "2026-12-10T11:04:20Z",
-    "milhas": 131500,
+    "cabine": "Premium Economy",
+    "programa": "Smiles",
+    "data": "2026-12-15T20:15:14Z",
+    "milhas": 116700,
     "nivel": "espetacular",
     "regiao": "america-do-norte"
    },
