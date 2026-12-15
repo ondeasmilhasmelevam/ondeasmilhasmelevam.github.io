@@ -1,5 +1,41 @@
 [
  {
+  "id": "3964615418-2368",
+  "data": "2026-12-15T19:01:29Z",
+  "origem": "Nadi",
+  "origem_iata": "NAN",
+  "destino": "Los Angeles",
+  "destino_iata": "LAX",
+  "companhia": "Fiji Airways",
+  "cabine": "Executiva",
+  "programa": "AAdvantage",
+  "ida": "80.000 pontos + R$ 659,63 taxas",
+  "volta": "",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "3964615418-2367",
+  "data": "2026-12-15T19:00:50Z",
+  "origem": "Los Angeles",
+  "origem_iata": "LAX",
+  "destino": "Nadi",
+  "destino_iata": "NAN",
+  "companhia": "Fiji Airways",
+  "cabine": "Executiva",
+  "programa": "AAdvantage",
+  "ida": "80.000 pontos + R$ 32,30 taxas",
+  "volta": "",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
   "id": "3761373661-11910",
   "data": "2026-12-15T18:48:00Z",
   "origem": "Campinas",
