@@ -11468,18 +11468,10 @@
   "cabine": "Econômica",
   "programa": "Executive Club",
   "ida": "20.000 Avios + taxas",
-  "volta": "36.750 Avios + taxas",
+  "volta": "",
   "link_nome": "Executive Club",
   "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-09",
-   "2027-10",
-   "2027-11"
+   "2027-02"
   ]
  },
  {
@@ -15885,59 +15877,6 @@
    "2027-05",
    "2027-06",
    "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "robo-GRU-MAD-british-premium",
-  "data": "2026-12-12T03:01:32.906718Z",
-  "fonte": "robo-alertas",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "British Airways",
-  "cabine": "Premium Economy",
-  "programa": "Executive Club",
-  "ida": "36.750 Avios + taxas",
-  "volta": "36.750 Avios + taxas",
-  "link_nome": "Executive Club",
-  "meses": [
-   "2027-01",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "robo-GRU-LHR-british-premium",
-  "data": "2026-12-12T03:01:32.906718Z",
-  "fonte": "robo-alertas",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Londres",
-  "destino_iata": "LHR",
-  "companhia": "British Airways",
-  "cabine": "Premium Economy",
-  "programa": "Executive Club",
-  "ida": "55.000 Avios + taxas",
-  "volta": "55.000 Avios + taxas",
-  "link_nome": "Executive Club",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
    "2027-09",
    "2027-10",
    "2027-11"
