@@ -19,7 +19,7 @@
   function carregar() {
     if (lista || carregando) return carregando;
     $('#rp-vazio').hidden = false; $('#rp-vazio').textContent = 'Carregando os roteiros...';
-    carregando = fetch('dados/roteiros-prontos.json?v=3').then(r => r.json()).then(d => {
+    carregando = fetch('dados/roteiros-prontos.json?v=4').then(r => r.json()).then(d => {
       lista = d.roteiros || [];
       lista.forEach(r => { r._busca = semAcento([r.titulo, r.resumo, r.paises, r.cidades.join(' '), r.bases.map(b => b.nome).join(' '), r.estilos.join(' ')].join(' ')); });
       const sel = $('#rp-regiao');
