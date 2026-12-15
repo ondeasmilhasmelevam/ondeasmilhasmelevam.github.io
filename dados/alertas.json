@@ -1,5 +1,28 @@
 [
  {
+  "id": "2361370250-7987",
+  "data": "2026-12-15T16:38:03Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Fort Lauderdale",
+  "destino_iata": "FLL",
+  "companhia": "Avianca",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "50.000 milhas + CAD 123,60 de taxas",
+  "volta": "",
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
   "id": "3964615418-2351",
   "data": "2026-12-15T16:26:00Z",
   "origem": "Madri",
@@ -9572,26 +9595,6 @@
   "meses": [
    "2027-02",
    "2027-03"
-  ]
- },
- {
-  "id": "seats-smiles-MAO-MIA-exe",
-  "data": "2026-12-14T00:35:01.156486Z",
-  "fonte": "seats.aero",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "Copa",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "142.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "espetacular",
-  "meses": [
-   "2026-12"
   ]
  },
  {
