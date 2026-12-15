@@ -12728,45 +12728,6 @@
   ]
  },
  {
-  "id": "3964615418-2224",
-  "data": "2026-12-12T20:01:06Z",
-  "origem": "Madri",
-  "origem_iata": "MAD",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "Iberia Club",
-  "cabine": "Executiva",
-  "programa": "Iberia Club",
-  "ida": "40.500 pontos + US$ 114.20 taxas",
-  "volta": "",
-  "link_nome": "Iberia Club",
-  "meses": [
-   "2027-01",
-   "2027-08",
-   "2027-11",
-   "2027-12"
-  ]
- },
- {
-  "id": "3964615418-2223",
-  "data": "2026-12-12T20:00:30Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Madri",
-  "destino_iata": "MAD",
-  "companhia": "Iberia",
-  "cabine": "Executiva",
-  "programa": "Iberia Plus",
-  "ida": "40.500 pontos + US$ 106.20 taxas",
-  "volta": "",
-  "link_nome": "Iberia Plus",
-  "meses": [
-   "2027-07",
-   "2027-11",
-   "2027-12"
-  ]
- },
- {
   "id": "seats-smiles-DFW-GIG-exe",
   "data": "2026-12-12T18:15:00.283953Z",
   "fonte": "seats.aero",
