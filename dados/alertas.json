@@ -1,5 +1,23 @@
 [
  {
+  "id": "3761373661-11899",
+  "data": "2026-12-15T00:01:49Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "8.100 milhas + R$ 48,63 de taxas",
+  "volta": "8.400 milhas + R$ 64,25 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "seats-smiles-CWB-CGH-eco",
   "data": "2026-12-14T23:26:55.551343Z",
   "fonte": "seats.aero",
