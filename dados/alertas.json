@@ -12974,24 +12974,6 @@
   ]
  },
  {
-  "id": "2008590742-18081",
-  "data": "2026-12-12T14:59:49Z",
-  "origem": "Foz do Iguaçu",
-  "origem_iata": "IGU",
-  "destino": "Lisboa",
-  "destino_iata": "LIS",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "69.290 milhas + Taxas",
-  "volta": "69.290 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "seats-azul-REC-VIX-eco",
   "data": "2026-12-12T14:16:17.470345Z",
   "fonte": "seats.aero",
