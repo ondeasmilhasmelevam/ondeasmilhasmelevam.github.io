@@ -2608,7 +2608,7 @@
     let valor = mil ? +(mil[1] || mil[2]).replace(',', '.') : null;
     if (valor && teto && valor < teto * 0.4) valor = null; // valor baixo demais: não é milheiro de verdade (brinde, clube)
     if (valor && teto) return { nota: teto / valor, rotulo: `R$ ${valor.toFixed(2).replace('.', ',')}`, sub: `o milheiro · bom é até R$ ${teto}` };
-    if (valor) return { nota: 1, rotulo: `R$ ${valor.toFixed(2).replace('.', ',')}`, sub: 'o milheiro' };
+    // Sem programa conhecido não dá para dizer se o milheiro é bom: não entra no pódio por ele.
     const bon = [...txt.matchAll(/(\d{2,3})\s?%\s*(?:de\s*)?(b[oô]nus|off|desconto)/gi)].map(m => [+m[1], m[2]]).filter(([n]) => n <= 400);
     if (bon.length) {
       const [b, tipo] = bon.sort((x, y) => y[0] - x[0])[0];
