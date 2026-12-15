@@ -20,7 +20,8 @@
 .bv-passo{margin:0 0 8px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ouro)}
 .bv-ico{display:grid;place-items:center;width:64px;height:64px;margin:0 auto 12px;border-radius:50%;background:rgba(226,180,88,.14);border:1px solid rgba(226,180,88,.4);font-size:30px}
 .bv-acao{margin-top:2px;padding:11px 18px;border-radius:999px;border:1px solid var(--ouro);background:none;color:var(--ouro);font:inherit;font-size:14px;font-weight:800;cursor:pointer}
-.bv-acao.cta{color:var(--sobre-ouro)}
+.bv-acao.cta{background:var(--ouro);border-color:var(--ouro);color:var(--sobre-ouro)}
+.bv-acao.cta:hover{background:var(--ouro-lt)}
 .bv-mapa{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:4px 0 6px;text-align:left}
 .bv-mapa button{text-align:left;padding:11px 12px;border-radius:12px;border:1px solid var(--line);background:var(--ink);color:var(--rice);font:inherit;font-size:13.5px;font-weight:700;cursor:pointer}
 .bv-mapa button:hover{border-color:var(--ouro)}
