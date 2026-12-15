@@ -13107,43 +13107,6 @@
   ]
  },
  {
-  "id": "2008590742-18077",
-  "data": "2026-12-12T14:36:50Z",
-  "origem": "Palmas",
-  "origem_iata": "PMW",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "Azul + parceira",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "26.000 milhas + Taxas",
-  "volta": "26.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-04"
-  ]
- },
- {
-  "id": "2008590742-18076",
-  "data": "2026-12-12T14:32:51Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Cidade do Panamá",
-  "destino_iata": "PTY",
-  "companhia": "COPA",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "48.700 milhas + Taxas",
-  "volta": "48.700 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-08",
-   "2027-09"
-  ]
- },
- {
   "id": "seats-azul-REC-VIX-eco",
   "data": "2026-12-12T14:16:17.470345Z",
   "fonte": "seats.aero",
