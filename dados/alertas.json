@@ -1,5 +1,27 @@
 [
  {
+  "id": "seats-azul-VCP-OPO-eco",
+  "data": "2026-12-15T09:22:29.734499Z",
+  "fonte": "seats.aero",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Porto",
+  "destino_iata": "OPO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "145.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-04",
+   "2027-07",
+   "2027-11"
+  ]
+ },
+ {
   "id": "2361370250-7981",
   "data": "2026-12-15T07:57:34Z",
   "origem": "São Paulo",
@@ -18247,7 +18269,7 @@
   "origem_iata": "GIG",
   "destino": "Paris",
   "destino_iata": "CDG",
-  "companhia": "American / Air France / Avianca",
+  "companhia": "Air France / Avianca / KLM",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "116.300 milhas + taxas",
@@ -19053,26 +19075,6 @@
    "2026-12",
    "2027-07",
    "2027-11"
-  ]
- },
- {
-  "id": "seats-azul-VCP-OPO-eco",
-  "data": "2026-12-08T01:58:08.838985Z",
-  "fonte": "seats.aero",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Porto",
-  "destino_iata": "OPO",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "150.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-07"
   ]
  },
  {
