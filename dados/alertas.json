@@ -1,5 +1,49 @@
 [
  {
+  "id": "2361370250-7985",
+  "data": "2026-12-15T13:18:00Z",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Fort Lauderdale",
+  "destino_iata": "FLL",
+  "companhia": "Avianca",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "50.000 milhas + CAD 123,30 de taxas",
+  "volta": "",
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-07",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "3964615418-2339",
+  "data": "2026-12-15T13:15:24Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Aspen",
+  "destino_iata": "ASE",
+  "companhia": "American Airlines (conexão em Dallas DFW)",
+  "cabine": "Econômica",
+  "programa": "AAdvantage",
+  "ida": "22.000 pontos + R$ 208,13 taxas",
+  "volta": "",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
   "id": "2361370250-7984",
   "data": "2026-12-15T13:02:49Z",
   "origem": "São Paulo",
@@ -13151,26 +13195,6 @@
   ]
  },
  {
-  "id": "3761373661-11747",
-  "data": "2026-12-12T13:18:55Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Azul",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "8.000 milhas + Taxas",
-  "volta": "8.000 milhas + Taxas",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "seats-flyingblue-GRU-ATL-exe",
   "data": "2026-12-12T12:13:53.301354Z",
   "fonte": "seats.aero",
@@ -13434,7 +13458,7 @@
   "companhia": "Smiles",
   "cabine": "Econômica",
   "programa": "Smiles",
-  "ida": "18.200 milhas + taxas",
+  "ida": "18.400 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
@@ -14851,7 +14875,7 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "18.600 milhas + taxas",
-  "volta": "18.200 milhas + taxas",
+  "volta": "18.600 milhas + taxas",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
