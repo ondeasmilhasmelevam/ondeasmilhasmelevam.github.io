@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-15T18:34:04.290843Z",
+ "atualizado": "2026-12-15T18:40:54.992584Z",
  "dias": 30,
- "passagens": 6320,
+ "passagens": 6321,
  "promocoes": 314,
  "destinos": 183,
  "executiva": 1275,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2094,
+  "passagens": 2092,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -226,19 +226,6 @@
     "regiao": "caribe"
    },
    {
-    "id": "2008590742-17634",
-    "origem": "Manaus",
-    "origem_iata": "MAO",
-    "destino": "Curaçao",
-    "destino_iata": "CUR",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-08T18:34:33Z",
-    "milhas": 33400,
-    "nivel": "espetacular",
-    "regiao": "caribe"
-   },
-   {
     "id": "2008590742-17652",
     "origem": "Manaus",
     "origem_iata": "MAO",
@@ -287,6 +274,19 @@
     "programa": "Smiles",
     "data": "2026-12-13T17:57:31Z",
     "milhas": 40400,
+    "nivel": "espetacular",
+    "regiao": "caribe"
+   },
+   {
+    "id": "2008590742-18120",
+    "origem": "Belém",
+    "origem_iata": "BEL",
+    "destino": "Curaçao",
+    "destino_iata": "CUR",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-13T15:31:25Z",
+    "milhas": 45200,
     "nivel": "espetacular",
     "regiao": "caribe"
    },
