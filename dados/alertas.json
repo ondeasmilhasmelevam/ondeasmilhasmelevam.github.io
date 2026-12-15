@@ -12376,29 +12376,6 @@
   ]
  },
  {
-  "id": "2361370250-7878",
-  "data": "2026-12-12T23:36:44Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Atlanta",
-  "destino_iata": "ATL",
-  "companhia": "Delta",
-  "cabine": "Executiva",
-  "programa": "LATAM Pass",
-  "ida": "162.000 milhas + R$ 310",
-  "volta": "162.000 milhas + Taxas",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-08"
-  ]
- },
- {
   "id": "seats-azul-VCP-PMW-eco",
   "data": "2026-12-12T23:18:18.693773Z",
   "fonte": "seats.aero",
