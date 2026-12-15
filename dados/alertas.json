@@ -1,5 +1,59 @@
 [
  {
+  "id": "3964615418-2372",
+  "data": "2026-12-15T19:46:27Z",
+  "origem": "Maldivas",
+  "origem_iata": "MLE",
+  "destino": "Abu Dhabi",
+  "destino_iata": "AUH",
+  "companhia": "Etihad Airways",
+  "cabine": "Executiva",
+  "programa": "AAdvantage / Azul Fidelidade",
+  "ida": "30.000 pontos + R$ 1.392,27 taxas",
+  "volta": "",
+  "link_nome": "AAdvantage / Azul Fidelidade",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "3964615418-2371",
+  "data": "2026-12-15T19:45:41Z",
+  "origem": "Abu Dhabi",
+  "origem_iata": "AUH",
+  "destino": "Maldivas",
+  "destino_iata": "MLE",
+  "companhia": "Etihad Airways",
+  "cabine": "Executiva",
+  "programa": "Azul Fidelidade",
+  "ida": "84.000 pontos + R$ 211,00 taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "3964615418-2370",
+  "data": "2026-12-15T19:45:40Z",
+  "origem": "Abu Dhabi",
+  "origem_iata": "AUH",
+  "destino": "Maldivas",
+  "destino_iata": "MLE",
+  "companhia": "Etihad Airways",
+  "cabine": "Executiva",
+  "programa": "AAdvantage",
+  "ida": "30.000 pontos + R$ 211,00 taxas",
+  "volta": "",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
   "id": "3964615418-2369",
   "data": "2026-12-15T19:15:49Z",
   "origem": "Orlando",

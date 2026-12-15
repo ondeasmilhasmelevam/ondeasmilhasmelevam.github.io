@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-15T19:44:31.620532Z",
+ "atualizado": "2026-12-15T19:51:53.645231Z",
  "dias": 30,
- "passagens": 6325,
+ "passagens": 6328,
  "promocoes": 314,
  "destinos": 183,
- "executiva": 1277,
+ "executiva": 1280,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2054,
+  "passagens": 2042,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -356,14 +356,14 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-17647",
+    "id": "2008590742-17869",
     "origem": "São Paulo",
     "origem_iata": "GRU",
-    "destino": "Santa Cruz de La Sierra",
+    "destino": "Santa Cruz de la Sierra",
     "destino_iata": "VVI",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-12-08T19:49:03Z",
+    "data": "2026-12-10T14:39:11Z",
     "milhas": 27500,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
@@ -1097,6 +1097,32 @@
     "regiao": "america-do-sul"
    },
    {
+    "id": "3964615418-2372",
+    "origem": "Maldivas",
+    "origem_iata": "MLE",
+    "destino": "Abu Dhabi",
+    "destino_iata": "AUH",
+    "cabine": "Executiva",
+    "programa": "AAdvantage / Azul Fidelidade",
+    "data": "2026-12-15T19:46:27Z",
+    "milhas": 30000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
+    "id": "3964615418-2370",
+    "origem": "Abu Dhabi",
+    "origem_iata": "AUH",
+    "destino": "Maldivas",
+    "destino_iata": "MLE",
+    "cabine": "Executiva",
+    "programa": "AAdvantage",
+    "data": "2026-12-15T19:45:40Z",
+    "milhas": 30000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
     "id": "seats-aeroplan-BOG-GIG-exe",
     "origem": "Bogotá",
     "origem_iata": "BOG",
@@ -1171,32 +1197,6 @@
     "programa": "Iberia Club",
     "data": "2026-12-12T20:01:06Z",
     "milhas": 40500,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
-    "id": "3964615418-2221",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Casablanca",
-    "destino_iata": "CMN",
-    "cabine": "Executiva",
-    "programa": "Finnair Plus",
-    "data": "2026-12-12T18:00:24Z",
-    "milhas": 50000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
-    "id": "2361370250-7880",
-    "origem": "Manaus",
-    "origem_iata": "MAO",
-    "destino": "Fort Lauderdale",
-    "destino_iata": "FLL",
-    "cabine": "Executiva",
-    "programa": "Aeroplan",
-    "data": "2026-12-13T15:03:50Z",
-    "milhas": 50000,
     "nivel": "",
     "regiao": "outros"
    }
