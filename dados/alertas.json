@@ -13387,43 +13387,6 @@
   ]
  },
  {
-  "id": "2361370250-7859",
-  "data": "2026-12-12T11:50:53Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Dallas",
-  "destino_iata": "DFW",
-  "companhia": "American Airlines",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "274.700 milhas (261.000 no Clube Smiles)",
-  "volta": "216.800 milhas (206.000 no Clube Smiles)",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "2361370250-7858",
-  "data": "2026-12-12T11:47:35Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "Air France",
-  "cabine": "Executiva",
-  "programa": "GOL Smiles",
-  "ida": "608.500 milhas (578.000 no Clube Smiles)",
-  "volta": "608.500 milhas (578.000 no Clube Smiles)",
-  "link_nome": "GOL Smiles",
-  "meses": [
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08"
-  ]
- },
- {
   "id": "seats-smiles-BSB-CNF-eco",
   "data": "2026-12-12T11:23:43.064910Z",
   "fonte": "seats.aero",
