@@ -1,5 +1,53 @@
 [
  {
+  "id": "3964615418-2364",
+  "data": "2026-12-15T18:00:51Z",
+  "origem": "Madri",
+  "origem_iata": "MAD",
+  "destino": "Lima",
+  "destino_iata": "LIM",
+  "companhia": "Iberia Club",
+  "cabine": "Executiva",
+  "programa": "Iberia Club",
+  "ida": "50.500 pontos + US$ 139.50 taxas",
+  "volta": "",
+  "link_nome": "Iberia Club",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10",
+   "2027-11",
+   "2027-12"
+  ]
+ },
+ {
+  "id": "3964615418-2363",
+  "data": "2026-12-15T18:00:13Z",
+  "origem": "Lima",
+  "origem_iata": "LIM",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "Iberia",
+  "cabine": "Executiva",
+  "programa": "Iberia Club",
+  "ida": "50.500 pontos + US$ 144,84 taxas",
+  "volta": "",
+  "link_nome": "Iberia Club",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-05",
+   "2027-09",
+   "2027-10",
+   "2027-11",
+   "2027-12"
+  ]
+ },
+ {
   "id": "3761373661-11907",
   "data": "2026-12-15T17:41:11Z",
   "origem": "Campinas",
@@ -12731,53 +12779,6 @@
   "nivel": "espetacular",
   "meses": [
    "2027-01"
-  ]
- },
- {
-  "id": "3964615418-2222",
-  "data": "2026-12-12T18:01:44Z",
-  "origem": "Casablanca",
-  "origem_iata": "CMN",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Royal Air Maroc",
-  "cabine": "Executiva",
-  "programa": "Finnair Plus",
-  "ida": "50.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Finnair Plus",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-11"
-  ]
- },
- {
-  "id": "3964615418-2221",
-  "data": "2026-12-12T18:00:24Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Casablanca",
-  "destino_iata": "CMN",
-  "companhia": "Royal Air Maroc",
-  "cabine": "Executiva",
-  "programa": "Finnair Plus",
-  "ida": "50.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Finnair Plus",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-06",
-   "2027-08",
-   "2027-10",
-   "2027-11"
   ]
  },
  {
