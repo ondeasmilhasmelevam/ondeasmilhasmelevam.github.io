@@ -17782,25 +17782,6 @@
   ]
  },
  {
-  "id": "latam-UDI-CUN-2027-02-26",
-  "data": "2026-12-12T01:00:25Z",
-  "fonte": "olheiro-latam",
-  "origem": "Uberlândia",
-  "origem_iata": "UDI",
-  "destino": "Cancún",
-  "destino_iata": "CUN",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "64.397 milhas + R$ 464,82",
-  "volta": "",
-  "link_nome": "LATAM Pass",
-  "so_volta": false,
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-smiles-MIA-GRU-exe",
   "data": "2026-12-12T00:30:04.690513Z",
   "fonte": "seats.aero",
