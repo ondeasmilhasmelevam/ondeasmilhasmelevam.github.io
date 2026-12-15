@@ -1,5 +1,23 @@
 [
  {
+  "id": "2361370250-7986",
+  "data": "2026-12-15T13:20:18Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Frankfurt",
+  "destino_iata": "FRA",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 milhas + USD 29,70 de taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-02"
+  ]
+ },
+ {
   "id": "2361370250-7985",
   "data": "2026-12-15T13:18:00Z",
   "origem": "Belém",
