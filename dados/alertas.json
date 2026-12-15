@@ -13136,23 +13136,6 @@
   ]
  },
  {
-  "id": "2008590742-18069",
-  "data": "2026-12-12T12:46:45Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "39.000 milhas + Taxas",
-  "volta": "39.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-flyingblue-GRU-ATL-exe",
   "data": "2026-12-12T12:13:53.301354Z",
   "fonte": "seats.aero",
