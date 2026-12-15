@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T22:36:03.349976Z",
+ "atualizado": "2026-12-15T22:46:20.329138Z",
  "dias": 30,
  "passagens": 6340,
  "promocoes": 314,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2022,
+  "passagens": 2020,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -616,19 +616,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11438",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Florianópolis",
-    "destino_iata": "FLN",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-08T22:44:57Z",
-    "milhas": 4150,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11595",
     "origem": "São Paulo",
     "origem_iata": "CGH",
@@ -780,6 +767,19 @@
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
     "data": "2026-12-10T14:43:04Z",
+    "milhas": 6000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "seats-smiles-POA-FLN-eco",
+    "origem": "Porto Alegre",
+    "origem_iata": "POA",
+    "destino": "Florianópolis",
+    "destino_iata": "FLN",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-11T01:46:18.482052Z",
     "milhas": 6000,
     "nivel": "",
     "regiao": "brasil"
