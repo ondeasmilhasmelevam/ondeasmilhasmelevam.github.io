@@ -17650,42 +17650,6 @@
   ]
  },
  {
-  "id": "3964615418-2210",
-  "data": "2026-12-12T01:11:45Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "BHZ",
-  "destino": "Curaçao",
-  "destino_iata": "CUR",
-  "companhia": "TudoAzul",
-  "cabine": "Econômica",
-  "programa": "TudoAzul",
-  "ida": "114.000 pontos + R$ 588,23 taxas, ida e volta",
-  "volta": "",
-  "link_nome": "TudoAzul",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "latam-CWB-LDB-2027-03-17",
-  "data": "2026-12-12T01:11:21Z",
-  "fonte": "olheiro-latam",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Londrina",
-  "destino_iata": "LDB",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "3.503 milhas + R$ 48,63",
-  "volta": "",
-  "link_nome": "LATAM Pass",
-  "so_volta": false,
-  "meses": [
-   "2027-03"
-  ]
- },
- {
   "id": "seats-azul-VCP-MAD-eco",
   "data": "2026-12-12T01:02:03.345346Z",
   "fonte": "seats.aero",
