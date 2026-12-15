@@ -1,5 +1,23 @@
 [
  {
+  "id": "3761373661-11900",
+  "data": "2026-12-15T01:00:35Z",
+  "origem": "Campina Grande",
+  "origem_iata": "CPV",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "8.688 milhas + R$ 48,78 de taxas",
+  "volta": "10.344 milhas + R$ 34,55 de taxas",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
   "id": "seats-smiles-CWB-GRU-eco",
   "data": "2026-12-15T00:25:38.989993Z",
   "fonte": "seats.aero",
@@ -17668,76 +17686,6 @@
   ]
  },
  {
-  "id": "3964615418-2209",
-  "data": "2026-12-12T01:06:43Z",
-  "origem": "Montevideo",
-  "origem_iata": "MVD",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "TudoAzul",
-  "cabine": "Econômica",
-  "programa": "TudoAzul",
-  "ida": "7.440 pontos + R$ 404,68 taxas",
-  "volta": "",
-  "link_nome": "TudoAzul",
-  "meses": [
-   "2027-05"
-  ]
- },
- {
-  "id": "3964615418-2208",
-  "data": "2026-12-12T01:06:43Z",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Montevideo",
-  "destino_iata": "MVD",
-  "companhia": "TudoAzul",
-  "cabine": "Econômica",
-  "programa": "TudoAzul",
-  "ida": "7.440 pontos + R$ 118,48 taxas",
-  "volta": "",
-  "link_nome": "TudoAzul",
-  "meses": [
-   "2027-05"
-  ]
- },
- {
-  "id": "latam-CWB-SCL-2027-05-15",
-  "data": "2026-12-12T01:05:48Z",
-  "fonte": "olheiro-latam",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Santiago",
-  "destino_iata": "SCL",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "23.893 milhas + R$ 117,24",
-  "volta": "",
-  "link_nome": "LATAM Pass",
-  "so_volta": false,
-  "meses": [
-   "2027-05"
-  ]
- },
- {
-  "id": "3964615418-2207",
-  "data": "2026-12-12T01:04:08Z",
-  "origem": "São Paulo - Campinas",
-  "origem_iata": "VCP",
-  "destino": "Fort Lauderdale",
-  "destino_iata": "FLL",
-  "companhia": "TudoAzul",
-  "cabine": "Econômica",
-  "programa": "TudoAzul",
-  "ida": "83.700 pontos + R$ 310,99 taxas, ida e volta",
-  "volta": "",
-  "link_nome": "TudoAzul",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-azul-VCP-MAD-eco",
   "data": "2026-12-12T01:02:03.345346Z",
   "fonte": "seats.aero",
@@ -17760,25 +17708,6 @@
    "2027-07",
    "2027-08",
    "2027-11"
-  ]
- },
- {
-  "id": "latam-CGB-GRU-2027-03-24",
-  "data": "2026-12-12T01:02:01Z",
-  "fonte": "olheiro-latam",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "8.399 milhas + R$ 48,75",
-  "volta": "",
-  "link_nome": "LATAM Pass",
-  "so_volta": false,
-  "meses": [
-   "2027-03"
   ]
  },
  {
