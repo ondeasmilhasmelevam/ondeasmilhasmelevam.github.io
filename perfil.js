@@ -21,7 +21,23 @@
     const c = conta();
     if (!c) return ler(SALDOS, {});
     const nome = window.oammlConta.nome;
-    return Object.fromEntries(PONTOS.map(p => [p, Object.entries(c.saldos || {}).find(([k]) => nome(k) === nome(p))?.[1] || 0]));
+    const base = Object.fromEntries(PONTOS.map(p => [p, Object.entries(c.saldos || {}).find(([k]) => nome(k) === nome(p))?.[1] || 0]));
+    Object.entries(c.saldos || {}).forEach(([k, v]) => { if (!PONTOS.some(p => nome(p) === nome(k))) base[k] = v; });
+    return base;
+  };
+  // Outros programas (Iberia, Aegean, Qatar...): a lista é a mesma da página Transferências.
+  const EXTRAS = 'oamml-saldos-extras';
+  let todosProgramas = [];
+  fetch('dados/transferencias.json').then(r => r.json()).then(t => {
+    const bancos = t.origens.map(o => o.nome), aereos = [...new Set(t.origens.flatMap(o => o.destinos.map(d => d.programa)))].filter(n => !bancos.includes(n));
+    todosProgramas = [['Bancos e cartões', bancos], ['Companhias aéreas e hotéis', aereos.sort((a, b) => a.localeCompare(b, 'pt'))]];
+    desenharPontos();
+  }).catch(() => {});
+  const mesmo = (a, b) => (window.oammlConta ? window.oammlConta.nome(a) === window.oammlConta.nome(b) : a === b);
+  const naTela = s => {
+    const lista = [...PONTOS];
+    [...ler(EXTRAS, []), ...Object.keys(s).filter(k => s[k] > 0)].forEach(n => { if (!lista.some(p => mesmo(p, n))) lista.push(n); });
+    return lista;
   };
   function guardarSaldo(prog, valor) {
     const c = conta();
@@ -77,14 +93,20 @@
   function desenharPontos() {
     const el = $('#pf-pontos-lista'); if (!el) return;
     const s = saldos();
-    el.innerHTML = PONTOS.map(p => `<label class="pf-ponto"><span>${esc(p)}</span>
+    const lista = naTela(s);
+    el.innerHTML = lista.map(p => `<label class="pf-ponto"><span>${esc(p)}</span>
       <input type="text" inputmode="numeric" placeholder="0" value="${s[p] ? fmt(s[p]) : ''}" data-pf-saldo="${esc(p)}" aria-label="Pontos no ${esc(p)}"></label>`).join('');
+    const add = $('#pf-pontos-add');
+    if (add) add.innerHTML = '<option value="">+ Adicionar outro programa</option>' +
+      todosProgramas.map(([g, ns]) => `<optgroup label="${esc(g)}">${ns.filter(n => !lista.some(p => mesmo(p, n))).map(n => `<option>${esc(n)}</option>`).join('')}</optgroup>`).join('');
     desenharTotal();
   }
   function desenharTotal() {
     const s = saldos(), total = Object.values(s).reduce((a, b) => a + (+b || 0), 0);
     const reais = Object.entries(s).reduce((a, [p, q]) => a + valorReais(p, +q || 0), 0);
-    $('#pf-pontos-total').innerHTML = total ? `<b>${fmt(total)}</b> pontos e milhas${reais ? ` · valem cerca de <b>R$ ${fmt(Math.round(reais))}</b>` : ''}` : '';
+    const semRef = Object.entries(s).filter(([p, q]) => q > 0 && !valorReais(p, q)).map(([p]) => p);
+    $('#pf-pontos-total').innerHTML = total ? `<b>${fmt(total)}</b> pontos e milhas${reais ? ` · valem cerca de <b>R$ ${fmt(Math.round(reais))}</b>` : ''}` +
+      (reais && semRef.length ? `<small>Fora da conta do valor, por ainda não termos preço de referência: ${esc(semRef.join(', '))}.</small>` : '') : '';
     $('#pf-pontos-onde').textContent = conta() ? '✓ Salvo na sua conta: também aparece na Minha carteira.' : 'Fica salvo neste aparelho. Assinantes guardam na conta, e cada passagem mostra se já dá para emitir.';
   }
 
@@ -161,6 +183,12 @@
     if (e.target.id === 'pf-cartao-busca') {
       const k = (window.cartoesDaPlanilha ? window.cartoesDaPlanilha() : []).find(x => x.nome.toLowerCase() === e.target.value.trim().toLowerCase());
       if (k) { gravar(CARTOES, [...new Set([...meusCartoes(), k.id])]); e.target.value = ''; tudo(); marcarComparador(); }
+    }
+    if (e.target.id === 'pf-pontos-add' && e.target.value) {
+      const n = e.target.value;
+      gravar(EXTRAS, [...new Set([...ler(EXTRAS, []), n])]);
+      desenharPontos();
+      $(`[data-pf-saldo="${CSS.escape(n)}"]`)?.focus();
     }
     if (e.target.dataset && e.target.dataset.pfSaldo) {
       const v = +e.target.value.replace(/\D/g, '') || 0;

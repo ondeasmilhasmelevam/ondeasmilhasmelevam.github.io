@@ -63,3 +63,5 @@
 .pf-meus-rk span{font-weight:800;color:var(--rice)}
 .pf-meus-rk button{font:inherit;font-size:13px;font-weight:700;padding:6px 11px;border-radius:999px;border:1px solid var(--verde);background:none;color:var(--verde);cursor:pointer}
 .pf-meus-rk a{margin-left:auto;font-size:12.5px;color:var(--ash)}
+.pf-total small{display:block;margin-top:4px;font-size:12.5px;color:var(--ash)}
+.pf-add{margin-top:10px;width:100%;max-width:420px;font:inherit;font-size:14px;font-weight:700;padding:10px 12px;border-radius:12px;border:1px dashed var(--ouro-dk);background:var(--ink);color:var(--ouro)}
