@@ -10952,7 +10952,7 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "11.000 milhas + taxas",
-  "volta": "11.000 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
@@ -12372,6 +12372,28 @@
    "2027-08",
    "2027-10",
    "2027-11"
+  ]
+ },
+ {
+  "id": "seats-smiles-SSA-REC-eco",
+  "data": "2026-12-12T17:18:09.352473Z",
+  "fonte": "seats.aero",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "12.400 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-07",
+   "2027-08",
+   "2027-09"
   ]
  },
  {
