@@ -1,5 +1,43 @@
 [
  {
+  "id": "seats-smiles-GRU-JNB-eco",
+  "data": "2026-12-15T16:57:50.974532Z",
+  "fonte": "seats.aero",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Joanesburgo",
+  "destino_iata": "JNB",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "90.200 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-07",
+   "2027-08"
+  ]
+ },
+ {
+  "id": "3761373661-11906",
+  "data": "2026-12-15T16:50:49Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "SDU",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "6.000 milhas + R$ 62,62 de taxas",
+  "volta": "6.000 milhas + R$ 35,75 de taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-04"
+  ]
+ },
+ {
   "id": "3964615418-2353",
   "data": "2026-12-15T16:46:26Z",
   "origem": "Joanesburgo",
