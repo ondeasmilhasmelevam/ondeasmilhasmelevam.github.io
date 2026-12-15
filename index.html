@@ -49,7 +49,7 @@
 .sem-entrada #entrada{display:none}
 @media (prefers-reduced-motion:reduce){#entrada{display:none}}
 </style>
-<link rel="stylesheet" href="estilo.css?v=208">
+<link rel="stylesheet" href="estilo.css?v=211">
 </head>
 <body>
 <div id="entrada" aria-hidden="true"><div><img src="img/logo-entrada.webp" alt="" width="148" height="148" fetchpriority="high"></div></div>
@@ -80,6 +80,7 @@
         <summary class="menu-grupo-btn">Planejar e emitir</summary>
         <div class="menu-sub">
           <a href="#guias" title="Guia de destinos"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.5 9 4l6 2.5L20.5 4v13.5L15 20l-6-2.5L3.5 20z"/><path d="M9 4v13.5M15 6.5V20"/></svg><span>Guia de destinos</span></a>
+          <a href="#roteiros-prontos" title="Roteiros prontos"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h6.5a3.5 3.5 0 0 0 0-7h-5a3.5 3.5 0 0 1 0-7H16"/></svg><span>Roteiros prontos</span><em class="beta">Novo</em></a>
           <a href="#guia" title="Como emitir"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v3.5a2.5 2.5 0 0 0 0 5V18H4v-3.5a2.5 2.5 0 0 0 0-5z"/><path d="M14 6v12" stroke-dasharray="2 2.5"/></svg><span>Como emitir</span></a>
           <a href="#abertura" title="Quando emitir"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M12 13v3.5l2.2 1.3"/></svg><span>Quando emitir</span></a>
           <a href="#termometro" title="Preço bom em milhas"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 14.6V5a2 2 0 0 0-4 0v9.6a4 4 0 1 0 4 0z"/><path d="M12 11v6"/></svg><span>Preço bom em milhas</span><em class="beta">Novo</em></a>
@@ -650,6 +651,35 @@
         <div class="rt-lista" id="rt-lista"></div>
         <p class="fine" id="rt-conferido"></p>
       </div>
+    </section>
+
+    <section id="roteiros-prontos" data-pagina="roteiros-prontos">
+      <div class="sec-head">
+        <p class="eyebrow">Roteiros prontos</p>
+        <h2>Roteiros de viagem, dia a dia</h2>
+        <p class="sec-note">Sugestões de roteiro pelo Brasil e pelo mundo: onde dormir, o que fazer em cada dia, uma dica por dia e a melhor época. Use os filtros para achar o que combina com a sua viagem. <a href="roteiros/">Ver a lista completa</a>.</p>
+      </div>
+      <div class="rp-estilos" id="rp-estilos" role="group" aria-label="Estilo de viagem">
+        <button type="button" data-estilo="" aria-pressed="true">Todos</button>
+        <button type="button" data-estilo="Praia" aria-pressed="false">Praia</button>
+        <button type="button" data-estilo="Natureza e aventura" aria-pressed="false">Natureza e aventura</button>
+        <button type="button" data-estilo="Cultura e história" aria-pressed="false">Cultura e história</button>
+        <button type="button" data-estilo="Gastronomia" aria-pressed="false">Gastronomia</button>
+        <button type="button" data-estilo="Compras" aria-pressed="false">Compras</button>
+        <button type="button" data-estilo="Parques" aria-pressed="false">Parques</button>
+      </div>
+      <div class="passagens-filtros">
+        <input type="search" id="rp-busca" placeholder="Buscar cidade ou país, ex.: Lisboa" autocomplete="off" aria-label="Buscar cidade ou país">
+        <select id="rp-regiao" aria-label="Região"><option value="">Todas as regiões</option></select>
+        <select id="rp-duracao" aria-label="Duração"><option value="">Qualquer duração</option><option value="curta">Até 5 dias</option><option value="media">6 a 9 dias</option><option value="longa">10 a 14 dias</option><option value="extra">15 dias ou mais</option></select>
+        <select id="rp-mes" aria-label="Mês da viagem"><option value="">Qualquer mês</option></select>
+        <select id="rp-publico" aria-label="Quem vai"><option value="">Todos os roteiros</option><option value="crianca">Com criança pequena</option><option value="adulto">Sem criança pequena</option></select>
+      </div>
+      <p class="rp-contagem"><span id="rp-total"></span> <button type="button" class="rp-limpar" id="rp-limpar" hidden>Limpar filtros</button></p>
+      <ul class="guias-grade" id="rp-lista"></ul>
+      <p class="passagens-vazio" id="rp-vazio" hidden></p>
+      <p class="fine">São sugestões para você montar a sua viagem. Horários, preços e regras de entrada mudam: confira antes de reservar.</p>
+      <dialog class="guia-detalhe rp-detalhe" id="rp-detalhe" aria-labelledby="rp-nome"></dialog>
     </section>
 
     <section id="gratis" data-pagina="gratis">
@@ -1889,5 +1919,6 @@
 <script src="mapa.js?v=14" defer></script>
 <script src="rotas-aereas.js?v=10" defer></script>
 <script src="instalar.js?v=2" defer></script>
+<script src="roteiros.js?v=4" defer></script>
 </body>
 </html>
