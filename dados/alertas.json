@@ -1,5 +1,27 @@
 [
  {
+  "id": "3964615418-2369",
+  "data": "2026-12-15T19:15:49Z",
+  "origem": "Orlando",
+  "origem_iata": "MCO",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Copa Airlines (conexão em Panamá PTY)",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "84.000 pontos + R$ 200,44 taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
   "id": "3964615418-2368",
   "data": "2026-12-15T19:01:29Z",
   "origem": "Nadi",
@@ -7604,7 +7626,6 @@
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2027-01",
    "2027-05"
   ]
  },
@@ -16028,14 +16049,13 @@
   "cabine": "Executiva",
   "programa": "Smiles",
   "ida": "63.200 milhas + taxas",
-  "volta": "63.200 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
   "meses": [
    "2027-05",
-   "2027-06",
-   "2027-07"
+   "2027-06"
   ]
  },
  {
