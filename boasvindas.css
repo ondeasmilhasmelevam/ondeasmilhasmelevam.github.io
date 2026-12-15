@@ -1,0 +1,35 @@
+/* Boas-vindas (prévia) */
+.bv{width:min(520px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:1px solid rgba(226,180,88,.45);border-radius:24px;background:linear-gradient(180deg,var(--ink-3),var(--ink-2));color:var(--rice);box-shadow:0 30px 80px rgba(0,0,0,.55);overflow:auto}
+.bv::backdrop{background:rgba(4,8,16,.72);backdrop-filter:blur(3px)}
+.bv[open]{animation:bv-entra .28s ease-out}
+@keyframes bv-entra{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.bv-x{position:absolute;top:12px;right:12px;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--ink);color:var(--ash);font:inherit;cursor:pointer}
+.bv-corpo{padding:30px 26px 18px;text-align:center}
+.bv-logo{display:block;margin:0 auto 10px;border-radius:50%}
+.bv .eyebrow{margin:0 0 4px}
+.bv h2{margin:0 0 10px;font-family:var(--display);font-size:22px;line-height:1.25;color:var(--rice)}
+.bv-texto{margin:0 auto 16px;max-width:42ch;font-size:15px;line-height:1.55;color:var(--ash)}
+.bv-texto b{color:var(--ouro-lt)}
+.bv-opcoes{display:grid;gap:10px;text-align:left}
+.bv-opcoes button{text-align:left;display:grid;grid-template-columns:40px 1fr;column-gap:12px;align-items:center;padding:14px 16px;border-radius:16px;border:1px solid var(--line);background:var(--ink);color:inherit;font:inherit;cursor:pointer}
+.bv-opcoes button:hover,.bv-opcoes button:focus-visible{border-color:var(--ouro)}
+.bv-opcoes span{grid-row:span 2;font-size:24px;text-align:center}
+.bv-opcoes b{font-size:15px;color:var(--rice)}
+.bv-opcoes small{font-size:12.5px;color:var(--ash)}
+.bv-pular{margin-top:14px;padding:8px;border:0;background:none;color:var(--ash);font:inherit;font-size:13px;text-decoration:underline;cursor:pointer}
+.bv-passo{margin:0 0 8px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ouro)}
+.bv-ico{display:grid;place-items:center;width:64px;height:64px;margin:0 auto 12px;border-radius:50%;background:rgba(226,180,88,.14);border:1px solid rgba(226,180,88,.4);font-size:30px}
+.bv-acao{margin-top:2px;padding:11px 18px;border-radius:999px;border:1px solid var(--ouro);background:none;color:var(--ouro);font:inherit;font-size:14px;font-weight:800;cursor:pointer}
+.bv-acao.cta{color:var(--sobre-ouro)}
+.bv-mapa{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:4px 0 6px;text-align:left}
+.bv-mapa button{text-align:left;padding:11px 12px;border-radius:12px;border:1px solid var(--line);background:var(--ink);color:var(--rice);font:inherit;font-size:13.5px;font-weight:700;cursor:pointer}
+.bv-mapa button:hover{border-color:var(--ouro)}
+.bv-pe{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 18px;border-top:1px solid var(--line)}
+.bv-nav{padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--ash);font:inherit;font-size:13.5px;font-weight:700;cursor:pointer}
+.bv-prox{border-color:var(--ouro);background:var(--ouro);color:var(--sobre-ouro)}
+.bv-pontos{display:flex;gap:6px}
+.bv-pontos i{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.bv-pontos i.ok{background:var(--ouro-dk)}
+.bv-pontos i.on{width:22px;border-radius:99px;background:var(--ouro)}
+.topo-ajuda{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ouro);font:inherit;font-weight:900;font-size:16px;cursor:pointer}
+@media (max-width:420px){.bv-corpo{padding:26px 18px 14px}.bv h2{font-size:20px}.bv-mapa{grid-template-columns:1fr}}
