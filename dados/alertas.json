@@ -1,5 +1,22 @@
 [
  {
+  "id": "3964615418-2350",
+  "data": "2026-12-15T16:10:10Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Washington",
+  "destino_iata": "IAD",
+  "companhia": "United Airlines",
+  "cabine": "Executiva",
+  "programa": "Azul Fidelidade",
+  "ida": "224.500 pontos + R$ 175,83 taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "3964615418-2349",
   "data": "2026-12-15T16:00:49Z",
   "origem": "Bogotá",
@@ -12825,86 +12842,6 @@
   "meses": [
    "2027-08",
    "2027-10"
-  ]
- },
- {
-  "id": "3761373661-11760",
-  "data": "2026-12-12T16:11:25Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "15.300 milhas Smiles + Taxas",
-  "volta": "15.300 milhas Smiles + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "3964615418-2220",
-  "data": "2026-12-12T16:11:16Z",
-  "origem": "Punta del Este",
-  "origem_iata": "PDP",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "7.120 pontos + R$ 333,92 taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02"
-  ]
- },
- {
-  "id": "3964615418-2219",
-  "data": "2026-12-12T16:10:32Z",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Punta del Este",
-  "destino_iata": "PDP",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "7.120 pontos + R$ 118,48 taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02"
-  ]
- },
- {
-  "id": "3964615418-2218",
-  "data": "2026-12-12T16:07:18Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Atlanta",
-  "destino_iata": "ATL",
-  "companhia": "LATAM Pass",
-  "cabine": "Executiva",
-  "programa": "LATAM Pass",
-  "ida": "162.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2026-12"
   ]
  },
  {
