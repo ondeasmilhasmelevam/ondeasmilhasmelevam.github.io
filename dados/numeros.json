@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-15T20:19:59.615203Z",
+ "atualizado": "2026-12-15T20:27:31.617961Z",
  "dias": 30,
- "passagens": 6330,
+ "passagens": 6337,
  "promocoes": 314,
  "destinos": 183,
- "executiva": 1282,
+ "executiva": 1285,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2035,
+  "passagens": 2032,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -226,14 +226,14 @@
     "regiao": "caribe"
    },
    {
-    "id": "2008590742-17652",
+    "id": "2008590742-17770",
     "origem": "Manaus",
     "origem_iata": "MAO",
     "destino": "Punta Cana",
     "destino_iata": "PUJ",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-12-08T20:20:27Z",
+    "data": "2026-12-09T22:37:43Z",
     "milhas": 35600,
     "nivel": "espetacular",
     "regiao": "caribe"
@@ -252,15 +252,15 @@
     "regiao": "america-do-norte"
    },
    {
-    "id": "2008590742-17653",
+    "id": "2008590742-17771",
     "origem": "Rio de Janeiro",
     "origem_iata": "GIG",
     "destino": "Nova York",
     "destino_iata": "JFK",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-12-08T20:20:42Z",
-    "milhas": 39379,
+    "data": "2026-12-09T22:42:41Z",
+    "milhas": 40090,
     "nivel": "espetacular",
     "regiao": "america-do-norte"
    },
