@@ -1,5 +1,32 @@
 [
  {
+  "id": "2361370250-8080",
+  "data": "2026-12-16T20:08:44Z",
+  "origem": "Joanesburgo",
+  "origem_iata": "JNB",
+  "destino": "Perth",
+  "destino_iata": "PER",
+  "companhia": "South African Airways",
+  "cabine": "Executiva",
+  "programa": "SMILES",
+  "ida": "246.100 milhas + R$328",
+  "volta": "246.100 milhas + R$399",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
   "id": "3761373661-12051",
   "data": "2026-12-16T19:49:28Z",
   "origem": "Teresina",
