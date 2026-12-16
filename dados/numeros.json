@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-16T14:36:40.567384Z",
+ "atualizado": "2026-12-16T14:44:21.744304Z",
  "dias": 30,
- "passagens": 6336,
+ "passagens": 6342,
  "promocoes": 313,
  "destinos": 184,
- "executiva": 1297,
+ "executiva": 1298,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2171,
+  "passagens": 2173,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -629,19 +629,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11487",
-    "origem": "Porto Alegre",
-    "origem_iata": "POA",
-    "destino": "Santo Ângelo",
-    "destino_iata": "GEL",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-09T14:39:55Z",
-    "milhas": 5000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
     "id": "3761373661-11510",
     "origem": "Curitiba",
     "origem_iata": "CWB",
@@ -703,6 +690,19 @@
     "programa": "Azul Fidelidade",
     "data": "2026-12-16T13:53:20Z",
     "milhas": 5250,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11996",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Cabo Frio",
+    "destino_iata": "CFB",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-16T14:41:36Z",
+    "milhas": 5694,
     "nivel": "",
     "regiao": "brasil"
    },
