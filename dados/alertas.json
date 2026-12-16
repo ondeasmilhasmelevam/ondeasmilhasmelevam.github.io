@@ -1,5 +1,75 @@
 [
  {
+  "id": "2008590742-18349",
+  "data": "2026-12-16T18:04:22Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Bogotá",
+  "destino_iata": "BOG",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "39.985 milhas + R$ 191,32",
+  "volta": "39.985 milhas + R$ 330,87",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2008590742-18348",
+  "data": "2026-12-16T18:03:25Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "18.084 milhas + R$ 125,60",
+  "volta": "31.345 milhas + R$ 483,63",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-09"
+  ]
+ },
+ {
+  "id": "2008590742-18347",
+  "data": "2026-12-16T18:03:18Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Santiago",
+  "destino_iata": "SCL",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "24.111 milhas + R$ 108,17",
+  "volta": "34.158 milhas + R$ 144,67",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "3761373661-12039",
+  "data": "2026-12-16T18:03:12Z",
+  "origem": "Petrolina",
+  "origem_iata": "PNZ",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "7.716 milhas + R$ 49,73",
+  "volta": "19.719 milhas + R$ 63,34",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
   "id": "3964615418-2442",
   "data": "2026-12-16T17:54:14Z",
   "origem": "Porto Alegre",
@@ -2648,6 +2718,23 @@
   ]
  },
  {
+  "id": "3761373661-11956",
+  "data": "2026-12-16T13:16:10Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "8.100 milhas + R$ 35,15 de taxas",
+  "volta": "8.100 milhas + R$ 35,75 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "3964615418-2415",
   "data": "2026-12-16T13:16:10Z",
   "origem": "Dallas",
@@ -2670,23 +2757,6 @@
    "2027-09",
    "2027-10",
    "2027-11"
-  ]
- },
- {
-  "id": "3761373661-11956",
-  "data": "2026-12-16T13:16:10Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "8.100 milhas + R$ 35,15 de taxas",
-  "volta": "8.100 milhas + R$ 35,75 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02"
   ]
  },
  {
