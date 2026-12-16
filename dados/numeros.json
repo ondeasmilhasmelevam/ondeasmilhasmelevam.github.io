@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T19:21:10.804779Z",
+ "atualizado": "2026-12-16T19:29:09.749629Z",
  "dias": 30,
  "passagens": 6390,
  "promocoes": 309,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2145,
+  "passagens": 2140,
   "destaques": [
    {
     "id": "3761373661-11651",
@@ -746,19 +746,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11543",
-    "origem": "Brasília",
-    "origem_iata": "BSB",
-    "destino": "São Paulo",
-    "destino_iata": "GRU",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-09T19:28:19Z",
-    "milhas": 6000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11637",
     "origem": "Macapá",
     "origem_iata": "MCP",
@@ -796,6 +783,19 @@
     "milhas": 6000,
     "nivel": "",
     "regiao": "outros"
+   },
+   {
+    "id": "seats-azul-POA-GRU-eco",
+    "origem": "Porto Alegre",
+    "origem_iata": "POA",
+    "destino": "São Paulo",
+    "destino_iata": "GRU",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-12T01:34:38.199145Z",
+    "milhas": 6000,
+    "nivel": "",
+    "regiao": "brasil"
    },
    {
     "id": "3761373661-11778",
