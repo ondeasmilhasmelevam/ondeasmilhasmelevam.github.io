@@ -1,5 +1,25 @@
 [
  {
+  "id": "3761373661-12052",
+  "data": "2026-12-16T20:18:43Z",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Petrolina",
+  "destino_iata": "PNZ",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "A partir de 10.000 milhas",
+  "volta": "A partir de 10.000 milhas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "2361370250-8080",
   "data": "2026-12-16T20:08:44Z",
   "origem": "Joanesburgo",
@@ -17509,23 +17529,6 @@
   ]
  },
  {
-  "id": "3761373661-11809",
-  "data": "2026-12-13T20:18:31Z",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "10.700 milhas + R$ 64,25 de taxas",
-  "volta": "11.000 milhas + R$ 34,54 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
   "id": "seats-smiles-GRU-CGB-eco",
   "data": "2026-12-13T17:19:42.851754Z",
   "fonte": "seats.aero",
@@ -19681,7 +19684,7 @@
   "cabine": "Executiva",
   "programa": "Aeroplan",
   "ida": "35.000 pontos + taxas",
-  "volta": "35.000 pontos + taxas",
+  "volta": "",
   "link_nome": "Aeroplan",
   "so_volta": false,
   "nivel": "bom",
@@ -20828,29 +20831,6 @@
   ]
  },
  {
-  "id": "seats-azul-GRU-PDP-eco",
-  "data": "2026-12-11T01:46:18.482052Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Punta Del Este",
-  "destino_iata": "PDP",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "15.000 pontos + taxas",
-  "volta": "15.000 pontos + taxas",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "seats-smiles-MAO-BOG-eco",
   "data": "2026-12-11T01:46:18.482052Z",
   "fonte": "seats.aero",
@@ -20868,6 +20848,28 @@
   "nivel": "muito bom",
   "meses": [
    "2027-09"
+  ]
+ },
+ {
+  "id": "seats-azul-GRU-PDP-eco",
+  "data": "2026-12-11T01:46:18.482052Z",
+  "fonte": "seats.aero",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Punta Del Este",
+  "destino_iata": "PDP",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "20.000 pontos + taxas",
+  "volta": "15.000 pontos + taxas",
+  "link_nome": "Azul Fidelidade",
+  "so_volta": false,
+  "nivel": "muito bom",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
   ]
  },
  {
