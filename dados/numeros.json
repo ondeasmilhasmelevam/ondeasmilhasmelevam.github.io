@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-16T17:19:58.784057Z",
+ "atualizado": "2026-12-16T17:28:10.392967Z",
  "dias": 30,
- "passagens": 6382,
- "promocoes": 313,
+ "passagens": 6381,
+ "promocoes": 310,
  "destinos": 184,
  "executiva": 1307,
  "destaques": [
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2177,
+  "passagens": 2173,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -330,14 +330,14 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-17727",
+    "id": "2008590742-17928",
     "origem": "Manaus",
     "origem_iata": "MAO",
     "destino": "Bogotá",
     "destino_iata": "BOG",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-12-09T17:21:45Z",
+    "data": "2026-12-10T22:54:32Z",
     "milhas": 18400,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
