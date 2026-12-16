@@ -1,5 +1,69 @@
 [
  {
+  "id": "3964615418-2444",
+  "data": "2026-12-16T18:16:06Z",
+  "origem": "Buenos Aires",
+  "origem_iata": "EZE",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Air Canada",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "28.000 pontos + R$ 458,00 taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3964615418-2443",
+  "data": "2026-12-16T18:15:25Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "18.500 pontos + R$ 68,61 taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-01",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-12040",
+  "data": "2026-12-16T18:15:14Z",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "São José do Rio Preto",
+  "destino_iata": "SJP",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "8.700 milhas + R$ 64,25 de taxas",
+  "volta": "8.700 milhas + R$ 37,13 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
   "id": "2008590742-18349",
   "data": "2026-12-16T18:04:22Z",
   "origem": "Rio de Janeiro",
@@ -2718,23 +2782,6 @@
   ]
  },
  {
-  "id": "3761373661-11956",
-  "data": "2026-12-16T13:16:10Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "8.100 milhas + R$ 35,15 de taxas",
-  "volta": "8.100 milhas + R$ 35,75 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "3964615418-2415",
   "data": "2026-12-16T13:16:10Z",
   "origem": "Dallas",
@@ -2757,6 +2804,23 @@
    "2027-09",
    "2027-10",
    "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11956",
+  "data": "2026-12-16T13:16:10Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "8.100 milhas + R$ 35,15 de taxas",
+  "volta": "8.100 milhas + R$ 35,75 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
   ]
  },
  {
@@ -9744,26 +9808,6 @@
   "link_nome": "Smiles",
   "meses": [
    "2027-02"
-  ]
- },
- {
-  "id": "seats-smiles-FLN-BSB-eco",
-  "data": "2026-12-14T20:24:43.747257Z",
-  "fonte": "seats.aero",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "10.400 milhas + taxas",
-  "volta": "10.400 milhas + taxas",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-04"
   ]
  },
  {
@@ -17526,29 +17570,6 @@
   ]
  },
  {
-  "id": "seats-azul-BEL-FOR-eco",
-  "data": "2026-12-12T23:18:18.693773Z",
-  "fonte": "seats.aero",
-  "origem": "Belém",
-  "origem_iata": "BEL",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "13.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
   "id": "seats-azul-VCP-BSB-eco",
   "data": "2026-12-12T23:18:18.693773Z",
   "fonte": "seats.aero",
@@ -17566,6 +17587,28 @@
   "nivel": "bom",
   "meses": [
    "2027-02"
+  ]
+ },
+ {
+  "id": "seats-azul-BEL-FOR-eco",
+  "data": "2026-12-12T23:18:18.693773Z",
+  "fonte": "seats.aero",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Fortaleza",
+  "destino_iata": "FOR",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "14.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-02",
+   "2027-05",
+   "2027-06"
   ]
  },
  {
@@ -17695,26 +17738,6 @@
   "meses": [
    "2027-01",
    "2027-02"
-  ]
- },
- {
-  "id": "seats-smiles-CDG-GRU-eco",
-  "data": "2026-12-12T20:19:35.788570Z",
-  "fonte": "seats.aero",
-  "origem": "Paris",
-  "origem_iata": "CDG",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "117.400 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": true,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-05"
   ]
  },
  {
@@ -18468,26 +18491,6 @@
   ]
  },
  {
-  "id": "seats-smiles-BSB-FLN-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Florianópolis",
-  "destino_iata": "FLN",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "10.400 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-04"
-  ]
- },
- {
   "id": "seats-azul-IGU-CGH-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -18818,7 +18821,7 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "10.000 milhas + taxas",
-  "volta": "10.000 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
@@ -19500,8 +19503,7 @@
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2027-01",
-   "2027-06"
+   "2027-01"
   ]
  },
  {
@@ -19606,14 +19608,13 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "77.000 milhas + taxas",
-  "volta": "73.000 milhas + taxas",
+  "volta": "77.000 milhas + taxas",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
   "meses": [
    "2027-07",
-   "2027-08",
-   "2027-09"
+   "2027-08"
   ]
  },
  {
@@ -20420,7 +20421,6 @@
   "nivel": "bom",
   "meses": [
    "2027-02",
-   "2027-03",
    "2027-06",
    "2027-09",
    "2027-10"

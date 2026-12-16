@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-16T18:14:52.451337Z",
+ "atualizado": "2026-12-16T18:22:55.300095Z",
  "dias": 30,
- "passagens": 6389,
+ "passagens": 6392,
  "promocoes": 310,
  "destinos": 184,
  "executiva": 1309,
@@ -86,18 +86,18 @@
   }
  ],
  "semana": {
-  "passagens": 2162,
+  "passagens": 2151,
   "destaques": [
    {
-    "id": "2008590742-17741",
+    "id": "3761373661-11651",
     "origem": "Fortaleza",
     "origem_iata": "FOR",
     "destino": "Juazeiro do Norte",
     "destino_iata": "JDO",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-12-09T18:20:21Z",
-    "milhas": 3330,
+    "data": "2026-12-10T19:29:28Z",
+    "milhas": 3332,
     "nivel": "",
     "grupo": "Nacional",
     "foto": "img/rotas/FOR-JDO.jpg"
@@ -577,15 +577,15 @@
     "regiao": "america-do-norte"
    },
    {
-    "id": "2008590742-17741",
+    "id": "3761373661-11651",
     "origem": "Fortaleza",
     "origem_iata": "FOR",
     "destino": "Juazeiro do Norte",
     "destino_iata": "JDO",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-12-09T18:20:21Z",
-    "milhas": 3330,
+    "data": "2026-12-10T19:29:28Z",
+    "milhas": 3332,
     "nivel": "",
     "regiao": "brasil"
    },
