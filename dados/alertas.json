@@ -1,5 +1,174 @@
 [
  {
+  "id": "seats-smiles-NAT-BSB-eco",
+  "data": "2026-12-16T13:34:13.679216Z",
+  "fonte": "seats.aero",
+  "origem": "Natal",
+  "origem_iata": "NAT",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "19.600 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-05"
+  ]
+ },
+ {
+  "id": "3761373661-11975",
+  "data": "2026-12-16T13:32:00Z",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "Salvador",
+  "destino_iata": "SSA",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "20.300 milhas + Taxas",
+  "volta": "20.300 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11974",
+  "data": "2026-12-16T13:31:54Z",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "20.000 milhas + Taxas",
+  "volta": "20.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11973",
+  "data": "2026-12-16T13:31:49Z",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "23.300 milhas + Taxas",
+  "volta": "23.300 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11972",
+  "data": "2026-12-16T13:29:08Z",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "Florianópolis",
+  "destino_iata": "FLN",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "43.100 milhas + Taxas",
+  "volta": "43.100 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "3761373661-11971",
+  "data": "2026-12-16T13:29:05Z",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "SDU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "28.400 milhas + Taxas",
+  "volta": "28.400 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "3761373661-11970",
+  "data": "2026-12-16T13:29:03Z",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "Maceió",
+  "destino_iata": "MCZ",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "33.500 milhas + Taxas",
+  "volta": "33.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "3761373661-11969",
+  "data": "2026-12-16T13:28:59Z",
+  "origem": "Natal",
+  "origem_iata": "NAT",
+  "destino": "Vitória",
+  "destino_iata": "VIX",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "28.300 milhas + Taxas",
+  "volta": "28.300 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "3761373661-11968",
   "data": "2026-12-16T13:25:14Z",
   "origem": "Natal",
@@ -16038,29 +16207,6 @@
   ]
  },
  {
-  "id": "2008590742-18101",
-  "data": "2026-12-13T13:32:58Z",
-  "origem": "Vitória",
-  "origem_iata": "VIX",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "9.400 milhas + Taxas",
-  "volta": "9.200 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08"
-  ]
- },
- {
   "id": "seats-azul-VCP-PMW-eco",
   "data": "2026-12-12T23:18:18.693773Z",
   "fonte": "seats.aero",
@@ -16458,10 +16604,8 @@
   "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
-  "nivel": "muito bom",
+  "nivel": "bom",
   "meses": [
-   "2027-03",
-   "2027-04",
    "2027-07"
   ]
  },
