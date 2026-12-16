@@ -17225,24 +17225,6 @@
   ]
  },
  {
-  "id": "3761373661-11808",
-  "data": "2026-12-13T19:33:45Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "SDU",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "10.000 milhas + R$ 62,62 de taxas",
-  "volta": "9.900 milhas + R$ 64,25 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "seats-smiles-GRU-CGB-eco",
   "data": "2026-12-13T17:19:42.851754Z",
   "fonte": "seats.aero",
