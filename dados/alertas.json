@@ -1,5 +1,22 @@
 [
  {
+  "id": "3761373661-11913",
+  "data": "2026-12-16T01:21:08Z",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "10.700 milhas + R$ 64,25 de taxas",
+  "volta": "11.000 milhas + R$ 34,54 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
   "id": "robo-GIG-AEP-smiles-economy",
   "data": "2026-12-16T00:15:52.272053Z",
   "fonte": "robo-alertas",
@@ -2274,13 +2291,12 @@
   "companhia": "Smiles",
   "cabine": "Econômica",
   "programa": "Smiles",
-  "ida": "8.000 milhas + taxas",
+  "ida": "8.300 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2027-02",
    "2027-04",
    "2027-05"
   ]
@@ -2648,26 +2664,6 @@
   "meses": [
    "2027-02",
    "2027-03"
-  ]
- },
- {
-  "id": "seats-smiles-CWB-CGH-eco",
-  "data": "2026-12-14T23:26:55.551343Z",
-  "fonte": "seats.aero",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "7.500 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02"
   ]
  },
  {
@@ -13644,7 +13640,6 @@
   "so_volta": false,
   "nivel": "muito bom",
   "meses": [
-   "2027-02",
    "2027-03",
    "2027-04",
    "2027-05",
