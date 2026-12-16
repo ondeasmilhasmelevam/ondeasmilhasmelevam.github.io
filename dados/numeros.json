@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-16T00:04:32.741196Z",
+ "atualizado": "2026-12-16T00:11:51.176868Z",
  "dias": 30,
- "passagens": 6343,
+ "passagens": 6348,
  "promocoes": 314,
  "destinos": 183,
  "executiva": 1287,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2022,
+  "passagens": 2027,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -551,15 +551,15 @@
     "regiao": "europa"
    },
    {
-    "id": "3964615418-2097",
+    "id": "seats-smiles-GRU-DFW-eco",
     "origem": "São Paulo",
     "origem_iata": "GRU",
     "destino": "Dallas",
     "destino_iata": "DFW",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-12-10T13:15:26Z",
-    "milhas": 94200,
+    "data": "2026-12-11T23:49:35.014271Z",
+    "milhas": 89300,
     "nivel": "bom",
     "regiao": "america-do-norte"
    },
