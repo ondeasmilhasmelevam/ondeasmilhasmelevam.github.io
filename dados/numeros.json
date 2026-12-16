@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-16T17:51:28.913202Z",
+ "atualizado": "2026-12-16T17:59:24.083273Z",
  "dias": 30,
- "passagens": 6383,
+ "passagens": 6387,
  "promocoes": 310,
  "destinos": 184,
- "executiva": 1309,
+ "executiva": 1310,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2173,
+  "passagens": 2171,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -629,19 +629,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11510",
-    "origem": "Curitiba",
-    "origem_iata": "CWB",
-    "destino": "São Paulo",
-    "destino_iata": "CGH",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-09T17:58:35Z",
-    "milhas": 5000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11584",
     "origem": "Porto Alegre",
     "origem_iata": "POA",
@@ -650,6 +637,19 @@
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
     "data": "2026-12-09T22:36:40Z",
+    "milhas": 5000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "seats-azul-CWB-CGH-eco",
+    "origem": "Curitiba",
+    "origem_iata": "CWB",
+    "destino": "São Paulo",
+    "destino_iata": "CGH",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-11T01:46:18.482052Z",
     "milhas": 5000,
     "nivel": "",
     "regiao": "brasil"
