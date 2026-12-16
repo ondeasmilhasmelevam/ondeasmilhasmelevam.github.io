@@ -1,5 +1,44 @@
 [
  {
+  "id": "2361370250-8053",
+  "data": "2026-12-16T11:54:15Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "Ethiopian Airlines",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "73.700 milhas (70.000 no Clube Smiles)",
+  "volta": "132.500 milhas (126.000 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-01",
+   "2027-03",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2008590742-18328",
+  "data": "2026-12-16T11:53:42Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "Turkish Airlines",
+  "cabine": "Econômica",
+  "programa": "GOL Smiles",
+  "ida": "73.700 milhas (70.000 no Clube Smiles)",
+  "volta": "76.800 milhas (73.000 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
   "id": "2361370250-8052",
   "data": "2026-12-16T11:51:25Z",
   "origem": "Rio de Janeiro",
