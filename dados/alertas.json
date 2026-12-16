@@ -1,5 +1,70 @@
 [
  {
+  "id": "3761373661-12030",
+  "data": "2026-12-16T16:18:57Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Sinop",
+  "destino_iata": "OPS",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "26.000 milhas + Taxas",
+  "volta": "26.000 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08"
+  ]
+ },
+ {
+  "id": "3761373661-12029",
+  "data": "2026-12-16T16:17:10Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Fortaleza",
+  "destino_iata": "FOR",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "20.200 milhas + Taxas",
+  "volta": "20.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-12028",
+  "data": "2026-12-16T16:16:35Z",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "Navegantes",
+  "destino_iata": "NVT",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "28.800 milhas + Taxas",
+  "volta": "28.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-09"
+  ]
+ },
+ {
   "id": "3761373661-12027",
   "data": "2026-12-16T16:14:15Z",
   "origem": "Campinas",
@@ -16331,26 +16396,6 @@
   ]
  },
  {
-  "id": "seats-smiles-FOR-CGH-eco",
-  "data": "2026-12-13T23:21:44.209274Z",
-  "fonte": "seats.aero",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "16.900 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-06"
-  ]
- },
- {
   "id": "3761373661-11810",
   "data": "2026-12-13T21:42:35Z",
   "origem": "Curitiba",
@@ -17590,13 +17635,12 @@
   "companhia": "Smiles",
   "cabine": "Econômica",
   "programa": "Smiles",
-  "ida": "18.400 milhas + taxas",
+  "ida": "18.600 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2027-02",
    "2027-04"
   ]
  },
@@ -18137,14 +18181,12 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "29.500 milhas + taxas",
-  "volta": "29.500 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "muito bom",
   "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02"
+   "2026-12"
   ]
  },
  {
@@ -18777,26 +18819,6 @@
   ]
  },
  {
-  "id": "seats-smiles-POA-IGU-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Foz do Iguaçu",
-  "destino_iata": "IGU",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "16.500 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-06"
-  ]
- },
- {
   "id": "seats-smiles-BSB-SSA-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -18808,12 +18830,13 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "16.500 milhas + taxas",
-  "volta": "",
+  "volta": "16.500 milhas + taxas",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
   "meses": [
    "2027-03",
+   "2027-04",
    "2027-05",
    "2027-06"
   ]
@@ -18830,7 +18853,7 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "17.100 milhas + taxas",
-  "volta": "16.900 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
@@ -18943,27 +18966,6 @@
   "nivel": "bom",
   "meses": [
    "2027-02"
-  ]
- },
- {
-  "id": "seats-smiles-GIG-COR-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Córdoba",
-  "destino_iata": "COR",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "30.500 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2026-12",
-   "2027-01"
   ]
  },
  {
