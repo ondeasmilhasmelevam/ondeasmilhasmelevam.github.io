@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-16T13:41:52.636375Z",
+ "atualizado": "2026-12-16T13:49:24.775329Z",
  "dias": 30,
- "passagens": 6315,
+ "passagens": 6319,
  "promocoes": 315,
  "destinos": 183,
- "executiva": 1298,
+ "executiva": 1295,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2165,
+  "passagens": 2171,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -863,6 +863,19 @@
     "regiao": "outros"
    },
    {
+    "id": "3761373661-11980",
+    "origem": "Salvador",
+    "origem_iata": "SSA",
+    "destino": "Ilhéus",
+    "destino_iata": "IOS",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-16T13:45:28Z",
+    "milhas": 6650,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-11494",
     "origem": "Recife",
     "origem_iata": "REC",
@@ -923,19 +936,6 @@
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
     "data": "2026-12-09T21:16:10Z",
-    "milhas": 7000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
-    "id": "3761373661-11564",
-    "origem": "São Paulo",
-    "origem_iata": "SAO",
-    "destino": "São José do Rio Preto",
-    "destino_iata": "SJP",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-09T21:26:56Z",
     "milhas": 7000,
     "nivel": "",
     "regiao": "outros"
@@ -1002,19 +1002,6 @@
     "programa": "Azul pelo Mundo",
     "data": "2026-12-11T14:00:06Z",
     "milhas": 202000,
-    "nivel": "bom",
-    "regiao": "america-do-norte"
-   },
-   {
-    "id": "2361370250-7683",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Newark",
-    "destino_iata": "EWR",
-    "cabine": "Executiva",
-    "programa": "Azul pelo Mundo",
-    "data": "2026-12-09T13:45:21Z",
-    "milhas": 224500,
     "nivel": "bom",
     "regiao": "america-do-norte"
    },
@@ -1197,6 +1184,19 @@
     "programa": "Iberia Club",
     "data": "2026-12-12T20:01:06Z",
     "milhas": 40500,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
+    "id": "3964615418-2221",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Casablanca",
+    "destino_iata": "CMN",
+    "cabine": "Executiva",
+    "programa": "Finnair Plus",
+    "data": "2026-12-12T18:00:24Z",
+    "milhas": 50000,
     "nivel": "",
     "regiao": "outros"
    }
