@@ -10586,26 +10586,6 @@
   ]
  },
  {
-  "id": "seats-smiles-BEL-MIA-exe",
-  "data": "2026-12-14T00:27:01.967919Z",
-  "fonte": "seats.aero",
-  "origem": "Belém",
-  "origem_iata": "BEL",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "Avianca",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "251.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "robo-SCL-LHR-british-business",
   "data": "2026-12-14T00:12:37.200469Z",
   "fonte": "robo-alertas",
