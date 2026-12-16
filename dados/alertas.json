@@ -8107,26 +8107,6 @@
   ]
  },
  {
-  "id": "seats-azul-VCP-FLN-eco",
-  "data": "2026-12-14T11:29:18.076214Z",
-  "fonte": "seats.aero",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Florianópolis",
-  "destino_iata": "FLN",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "9.000 pontos + taxas",
-  "volta": "9.000 pontos + taxas",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "espetacular",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
   "id": "2361370250-7934",
   "data": "2026-12-14T11:28:39Z",
   "origem": "São Paulo",
@@ -15067,7 +15047,7 @@
   "origem_iata": "GIG",
   "destino": "Dallas",
   "destino_iata": "DFW",
-  "companhia": "American",
+  "companhia": "American / Avianca",
   "cabine": "Executiva",
   "programa": "Smiles",
   "ida": "213.300 milhas + taxas",
@@ -15221,7 +15201,7 @@
   "origem_iata": "GRU",
   "destino": "Nova York",
   "destino_iata": "JFK",
-  "companhia": "American",
+  "companhia": "Smiles",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "63.500 milhas + taxas",
@@ -15230,7 +15210,6 @@
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2026-12",
    "2027-06",
    "2027-09",
    "2027-10"
@@ -15435,7 +15414,7 @@
   "origem_iata": "GIG",
   "destino": "Nova York",
   "destino_iata": "JFK",
-  "companhia": "American / Copa / GOL",
+  "companhia": "American / GOL",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "96.000 milhas + taxas",
