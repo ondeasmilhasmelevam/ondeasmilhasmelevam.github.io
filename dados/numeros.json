@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-16T16:31:43.163668Z",
+ "atualizado": "2026-12-16T16:40:01.994477Z",
  "dias": 30,
- "passagens": 6380,
- "promocoes": 313,
+ "passagens": 6377,
+ "promocoes": 311,
  "destinos": 184,
  "executiva": 1304,
  "destaques": [
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2188,
+  "passagens": 2182,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -746,19 +746,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11501",
-    "origem": "Porto Alegre",
-    "origem_iata": "POA",
-    "destino": "Santa Maria",
-    "destino_iata": "RIA",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-09T16:36:03Z",
-    "milhas": 6000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
     "id": "3761373661-11543",
     "origem": "Brasília",
     "origem_iata": "BSB",
@@ -939,6 +926,19 @@
     "milhas": 7000,
     "nivel": "",
     "regiao": "outros"
+   },
+   {
+    "id": "3761373661-11713",
+    "origem": "Recife",
+    "origem_iata": "REC",
+    "destino": "Aracaju",
+    "destino_iata": "AJU",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-11T15:41:29Z",
+    "milhas": 7000,
+    "nivel": "",
+    "regiao": "brasil"
    },
    {
     "id": "3964615418-2375",
