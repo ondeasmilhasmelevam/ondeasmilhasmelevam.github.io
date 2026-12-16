@@ -7200,8 +7200,7 @@
   "so_volta": false,
   "nivel": "muito bom",
   "meses": [
-   "2027-02",
-   "2027-04"
+   "2027-02"
   ]
  },
  {
@@ -15801,7 +15800,7 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "16.900 milhas + taxas",
-  "volta": "16.900 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
@@ -15851,26 +15850,6 @@
   "nivel": "bom",
   "meses": [
    "2027-01"
-  ]
- },
- {
-  "id": "seats-smiles-CGH-BPS-eco",
-  "data": "2026-12-13T20:24:07.465335Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Porto Seguro",
-  "destino_iata": "BPS",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "15.100 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-06"
   ]
  },
  {
@@ -16536,27 +16515,6 @@
   ]
  },
  {
-  "id": "seats-smiles-GRU-MVD-eco",
-  "data": "2026-12-13T14:18:00.880032Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Montevidéu",
-  "destino_iata": "MVD",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "41.500 milhas + taxas",
-  "volta": "30.000 milhas + taxas",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
   "id": "seats-smiles-BOG-MAO-eco",
   "data": "2026-12-13T14:18:00.880032Z",
   "fonte": "seats.aero",
@@ -17035,13 +16993,12 @@
   "companhia": "Smiles",
   "cabine": "Econômica",
   "programa": "Smiles",
-  "ida": "19.000 milhas + taxas",
-  "volta": "19.000 milhas + taxas",
+  "ida": "20.000 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2027-02",
    "2027-04",
    "2027-05"
   ]
@@ -17086,6 +17043,28 @@
    "2026-12",
    "2027-01",
    "2027-02"
+  ]
+ },
+ {
+  "id": "seats-smiles-MVD-GRU-eco",
+  "data": "2026-12-12T11:23:43.064910Z",
+  "fonte": "seats.aero",
+  "origem": "Montevidéu",
+  "origem_iata": "MVD",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "30.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": true,
+  "nivel": "muito bom",
+  "meses": [
+   "2026-12",
+   "2027-03",
+   "2027-04"
   ]
  },
  {
@@ -18362,8 +18341,7 @@
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2027-01",
-   "2027-06"
+   "2027-01"
   ]
  },
  {
@@ -18621,26 +18599,6 @@
   ]
  },
  {
-  "id": "seats-smiles-GIG-EZE-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "37.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-smiles-CNF-EZE-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -18662,6 +18620,26 @@
    "2027-02",
    "2027-04",
    "2027-05"
+  ]
+ },
+ {
+  "id": "seats-smiles-GIG-EZE-eco",
+  "data": "2026-12-12T01:34:38.199145Z",
+  "fonte": "seats.aero",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "37.500 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2026-12"
   ]
  },
  {
@@ -18786,7 +18764,7 @@
   "companhia": "Smiles",
   "cabine": "Econômica",
   "programa": "Smiles",
-  "ida": "73.000 milhas + taxas",
+  "ida": "77.000 milhas + taxas",
   "volta": "73.000 milhas + taxas",
   "link_nome": "Smiles",
   "so_volta": false,
