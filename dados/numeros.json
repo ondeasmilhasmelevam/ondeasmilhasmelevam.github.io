@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T21:04:52.722322Z",
+ "atualizado": "2026-12-16T21:12:28.418992Z",
  "dias": 30,
  "passagens": 6406,
  "promocoes": 307,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2138,
+  "passagens": 2137,
   "destaques": [
    {
     "id": "3761373661-11651",
@@ -291,14 +291,14 @@
     "regiao": "caribe"
    },
    {
-    "id": "2008590742-17757",
+    "id": "3964615418-2446",
     "origem": "São Paulo",
     "origem_iata": "GRU",
-    "destino": "Aruba",
+    "destino": "Oranjestad",
     "destino_iata": "AUA",
-    "cabine": "Econômica",
+    "cabine": "Econômica (conexão em Bogotá BOG)",
     "programa": "Smiles",
-    "data": "2026-12-09T21:11:44Z",
+    "data": "2026-12-16T18:45:30Z",
     "milhas": 59200,
     "nivel": "espetacular",
     "regiao": "caribe"
