@@ -1,5 +1,31 @@
 [
  {
+  "id": "robo-LIM-MAD-iberia-premium",
+  "data": "2026-12-16T03:01:42.896136Z",
+  "fonte": "robo-alertas",
+  "origem": "Lima",
+  "origem_iata": "LIM",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "Iberia",
+  "cabine": "Premium Economy",
+  "programa": "Avios",
+  "ida": "36.750 Avios + taxas",
+  "volta": "36.750 Avios + taxas",
+  "link_nome": "Avios",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "seats-azul-VCP-RAO-eco",
   "data": "2026-12-16T02:42:13.988959Z",
   "fonte": "seats.aero",
@@ -2262,27 +2288,6 @@
    "2027-10",
    "2027-11"
   ]
- },
- {
-  "id": "1290836068-8381",
-  "data": "2026-12-15T10:00:04Z",
-  "tipo": "promocao",
-  "titulo": "IPIRANGA KMV: 8% DE CASHBACK NO IPIMAX TODA TERÇA",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Hoje, terça-feira 15/12, quem abastece com a linha Ipimax nos postos Ipiranga e paga pelo app KMV troca 1.000 pontos KMV por 8% de cashback.",
-  "detalhes": [
-   "Abasteça com um combustível da linha Ipimax.",
-   "No app KMV, troque 1.000 pontos pela oferta de 8% de cashback.",
-   "Pague o abastecimento pelo app KMV.",
-   "O cashback fica no app para usar no próximo abastecimento."
-  ],
-  "parceiros": "Ipiranga, KMV",
-  "validade": "Hoje, 15/12",
-  "links": [
-   "https://www.ipiranga.com.br/wps/portal/pt-br/ipiranga/km-de-vantagens"
-  ],
-  "ate": "2026-12-15T23:59:59-03:00"
  },
  {
   "id": "seats-azul-VCP-OPO-eco",
@@ -5855,25 +5860,6 @@
   ]
  },
  {
-  "id": "1290836068-8366",
-  "data": "2026-12-14T14:44:10Z",
-  "tipo": "promocao",
-  "titulo": "ITAÚ & SMILES: TRANSFIRA SEUS PONTOS E GANHE ATÉ 80% DE BÔNUS!",
-  "ultimo_dia": true,
-  "selo": "",
-  "resumo": "Transfira pontos dos cartões e programas do Banco Itaú para a Smiles com até 80% de bônus.",
-  "detalhes": [
-   "80% de bônus para assinantes do Clube Smiles e/ou clientes Diamante ou Magno",
-   "40% de bônus para demais clientes Smiles"
-  ],
-  "parceiros": "Banco Itaú e Smiles",
-  "validade": "15/12/2026",
-  "links": [
-   "https://www.smiles.com.br/portal/campanhas/bancos-itau-12-2026"
-  ],
-  "ate": "2026-12-15T23:59:59-03:00"
- },
- {
   "id": "1290836068-8365",
   "data": "2026-12-14T14:44:07Z",
   "tipo": "promocao",
@@ -5892,25 +5878,6 @@
    "https://www.flytap.com/pt-br/miles-and-go/club"
   ],
   "ate": "2026-12-16T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8364",
-  "data": "2026-12-14T14:44:01Z",
-  "tipo": "promocao",
-  "titulo": "PREMMIA & AZUL FIDELIDADE: RESGATE PONTOS AZUL COM ATÉ 120% DE BÔNUS!",
-  "ultimo_dia": true,
-  "selo": "Milheiro Normal",
-  "resumo": "Resgate pontos Azul pelo aplicativo Petrobras Premmia com até 120% de bônus.",
-  "detalhes": [
-   "80% de bônus para demais clientes Azul Fidelidade",
-   "120% de bônus para assinantes do Clube Azul"
-  ],
-  "parceiros": "Petrobras Premmia e Azul Fidelidade",
-  "validade": "15/12/2026",
-  "links": [
-   "https://www.voeazul.com.br/br/pt/ofertas/premmia"
-  ],
-  "ate": "2026-12-15T23:59:59-03:00"
  },
  {
   "id": "2008590742-18223",
@@ -11953,27 +11920,6 @@
    "https://sejasocio.samsclub.com.br/index.php/parceria-azul-dez/"
   ],
   "ate": "2026-12-31T23:59:59-03:00"
- },
- {
-  "id": "1290836068-8352",
-  "data": "2026-12-13T14:23:06Z",
-  "tipo": "promocao",
-  "titulo": "PREMMIA & LATAM Pass: TROQUE SEUS PONTOS PREMMIA POR MILHAS LATAM Pass E GANHE 50% DE BÔNUS",
-  "ultimo_dia": false,
-  "selo": "Milheiro Normal",
-  "resumo": "Transfira pontos Premmia para o LATAM Pass com 50% de bônus e milheiro a partir de R$ 25,67 no lote de 10.000 pontos.",
-  "detalhes": [
-   "50% de bônus para todos os clientes LATAM Pass.",
-   "35 pts Premmia + R$ 39,00 = 1.000 milhas + 500 bônus.",
-   "75 pts Premmia + R$ 193,00 = 5.000 milhas + 2.500 bônus.",
-   "100 pts Premmia + R$ 385,00 = 10.000 milhas + 5.000 bônus."
-  ],
-  "parceiros": "Premmia, LATAM Pass",
-  "validade": "15/12/2026",
-  "links": [
-   "https://latampass.latam.com/br/pt/parceiros/premmia"
-  ],
-  "ate": "2026-12-15T23:59:59-03:00"
  },
  {
   "id": "3761373661-11787",
