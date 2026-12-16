@@ -9516,26 +9516,6 @@
   "ate": ""
  },
  {
-  "id": "seats-smiles-SLZ-BSB-eco",
-  "data": "2026-12-14T21:38:19.368560Z",
-  "fonte": "seats.aero",
-  "origem": "São Luís",
-  "origem_iata": "SLZ",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "23.300 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
   "id": "3761373661-11894",
   "data": "2026-12-14T21:28:15Z",
   "origem": "Salvador",
@@ -9984,26 +9964,6 @@
   "nivel": "muito bom",
   "meses": [
    "2027-01"
-  ]
- },
- {
-  "id": "seats-smiles-COR-GIG-eco",
-  "data": "2026-12-14T20:24:43.747257Z",
-  "fonte": "seats.aero",
-  "origem": "Córdoba",
-  "origem_iata": "COR",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "29.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": true,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-09"
   ]
  },
  {
@@ -17508,26 +17468,6 @@
   "meses": [
    "2026-12",
    "2027-07"
-  ]
- },
- {
-  "id": "seats-azul-VCP-PMW-eco",
-  "data": "2026-12-12T23:18:18.693773Z",
-  "fonte": "seats.aero",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Palmas",
-  "destino_iata": "PMW",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "10.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-02"
   ]
  },
  {
