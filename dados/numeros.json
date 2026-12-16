@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-16T21:28:51.172045Z",
+ "atualizado": "2026-12-16T21:43:58.748566Z",
  "dias": 30,
  "passagens": 6407,
- "promocoes": 308,
+ "promocoes": 307,
  "destinos": 183,
  "executiva": 1306,
  "destaques": [
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2121,
+  "passagens": 2103,
   "destaques": [
    {
     "id": "3761373661-11651",
@@ -603,14 +603,14 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11577",
+    "id": "seats-azul-POA-PET-eco",
     "origem": "Porto Alegre",
     "origem_iata": "POA",
     "destino": "Pelotas",
     "destino_iata": "PET",
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
-    "data": "2026-12-09T21:42:13Z",
+    "data": "2026-12-11T01:46:18.482052Z",
     "milhas": 4000,
     "nivel": "",
     "regiao": "brasil"
