@@ -1,5 +1,170 @@
 [
  {
+  "id": "3761373661-12027",
+  "data": "2026-12-16T16:14:15Z",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Natal",
+  "destino_iata": "NAT",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "16.900 milhas + Taxas",
+  "volta": "16.900 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-12026",
+  "data": "2026-12-16T16:13:48Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "18.100 milhas + Taxas",
+  "volta": "18.100 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-12025",
+  "data": "2026-12-16T16:13:45Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Fernando de Noronha",
+  "destino_iata": "FEN",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "22.200 milhas + Taxas",
+  "volta": "22.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
+  "id": "3761373661-12024",
+  "data": "2026-12-16T16:13:02Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Sinop",
+  "destino_iata": "OPS",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "27.100 milhas + Taxas",
+  "volta": "27.100 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-12023",
+  "data": "2026-12-16T16:12:35Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Fortaleza",
+  "destino_iata": "FOR",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "27.600 milhas + Taxas",
+  "volta": "27.600 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "2361370250-8068",
+  "data": "2026-12-16T16:11:22Z",
+  "origem": "Miami",
+  "origem_iata": "MIA",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "173.200 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
+  "id": "3761373661-12022",
+  "data": "2026-12-16T16:10:36Z",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Chapecó",
+  "destino_iata": "XAP",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "11.500 milhas + Taxas",
+  "volta": "11.500 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "3761373661-12021",
+  "data": "2026-12-16T16:09:18Z",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "9.600 milhas + Taxas",
+  "volta": "9.600 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "3761373661-12020",
   "data": "2026-12-16T16:05:40Z",
   "origem": "São Paulo",

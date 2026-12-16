@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-16T16:08:02.372819Z",
+ "atualizado": "2026-12-16T16:16:06.937402Z",
  "dias": 30,
- "passagens": 6371,
+ "passagens": 6378,
  "promocoes": 313,
  "destinos": 184,
- "executiva": 1303,
+ "executiva": 1304,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2182,
+  "passagens": 2189,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -876,19 +876,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11494",
-    "origem": "Recife",
-    "origem_iata": "REC",
-    "destino": "Petrolina",
-    "destino_iata": "PNZ",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-09T16:11:37Z",
-    "milhas": 6668,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11883",
     "origem": "Petrolina",
     "origem_iata": "PNZ",
@@ -936,6 +923,19 @@
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
     "data": "2026-12-09T21:16:10Z",
+    "milhas": 7000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
+    "id": "3761373661-11564",
+    "origem": "São Paulo",
+    "origem_iata": "SAO",
+    "destino": "São José do Rio Preto",
+    "destino_iata": "SJP",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-09T21:26:56Z",
     "milhas": 7000,
     "nivel": "",
     "regiao": "outros"
