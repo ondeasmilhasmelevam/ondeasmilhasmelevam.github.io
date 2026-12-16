@@ -1,5 +1,111 @@
 [
  {
+  "id": "seats-smiles-CWB-BSB-eco",
+  "data": "2026-12-16T12:39:35.430759Z",
+  "fonte": "seats.aero",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "15.500 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-07"
+  ]
+ },
+ {
+  "id": "2361370250-8061",
+  "data": "2026-12-16T12:34:48Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Joanesburgo",
+  "destino_iata": "JNB",
+  "companhia": "South African Airways",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "220.300 milhas + R$ 109,00",
+  "volta": "220.300 milhas + R$ 231,00",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11941",
+  "data": "2026-12-16T12:32:54Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "25.400 milhas + Taxas",
+  "volta": "25.400 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "3761373661-11940",
+  "data": "2026-12-16T12:32:26Z",
+  "origem": "Natal",
+  "origem_iata": "NAT",
+  "destino": "Ribeirão Preto",
+  "destino_iata": "RAO",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "23.000 milhas + Taxas",
+  "volta": "23.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3761373661-11939",
+  "data": "2026-12-16T12:32:19Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Fortaleza",
+  "destino_iata": "FOR",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "17.100 milhas + Taxas",
+  "volta": "17.100 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
   "id": "3761373661-11938",
   "data": "2026-12-16T12:31:12Z",
   "origem": "Cuiabá",
