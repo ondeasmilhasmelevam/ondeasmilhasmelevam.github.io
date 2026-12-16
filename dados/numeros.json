@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-16T13:49:24.775329Z",
+ "atualizado": "2026-12-16T13:57:29.549956Z",
  "dias": 30,
- "passagens": 6319,
- "promocoes": 315,
- "destinos": 183,
+ "passagens": 6324,
+ "promocoes": 313,
+ "destinos": 184,
  "executiva": 1295,
  "destaques": [
   {
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2171,
+  "passagens": 2175,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -694,6 +694,19 @@
     "regiao": "outros"
    },
    {
+    "id": "3761373661-11985",
+    "origem": "Belo Horizonte",
+    "origem_iata": "CNF",
+    "destino": "Vitória da Conquista",
+    "destino_iata": "VDC",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-16T13:53:20Z",
+    "milhas": 5250,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "seats-smiles-BEL-MCP-eco",
     "origem": "Belém",
     "origem_iata": "BEL",
@@ -729,19 +742,6 @@
     "programa": "LATAM Pass",
     "data": "2026-12-13T13:46:42Z",
     "milhas": 5840,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-11474",
-    "origem": "Curitiba",
-    "origem_iata": "CWB",
-    "destino": "Cascavel",
-    "destino_iata": "CAC",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-09T13:52:14Z",
-    "milhas": 6000,
     "nivel": "",
     "regiao": "brasil"
    },
