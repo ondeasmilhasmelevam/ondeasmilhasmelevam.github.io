@@ -1,5 +1,28 @@
 [
  {
+  "id": "3761373661-11951",
+  "data": "2026-12-16T12:50:13Z",
+  "origem": "Palmas",
+  "origem_iata": "PMW",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "16.900 milhas + Taxas",
+  "volta": "16.900 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
   "id": "seats-smiles-REC-BSB-eco",
   "data": "2026-12-16T12:47:27.202952Z",
   "fonte": "seats.aero",
