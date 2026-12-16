@@ -1,5 +1,43 @@
 [
  {
+  "id": "2361370250-8046",
+  "data": "2026-12-16T11:30:21Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Nova York",
+  "destino_iata": "JFK",
+  "companhia": "GOL + Avianca",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "344.200 milhas (327.000 no Clube Smiles)",
+  "volta": "329.500 milhas (313.000 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2361370250-8045",
+  "data": "2026-12-16T11:25:10Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "608.500 milhas (578.000 no Clube Smiles)",
+  "volta": "608.500 milhas (578.000 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08"
+  ]
+ },
+ {
   "id": "seats-smiles-MAO-PTY-eco",
   "data": "2026-12-16T11:23:07.108580Z",
   "fonte": "seats.aero",
@@ -16049,7 +16087,6 @@
   "nivel": "bom",
   "meses": [
    "2027-02",
-   "2027-04",
    "2027-06"
   ]
  },
