@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T21:20:35.387273Z",
+ "atualizado": "2026-12-16T21:28:51.172045Z",
  "dias": 30,
  "passagens": 6407,
  "promocoes": 308,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2127,
+  "passagens": 2121,
   "destaques": [
    {
     "id": "3761373661-11651",
@@ -902,19 +902,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11564",
-    "origem": "São Paulo",
-    "origem_iata": "SAO",
-    "destino": "São José do Rio Preto",
-    "destino_iata": "SJP",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-09T21:26:56Z",
-    "milhas": 7000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
     "id": "3761373661-11713",
     "origem": "Recife",
     "origem_iata": "REC",
@@ -936,6 +923,19 @@
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
     "data": "2026-12-12T01:34:38.199145Z",
+    "milhas": 7000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11858",
+    "origem": "Campinas",
+    "origem_iata": "VCP",
+    "destino": "Campo Grande",
+    "destino_iata": "CGR",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-14T15:02:23Z",
     "milhas": 7000,
     "nivel": "",
     "regiao": "brasil"

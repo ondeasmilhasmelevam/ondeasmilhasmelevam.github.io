@@ -1,5 +1,22 @@
 [
  {
+  "id": "2008590742-18370",
+  "data": "2026-12-16T21:23:55Z",
+  "origem": "Belém",
+  "origem_iata": "BEL",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "Avianca",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "55.300 milhas + Taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "seats-smiles-SLZ-GRU-eco",
   "data": "2026-12-16T21:20:40.743983Z",
   "fonte": "seats.aero",
