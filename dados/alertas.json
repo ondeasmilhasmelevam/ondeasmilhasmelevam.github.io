@@ -1,5 +1,58 @@
 [
  {
+  "id": "2008590742-18327",
+  "data": "2026-12-16T11:37:31Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "GOL Smiles",
+  "ida": "59.000 milhas (56.000 no Clube Smiles)",
+  "volta": "99.000 milhas (94.000 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2361370250-8048",
+  "data": "2026-12-16T11:35:10Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "180.000 milhas (171.000 no Clube Smiles)",
+  "volta": "",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
+  "id": "2361370250-8047",
+  "data": "2026-12-16T11:32:40Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Amsterdã",
+  "destino_iata": "AMS",
+  "companhia": "Air France + KLM",
+  "cabine": "Executiva",
+  "programa": "GOL Smiles",
+  "ida": "628.500 milhas (597.000 no Clube Smiles)",
+  "volta": "679.000 milhas (645.000 no Clube Smiles)",
+  "link_nome": "GOL Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "2361370250-8046",
   "data": "2026-12-16T11:30:21Z",
   "origem": "São Paulo",
