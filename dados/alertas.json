@@ -1,5 +1,42 @@
 [
  {
+  "id": "1290836068-8395",
+  "data": "2026-12-16T18:31:20Z",
+  "tipo": "promocao",
+  "titulo": "ACESSO AO TERMINAL BTG PACTUAL COM PONTOS",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "O BTG Pactual permite resgatar pontos para acesso ao Terminal BTG Pactual no Aeroporto Internacional de Guarulhos. O acesso custa 125.000 pontos, ou 100.000 pontos para clientes Ultrablue. O cliente tem até um ano para agendar o uso do acesso.",
+  "detalhes": [
+   "Acesso custa 125.000 pontos para clientes comuns",
+   "Clientes Ultrablue podem resgatar acessos para outras pessoas",
+   "Cada 100.000 pontos dá direito a um acesso",
+   "Acesso pode ser usado em voos domésticos e internacionais",
+   "Prazo de até um ano para agendar uso do acesso"
+  ],
+  "parceiros": "Btg Pactual",
+  "validade": "até um ano para agendar a utilização do acesso",
+  "links": [],
+  "ate": ""
+ },
+ {
+  "id": "3964615418-2445",
+  "data": "2026-12-16T18:30:14Z",
+  "origem": "Paris",
+  "origem_iata": "CDG",
+  "destino": "Tóquio",
+  "destino_iata": "HND",
+  "companhia": "Japan Airlines",
+  "cabine": "Primeira",
+  "programa": "AAdvantage",
+  "ida": "90.000 pontos + R$ 1.112,25 taxas",
+  "volta": "",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "3964615418-2444",
   "data": "2026-12-16T18:16:06Z",
   "origem": "Buenos Aires",
