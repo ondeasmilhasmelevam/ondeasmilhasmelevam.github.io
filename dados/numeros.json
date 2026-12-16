@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-16T12:07:47.206656Z",
+ "atualizado": "2026-12-16T12:16:28.807199Z",
  "dias": 30,
- "passagens": 6310,
+ "passagens": 6308,
  "promocoes": 314,
  "destinos": 183,
  "executiva": 1297,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2136,
+  "passagens": 2141,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -681,6 +681,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "3761373661-11922",
+    "origem": "São Paulo",
+    "origem_iata": "SAO",
+    "destino": "Rio de Janeiro",
+    "destino_iata": "SDU",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-16T12:09:23Z",
+    "milhas": 5000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
     "id": "seats-smiles-BEL-MCP-eco",
     "origem": "Belém",
     "origem_iata": "BEL",
@@ -833,19 +846,6 @@
     "programa": "Azul Fidelidade",
     "data": "2026-12-11T13:18:44Z",
     "milhas": 6300,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "3761373661-11669",
-    "origem": "São Paulo",
-    "origem_iata": "CGH",
-    "destino": "Rio de Janeiro",
-    "destino_iata": "SDU",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-11T11:39:59Z",
-    "milhas": 6500,
     "nivel": "",
     "regiao": "brasil"
    },
