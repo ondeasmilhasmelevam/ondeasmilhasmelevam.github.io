@@ -1,5 +1,23 @@
 [
  {
+  "id": "2361370250-8069",
+  "data": "2026-12-16T16:53:25Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Bogotá",
+  "destino_iata": "BOG",
+  "companhia": "Avianca",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "182.800 ~ 192.300 milhas + R$195",
+  "volta": "182.800 ~ 192.300 milhas + R$559",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
   "id": "3964615418-2432",
   "data": "2026-12-16T16:45:18Z",
   "origem": "São Paulo",
