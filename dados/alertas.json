@@ -1,5 +1,80 @@
 [
  {
+  "id": "2361370250-8071",
+  "data": "2026-12-16T17:34:15Z",
+  "origem": "Tóquio",
+  "origem_iata": "NRT",
+  "destino": "Abu Dhabi",
+  "destino_iata": "AUH",
+  "companhia": "Etihad Airways",
+  "cabine": "Executiva",
+  "programa": "AAdvantage",
+  "ida": "40.000 milhas + R$ 227,59",
+  "volta": "40.000 milhas + R$ 212,06",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "3964615418-2438",
+  "data": "2026-12-16T17:30:53Z",
+  "origem": "Abu Dhabi",
+  "origem_iata": "AUH",
+  "destino": "Tóquio",
+  "destino_iata": "NRT",
+  "companhia": "Etihad Airways",
+  "cabine": "Executiva",
+  "programa": "AAdvantage",
+  "ida": "40.000 pontos + R$ 212,06 taxas",
+  "volta": "",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "3964615418-2437",
+  "data": "2026-12-16T17:30:13Z",
+  "origem": "Tóquio",
+  "origem_iata": "NRT",
+  "destino": "Abu Dhabi",
+  "destino_iata": "AUH",
+  "companhia": "Etihad Airways",
+  "cabine": "Executiva",
+  "programa": "AAdvantage",
+  "ida": "40.000 pontos + R$ 227,59 taxas",
+  "volta": "",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "3761373661-12035",
+  "data": "2026-12-16T17:28:14Z",
+  "origem": "Porto Alegre",
+  "origem_iata": "POA",
+  "destino": "Goiânia",
+  "destino_iata": "GYN",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "16.200 milhas + Taxas",
+  "volta": "16.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08"
+  ]
+ },
+ {
   "id": "3964615418-2436",
   "data": "2026-12-16T17:15:54Z",
   "origem": "Honolulu",

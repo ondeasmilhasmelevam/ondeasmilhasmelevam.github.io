@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-16T17:28:10.392967Z",
+ "atualizado": "2026-12-16T17:35:50.418025Z",
  "dias": 30,
- "passagens": 6381,
+ "passagens": 6385,
  "promocoes": 310,
  "destinos": 184,
- "executiva": 1307,
+ "executiva": 1310,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2173,
+  "passagens": 2171,
   "destaques": [
    {
     "id": "2008590742-17741",
@@ -1162,6 +1162,19 @@
     "regiao": "outros"
    },
    {
+    "id": "3964615418-2438",
+    "origem": "Abu Dhabi",
+    "origem_iata": "AUH",
+    "destino": "Tóquio",
+    "destino_iata": "NRT",
+    "cabine": "Executiva",
+    "programa": "AAdvantage",
+    "data": "2026-12-16T17:30:53Z",
+    "milhas": 40000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
     "id": "3964615418-2167",
     "origem": "Madri",
     "origem_iata": "MAD",
@@ -1184,19 +1197,6 @@
     "programa": "Iberia Club",
     "data": "2026-12-12T20:01:06Z",
     "milhas": 40500,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
-    "id": "3964615418-2221",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Casablanca",
-    "destino_iata": "CMN",
-    "cabine": "Executiva",
-    "programa": "Finnair Plus",
-    "data": "2026-12-12T18:00:24Z",
-    "milhas": 50000,
     "nivel": "",
     "regiao": "outros"
    }
