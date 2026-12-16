@@ -1,5 +1,143 @@
 [
  {
+  "id": "2361370250-8032",
+  "data": "2026-12-16T10:40:42Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Frankfurt",
+  "destino_iata": "FRA",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "135.000 milhas",
+  "volta": "135.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2008590742-18315",
+  "data": "2026-12-16T10:40:03Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Frankfurt",
+  "destino_iata": "FRA",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Econômica",
+  "programa": "TAP Miles&Go",
+  "ida": "38.000 milhas",
+  "volta": "38.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2361370250-8031",
+  "data": "2026-12-16T10:38:04Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Londres",
+  "destino_iata": "LHR",
+  "companhia": "Air France",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 milhas + USD 30,40 de taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "2361370250-8030",
+  "data": "2026-12-16T10:38:03Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Viena",
+  "destino_iata": "VIE",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "135.000 milhas",
+  "volta": "135.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2008590742-18314",
+  "data": "2026-12-16T10:37:37Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Viena",
+  "destino_iata": "VIE",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Econômica",
+  "programa": "TAP Miles&Go",
+  "ida": "38.000 milhas",
+  "volta": "38.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2361370250-8029",
+  "data": "2026-12-16T10:35:46Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "135.000 milhas",
+  "volta": "135.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-11"
+  ]
+ },
+ {
   "id": "2361370250-8028",
   "data": "2026-12-16T10:33:36Z",
   "origem": "Recife",
@@ -15893,7 +16031,7 @@
   "cabine": "Executiva",
   "programa": "Smiles",
   "ida": "70.900 milhas + taxas",
-  "volta": "70.900 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
@@ -16264,6 +16402,26 @@
    "2027-08",
    "2027-09",
    "2027-10"
+  ]
+ },
+ {
+  "id": "seats-smiles-EZE-GRU-exe",
+  "data": "2026-12-12T00:30:04.690513Z",
+  "fonte": "seats.aero",
+  "origem": "Buenos Aires",
+  "origem_iata": "EZE",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Smiles",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "70.900 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": true,
+  "nivel": "bom",
+  "meses": [
+   "2026-12"
   ]
  },
  {
