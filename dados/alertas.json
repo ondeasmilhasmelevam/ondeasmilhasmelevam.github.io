@@ -1,5 +1,50 @@
 [
  {
+  "id": "seats-smiles-SLZ-GRU-eco",
+  "data": "2026-12-16T21:20:40.743983Z",
+  "fonte": "seats.aero",
+  "origem": "São Luís",
+  "origem_iata": "SLZ",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "20.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-08"
+  ]
+ },
+ {
+  "id": "1290836068-8396",
+  "data": "2026-12-16T21:15:51Z",
+  "tipo": "promocao",
+  "titulo": "LATAM: PASSAGENS NACIONAIS A PARTIR DE R$ 172",
+  "ultimo_dia": false,
+  "selo": "",
+  "resumo": "Promoção de passagens nacionais na LATAM a partir de R$ 172. Valores incluem taxa de embarque e são por passageiro. Pagamento pode ser parcelado em até 4 vezes sem juros, ou 10 vezes sem juros no cartão LATAM Pass Itaú.",
+  "detalhes": [
+   "valor a partir de R$ 172, com taxa de embarque inclusa",
+   "pagamento em até 4 vezes sem juros com parcela mínima de R$ 70",
+   "pagamento em até 10 vezes sem juros apenas no cartão LATAM Pass Itaú",
+   "parcelamento não inclui taxa de embarque nem adicional de emissão",
+   "valores podem ter sido alterados após edição",
+   "cancelamento e alteração regidas por Termos e Condições da promoção",
+   "São Paulo (GRU) x Florianópolis (FLN) a partir de R$ 173",
+   "Campinas (VCP) x Porto Alegre (POA) a partir de R$ 173"
+  ],
+  "parceiros": "LATAM",
+  "validade": "",
+  "links": [
+   "https://latampass.latam.com/pt_br/"
+  ],
+  "ate": ""
+ },
+ {
   "id": "2008590742-18369",
   "data": "2026-12-16T21:06:56Z",
   "origem": "Palmas",
@@ -3018,26 +3063,6 @@
   ]
  },
  {
-  "id": "seats-smiles-NAT-BSB-eco",
-  "data": "2026-12-16T13:34:13.679216Z",
-  "fonte": "seats.aero",
-  "origem": "Natal",
-  "origem_iata": "NAT",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "19.600 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-05"
-  ]
- },
- {
   "id": "3761373661-11975",
   "data": "2026-12-16T13:32:00Z",
   "origem": "São Luís",
@@ -3966,26 +3991,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "seats-smiles-CWB-BSB-eco",
-  "data": "2026-12-16T12:39:35.430759Z",
-  "fonte": "seats.aero",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "15.500 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-07"
   ]
  },
  {
@@ -7235,8 +7240,7 @@
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2026-12",
-   "2027-01"
+   "2026-12"
   ]
  },
  {
@@ -7502,27 +7506,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "seats-azul-BPS-VCP-eco",
-  "data": "2026-12-15T23:22:01.993871Z",
-  "fonte": "seats.aero",
-  "origem": "Porto Seguro",
-  "origem_iata": "BPS",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "9.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "espetacular",
-  "meses": [
-   "2027-03",
-   "2027-04"
   ]
  },
  {
@@ -8714,13 +8697,12 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "16.000 milhas + taxas",
-  "volta": "18.200 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2027-01",
-   "2027-03"
+   "2027-01"
   ]
  },
  {
@@ -17833,8 +17815,7 @@
   "nivel": "bom",
   "meses": [
    "2027-02",
-   "2027-03",
-   "2027-04"
+   "2027-03"
   ]
  },
  {
@@ -17934,9 +17915,7 @@
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04"
+   "2027-02"
   ]
  },
  {
@@ -17992,7 +17971,7 @@
   "cabine": "Econômica",
   "programa": "Azul Fidelidade",
   "ida": "11.000 pontos + taxas",
-  "volta": "9.000 pontos + taxas",
+  "volta": "11.000 pontos + taxas",
   "link_nome": "Azul Fidelidade",
   "so_volta": false,
   "nivel": "muito bom",
@@ -19139,26 +19118,6 @@
   ]
  },
  {
-  "id": "seats-azul-POA-CWB-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "5.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-smiles-GRU-NVT-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -19278,27 +19237,6 @@
   "programa": "Azul Fidelidade",
   "ida": "9.000 pontos + taxas",
   "volta": "9.000 pontos + taxas",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "seats-azul-POA-VCP-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "9.000 pontos + taxas",
-  "volta": "",
   "link_nome": "Azul Fidelidade",
   "so_volta": false,
   "nivel": "bom",
@@ -20933,7 +20871,7 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "89.300 milhas + taxas",
-  "volta": "69.500 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
@@ -21173,7 +21111,7 @@
   "cabine": "Econômica",
   "programa": "Azul Fidelidade",
   "ida": "5.000 pontos + taxas",
-  "volta": "5.000 pontos + taxas",
+  "volta": "",
   "link_nome": "Azul Fidelidade",
   "so_volta": false,
   "nivel": "bom",
