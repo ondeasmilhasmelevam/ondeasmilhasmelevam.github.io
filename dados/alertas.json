@@ -16334,69 +16334,6 @@
   ]
  },
  {
-  "id": "3761373661-11789",
-  "data": "2026-12-13T14:27:20Z",
-  "origem": "Cuiabá",
-  "origem_iata": "CGB",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "21.300 milhas + Taxas",
-  "volta": "17.200 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "3761373661-11788",
-  "data": "2026-12-13T14:25:48Z",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Navegantes",
-  "destino_iata": "NVT",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "20.500 milhas + Taxas",
-  "volta": "20.500 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "1290836068-8355",
-  "data": "2026-12-13T14:23:18Z",
-  "tipo": "promocao",
-  "titulo": "MASTER CARD SURPREENDA: RESGATE ATÉ 150 PONTOS COM CUPONS EXCLUSIVOS",
-  "ultimo_dia": false,
-  "selo": "",
-  "resumo": "Resgate pontos gratuitos no programa Mastercard Surpreenda utilizando os códigos promocionais informados.",
-  "detalhes": [
-   "Insira os cupons PICPAY50 e PICPAY100 para ganhar até 150 pontos.",
-   "Insira o cupom DEZ26 para ganhar 15 pontos."
-  ],
-  "parceiros": "Mastercard Surpreenda",
-  "validade": "Até durar o estoque",
-  "links": [
-   "https://surpreenda.naotempreco.com.br/codigo-promocional"
-  ],
-  "ate": ""
- },
- {
   "id": "1290836068-8354",
   "data": "2026-12-13T14:23:14Z",
   "tipo": "promocao",
@@ -16414,24 +16351,6 @@
    "https://sejasocio.samsclub.com.br/index.php/parceria-azul-dez/"
   ],
   "ate": "2026-12-31T23:59:59-03:00"
- },
- {
-  "id": "3761373661-11787",
-  "data": "2026-12-13T14:21:45Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Belém",
-  "destino_iata": "BEL",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "22.000 milhas + Taxas",
-  "volta": "24.000 milhas + Taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-05",
-   "2027-06"
-  ]
  },
  {
   "id": "seats-smiles-GRU-MIA-exe",
