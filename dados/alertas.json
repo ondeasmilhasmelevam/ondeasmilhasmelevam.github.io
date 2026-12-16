@@ -1,5 +1,183 @@
 [
  {
+  "id": "3761373661-11931",
+  "data": "2026-12-16T12:21:54Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Florianópolis",
+  "destino_iata": "FLN",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "30.700 milhas + Taxas",
+  "volta": "30.700 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11930",
+  "data": "2026-12-16T12:21:51Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Natal",
+  "destino_iata": "NAT",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "30.400 milhas + Taxas",
+  "volta": "30.400 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11929",
+  "data": "2026-12-16T12:21:48Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Foz do Iguaçu",
+  "destino_iata": "IGU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "33.900 milhas + Taxas",
+  "volta": "33.900 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11928",
+  "data": "2026-12-16T12:21:44Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "14.300 milhas + Taxas",
+  "volta": "14.300 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11927",
+  "data": "2026-12-16T12:21:42Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Sinop",
+  "destino_iata": "OPS",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "33.200 milhas + Taxas",
+  "volta": "33.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3761373661-11926",
+  "data": "2026-12-16T12:21:38Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Maceió",
+  "destino_iata": "MCZ",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "34.800 milhas + Taxas",
+  "volta": "34.800 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11925",
+  "data": "2026-12-16T12:21:35Z",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "SDU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "32.300 milhas + Taxas",
+  "volta": "32.300 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-11924",
+  "data": "2026-12-16T12:21:30Z",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Belém",
+  "destino_iata": "BEL",
+  "companhia": "Azul",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "10.000 milhas + Taxas",
+  "volta": "10.000 milhas + Taxas",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "2008590742-18330",
   "data": "2026-12-16T12:13:23Z",
   "origem": "Belo Horizonte",
@@ -15178,14 +15356,13 @@
   "companhia": "Smiles",
   "cabine": "Econômica",
   "programa": "Smiles",
-  "ida": "114.300 milhas + taxas",
+  "ida": "117.400 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "so_volta": true,
   "nivel": "muito bom",
   "meses": [
-   "2027-05",
-   "2027-08"
+   "2027-05"
   ]
  },
  {
@@ -15221,15 +15398,14 @@
   "companhia": "Smiles",
   "cabine": "Econômica",
   "programa": "Smiles",
-  "ida": "127.400 milhas + taxas",
+  "ida": "131.800 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "so_volta": true,
   "nivel": "bom",
   "meses": [
    "2027-04",
-   "2027-05",
-   "2027-08"
+   "2027-05"
   ]
  },
  {
@@ -15743,7 +15919,7 @@
   "cabine": "Econômica",
   "programa": "Azul Fidelidade",
   "ida": "11.000 pontos + taxas",
-  "volta": "11.000 pontos + taxas",
+  "volta": "",
   "link_nome": "Azul Fidelidade",
   "so_volta": false,
   "nivel": "espetacular",
