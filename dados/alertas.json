@@ -1,5 +1,156 @@
 [
  {
+  "id": "2008590742-18318",
+  "data": "2026-12-16T10:49:59Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Econômica",
+  "programa": "TAP Miles&Go",
+  "ida": "38.000 milhas",
+  "volta": "38.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2361370250-8034",
+  "data": "2026-12-16T10:47:52Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Frankfurt",
+  "destino_iata": "FRA",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "135.000 milhas",
+  "volta": "135.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2008590742-18317",
+  "data": "2026-12-16T10:47:25Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Frankfurt",
+  "destino_iata": "FRA",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Econômica",
+  "programa": "TAP Miles&Go",
+  "ida": "38.000 milhas",
+  "volta": "38.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-03",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3964615418-2399",
+  "data": "2026-12-16T10:45:23Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Munique",
+  "destino_iata": "MUC",
+  "companhia": "TAP Miles&Go",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "130.000 pontos + R$ 292,25 taxas",
+  "volta": "",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "3964615418-2398",
+  "data": "2026-12-16T10:45:23Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Munique",
+  "destino_iata": "MUC",
+  "companhia": "Aeroplan",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "80.000 pontos + CAD 57,70 taxas",
+  "volta": "",
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "2361370250-8033",
+  "data": "2026-12-16T10:43:23Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Paris",
+  "destino_iata": "ORY",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "135.000 milhas",
+  "volta": "135.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "2008590742-18316",
+  "data": "2026-12-16T10:42:50Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Paris",
+  "destino_iata": "ORY",
+  "companhia": "TAP Air Portugal",
+  "cabine": "Econômica",
+  "programa": "TAP Miles&Go",
+  "ida": "38.000 milhas",
+  "volta": "38.000 milhas",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "2361370250-8032",
   "data": "2026-12-16T10:40:42Z",
   "origem": "São Paulo",
