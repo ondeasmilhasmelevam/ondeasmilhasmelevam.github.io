@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T22:39:31.959261Z",
+ "atualizado": "2026-12-16T22:45:37.558121Z",
  "dias": 30,
  "passagens": 6404,
  "promocoes": 307,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2088,
+  "passagens": 2087,
   "destaques": [
    {
     "id": "3761373661-11651",
@@ -235,19 +235,6 @@
     "programa": "LATAM Pass",
     "data": "2026-12-13T18:45:39Z",
     "milhas": 38520,
-    "nivel": "espetacular",
-    "regiao": "america-do-norte"
-   },
-   {
-    "id": "2008590742-17771",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Nova York",
-    "destino_iata": "JFK",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-09T22:42:41Z",
-    "milhas": 40090,
     "nivel": "espetacular",
     "regiao": "america-do-norte"
    },
@@ -510,6 +497,19 @@
     "milhas": 35481,
     "nivel": "bom",
     "regiao": "america-do-sul"
+   },
+   {
+    "id": "seats-smiles-GRU-JFK-eco",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Nova York",
+    "destino_iata": "JFK",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-11T23:49:35.014271Z",
+    "milhas": 63500,
+    "nivel": "bom",
+    "regiao": "america-do-norte"
    },
    {
     "id": "3964615418-2273",
