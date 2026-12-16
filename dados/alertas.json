@@ -1,5 +1,125 @@
 [
  {
+  "id": "3761373661-12034",
+  "data": "2026-12-16T17:04:04Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Florianópolis",
+  "destino_iata": "FLN",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "18.200 milhas + Taxas",
+  "volta": "18.200 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3761373661-12033",
+  "data": "2026-12-16T17:03:59Z",
+  "origem": "Curitiba",
+  "origem_iata": "CWB",
+  "destino": "Goiânia",
+  "destino_iata": "GYN",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "20.300 milhas + Taxas",
+  "volta": "20.300 milhas + Taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "1290836068-8393",
+  "data": "2026-12-16T17:03:42Z",
+  "tipo": "promocao",
+  "titulo": "TRANSFIRA ESFERA PARA SMILES COM ATÉ 80% DE BÔNUS (SÓ HOJE)",
+  "ultimo_dia": true,
+  "selo": "",
+  "resumo": "Transfira pontos Esfera pro Smiles com até 80% de bônus, válido apenas hoje.",
+  "detalhes": [
+   "Milheiro do Esfera saindo 27 no carrinho",
+   "Milheiro SMILES saindo por R$ 15",
+   "Transferência bonificada de pontos Esfera (e bancos parceiros) para a Smiles",
+   "80% de bônus para clientes Clube Smiles e/ou categoria Diamante; 40% de bônus para os demais clientes Smiles"
+  ],
+  "parceiros": "Esfera, Smiles",
+  "validade": "16/12/2026",
+  "links": [
+   "https://www.smiles.com.br/portal/campanhas/bancos-esfera-12-2026"
+  ],
+  "ate": "2026-12-16T23:59:59-03:00"
+ },
+ {
+  "id": "3964615418-2434",
+  "data": "2026-12-16T17:01:10Z",
+  "origem": "Roma",
+  "origem_iata": "FCO",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "Air France (conexão em Paris CDG)",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "85.000 pontos + US$ 71,15 taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08"
+  ]
+ },
+ {
+  "id": "3964615418-2433",
+  "data": "2026-12-16T17:00:33Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Roma",
+  "destino_iata": "FCO",
+  "companhia": "Air France (conexão em Paris CDG)",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "85.000 pontos + US$ 71,15 taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
   "id": "2361370250-8069",
   "data": "2026-12-16T16:53:25Z",
   "origem": "São Paulo",
@@ -2230,6 +2350,23 @@
   ]
  },
  {
+  "id": "3761373661-11956",
+  "data": "2026-12-16T13:16:10Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "8.100 milhas + R$ 35,15 de taxas",
+  "volta": "8.100 milhas + R$ 35,75 de taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "3964615418-2415",
   "data": "2026-12-16T13:16:10Z",
   "origem": "Dallas",
@@ -2252,23 +2389,6 @@
    "2027-09",
    "2027-10",
    "2027-11"
-  ]
- },
- {
-  "id": "3761373661-11956",
-  "data": "2026-12-16T13:16:10Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "8.100 milhas + R$ 35,15 de taxas",
-  "volta": "8.100 milhas + R$ 35,75 de taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02"
   ]
  },
  {
@@ -16897,23 +17017,6 @@
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "3761373661-11803",
-  "data": "2026-12-13T17:01:47Z",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "11.500 milhas + R$ 34,54 de taxas",
-  "volta": "11.700 milhas + R$ 35,75 de taxas",
-  "link_nome": "Smiles",
   "meses": [
    "2027-02"
   ]
