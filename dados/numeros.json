@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T22:30:07.329822Z",
+ "atualizado": "2026-12-16T22:39:31.959261Z",
  "dias": 30,
  "passagens": 6404,
  "promocoes": 307,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2093,
+  "passagens": 2088,
   "destaques": [
    {
     "id": "3761373661-11651",
@@ -226,19 +226,6 @@
     "regiao": "caribe"
    },
    {
-    "id": "2008590742-17770",
-    "origem": "Manaus",
-    "origem_iata": "MAO",
-    "destino": "Punta Cana",
-    "destino_iata": "PUJ",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-09T22:37:43Z",
-    "milhas": 35600,
-    "nivel": "espetacular",
-    "regiao": "caribe"
-   },
-   {
     "id": "2008590742-18125",
     "origem": "Fortaleza",
     "origem_iata": "FOR",
@@ -367,6 +354,19 @@
     "milhas": 27500,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
+   },
+   {
+    "id": "2008590742-17823",
+    "origem": "Foz do Iguaçu",
+    "origem_iata": "IGU",
+    "destino": "Punta Cana",
+    "destino_iata": "PUJ",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-10T10:44:30Z",
+    "milhas": 58200,
+    "nivel": "muito bom",
+    "regiao": "caribe"
    },
    {
     "id": "2008590742-18015",
@@ -629,19 +629,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11584",
-    "origem": "Porto Alegre",
-    "origem_iata": "POA",
-    "destino": "Curitiba",
-    "destino_iata": "CWB",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-09T22:36:40Z",
-    "milhas": 5000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "seats-azul-CWB-CGH-eco",
     "origem": "Curitiba",
     "origem_iata": "CWB",
@@ -663,6 +650,19 @@
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
     "data": "2026-12-11T01:46:18.482052Z",
+    "milhas": 5000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "seats-azul-IGU-CWB-eco",
+    "origem": "Foz do Iguaçu",
+    "origem_iata": "IGU",
+    "destino": "Curitiba",
+    "destino_iata": "CWB",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-12T01:34:38.199145Z",
     "milhas": 5000,
     "nivel": "",
     "regiao": "brasil"
