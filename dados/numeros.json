@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T12:19:38.583489Z",
+ "atualizado": "2026-12-17T12:25:54.867943Z",
  "dias": 30,
  "passagens": 6380,
  "promocoes": 306,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1938,
+  "passagens": 1935,
   "destaques": [
    {
     "id": "3761373661-11651",
@@ -954,15 +954,15 @@
     "regiao": "america-do-norte"
    },
    {
-    "id": "2361370250-7772",
+    "id": "3964615418-2189",
     "origem": "Rio de Janeiro",
     "origem_iata": "GIG",
-    "destino": "Nova York",
+    "destino": "Nova Iorque",
     "destino_iata": "JFK",
     "cabine": "Executiva",
     "programa": "Smiles",
-    "data": "2026-12-10T12:21:41Z",
-    "milhas": 195800,
+    "data": "2026-12-11T22:18:01Z",
+    "milhas": 206600,
     "nivel": "espetacular",
     "regiao": "america-do-norte"
    },
