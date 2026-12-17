@@ -1,11 +1,9 @@
 {
  "dia": "2026-12-17",
- "hoje": 2,
+ "hoje": 4,
  "token_renovado": "2026-12-10T21:50:56.367739+00:00",
  "token_vence": "2027-02-08T18:12:12.367739+00:00",
  "postados": [
-  "seats-smiles-GRU-BCN-eco",
-  "seats-smiles-GRU-MAD-eco",
   "2008590742-15491",
   "2008590742-15483",
   "2008590742-15485",
@@ -503,16 +501,19 @@
   "3964615418-2443",
   "3964615418-2442",
   "3964615418-2463",
-  "robo-FOR-CDG-smiles-economy"
+  "robo-FOR-CDG-smiles-economy",
+  "3964615418-2485",
+  "3964615418-2465"
  ],
- "ultimo_em": "2026-12-17T11:03:41.174145+00:00",
+ "ultimo_em": "2026-12-17T15:33:35.161878+00:00",
  "ultimo_tipo": "passagem",
  "lotes_stories": [
   "08:00",
   "12:30"
  ],
  "horarios_feed": [
-  "09:00"
+  "09:00",
+  "12:30"
  ],
  "feed_usados": [],
  "reel_promo_dia": "2026-12-17",
