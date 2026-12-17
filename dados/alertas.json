@@ -2780,7 +2780,7 @@
   "companhia": "Smiles",
   "cabine": "Econômica",
   "programa": "Smiles",
-  "ida": "13.700 milhas + taxas",
+  "ida": "15.400 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
@@ -4822,26 +4822,6 @@
   ]
  },
  {
-  "id": "seats-smiles-BSB-THE-eco",
-  "data": "2026-12-13T17:19:42.851754Z",
-  "fonte": "seats.aero",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Teresina",
-  "destino_iata": "THE",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "17.700 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-smiles-GRU-MIA-exe",
   "data": "2026-12-13T14:18:00.880032Z",
   "fonte": "seats.aero",
@@ -4956,16 +4936,14 @@
   "companhia": "Smiles",
   "cabine": "Econômica",
   "programa": "Smiles",
-  "ida": "42.000 milhas + taxas",
+  "ida": "42.200 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "so_volta": true,
   "nivel": "bom",
   "meses": [
    "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-06"
+   "2027-03"
   ]
  },
  {
@@ -5223,27 +5201,6 @@
    "2027-05",
    "2027-06",
    "2027-10"
-  ]
- },
- {
-  "id": "seats-smiles-CGH-NVT-eco",
-  "data": "2026-12-12T20:19:35.788570Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Navegantes",
-  "destino_iata": "NVT",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "6.700 milhas + taxas",
-  "volta": "6.700 milhas + taxas",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-01",
-   "2027-02"
   ]
  },
  {
@@ -6021,6 +5978,27 @@
    "2027-02",
    "2027-03",
    "2027-04"
+  ]
+ },
+ {
+  "id": "seats-smiles-NVT-CGH-eco",
+  "data": "2026-12-12T01:34:38.199145Z",
+  "fonte": "seats.aero",
+  "origem": "Navegantes",
+  "origem_iata": "NVT",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "6.700 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-01",
+   "2027-02"
   ]
  },
  {
