@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T10:38:51.359174Z",
+ "atualizado": "2026-12-17T10:44:57.178269Z",
  "dias": 30,
  "passagens": 6406,
  "promocoes": 306,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2011,
+  "passagens": 2000,
   "destaques": [
    {
     "id": "3761373661-11651",
@@ -343,15 +343,15 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-17823",
-    "origem": "Foz do Iguaçu",
-    "origem_iata": "IGU",
+    "id": "2008590742-17941",
+    "origem": "Belo Horizonte",
+    "origem_iata": "CNF",
     "destino": "Punta Cana",
     "destino_iata": "PUJ",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-12-10T10:44:30Z",
-    "milhas": 58200,
+    "data": "2026-12-11T12:04:12Z",
+    "milhas": 58700,
     "nivel": "muito bom",
     "regiao": "caribe"
    },
