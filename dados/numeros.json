@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T12:45:03.340786Z",
+ "atualizado": "2026-12-17T12:51:09.181868Z",
  "dias": 30,
  "passagens": 6374,
  "promocoes": 306,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1929,
+  "passagens": 1924,
   "destaques": [
    {
     "id": "3761373661-11651",
@@ -850,14 +850,14 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11624",
+    "id": "seats-smiles-CGH-NVT-eco",
     "origem": "São Paulo",
-    "origem_iata": "GRU",
+    "origem_iata": "CGH",
     "destino": "Navegantes",
     "destino_iata": "NVT",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-12-10T12:45:07Z",
+    "data": "2026-12-12T20:19:35.788570Z",
     "milhas": 6700,
     "nivel": "",
     "regiao": "brasil"

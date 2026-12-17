@@ -5228,27 +5228,6 @@
   ]
  },
  {
-  "id": "seats-smiles-SSA-SLZ-eco",
-  "data": "2026-12-12T11:23:43.064910Z",
-  "fonte": "seats.aero",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "São Luís",
-  "destino_iata": "SLZ",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "20.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "seats-azul-CNF-CUR-eco",
   "data": "2026-12-12T11:23:43.064910Z",
   "fonte": "seats.aero",
