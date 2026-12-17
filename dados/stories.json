@@ -1,6 +1,6 @@
 {
- "dia": "2026-12-16",
- "hoje": 8,
+ "dia": "2026-12-17",
+ "hoje": 0,
  "token_renovado": "2026-12-10T21:50:56.367739+00:00",
  "token_vence": "2027-02-08T18:12:12.367739+00:00",
  "postados": [
@@ -507,16 +507,8 @@
  ],
  "ultimo_em": "2026-12-16T22:30:10.314977+00:00",
  "ultimo_tipo": "passagem",
- "lotes_stories": [
-  "08:00",
-  "12:30",
-  "19:30"
- ],
- "horarios_feed": [
-  "09:00",
-  "12:30",
-  "20:00"
- ],
+ "lotes_stories": [],
+ "horarios_feed": [],
  "feed_usados": [],
  "reel_promo_dia": "2026-12-16",
  "metricas_em": "2026-12-17T00:23:29.531639+00:00",
