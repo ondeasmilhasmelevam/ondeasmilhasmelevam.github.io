@@ -4366,54 +4366,6 @@
   ]
  },
  {
-  "id": "3964615418-2270",
-  "data": "2026-12-14T14:01:10Z",
-  "origem": "Roma",
-  "origem_iata": "FCO",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Air France (conexão em Paris CDG)",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "63.750 pontos + US$ 404,90 taxas",
-  "volta": "",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-08",
-   "2027-09"
-  ]
- },
- {
-  "id": "3964615418-2269",
-  "data": "2026-12-14T14:00:24Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Roma",
-  "destino_iata": "FCO",
-  "companhia": "Air France (conexão em Paris CDG)",
-  "cabine": "Executiva",
-  "programa": "Flying Blue",
-  "ida": "85.000 pontos + US$ 29,90 taxas",
-  "volta": "",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
   "id": "seats-azul-VCP-FLN-eco",
   "data": "2026-12-14T11:29:18.076214Z",
   "fonte": "seats.aero",
