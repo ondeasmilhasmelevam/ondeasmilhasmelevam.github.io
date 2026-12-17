@@ -1,5 +1,53 @@
 [
  {
+  "id": "3964615418-2462",
+  "data": "2026-12-17T03:27:31Z",
+  "origem": "Barcelona",
+  "origem_iata": "BCN",
+  "destino": "Auckland",
+  "destino_iata": "AKL",
+  "companhia": "Qatar Airways",
+  "cabine": "Executiva",
+  "programa": "Qatar Airways Privilege Club",
+  "ida": "90.000 pontos Avios por pessoa, por trecho + taxas",
+  "volta": "",
+  "link_nome": "Qatar Airways Privilege Club",
+  "meses": [
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10",
+   "2027-11",
+   "2027-12"
+  ]
+ },
+ {
+  "id": "3964615418-2461",
+  "data": "2026-12-17T03:27:29Z",
+  "origem": "Tóquio",
+  "origem_iata": "HND",
+  "destino": "Bangkok",
+  "destino_iata": "BKK",
+  "companhia": "Japan Airlines (JAL)",
+  "cabine": "Primeira",
+  "programa": "AAdvantage",
+  "ida": "40.000 pontos + taxas, ida e volta",
+  "volta": "",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "robo-REC-MAD-iberia-economy",
   "data": "2026-12-17T03:04:21.539274Z",
   "fonte": "robo-alertas",
@@ -7252,7 +7300,7 @@
   "origem_iata": "GIG",
   "destino": "Dallas",
   "destino_iata": "DFW",
-  "companhia": "American",
+  "companhia": "American / Avianca",
   "cabine": "Executiva",
   "programa": "Smiles",
   "ida": "213.300 milhas + taxas",
@@ -7509,26 +7557,6 @@
   ]
  },
  {
-  "id": "seats-smiles-GIG-JFK-eco",
-  "data": "2026-12-11T23:49:35.014271Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Nova York",
-  "destino_iata": "JFK",
-  "companhia": "American",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "79.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-aeroplan-GIG-FRA-exe",
   "data": "2026-12-11T23:49:35.014271Z",
   "fonte": "seats.aero",
@@ -7629,6 +7657,26 @@
    "2027-03",
    "2027-04",
    "2027-05"
+  ]
+ },
+ {
+  "id": "seats-smiles-GIG-JFK-eco",
+  "data": "2026-12-11T23:49:35.014271Z",
+  "fonte": "seats.aero",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Nova York",
+  "destino_iata": "JFK",
+  "companhia": "American",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "91.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2026-12"
   ]
  },
  {
