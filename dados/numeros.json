@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-17T15:27:07.931337Z",
+ "atualizado": "2026-12-17T15:33:13.226044Z",
  "dias": 30,
- "passagens": 6346,
+ "passagens": 6339,
  "promocoes": 306,
  "destinos": 183,
- "executiva": 1311,
+ "executiva": 1313,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1889,
+  "passagens": 1891,
   "destaques": [
    {
     "id": "3761373661-11651",
@@ -1175,6 +1175,19 @@
     "regiao": "outros"
    },
    {
+    "id": "3964615418-2488",
+    "origem": "Tóquio",
+    "origem_iata": "HND",
+    "destino": "Singapura",
+    "destino_iata": "SIN",
+    "cabine": "Primeira",
+    "programa": "AAdvantage",
+    "data": "2026-12-17T15:31:25Z",
+    "milhas": 40000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
     "id": "3964615418-2167",
     "origem": "Madri",
     "origem_iata": "MAD",
@@ -1183,19 +1196,6 @@
     "cabine": "Executiva",
     "programa": "Iberia Plus",
     "data": "2026-12-11T16:00:54Z",
-    "milhas": 40500,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
-    "id": "3964615418-2224",
-    "origem": "Madri",
-    "origem_iata": "MAD",
-    "destino": "Fortaleza",
-    "destino_iata": "FOR",
-    "cabine": "Executiva",
-    "programa": "Iberia Club",
-    "data": "2026-12-12T20:01:06Z",
     "milhas": 40500,
     "nivel": "",
     "regiao": "outros"
