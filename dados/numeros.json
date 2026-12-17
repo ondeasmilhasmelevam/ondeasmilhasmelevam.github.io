@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T16:07:01.302287Z",
+ "atualizado": "2026-12-17T16:13:08.597057Z",
  "dias": 30,
  "passagens": 6337,
  "promocoes": 306,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1889,
+  "passagens": 1888,
   "destaques": [
    {
     "id": "3761373661-11651",
@@ -421,19 +421,6 @@
     "regiao": "europa"
    },
    {
-    "id": "2008590742-17879",
-    "origem": "Florianópolis",
-    "origem_iata": "FLN",
-    "destino": "Milão",
-    "destino_iata": "MXP",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-10T16:13:06Z",
-    "milhas": 67000,
-    "nivel": "muito bom",
-    "regiao": "europa"
-   },
-   {
     "id": "2008590742-17976",
     "origem": "Florianópolis",
     "origem_iata": "FLN",
@@ -443,6 +430,19 @@
     "programa": "LATAM Pass",
     "data": "2026-12-11T16:20:03Z",
     "milhas": 69000,
+    "nivel": "muito bom",
+    "regiao": "europa"
+   },
+   {
+    "id": "2008590742-18017",
+    "origem": "Florianópolis",
+    "origem_iata": "FLN",
+    "destino": "Milão",
+    "destino_iata": "MXP",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-11T21:12:25Z",
+    "milhas": 70890,
     "nivel": "muito bom",
     "regiao": "europa"
    },
