@@ -1,5 +1,26 @@
 [
  {
+  "id": "seats-aeroplan-BOG-GRU-exe",
+  "data": "2026-12-17T04:18:15.115220Z",
+  "fonte": "seats.aero",
+  "origem": "Bogotá",
+  "origem_iata": "BOG",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Aeroplan",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "35.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Aeroplan",
+  "so_volta": true,
+  "nivel": "bom",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
   "id": "3964615418-2462",
   "data": "2026-12-17T03:27:31Z",
   "origem": "Barcelona",
@@ -4726,26 +4747,6 @@
   ]
  },
  {
-  "id": "seats-azul-PNZ-REC-eco",
-  "data": "2026-12-13T23:21:44.209274Z",
-  "fonte": "seats.aero",
-  "origem": "Petrolina",
-  "origem_iata": "PNZ",
-  "destino": "Recife",
-  "destino_iata": "REC",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "13.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-smiles-CGH-VIX-eco",
   "data": "2026-12-13T20:24:07.465335Z",
   "fonte": "seats.aero",
@@ -4909,26 +4910,6 @@
   "nivel": "bom",
   "meses": [
    "2027-01",
-   "2027-02"
-  ]
- },
- {
-  "id": "seats-smiles-CWB-GIG-eco",
-  "data": "2026-12-13T14:18:00.880032Z",
-  "fonte": "seats.aero",
-  "origem": "Curitiba",
-  "origem_iata": "CWB",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "11.200 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
    "2027-02"
   ]
  },
@@ -6029,27 +6010,6 @@
   ]
  },
  {
-  "id": "seats-smiles-NVT-CGH-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Navegantes",
-  "origem_iata": "NVT",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "6.700 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-01",
-   "2027-02"
-  ]
- },
- {
   "id": "seats-smiles-GRU-NVT-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -6061,7 +6021,7 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "6.900 milhas + taxas",
-  "volta": "6.700 milhas + taxas",
+  "volta": "6.900 milhas + taxas",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
@@ -6745,48 +6705,6 @@
   ]
  },
  {
-  "id": "seats-aeroplan-GRU-BOG-exe",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Bogotá",
-  "destino_iata": "BOG",
-  "companhia": "Aeroplan",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "35.000 pontos + taxas",
-  "volta": "35.000 pontos + taxas",
-  "link_nome": "Aeroplan",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
-  "id": "seats-smiles-BSB-AEP-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "36.500 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
   "id": "seats-smiles-CNF-EZE-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -6806,6 +6724,26 @@
    "2026-12",
    "2027-01",
    "2027-05"
+  ]
+ },
+ {
+  "id": "seats-smiles-BSB-AEP-eco",
+  "data": "2026-12-12T01:34:38.199145Z",
+  "fonte": "seats.aero",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Buenos Aires",
+  "destino_iata": "AEP",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "37.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2026-12"
   ]
  },
  {

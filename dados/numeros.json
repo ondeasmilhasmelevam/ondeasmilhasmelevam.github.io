@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-17T04:12:08.896904Z",
+ "atualizado": "2026-12-17T04:18:13.874802Z",
  "dias": 30,
- "passagens": 6404,
+ "passagens": 6405,
  "promocoes": 307,
  "destinos": 183,
- "executiva": 1306,
+ "executiva": 1307,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2084,
+  "passagens": 2085,
   "destaques": [
    {
     "id": "3761373661-11651",
@@ -1123,15 +1123,15 @@
     "regiao": "outros"
    },
    {
-    "id": "seats-qatar-BOG-GRU-exe",
+    "id": "seats-aeroplan-BOG-GRU-exe",
     "origem": "Bogotá",
     "origem_iata": "BOG",
     "destino": "São Paulo",
     "destino_iata": "GRU",
     "cabine": "Executiva",
-    "programa": "Qatar Privilege Club",
-    "data": "2026-12-12T00:30:04.690513Z",
-    "milhas": 38750,
+    "programa": "Aeroplan",
+    "data": "2026-12-17T04:18:15.115220Z",
+    "milhas": 35000,
     "nivel": "",
     "regiao": "outros"
    },
