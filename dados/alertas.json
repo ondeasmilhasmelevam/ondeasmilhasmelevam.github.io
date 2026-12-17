@@ -1,5 +1,22 @@
 [
  {
+  "id": "3964615418-2465",
+  "data": "2026-12-17T10:45:22Z",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Curaçao",
+  "destino_iata": "CUR",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "60.000 pontos + R$ 206,00 taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
   "id": "3964615418-2464",
   "data": "2026-12-17T10:30:29Z",
   "origem": "Rio de Janeiro",
