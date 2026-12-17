@@ -1,5 +1,89 @@
 [
  {
+  "id": "seats-azul-BSB-VCP-eco",
+  "data": "2026-12-17T15:20:46.754269Z",
+  "fonte": "seats.aero",
+  "origem": "Brasília",
+  "origem_iata": "BSB",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "14.000 pontos + taxas",
+  "volta": "14.000 pontos + taxas",
+  "link_nome": "Azul Fidelidade",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "seats-smiles-SSA-BSB-eco",
+  "data": "2026-12-17T15:20:46.754269Z",
+  "fonte": "seats.aero",
+  "origem": "Salvador",
+  "origem_iata": "SSA",
+  "destino": "Brasília",
+  "destino_iata": "BSB",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "16.500 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "3964615418-2486",
+  "data": "2026-12-17T15:16:01Z",
+  "origem": "Paris",
+  "origem_iata": "CDG",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "Air France",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "117.800 pontos + R$ 735,55 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "3964615418-2485",
+  "data": "2026-12-17T15:15:25Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "Air France",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "116.300 pontos + R$ 103,59 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-05",
+   "2027-10"
+  ]
+ },
+ {
   "id": "3964615418-2484",
   "data": "2026-12-17T15:01:08Z",
   "origem": "Santiago",
@@ -50,26 +134,6 @@
   "link_nome": "AAdvantage",
   "meses": [
    "2026-12"
-  ]
- },
- {
-  "id": "seats-azul-VCP-FOR-eco",
-  "data": "2026-12-17T14:17:43.245844Z",
-  "fonte": "seats.aero",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "15.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "espetacular",
-  "meses": [
-   "2027-02"
   ]
  },
  {
@@ -1539,27 +1603,6 @@
   "nivel": "espetacular",
   "meses": [
    "2027-08"
-  ]
- },
- {
-  "id": "seats-azul-CNF-SSA-eco",
-  "data": "2026-12-16T11:23:07.108580Z",
-  "fonte": "seats.aero",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "14.000 pontos + taxas",
-  "volta": "14.000 pontos + taxas",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02",
-   "2027-03"
   ]
  },
  {
@@ -4248,33 +4291,6 @@
   ]
  },
  {
-  "id": "3964615418-2277",
-  "data": "2026-12-14T15:15:14Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Nova York",
-  "destino_iata": "JFK",
-  "companhia": "Delta Air Lines",
-  "cabine": "Econômica",
-  "programa": "Flying Blue",
-  "ida": "33.000 pontos + US$ 53,99 taxas",
-  "volta": "",
-  "link_nome": "Flying Blue",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
   "id": "seats-azul-SSA-IOS-eco",
   "data": "2026-12-14T14:23:01.246111Z",
   "fonte": "seats.aero",
@@ -4747,26 +4763,6 @@
   ]
  },
  {
-  "id": "seats-azul-VCP-BSB-eco",
-  "data": "2026-12-12T23:18:18.693773Z",
-  "fonte": "seats.aero",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "14.000 pontos + taxas",
-  "volta": "14.000 pontos + taxas",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-azul-BEL-FOR-eco",
   "data": "2026-12-12T23:18:18.693773Z",
   "fonte": "seats.aero",
@@ -5100,29 +5096,8 @@
   "so_volta": true,
   "nivel": "muito bom",
   "meses": [
-   "2026-12",
    "2027-03",
    "2027-04"
-  ]
- },
- {
-  "id": "seats-azul-CGH-BSB-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "6.000 pontos + taxas",
-  "volta": "14.000 pontos + taxas",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "espetacular",
-  "meses": [
-   "2027-02"
   ]
  },
  {
@@ -5923,29 +5898,6 @@
   ]
  },
  {
-  "id": "seats-smiles-BSB-SSA-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "16.500 milhas + taxas",
-  "volta": "16.500 milhas + taxas",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
   "id": "seats-smiles-GYN-GIG-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -6514,26 +6466,6 @@
    "2027-08",
    "2027-09",
    "2027-10"
-  ]
- },
- {
-  "id": "seats-azul-CUR-CNF-eco",
-  "data": "2026-12-12T00:30:04.690513Z",
-  "fonte": "seats.aero",
-  "origem": "Curaçao",
-  "origem_iata": "CUR",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "60.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": true,
-  "nivel": "bom",
-  "meses": [
-   "2026-12"
   ]
  },
  {
