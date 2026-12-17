@@ -4158,40 +4158,6 @@
   ]
  },
  {
-  "id": "3964615418-2291",
-  "data": "2026-12-14T17:33:28Z",
-  "origem": "Caldas Novas",
-  "origem_iata": "CLV",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "LATAM Pass",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "10.062 pontos + BRL 68,31 taxas",
-  "volta": "",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "3964615418-2290",
-  "data": "2026-12-14T17:33:27Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Caldas Novas",
-  "destino_iata": "CLV",
-  "companhia": "LATAM Pass",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "6.593 pontos + BRL 35,75 taxas",
-  "volta": "",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-smiles-VVI-GRU-eco",
   "data": "2026-12-14T16:17:03.866672Z",
   "fonte": "seats.aero",
