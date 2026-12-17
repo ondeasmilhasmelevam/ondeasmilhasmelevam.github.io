@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T14:36:10.782589Z",
+ "atualizado": "2026-12-17T14:42:20.732752Z",
  "dias": 30,
  "passagens": 6346,
  "promocoes": 306,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1903,
+  "passagens": 1896,
   "destaques": [
    {
     "id": "3761373661-11651",
@@ -330,14 +330,14 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-17869",
+    "id": "seats-smiles-GRU-VVI-eco",
     "origem": "São Paulo",
     "origem_iata": "GRU",
-    "destino": "Santa Cruz de la Sierra",
+    "destino": "Santa Cruz de La Sierra",
     "destino_iata": "VVI",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-12-10T14:39:11Z",
+    "data": "2026-12-11T01:46:18.482052Z",
     "milhas": 27500,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
