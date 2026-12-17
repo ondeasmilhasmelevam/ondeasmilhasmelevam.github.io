@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T19:38:00.114145Z",
+ "atualizado": "2026-12-17T19:44:07.606299Z",
  "dias": 30,
  "passagens": 6339,
  "promocoes": 295,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1842,
+  "passagens": 1836,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -113,7 +113,8 @@
     "data": "2026-12-11T01:46:18.482052Z",
     "milhas": 4000,
     "nivel": "",
-    "grupo": "Nacional"
+    "grupo": "Nacional",
+    "foto": "img/rotas/POA-PET.jpg"
    },
    {
     "id": "3964615418-2219",
