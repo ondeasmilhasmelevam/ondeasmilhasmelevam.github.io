@@ -1,5 +1,24 @@
 [
  {
+  "id": "3964615418-2505",
+  "data": "2026-12-17T20:00:16Z",
+  "origem": "Sydney",
+  "origem_iata": "SYD",
+  "destino": "Londres",
+  "destino_iata": "LHR",
+  "companhia": "British Airways (conexão em Singapura SIN)",
+  "cabine": "Executiva",
+  "programa": "AAdvantage",
+  "ida": "85.000 pontos + R$ 3.032,68 taxas",
+  "volta": "",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
   "id": "seats-smiles-NVT-GRU-eco",
   "data": "2026-12-17T19:19:27.437669Z",
   "fonte": "seats.aero",
