@@ -5126,26 +5126,6 @@
   ]
  },
  {
-  "id": "seats-smiles-SSA-JPA-eco",
-  "data": "2026-12-12T23:18:18.693773Z",
-  "fonte": "seats.aero",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "João Pessoa",
-  "destino_iata": "JPA",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "23.600 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-03"
-  ]
- },
- {
   "id": "seats-smiles-VIX-GIG-eco",
   "data": "2026-12-12T20:19:35.788570Z",
   "fonte": "seats.aero",
@@ -5487,27 +5467,6 @@
   ]
  },
  {
-  "id": "seats-azul-IGU-CWB-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Foz do Iguaçu",
-  "origem_iata": "IGU",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "5.000 pontos + taxas",
-  "volta": "6.000 pontos + taxas",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "espetacular",
-  "meses": [
-   "2026-12",
-   "2027-02"
-  ]
- },
- {
   "id": "seats-azul-CGH-BSB-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -5515,6 +5474,26 @@
   "origem_iata": "CGH",
   "destino": "Brasília",
   "destino_iata": "BSB",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "6.000 pontos + taxas",
+  "volta": "6.000 pontos + taxas",
+  "link_nome": "Azul Fidelidade",
+  "so_volta": false,
+  "nivel": "espetacular",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
+  "id": "seats-azul-IGU-CWB-eco",
+  "data": "2026-12-12T01:34:38.199145Z",
+  "fonte": "seats.aero",
+  "origem": "Foz do Iguaçu",
+  "origem_iata": "IGU",
+  "destino": "Curitiba",
+  "destino_iata": "CWB",
   "companhia": "Azul Fidelidade",
   "cabine": "Econômica",
   "programa": "Azul Fidelidade",
