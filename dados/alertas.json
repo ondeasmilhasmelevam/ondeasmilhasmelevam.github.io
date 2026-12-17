@@ -4048,25 +4048,6 @@
   ]
  },
  {
-  "id": "3964615418-2299",
-  "data": "2026-12-14T18:45:48Z",
-  "origem": "Punta del Este",
-  "origem_iata": "PDP",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "14.550 pontos + R$ 488,85 taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "seats-smiles-VVI-GRU-eco",
   "data": "2026-12-14T16:17:03.866672Z",
   "fonte": "seats.aero",
