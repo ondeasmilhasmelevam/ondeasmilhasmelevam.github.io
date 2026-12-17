@@ -1,5 +1,22 @@
 [
  {
+  "id": "3964615418-2477",
+  "data": "2026-12-17T13:45:45Z",
+  "origem": "Paris",
+  "origem_iata": "CDG",
+  "destino": "Tóquio",
+  "destino_iata": "HND",
+  "companhia": "Japan Airlines",
+  "cabine": "Primeira",
+  "programa": "AAdvantage",
+  "ida": "90.000 pontos + R$ 1.097,57 taxas",
+  "volta": "",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "3964615418-2476",
   "data": "2026-12-17T13:30:28Z",
   "origem": "Recife",
@@ -4394,23 +4411,6 @@
    "2027-08",
    "2027-09",
    "2027-10"
-  ]
- },
- {
-  "id": "3964615418-2268",
-  "data": "2026-12-14T13:45:19Z",
-  "origem": "Paris",
-  "origem_iata": "CDG",
-  "destino": "Abu Dhabi",
-  "destino_iata": "AUH",
-  "companhia": "Etihad Airways",
-  "cabine": "Primeira",
-  "programa": "AAdvantage",
-  "ida": "62.500 pontos + R$ 881,22 taxas",
-  "volta": "",
-  "link_nome": "AAdvantage",
-  "meses": [
-   "2026-12"
   ]
  },
  {
