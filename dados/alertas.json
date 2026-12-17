@@ -1,5 +1,29 @@
 [
  {
+  "id": "3964615418-2506",
+  "data": "2026-12-17T20:16:02Z",
+  "origem": "Nova York",
+  "origem_iata": "JFK",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Delta Air Lines",
+  "cabine": "Econômica",
+  "programa": "Flying Blue",
+  "ida": "33.000 pontos + US$ 33,50 taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08"
+  ]
+ },
+ {
   "id": "3964615418-2505",
   "data": "2026-12-17T20:00:16Z",
   "origem": "Sydney",
@@ -14,27 +38,6 @@
   "link_nome": "AAdvantage",
   "meses": [
    "2026-12",
-   "2027-01",
-   "2027-02"
-  ]
- },
- {
-  "id": "seats-smiles-NVT-GRU-eco",
-  "data": "2026-12-17T19:19:27.437669Z",
-  "fonte": "seats.aero",
-  "origem": "Navegantes",
-  "origem_iata": "NVT",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "6.900 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
    "2027-01",
    "2027-02"
   ]
@@ -2236,7 +2239,7 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "12.900 milhas + taxas",
-  "volta": "12.900 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
@@ -5024,7 +5027,7 @@
   "cabine": "Econômica",
   "programa": "Azul Fidelidade",
   "ida": "9.000 pontos + taxas",
-  "volta": "9.000 pontos + taxas",
+  "volta": "",
   "link_nome": "Azul Fidelidade",
   "so_volta": false,
   "nivel": "muito bom",
@@ -5538,26 +5541,6 @@
    "2026-12",
    "2027-01",
    "2027-05"
-  ]
- },
- {
-  "id": "seats-smiles-GIG-EZE-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "37.500 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2026-12"
   ]
  },
  {
