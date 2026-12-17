@@ -1,5 +1,28 @@
 [
  {
+  "id": "robo-REC-MAD-iberia-economy",
+  "data": "2026-12-17T03:04:21.539274Z",
+  "fonte": "robo-alertas",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "Iberia",
+  "cabine": "Econômica",
+  "programa": "Avios",
+  "ida": "16.000 Avios + taxas",
+  "volta": "16.000 Avios + taxas",
+  "link_nome": "Avios",
+  "meses": [
+   "2027-02",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "seats-azul-VCP-GIG-eco",
   "data": "2026-12-17T00:17:10.340739Z",
   "fonte": "seats.aero",
@@ -4652,31 +4675,6 @@
    "2027-03",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "robo-EZE-MAD-iberia-business",
-  "data": "2026-12-14T03:03:20.828851Z",
-  "fonte": "robo-alertas",
-  "origem": "Buenos Aires",
-  "origem_iata": "EZE",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "Iberia",
-  "cabine": "Executiva",
-  "programa": "Avios",
-  "ida": "60.500 Avios + taxas",
-  "volta": "60.500 Avios + taxas",
-  "link_nome": "Avios",
-  "meses": [
-   "2027-01",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-09",
-   "2027-10",
-   "2027-11"
   ]
  },
  {
