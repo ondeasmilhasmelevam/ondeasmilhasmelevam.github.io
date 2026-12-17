@@ -1,5 +1,23 @@
 [
  {
+  "id": "3964615418-2502",
+  "data": "2026-12-17T19:01:04Z",
+  "origem": "Madri",
+  "origem_iata": "MAD",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Iberia Club",
+  "cabine": "Executiva",
+  "programa": "Iberia Club",
+  "ida": "50.500 pontos + US$ 125,30 taxas",
+  "volta": "",
+  "link_nome": "Iberia Club",
+  "meses": [
+   "2026-12",
+   "2027-11"
+  ]
+ },
+ {
   "id": "3964615418-2501",
   "data": "2026-12-17T19:00:23Z",
   "origem": "São Paulo",
@@ -4014,55 +4032,6 @@
    "2027-02",
    "2027-03",
    "2027-04"
-  ]
- },
- {
-  "id": "3964615418-2301",
-  "data": "2026-12-14T19:01:40Z",
-  "origem": "Tóquio",
-  "origem_iata": "HND",
-  "destino": "Bangkok",
-  "destino_iata": "BKK",
-  "companhia": "Japan Airlines",
-  "cabine": "Primeira",
-  "programa": "AAdvantage",
-  "ida": "40.000 pontos + R$ 221,67 taxas",
-  "volta": "",
-  "link_nome": "AAdvantage",
-  "meses": [
-   "2026-12",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "3964615418-2300",
-  "data": "2026-12-14T19:00:42Z",
-  "origem": "Bangkok",
-  "origem_iata": "BKK",
-  "destino": "Tóquio",
-  "destino_iata": "HND",
-  "companhia": "Japan Airlines",
-  "cabine": "Primeira",
-  "programa": "AAdvantage",
-  "ida": "40.000 pontos + R$ 199,55 taxas",
-  "volta": "",
-  "link_nome": "AAdvantage",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
   ]
  },
  {
