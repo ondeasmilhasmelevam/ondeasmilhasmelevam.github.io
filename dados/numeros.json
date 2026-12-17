@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T19:25:46.346716Z",
+ "atualizado": "2026-12-17T19:31:51.716685Z",
  "dias": 30,
  "passagens": 6339,
  "promocoes": 295,
@@ -86,22 +86,8 @@
   }
  ],
  "semana": {
-  "passagens": 1846,
+  "passagens": 1842,
   "destaques": [
-   {
-    "id": "3761373661-11651",
-    "origem": "Fortaleza",
-    "origem_iata": "FOR",
-    "destino": "Juazeiro do Norte",
-    "destino_iata": "JDO",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-10T19:29:28Z",
-    "milhas": 3332,
-    "nivel": "",
-    "grupo": "Nacional",
-    "foto": "img/rotas/FOR-JDO.jpg"
-   },
    {
     "id": "3761373661-11896",
     "origem": "Curitiba",
@@ -115,6 +101,19 @@
     "nivel": "",
     "grupo": "Nacional",
     "foto": "img/rotas/CWB-LDB.jpg"
+   },
+   {
+    "id": "seats-azul-POA-PET-eco",
+    "origem": "Porto Alegre",
+    "origem_iata": "POA",
+    "destino": "Pelotas",
+    "destino_iata": "PET",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-11T01:46:18.482052Z",
+    "milhas": 4000,
+    "nivel": "",
+    "grupo": "Nacional"
    },
    {
     "id": "3964615418-2219",
@@ -564,19 +563,6 @@
     "regiao": "america-do-norte"
    },
    {
-    "id": "3761373661-11651",
-    "origem": "Fortaleza",
-    "origem_iata": "FOR",
-    "destino": "Juazeiro do Norte",
-    "destino_iata": "JDO",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-10T19:29:28Z",
-    "milhas": 3332,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11896",
     "origem": "Curitiba",
     "origem_iata": "CWB",
@@ -599,6 +585,19 @@
     "programa": "Azul Fidelidade",
     "data": "2026-12-11T01:46:18.482052Z",
     "milhas": 4000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11806",
+    "origem": "Fortaleza",
+    "origem_iata": "FOR",
+    "destino": "Juazeiro do Norte",
+    "destino_iata": "JDO",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-13T17:57:03Z",
+    "milhas": 4830,
     "nivel": "",
     "regiao": "brasil"
    },
