@@ -4192,41 +4192,6 @@
   ]
  },
  {
-  "id": "3964615418-2289",
-  "data": "2026-12-14T17:30:56Z",
-  "origem": "Miami",
-  "origem_iata": "MIA",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "American Airlines",
-  "cabine": "Executiva",
-  "programa": "Finnair Plus",
-  "ida": "55.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Finnair Plus",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "3964615418-2288",
-  "data": "2026-12-14T17:30:23Z",
-  "origem": "Buenos Aires",
-  "origem_iata": "EZE",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "American Airlines",
-  "cabine": "Executiva",
-  "programa": "Finnair Plus",
-  "ida": "55.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Finnair Plus",
-  "meses": [
-   "2026-12",
-   "2027-08"
-  ]
- },
- {
   "id": "seats-smiles-VVI-GRU-eco",
   "data": "2026-12-14T16:17:03.866672Z",
   "fonte": "seats.aero",
