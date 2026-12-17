@@ -1,5 +1,43 @@
 [
  {
+  "id": "3964615418-2498",
+  "data": "2026-12-17T18:01:10Z",
+  "origem": "Frankfurt",
+  "origem_iata": "FRA",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Lufthansa",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "80.000 pontos + CAD 218,90 taxas",
+  "volta": "",
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12",
+   "2027-04",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "3964615418-2497",
+  "data": "2026-12-17T18:00:25Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Frankfurt",
+  "destino_iata": "FRA",
+  "companhia": "Lufthansa",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "80.000 pontos + CAD 57,60 taxas",
+  "volta": "",
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-08"
+  ]
+ },
+ {
   "id": "seats-smiles-BSB-SDU-eco",
   "data": "2026-12-17T17:20:55.099482Z",
   "fonte": "seats.aero",
@@ -4072,47 +4110,6 @@
   "volta": "",
   "link_nome": "Azul Fidelidade",
   "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "3964615418-2295",
-  "data": "2026-12-14T18:01:10Z",
-  "origem": "Zurique",
-  "origem_iata": "ZRH",
-  "destino": "Nova York",
-  "destino_iata": "JFK",
-  "companhia": "SWISS",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "60.000 pontos + CAD 151,00 taxas",
-  "volta": "",
-  "link_nome": "Aeroplan",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "3964615418-2294",
-  "data": "2026-12-14T18:00:29Z",
-  "origem": "Nova York",
-  "origem_iata": "JFK",
-  "destino": "Zurique",
-  "destino_iata": "ZRH",
-  "companhia": "SWISS",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "60.000 pontos + CAD 80,60 taxas",
-  "volta": "",
-  "link_nome": "Aeroplan",
-  "meses": [
-   "2026-12",
-   "2027-01",
    "2027-02"
   ]
  },
