@@ -1,5 +1,92 @@
 [
  {
+  "id": "seats-smiles-NVT-GRU-eco",
+  "data": "2026-12-17T19:19:27.437669Z",
+  "fonte": "seats.aero",
+  "origem": "Navegantes",
+  "origem_iata": "NVT",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "6.900 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "seats-aeroplan-MUC-GRU-exe",
+  "data": "2026-12-17T19:19:27.437669Z",
+  "fonte": "seats.aero",
+  "origem": "Munique",
+  "origem_iata": "MUC",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Aeroplan",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "80.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Aeroplan",
+  "so_volta": true,
+  "nivel": "bom",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "3964615418-2504",
+  "data": "2026-12-17T19:15:53Z",
+  "origem": "Madri",
+  "origem_iata": "MAD",
+  "destino": "Fortaleza",
+  "destino_iata": "FOR",
+  "companhia": "Iberia",
+  "cabine": "Econômica",
+  "programa": "Iberia Club",
+  "ida": "16.000 pontos + US$ 81,70 taxas",
+  "volta": "",
+  "link_nome": "Iberia Club",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "3964615418-2503",
+  "data": "2026-12-17T19:15:17Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Madri",
+  "destino_iata": "MAD",
+  "companhia": "Iberia Club",
+  "cabine": "Econômica",
+  "programa": "Iberia Club",
+  "ida": "16.000 pontos + US$ 73,70 taxas",
+  "volta": "",
+  "link_nome": "Iberia Club",
+  "meses": [
+   "2026-12",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08"
+  ]
+ },
+ {
   "id": "3964615418-2502",
   "data": "2026-12-17T19:01:04Z",
   "origem": "Madri",
@@ -3998,43 +4085,6 @@
   ]
  },
  {
-  "id": "3964615418-2303",
-  "data": "2026-12-14T19:15:50Z",
-  "origem": "Zurique",
-  "origem_iata": "ZRH",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "TAP Air Portugal (conexão em Lisboa LIS)",
-  "cabine": "Econômica",
-  "programa": "TAP Miles&Go",
-  "ida": "38.000 pontos + R$ 613,14 taxas",
-  "volta": "",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "3964615418-2302",
-  "data": "2026-12-14T19:15:14Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Zurique",
-  "destino_iata": "ZRH",
-  "companhia": "TAP Air Portugal (conexão em Lisboa LIS)",
-  "cabine": "Econômica",
-  "programa": "TAP Miles&Go",
-  "ida": "38.000 pontos + R$ 278,87 taxas",
-  "volta": "",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
   "id": "seats-smiles-VVI-GRU-eco",
   "data": "2026-12-14T16:17:03.866672Z",
   "fonte": "seats.aero",
@@ -4697,48 +4747,6 @@
   ]
  },
  {
-  "id": "seats-azul-REC-VIX-eco",
-  "data": "2026-12-12T14:16:17.470345Z",
-  "fonte": "seats.aero",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Vitória",
-  "destino_iata": "VIX",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "16.000 pontos + taxas",
-  "volta": "16.000 pontos + taxas",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "seats-smiles-CGH-REC-eco",
-  "data": "2026-12-12T14:16:17.470345Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Recife",
-  "destino_iata": "REC",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "16.200 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-01",
-   "2027-05"
-  ]
- },
- {
   "id": "seats-smiles-PUJ-GRU-eco",
   "data": "2026-12-12T12:29:41.516084Z",
   "fonte": "seats.aero",
@@ -4777,27 +4785,6 @@
   "meses": [
    "2027-01",
    "2027-02"
-  ]
- },
- {
-  "id": "seats-smiles-MVD-GRU-eco",
-  "data": "2026-12-12T11:23:43.064910Z",
-  "fonte": "seats.aero",
-  "origem": "Montevidéu",
-  "origem_iata": "MVD",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "30.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": true,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-03",
-   "2027-04"
   ]
  },
  {
@@ -4854,7 +4841,7 @@
   "cabine": "Econômica",
   "programa": "Azul Fidelidade",
   "ida": "7.000 pontos + taxas",
-  "volta": "7.000 pontos + taxas",
+  "volta": "",
   "link_nome": "Azul Fidelidade",
   "so_volta": false,
   "nivel": "espetacular",
@@ -4998,7 +4985,7 @@
   "cabine": "Econômica",
   "programa": "Azul Fidelidade",
   "ida": "6.000 pontos + taxas",
-  "volta": "6.000 pontos + taxas",
+  "volta": "",
   "link_nome": "Azul Fidelidade",
   "so_volta": false,
   "nivel": "muito bom",
@@ -5136,26 +5123,6 @@
   ]
  },
  {
-  "id": "seats-smiles-GRU-NVT-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Navegantes",
-  "destino_iata": "NVT",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "6.900 milhas + taxas",
-  "volta": "6.900 milhas + taxas",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-azul-GIG-CWB-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -5253,26 +5220,6 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "9.500 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-01"
-  ]
- },
- {
-  "id": "seats-smiles-CGH-GYN-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Goiânia",
-  "destino_iata": "GYN",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "10.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
@@ -5447,23 +5394,24 @@
   ]
  },
  {
-  "id": "seats-smiles-GYN-GIG-eco",
+  "id": "seats-azul-VIX-REC-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
-  "origem": "Goiânia",
-  "origem_iata": "GYN",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "Smiles",
+  "origem": "Vitória",
+  "origem_iata": "VIX",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "Azul Fidelidade",
   "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "22.000 milhas + taxas",
+  "programa": "Azul Fidelidade",
+  "ida": "16.000 pontos + taxas",
   "volta": "",
-  "link_nome": "Smiles",
+  "link_nome": "Azul Fidelidade",
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2027-03",
+   "2027-04",
+   "2027-05",
    "2027-06"
   ]
  },
@@ -5487,27 +5435,6 @@
    "2027-01",
    "2027-02",
    "2027-03"
-  ]
- },
- {
-  "id": "seats-smiles-GIG-JPA-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "João Pessoa",
-  "destino_iata": "JPA",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "22.700 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-04",
-   "2027-05"
   ]
  },
  {
@@ -6289,27 +6216,6 @@
   "nivel": "bom",
   "meses": [
    "2026-12"
-  ]
- },
- {
-  "id": "seats-aeroplan-GRU-MUC-exe",
-  "data": "2026-12-11T23:49:35.014271Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Munique",
-  "destino_iata": "MUC",
-  "companhia": "Aeroplan",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "80.000 pontos + taxas",
-  "volta": "80.000 pontos + taxas",
-  "link_nome": "Aeroplan",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2026-12",
-   "2027-01"
   ]
  },
  {
