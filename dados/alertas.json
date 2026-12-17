@@ -1,5 +1,23 @@
 [
  {
+  "id": "3964615418-2501",
+  "data": "2026-12-17T19:00:23Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Madri",
+  "destino_iata": "MAD",
+  "companhia": "Iberia Club",
+  "cabine": "Executiva",
+  "programa": "Iberia Club",
+  "ida": "74.000 pontos + US$ 109,60 taxas",
+  "volta": "",
+  "link_nome": "Iberia Club",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
   "id": "3964615418-2500",
   "data": "2026-12-17T18:15:55Z",
   "origem": "Buenos Aires",
@@ -6074,7 +6092,7 @@
   "origem_iata": "FOR",
   "destino": "Paris",
   "destino_iata": "CDG",
-  "companhia": "Air France / GOL / Iberia",
+  "companhia": "Smiles",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "89.700 milhas + taxas",
@@ -6083,7 +6101,6 @@
   "so_volta": false,
   "nivel": "muito bom",
   "meses": [
-   "2026-12",
    "2027-04",
    "2027-05",
    "2027-06",
@@ -6100,7 +6117,7 @@
   "origem_iata": "SSA",
   "destino": "Paris",
   "destino_iata": "CDG",
-  "companhia": "Air France / GOL / Air Europa",
+  "companhia": "Smiles",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "100.900 milhas + taxas",
@@ -6122,7 +6139,7 @@
   "origem_iata": "GIG",
   "destino": "Paris",
   "destino_iata": "CDG",
-  "companhia": "American / Air France / Avianca",
+  "companhia": "Smiles",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "116.300 milhas + taxas",
@@ -6131,7 +6148,6 @@
   "so_volta": false,
   "nivel": "muito bom",
   "meses": [
-   "2026-12",
    "2027-06",
    "2027-10",
    "2027-11"
