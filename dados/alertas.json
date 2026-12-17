@@ -1,5 +1,41 @@
 [
  {
+  "id": "3964615418-2484",
+  "data": "2026-12-17T15:01:08Z",
+  "origem": "Santiago",
+  "origem_iata": "SCL",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "39.500 pontos + R$ 144,00 taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2026-12",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3964615418-2483",
+  "data": "2026-12-17T15:00:26Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Santiago",
+  "destino_iata": "SCL",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "48.200 pontos + R$ 281,68 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
   "id": "3964615418-2482",
   "data": "2026-12-17T14:45:34Z",
   "origem": "Abu Dhabi",
