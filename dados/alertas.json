@@ -1,5 +1,39 @@
 [
  {
+  "id": "3964615418-2464",
+  "data": "2026-12-17T10:30:29Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Nova York",
+  "destino_iata": "JFK",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "Finnair Plus",
+  "ida": "55.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Finnair Plus",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "3964615418-2463",
+  "data": "2026-12-17T10:30:28Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Nova York",
+  "destino_iata": "JFK",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "211.300 pontos + R$ 345,82 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "seats-aeroplan-BOG-GRU-exe",
   "data": "2026-12-17T04:18:15.115220Z",
   "fonte": "seats.aero",

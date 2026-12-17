@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-17T10:26:29.126835Z",
+ "atualizado": "2026-12-17T10:32:35.049936Z",
  "dias": 30,
- "passagens": 6406,
+ "passagens": 6408,
  "promocoes": 306,
  "destinos": 183,
- "executiva": 1307,
+ "executiva": 1309,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 2024,
+  "passagens": 2017,
   "destaques": [
    {
     "id": "3761373661-11651",
@@ -616,19 +616,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11595",
-    "origem": "São Paulo",
-    "origem_iata": "CGH",
-    "destino": "Joinville",
-    "destino_iata": "JOI",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-10T10:28:55Z",
-    "milhas": 4500,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "seats-azul-CWB-CGH-eco",
     "origem": "Curitiba",
     "origem_iata": "CWB",
@@ -939,6 +926,19 @@
     "milhas": 7000,
     "nivel": "",
     "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11867",
+    "origem": "Porto Alegre",
+    "origem_iata": "POA",
+    "destino": "Uruguaiana",
+    "destino_iata": "URG",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-14T16:10:15Z",
+    "milhas": 7000,
+    "nivel": "",
+    "regiao": "outros"
    },
    {
     "id": "3964615418-2375",
