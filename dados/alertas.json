@@ -1,5 +1,26 @@
 [
  {
+  "id": "3964615418-2476",
+  "data": "2026-12-17T13:30:28Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Porto",
+  "destino_iata": "OPO",
+  "companhia": "Azul",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "80.000 pontos + CAD 65,30 taxas",
+  "volta": "",
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "seats-azul-BPS-CGH-eco",
   "data": "2026-12-17T13:22:09.834590Z",
   "fonte": "seats.aero",
@@ -4390,42 +4411,6 @@
   "link_nome": "AAdvantage",
   "meses": [
    "2026-12"
-  ]
- },
- {
-  "id": "latam-CNF-POA-2027-05-13",
-  "data": "2026-12-14T13:33:06Z",
-  "fonte": "olheiro-latam",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "6.815 milhas + R$ 35,15",
-  "volta": "",
-  "link_nome": "LATAM Pass",
-  "so_volta": false,
-  "meses": [
-   "2027-05"
-  ]
- },
- {
-  "id": "3964615418-2267",
-  "data": "2026-12-14T13:30:12Z",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Orlando",
-  "destino_iata": "MCO",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "97.000 pontos + R$ 298,14 taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-03"
   ]
  },
  {
