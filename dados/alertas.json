@@ -992,46 +992,6 @@
   ]
  },
  {
-  "id": "seats-qatar-LIS-GRU-exe",
-  "data": "2026-12-16T11:23:07.108580Z",
-  "fonte": "seats.aero",
-  "origem": "Lisboa",
-  "origem_iata": "LIS",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Qatar Privilege Club",
-  "cabine": "Executiva",
-  "programa": "Qatar Privilege Club",
-  "ida": "77.250 Avios + taxas",
-  "volta": "",
-  "link_nome": "Qatar Privilege Club",
-  "so_volta": true,
-  "nivel": "muito bom",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "seats-qatar-LIS-GRU-eco",
-  "data": "2026-12-16T11:23:07.108580Z",
-  "fonte": "seats.aero",
-  "origem": "Lisboa",
-  "origem_iata": "LIS",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Qatar Privilege Club",
-  "cabine": "Econômica",
-  "programa": "Qatar Privilege Club",
-  "ida": "25.750 Avios + taxas",
-  "volta": "",
-  "link_nome": "Qatar Privilege Club",
-  "so_volta": true,
-  "nivel": "bom",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "3964615418-2402",
   "data": "2026-12-16T11:16:21Z",
   "origem": "São Paulo",
