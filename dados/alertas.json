@@ -1,5 +1,46 @@
 [
  {
+  "id": "3964615418-2494",
+  "data": "2026-12-17T17:01:02Z",
+  "origem": "Casablanca",
+  "origem_iata": "CMN",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Royal Air Maroc",
+  "cabine": "Executiva",
+  "programa": "Finnair Plus",
+  "ida": "50.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Finnair Plus",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-05",
+   "2027-08",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3964615418-2493",
+  "data": "2026-12-17T17:00:27Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Casablanca",
+  "destino_iata": "CMN",
+  "companhia": "Royal Air Maroc",
+  "cabine": "Executiva",
+  "programa": "Finnair Plus",
+  "ida": "50.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Finnair Plus",
+  "meses": [
+   "2027-03",
+   "2027-08",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "seats-smiles-SSA-GIG-eco",
   "data": "2026-12-17T16:19:15.852965Z",
   "fonte": "seats.aero",
@@ -4243,50 +4284,6 @@
    "2027-10",
    "2027-11",
    "2027-12"
-  ]
- },
- {
-  "id": "3964615418-2283",
-  "data": "2026-12-14T17:01:03Z",
-  "origem": "Joanesburgo",
-  "origem_iata": "JNB",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "South African",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "220.300 pontos + R$ 229,04 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "3964615418-2282",
-  "data": "2026-12-14T17:00:19Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Joanesburgo",
-  "destino_iata": "JNB",
-  "companhia": "South African",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "220.300 pontos + R$ 108,61 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-11"
   ]
  },
  {
