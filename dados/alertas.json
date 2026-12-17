@@ -5031,7 +5031,7 @@
   "cabine": "Econômica",
   "programa": "Azul Fidelidade",
   "ida": "14.000 pontos + taxas",
-  "volta": "6.000 pontos + taxas",
+  "volta": "14.000 pontos + taxas",
   "link_nome": "Azul Fidelidade",
   "so_volta": false,
   "nivel": "bom",
@@ -5190,27 +5190,6 @@
   "meses": [
    "2027-04",
    "2027-05"
-  ]
- },
- {
-  "id": "seats-smiles-BSB-CGH-eco",
-  "data": "2026-12-12T14:16:17.470345Z",
-  "fonte": "seats.aero",
-  "origem": "Brasília",
-  "origem_iata": "BSB",
-  "destino": "São Paulo",
-  "destino_iata": "CGH",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "10.600 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02",
-   "2027-03"
   ]
  },
  {
@@ -5478,7 +5457,7 @@
   "cabine": "Econômica",
   "programa": "Azul Fidelidade",
   "ida": "6.000 pontos + taxas",
-  "volta": "6.000 pontos + taxas",
+  "volta": "14.000 pontos + taxas",
   "link_nome": "Azul Fidelidade",
   "so_volta": false,
   "nivel": "espetacular",
@@ -5559,26 +5538,6 @@
   "programa": "Azul Fidelidade",
   "ida": "8.000 pontos + taxas",
   "volta": "8.000 pontos + taxas",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "espetacular",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "seats-azul-JOI-VCP-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Joinville",
-  "origem_iata": "JOI",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "8.000 pontos + taxas",
-  "volta": "",
   "link_nome": "Azul Fidelidade",
   "so_volta": false,
   "nivel": "espetacular",
