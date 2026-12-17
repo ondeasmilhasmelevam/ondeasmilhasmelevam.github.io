@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-17T14:42:20.732752Z",
+ "atualizado": "2026-12-17T14:48:25.595565Z",
  "dias": 30,
- "passagens": 6346,
+ "passagens": 6347,
  "promocoes": 306,
  "destinos": 183,
- "executiva": 1310,
+ "executiva": 1311,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1896,
+  "passagens": 1888,
   "destaques": [
    {
     "id": "3761373661-11651",
@@ -720,19 +720,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11637",
-    "origem": "Macapá",
-    "origem_iata": "MCP",
-    "destino": "Belém",
-    "destino_iata": "BEL",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-10T14:43:04Z",
-    "milhas": 6000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "seats-smiles-POA-FLN-eco",
     "origem": "Porto Alegre",
     "origem_iata": "POA",
@@ -822,6 +809,19 @@
     "milhas": 6593,
     "nivel": "",
     "regiao": "outros"
+   },
+   {
+    "id": "3761373661-11741",
+    "origem": "Fortaleza",
+    "origem_iata": "FOR",
+    "destino": "Belém",
+    "destino_iata": "BEL",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-11T22:53:10Z",
+    "milhas": 6620,
+    "nivel": "",
+    "regiao": "brasil"
    },
    {
     "id": "3761373661-11980",

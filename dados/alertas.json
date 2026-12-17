@@ -1,5 +1,22 @@
 [
  {
+  "id": "3964615418-2482",
+  "data": "2026-12-17T14:45:34Z",
+  "origem": "Abu Dhabi",
+  "origem_iata": "AUH",
+  "destino": "Toronto",
+  "destino_iata": "YYZ",
+  "companhia": "Etihad Airways",
+  "cabine": "Primeira",
+  "programa": "AAdvantage",
+  "ida": "115.000 pontos + R$ 211,00 taxas",
+  "volta": "",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "seats-azul-VCP-FOR-eco",
   "data": "2026-12-17T14:17:43.245844Z",
   "fonte": "seats.aero",
