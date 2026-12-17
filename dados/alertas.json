@@ -1,5 +1,41 @@
 [
  {
+  "id": "3964615418-2514",
+  "data": "2026-12-17T22:15:53Z",
+  "origem": "Dallas",
+  "origem_iata": "DFW",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "American Airlines",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "77.500 pontos + R$ 233,00 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "3964615418-2513",
+  "data": "2026-12-17T22:15:16Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Dallas",
+  "destino_iata": "DFW",
+  "companhia": "American Airlines",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "96.200 pontos + R$ 346,00 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "3964615418-2511",
   "data": "2026-12-17T22:00:43Z",
   "origem": "São Paulo",
