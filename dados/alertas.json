@@ -4117,26 +4117,6 @@
   ]
  },
  {
-  "id": "3964615418-2293",
-  "data": "2026-12-14T17:46:00Z",
-  "origem": "Lisboa",
-  "origem_iata": "LIS",
-  "destino": "Recife",
-  "destino_iata": "REC",
-  "companhia": "Azul (conexão em Porto OPO)",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "80.000 pontos + CAD 114,90 taxas",
-  "volta": "",
-  "link_nome": "Aeroplan",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "seats-smiles-VVI-GRU-eco",
   "data": "2026-12-14T16:17:03.866672Z",
   "fonte": "seats.aero",
