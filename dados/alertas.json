@@ -4429,44 +4429,6 @@
   ]
  },
  {
-  "id": "latam-LIM-OPS-2027-05-07",
-  "data": "2026-12-14T13:24:12Z",
-  "fonte": "olheiro-latam",
-  "origem": "Lima",
-  "origem_iata": "LIM",
-  "destino": "Sinop",
-  "destino_iata": "OPS",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "41.859 milhas + R$ 426,33",
-  "volta": "",
-  "link_nome": "LATAM Pass",
-  "so_volta": true,
-  "meses": [
-   "2027-05"
-  ]
- },
- {
-  "id": "latam-OPS-LIM-2027-04-24",
-  "data": "2026-12-14T13:23:03Z",
-  "fonte": "olheiro-latam",
-  "origem": "Sinop",
-  "origem_iata": "OPS",
-  "destino": "Lima",
-  "destino_iata": "LIM",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "49.832 milhas + R$ 203,18",
-  "volta": "",
-  "link_nome": "LATAM Pass",
-  "so_volta": false,
-  "meses": [
-   "2027-04"
-  ]
- },
- {
   "id": "seats-azul-VCP-FLN-eco",
   "data": "2026-12-14T11:29:18.076214Z",
   "fonte": "seats.aero",
