@@ -1,5 +1,23 @@
 [
  {
+  "id": "3964615418-2467",
+  "data": "2026-12-17T11:15:26Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "American Airlines",
+  "cabine": "Econômica",
+  "programa": "Finnair Plus",
+  "ida": "23.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Finnair Plus",
+  "meses": [
+   "2027-02",
+   "2027-11"
+  ]
+ },
+ {
   "id": "3964615418-2466",
   "data": "2026-12-17T11:00:13Z",
   "origem": "Campinas",
@@ -5220,6 +5238,26 @@
   ]
  },
  {
+  "id": "seats-smiles-CDG-GIG-eco",
+  "data": "2026-12-12T20:19:35.788570Z",
+  "fonte": "seats.aero",
+  "origem": "Paris",
+  "origem_iata": "CDG",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "117.800 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": true,
+  "nivel": "muito bom",
+  "meses": [
+   "2027-08"
+  ]
+ },
+ {
   "id": "seats-qatar-LHR-GIG-eco",
   "data": "2026-12-12T20:19:35.788570Z",
   "fonte": "seats.aero",
@@ -7008,26 +7046,6 @@
   ]
  },
  {
-  "id": "seats-aeroplan-BOG-MAO-exe",
-  "data": "2026-12-12T00:30:04.690513Z",
-  "fonte": "seats.aero",
-  "origem": "Bogotá",
-  "origem_iata": "BOG",
-  "destino": "Manaus",
-  "destino_iata": "MAO",
-  "companhia": "Aeroplan",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "20.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Aeroplan",
-  "so_volta": true,
-  "nivel": "bom",
-  "meses": [
-   "2027-01"
-  ]
- },
- {
   "id": "seats-smiles-MIA-MAO-eco",
   "data": "2026-12-12T00:30:04.690513Z",
   "fonte": "seats.aero",
@@ -7233,15 +7251,13 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "116.300 milhas + taxas",
-  "volta": "117.800 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "muito bom",
   "meses": [
    "2026-12",
    "2027-06",
-   "2027-07",
-   "2027-08",
    "2027-10",
    "2027-11"
   ]
