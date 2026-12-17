@@ -1,5 +1,142 @@
 [
  {
+  "id": "seats-azul-VCP-GIG-eco",
+  "data": "2026-12-17T00:17:10.340739Z",
+  "fonte": "seats.aero",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "8.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "so_volta": false,
+  "nivel": "muito bom",
+  "meses": [
+   "2027-02",
+   "2027-06"
+  ]
+ },
+ {
+  "id": "robo-GIG-ROS-smiles-economy",
+  "data": "2026-12-17T00:13:38.836795Z",
+  "fonte": "robo-alertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Rosario",
+  "destino_iata": "ROS",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "28.000 milhas + taxas",
+  "volta": "26.000 milhas + taxas",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-05",
+   "2027-06",
+   "2027-08"
+  ]
+ },
+ {
+  "id": "robo-GRU-CDG-flyingblue-business",
+  "data": "2026-12-17T00:13:38.836795Z",
+  "fonte": "robo-alertas",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "Air France/KLM",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 milhas + taxas",
+  "volta": "63.750 milhas + taxas",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "robo-FOR-CDG-smiles-economy",
+  "data": "2026-12-17T00:13:38.836795Z",
+  "fonte": "robo-alertas",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Paris",
+  "destino_iata": "CDG",
+  "companhia": "GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "105.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
+  "id": "robo-GIG-VCP-american-economy",
+  "data": "2026-12-17T00:13:38.836795Z",
+  "fonte": "robo-alertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "American Airlines",
+  "cabine": "Econômica",
+  "programa": "AAdvantage",
+  "ida": "7.500 milhas + taxas",
+  "volta": "7.500 milhas + taxas",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
+  "id": "robo-SDU-GRU-american-economy",
+  "data": "2026-12-17T00:13:38.836795Z",
+  "fonte": "robo-alertas",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "SDU",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "American Airlines",
+  "cabine": "Econômica",
+  "programa": "AAdvantage",
+  "ida": "7.500 milhas + taxas",
+  "volta": "7.500 milhas + taxas",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10"
+  ]
+ },
+ {
   "id": "seats-smiles-SLZ-GRU-eco",
   "data": "2026-12-16T21:20:40.743983Z",
   "fonte": "seats.aero",
@@ -2650,26 +2787,6 @@
   ]
  },
  {
-  "id": "seats-smiles-GRU-BEL-eco",
-  "data": "2026-12-15T11:24:10.001469Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Belém",
-  "destino_iata": "BEL",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "15.500 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-smiles-CGH-CGR-eco",
   "data": "2026-12-15T11:24:10.001469Z",
   "fonte": "seats.aero",
@@ -4520,52 +4637,6 @@
   ]
  },
  {
-  "id": "robo-SCL-LHR-british-business",
-  "data": "2026-12-14T00:12:37.200469Z",
-  "fonte": "robo-alertas",
-  "origem": "Santiago",
-  "origem_iata": "SCL",
-  "destino": "Londres",
-  "destino_iata": "LHR",
-  "companhia": "British Airways",
-  "cabine": "Executiva",
-  "programa": "Executive Club",
-  "ida": "77.000 Avios + taxas",
-  "volta": "77.000 Avios + taxas",
-  "link_nome": "Executive Club",
-  "meses": [
-   "2026-12",
-   "2027-04",
-   "2027-05",
-   "2027-09",
-   "2027-10",
-   "2027-11",
-   "2027-12"
-  ]
- },
- {
-  "id": "robo-SCL-LHR-british-premium",
-  "data": "2026-12-14T00:12:37.200469Z",
-  "fonte": "robo-alertas",
-  "origem": "Santiago",
-  "origem_iata": "SCL",
-  "destino": "Londres",
-  "destino_iata": "LHR",
-  "companhia": "British Airways",
-  "cabine": "Premium Economy",
-  "programa": "Executive Club",
-  "ida": "60.500 Avios + taxas",
-  "volta": "",
-  "link_nome": "Executive Club",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-11",
-   "2027-12"
-  ]
- },
- {
   "id": "seats-smiles-CGH-BSB-eco",
   "data": "2026-12-13T23:21:44.209274Z",
   "fonte": "seats.aero",
@@ -5470,26 +5541,6 @@
   ]
  },
  {
-  "id": "seats-smiles-SSA-FOR-eco",
-  "data": "2026-12-12T01:43:22.749589Z",
-  "fonte": "seats.aero",
-  "origem": "Salvador",
-  "origem_iata": "SSA",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "18.600 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-04"
-  ]
- },
- {
   "id": "seats-smiles-SSA-CNF-eco",
   "data": "2026-12-12T01:43:22.749589Z",
   "fonte": "seats.aero",
@@ -5775,26 +5826,6 @@
   "meses": [
    "2027-02",
    "2027-03"
-  ]
- },
- {
-  "id": "seats-azul-GIG-VCP-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "8.000 pontos + taxas",
-  "volta": "8.000 pontos + taxas",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-02"
   ]
  },
  {
@@ -6613,13 +6644,12 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "18.600 milhas + taxas",
-  "volta": "18.600 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2027-03",
-   "2027-04"
+   "2027-03"
   ]
  },
  {
