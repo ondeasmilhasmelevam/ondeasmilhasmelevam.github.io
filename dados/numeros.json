@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-18T17:45:09.904040Z",
+ "atualizado": "2026-12-18T17:51:16.987482Z",
  "dias": 30,
- "passagens": 6196,
+ "passagens": 6200,
  "promocoes": 295,
  "destinos": 181,
- "executiva": 1273,
+ "executiva": 1274,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1709,
+  "passagens": 1701,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -213,19 +213,6 @@
     "regiao": "caribe"
    },
    {
-    "id": "2008590742-18000",
-    "origem": "Curitiba",
-    "origem_iata": "CWB",
-    "destino": "San José",
-    "destino_iata": "SJO",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-11T17:50:40Z",
-    "milhas": 32600,
-    "nivel": "espetacular",
-    "regiao": "caribe"
-   },
-   {
     "id": "2008590742-18125",
     "origem": "Fortaleza",
     "origem_iata": "FOR",
@@ -328,6 +315,19 @@
     "milhas": 24500,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
+   },
+   {
+    "id": "2008590742-18189",
+    "origem": "Vitória",
+    "origem_iata": "VIX",
+    "destino": "San José",
+    "destino_iata": "SJO",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-14T12:12:42Z",
+    "milhas": 45800,
+    "nivel": "muito bom",
+    "regiao": "caribe"
    },
    {
     "id": "2008590742-18015",
@@ -536,19 +536,6 @@
     "milhas": 89300,
     "nivel": "bom",
     "regiao": "america-do-norte"
-   },
-   {
-    "id": "2008590742-17996",
-    "origem": "Uberlândia",
-    "origem_iata": "UDI",
-    "destino": "Roma",
-    "destino_iata": "FCO",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-11T17:48:39Z",
-    "milhas": 90000,
-    "nivel": "bom",
-    "regiao": "europa"
    },
    {
     "id": "3761373661-11896",
@@ -936,6 +923,19 @@
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
     "data": "2026-12-12T01:43:22.749589Z",
+    "milhas": 8000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11918",
+    "origem": "São Luís",
+    "origem_iata": "SLZ",
+    "destino": "Imperatriz",
+    "destino_iata": "IMP",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-16T12:06:20Z",
     "milhas": 8000,
     "nivel": "",
     "regiao": "brasil"
