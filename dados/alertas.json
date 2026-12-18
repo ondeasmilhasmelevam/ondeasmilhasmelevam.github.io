@@ -1,5 +1,52 @@
 [
  {
+  "id": "3964615418-2582",
+  "data": "2026-12-18T19:46:07Z",
+  "origem": "Madri",
+  "origem_iata": "MAD",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "Iberia Club",
+  "cabine": "Econômica",
+  "programa": "Iberia Club",
+  "ida": "20.000 pontos + US$ 92,10 taxas",
+  "volta": "",
+  "link_nome": "Iberia Club",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3964615418-2581",
+  "data": "2026-12-18T19:45:23Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Madri",
+  "destino_iata": "MAD",
+  "companhia": "Iberia",
+  "cabine": "Econômica",
+  "programa": "Iberia Plus",
+  "ida": "20.000 pontos + US$ 75,70 taxas",
+  "volta": "",
+  "link_nome": "Iberia Plus",
+  "meses": [
+   "2027-04",
+   "2027-05",
+   "2027-08",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "3964615418-2580",
   "data": "2026-12-18T19:37:42Z",
   "origem": "São Paulo",
@@ -3933,60 +3980,6 @@
    "2027-05",
    "2027-06",
    "2027-08"
-  ]
- },
- {
-  "id": "3964615418-2372",
-  "data": "2026-12-15T19:46:27Z",
-  "origem": "Maldivas",
-  "origem_iata": "MLE",
-  "destino": "Abu Dhabi",
-  "destino_iata": "AUH",
-  "companhia": "Etihad Airways",
-  "cabine": "Executiva",
-  "programa": "AAdvantage / Azul Fidelidade",
-  "ida": "30.000 pontos + R$ 1.392,27 taxas",
-  "volta": "",
-  "link_nome": "AAdvantage / Azul Fidelidade",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
-  "id": "3964615418-2371",
-  "data": "2026-12-15T19:45:41Z",
-  "origem": "Abu Dhabi",
-  "origem_iata": "AUH",
-  "destino": "Maldivas",
-  "destino_iata": "MLE",
-  "companhia": "Etihad Airways",
-  "cabine": "Executiva",
-  "programa": "Azul Fidelidade",
-  "ida": "84.000 pontos + R$ 211,00 taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
-  "id": "3964615418-2370",
-  "data": "2026-12-15T19:45:40Z",
-  "origem": "Abu Dhabi",
-  "origem_iata": "AUH",
-  "destino": "Maldivas",
-  "destino_iata": "MLE",
-  "companhia": "Etihad Airways",
-  "cabine": "Executiva",
-  "programa": "AAdvantage",
-  "ida": "30.000 pontos + R$ 211,00 taxas",
-  "volta": "",
-  "link_nome": "AAdvantage",
-  "meses": [
-   "2026-12",
-   "2027-01"
   ]
  },
  {
