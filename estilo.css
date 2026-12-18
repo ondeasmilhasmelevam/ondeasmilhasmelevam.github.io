@@ -2251,17 +2251,23 @@ details.menu-grupo[open]>summary::after{transform:rotate(45deg)}
 .mapa-caixa.globo .mapa-fronteira{stroke:#0f1a31}
 .mapa-luz{fill:url(#mapa-luz);pointer-events:none}
 #mapa-svg .ml0{stop-color:#fff;stop-opacity:.10}#mapa-svg .ml1{stop-color:#000;stop-opacity:.28}
-:root[data-theme="light"] .mapa-caixa.globo{background:radial-gradient(ellipse at 50% 40%,#e9eef8 0%,#c9d3e6 80%)}
-:root[data-theme="light"] .mapa-caixa.globo .mapa-esfera{fill:#dfe7f3}
-:root[data-theme="light"] .mapa-caixa.globo .mapa-pais{fill:#f6f2e8}
-:root[data-theme="light"] .mapa-caixa.globo .mapa-pais.br{fill:#efe2bf}
-:root[data-theme="light"] .mapa-caixa.globo .mapa-fronteira{stroke:#cfc6b3}
+/* Tema claro: "Oceano azul" (Felipe, 18/12/2026) — mar azul-claro, terra creme, Brasil dourado, sombreado leve */
+:root[data-theme="light"] .mapa-caixa.globo{background:radial-gradient(ellipse at 50% 40%,#f3f7fc 0%,#dfe8f3 85%)}
+:root[data-theme="light"] .mapa-caixa.globo .mapa-esfera{fill:#bcd8ee;stroke:#9cbfdc}
+:root[data-theme="light"] .mapa-caixa.globo .mapa-pais{fill:#fbf8f1}
+:root[data-theme="light"] .mapa-caixa.globo .mapa-pais.br{fill:#f2dca6}
+:root[data-theme="light"] .mapa-caixa.globo .mapa-fronteira{stroke:#d6ccb6}
+:root[data-theme="light"] .mapa-caixa.globo .mapa-grade-l{stroke:#fff;stroke-opacity:.35}
+:root[data-theme="light"] #mapa-svg .ml0{stop-color:#fff;stop-opacity:.35}
+:root[data-theme="light"] #mapa-svg .ml1{stop-color:#3a5a80;stop-opacity:.10}
+:root[data-theme="light"] #mapa-svg .mh0{stop-color:#7fb0d8;stop-opacity:.30}
+:root[data-theme="light"] #mapa-svg .mh1{stop-color:#7fb0d8;stop-opacity:0}
 @media (max-width:560px){.mapa-modo{margin-left:0}}
 
 /* Mapa de rotas: nomes dos países (aparecem ao aproximar) */
 .mapa-pais-n{fill:var(--ash);fill-opacity:.75;font-family:var(--body);font-weight:700;letter-spacing:.12em;text-transform:uppercase;pointer-events:none;paint-order:stroke;stroke:var(--ink-2);stroke-opacity:.6;stroke-width:2.5px}
 .mapa-caixa.globo .mapa-pais-n{fill:#aab4c8;stroke:#0f1a31}
-:root[data-theme="light"] .mapa-caixa.globo .mapa-pais-n{fill:#6b7385;stroke:#f6f2e8}
+:root[data-theme="light"] .mapa-caixa.globo .mapa-pais-n{fill:#5f6b80;stroke:#fbf8f1}
 
 /* Mapa de rotas: aeroportos discretos; hubs com anel suave; marcados acendem em dourado */
 #mapa-svg .mapa-aero{fill:var(--rice);fill-opacity:.5;stroke:none;vector-effect:non-scaling-stroke;transition:fill-opacity .2s,opacity .2s}
