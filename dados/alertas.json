@@ -2432,7 +2432,7 @@
   "companhia": "GOL",
   "cabine": "Econômica",
   "programa": "Smiles",
-  "ida": "12.900 milhas + taxas",
+  "ida": "14.100 milhas + taxas",
   "volta": "14.100 milhas + taxas",
   "link_nome": "Smiles",
   "so_volta": false,
@@ -3686,8 +3686,7 @@
   "so_volta": false,
   "nivel": "bom",
   "meses": [
-   "2027-04",
-   "2027-11"
+   "2027-04"
   ]
  },
  {
@@ -3797,51 +3796,30 @@
   ]
  },
  {
-  "id": "seats-azul-THE-CNF-eco",
+  "id": "seats-qatar-DOH-CCS-eco",
   "data": "2026-12-14T11:22:06.080187Z",
   "fonte": "seats.aero",
-  "origem": "Teresina",
-  "origem_iata": "THE",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "12.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "seats-qatar-CCS-DOH-eco",
-  "data": "2026-12-14T04:23:50.152325Z",
-  "fonte": "seats.aero",
-  "origem": "Maiquetía",
-  "origem_iata": "CCS",
-  "destino": "Doha",
-  "destino_iata": "DOH",
+  "origem": "Doha",
+  "origem_iata": "DOH",
+  "destino": "Maiquetía",
+  "destino_iata": "CCS",
   "companhia": "Qatar Privilege Club",
   "cabine": "Econômica",
   "programa": "Qatar Privilege Club",
   "ida": "35.000 Avios + taxas",
-  "volta": "35.000 Avios + taxas",
+  "volta": "",
   "link_nome": "Qatar Privilege Club",
-  "so_volta": false,
+  "so_volta": true,
   "temporada": {
    "ida": "baixa",
-   "volta": "baixa"
+   "volta": ""
   },
   "nivel": "muito bom",
   "meses": [
+   "2027-01",
    "2027-02",
    "2027-03",
-   "2027-04",
-   "2027-05"
+   "2027-04"
   ]
  },
  {
@@ -3985,27 +3963,6 @@
   ]
  },
  {
-  "id": "seats-smiles-AMS-GIG-eco",
-  "data": "2026-12-12T20:19:35.788570Z",
-  "fonte": "seats.aero",
-  "origem": "Amsterdã",
-  "origem_iata": "AMS",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "131.800 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": true,
-  "nivel": "bom",
-  "meses": [
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "seats-smiles-GRU-AEP-eco",
   "data": "2026-12-12T11:23:43.064910Z",
   "fonte": "seats.aero",
@@ -4140,14 +4097,13 @@
   "cabine": "Econômica",
   "programa": "Azul Fidelidade",
   "ida": "12.000 pontos + taxas",
-  "volta": "12.000 pontos + taxas",
+  "volta": "",
   "link_nome": "Azul Fidelidade",
   "so_volta": false,
   "nivel": "muito bom",
   "meses": [
    "2027-02",
-   "2027-03",
-   "2027-04"
+   "2027-03"
   ]
  },
  {
@@ -4233,26 +4189,6 @@
    "2027-02",
    "2027-03",
    "2027-04"
-  ]
- },
- {
-  "id": "seats-azul-CNF-VIX-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Vitória",
-  "destino_iata": "VIX",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "14.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02"
   ]
  },
  {
@@ -4358,27 +4294,6 @@
   "meses": [
    "2026-12",
    "2027-01"
-  ]
- },
- {
-  "id": "seats-smiles-GRU-CPT-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Cidade do Cabo",
-  "destino_iata": "CPT",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "77.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-07",
-   "2027-08"
   ]
  },
  {
