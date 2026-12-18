@@ -4226,30 +4226,6 @@
   ]
  },
  {
-  "id": "3964615418-2331",
-  "data": "2026-12-15T11:30:16Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "Air France",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "413.000 pontos + R$ 151,74 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07"
-  ]
- },
- {
   "id": "seats-smiles-CGH-CGR-eco",
   "data": "2026-12-15T11:24:10.001469Z",
   "fonte": "seats.aero",
