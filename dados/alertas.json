@@ -1,5 +1,46 @@
 [
  {
+  "id": "3964615418-2550",
+  "data": "2026-12-18T14:31:00Z",
+  "origem": "Madri",
+  "origem_iata": "MAD",
+  "destino": "Recife",
+  "destino_iata": "REC",
+  "companhia": "Iberia",
+  "cabine": "Executiva",
+  "programa": "Iberia Club",
+  "ida": "40.500 pontos + US$ 114,60 taxas",
+  "volta": "",
+  "link_nome": "Iberia Club",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-07",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
+  "id": "3964615418-2549",
+  "data": "2026-12-18T14:30:20Z",
+  "origem": "Recife",
+  "origem_iata": "REC",
+  "destino": "Madri",
+  "destino_iata": "MAD",
+  "companhia": "Iberia Club",
+  "cabine": "Executiva",
+  "programa": "Iberia Club",
+  "ida": "40.500 pontos + US$ 105.40 taxas",
+  "volta": "",
+  "link_nome": "Iberia Club",
+  "meses": [
+   "2027-03",
+   "2027-06",
+   "2027-07",
+   "2027-11"
+  ]
+ },
+ {
   "id": "3964615418-2548",
   "data": "2026-12-18T14:15:57Z",
   "origem": "Orlando",
