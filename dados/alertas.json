@@ -4057,54 +4057,6 @@
   ]
  },
  {
-  "id": "3964615418-2364",
-  "data": "2026-12-15T18:00:51Z",
-  "origem": "Madri",
-  "origem_iata": "MAD",
-  "destino": "Lima",
-  "destino_iata": "LIM",
-  "companhia": "Iberia Club",
-  "cabine": "Executiva",
-  "programa": "Iberia Club",
-  "ida": "50.500 pontos + US$ 139.50 taxas",
-  "volta": "",
-  "link_nome": "Iberia Club",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-05",
-   "2027-06",
-   "2027-09",
-   "2027-10",
-   "2027-11",
-   "2027-12"
-  ]
- },
- {
-  "id": "3964615418-2363",
-  "data": "2026-12-15T18:00:13Z",
-  "origem": "Lima",
-  "origem_iata": "LIM",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "Iberia",
-  "cabine": "Executiva",
-  "programa": "Iberia Club",
-  "ida": "50.500 pontos + US$ 144,84 taxas",
-  "volta": "",
-  "link_nome": "Iberia Club",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-05",
-   "2027-09",
-   "2027-10",
-   "2027-11",
-   "2027-12"
-  ]
- },
- {
   "id": "seats-smiles-GRU-JNB-eco",
   "data": "2026-12-15T16:57:50.974532Z",
   "fonte": "seats.aero",
