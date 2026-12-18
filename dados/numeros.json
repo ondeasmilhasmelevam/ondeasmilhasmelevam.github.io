@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-18T22:15:38.268644Z",
+ "atualizado": "2026-12-18T22:22:01.013121Z",
  "dias": 30,
- "passagens": 6178,
+ "passagens": 6179,
  "promocoes": 292,
  "destinos": 180,
  "executiva": 1277,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1671,
+  "passagens": 1668,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -330,15 +330,15 @@
     "regiao": "caribe"
    },
    {
-    "id": "3964615418-2187",
+    "id": "3964615418-2491",
     "origem": "Fortaleza",
     "origem_iata": "FOR",
     "destino": "Lisboa",
     "destino_iata": "LIS",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-12-11T22:15:43Z",
-    "milhas": 59733,
+    "data": "2026-12-17T16:15:20Z",
+    "milhas": 60095,
     "nivel": "muito bom",
     "regiao": "europa"
    },
@@ -954,15 +954,15 @@
     "regiao": "america-do-norte"
    },
    {
-    "id": "3964615418-2189",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Nova Iorque",
+    "id": "2361370250-7868",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Nova York",
     "destino_iata": "JFK",
     "cabine": "Executiva",
-    "programa": "Smiles",
-    "data": "2026-12-11T22:18:01Z",
-    "milhas": 206600,
+    "programa": "GOL Smiles",
+    "data": "2026-12-12T12:11:34Z",
+    "milhas": 208500,
     "nivel": "espetacular",
     "regiao": "america-do-norte"
    },
