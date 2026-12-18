@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-18T13:18:05.140272Z",
+ "atualizado": "2026-12-18T13:24:26.536768Z",
  "dias": 30,
- "passagens": 6206,
- "promocoes": 297,
- "destinos": 182,
- "executiva": 1272,
+ "passagens": 6198,
+ "promocoes": 296,
+ "destinos": 181,
+ "executiva": 1271,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1768,
+  "passagens": 1765,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -746,19 +746,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11697",
-    "origem": "Campinas",
-    "origem_iata": "VCP",
-    "destino": "São Luís",
-    "destino_iata": "SLZ",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-11T13:18:44Z",
-    "milhas": 6300,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3964615418-2290",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -937,6 +924,19 @@
     "programa": "Smiles",
     "data": "2026-12-13T20:24:07.465335Z",
     "milhas": 7400,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "seats-azul-GRU-CNF-eco",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Belo Horizonte",
+    "destino_iata": "CNF",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-12T01:34:38.199145Z",
+    "milhas": 8000,
     "nivel": "",
     "regiao": "brasil"
    },
