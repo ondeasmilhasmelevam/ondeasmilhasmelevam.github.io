@@ -1,5 +1,22 @@
 [
  {
+  "id": "3964615418-2597",
+  "data": "2026-12-18T23:03:18Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Frankfurt",
+  "destino_iata": "FRA",
+  "companhia": "Lufthansa",
+  "cabine": "Executiva",
+  "programa": "TAP Miles&Go",
+  "ida": "130.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "TAP Miles&Go",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "3964615418-2596",
   "data": "2026-12-18T22:15:54Z",
   "origem": "Aspen",
