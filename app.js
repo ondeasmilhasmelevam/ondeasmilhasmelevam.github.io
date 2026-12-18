@@ -461,6 +461,7 @@
         }
       }
       for (const [de, para] of c.obsTroca || []) if (k.obs && k.obs.includes(de)) k.obs = k.obs.replace(de, para);
+      if ((c.obsTroca || []).length) k.vip = lerSalasVip(k.obs);   // salas VIP lidas de novo com o texto corrigido
     }
     return m;
   }

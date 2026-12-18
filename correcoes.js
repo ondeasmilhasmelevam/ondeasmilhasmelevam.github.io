@@ -12,7 +12,7 @@
    Caixa Elo Diners conferidos de novo em 10/11/2026 nas páginas oficiais do BB e da Caixa.
    Conferido em 13/12/2026 pelo assistente dos cartões nas páginas oficiais (Santander, BTG, Bradesco, Nubank, Nomad, Itaú). */
 window.CORRECOES = {
-  conferido: '2026-12-13',
+  conferido: '2026-12-18',
   cartoes: {
     // bb.com.br/site/private/cartoes/altus: R$ 4.000 (12x R$ 333,33) desde 13/07/2026; 50% a partir de R$ 25 mil; isenção a partir de R$ 40 mil.
     'BANCO DO BRASIL ALTUS': {
@@ -33,6 +33,22 @@ window.CORRECOES = {
     // caixa.gov.br .../credito/icone: R$ 1.650 (12x R$ 137,50); Private: isenção no primeiro ano. A planilha já tem as faixas certas.
     'CAIXA ICONE': {
       obsTroca: [['Clientes Private têm isenção total.', 'Anuidade de R$ 1.650 (12x R$ 137,50); clientes Private têm isenção no primeiro ano.']]
+    },
+    // brbcard.com.br/loungekey, /priority-pass e /visa-airport-companion (18/12/2026): DUX tem salas ilimitadas com até 3 convidados
+    // por visita, com R$ 5.000 em compras no último ciclo da fatura (R$ 3.000 no adicional), não R$ 10.000.
+    'BRB DUX': {
+      obsTroca: [['⚠️ MUDANÇA 2026: acesso às salas VIP agora exige R$ 10.000 por mês de gasto na fatura (antes era ilimitado sem meta).',
+        '✔️ Salas VIP (LoungeKey, Priority Pass, Visa Airport Companion e Sala BRB em Brasília): acesso ilimitado com até 3 convidados por visita, desde que a última fatura tenha R$ 5.000 em compras no titular (R$ 3.000 no adicional).'],
+        [', e passou a exigir gasto mínimo de R$ 10.000 mensais para liberação do acesso às salas VIP.', '.']]
+    },
+    // banco.bradesco/cartoes/aeternum (18/12/2026): 4 pontos Livelo por US$ no Brasil e 7 no exterior.
+    'BRADESCO AETERNUM': {
+      exterior: 7,
+      obsTroca: [['4,0 pontos Livelo por dólar gasto (pontos não expiram).', '4 pontos Livelo por dólar gasto no Brasil e 7 no exterior (pontos não expiram).']]
+    },
+    // xpi.com.br/produtos/cartao-de-credito (18/12/2026): XP Infinite chega a 3 pontos por US$ ou 1,5% de Investback com o Turbo Benefícios.
+    'XP INVESTIMENTOS': {
+      obsTroca: [['✔️ Isenção total de anuidade.', '✔️ Com o Turbo Benefícios, chega a 3 pontos por dólar ou 1,5% de Investback (site da XP). ✔️ Isenção total de anuidade.']]
     },
     'SANTANDER UNIQUE': { pontuacao: 2.2, exterior: 3 },
     'SANTANDER UNLIMITED': { exterior: 3.6 },
