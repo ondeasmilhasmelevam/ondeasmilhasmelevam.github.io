@@ -1,5 +1,47 @@
 [
  {
+  "id": "3964615418-2572",
+  "data": "2026-12-18T18:30:56Z",
+  "origem": "Nova York",
+  "origem_iata": "JFK",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "Delta Air Lines",
+  "cabine": "Econômica",
+  "programa": "Flying Blue",
+  "ida": "33.000 pontos + US$ 33,50 taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3964615418-2571",
+  "data": "2026-12-18T18:30:12Z",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Nova York",
+  "destino_iata": "JFK",
+  "companhia": "Flying Blue",
+  "cabine": "Econômica",
+  "programa": "Flying Blue",
+  "ida": "33.000 pontos + US$ 53,09 taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-11"
+  ]
+ },
+ {
   "id": "seats-azul-BSB-CGH-eco",
   "data": "2026-12-18T18:16:05.028288Z",
   "fonte": "seats.aero",
