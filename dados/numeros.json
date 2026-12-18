@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-18T10:05:43.358174Z",
+ "atualizado": "2026-12-18T10:12:11.635196Z",
  "dias": 30,
- "passagens": 6291,
+ "passagens": 6298,
  "promocoes": 291,
  "destinos": 183,
  "executiva": 1301,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1801,
+  "passagens": 1813,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -1045,6 +1045,19 @@
     "regiao": "america-do-sul"
    },
    {
+    "id": "seats-qatar-SCL-GRU-exe",
+    "origem": "Santiago",
+    "origem_iata": "SCL",
+    "destino": "São Paulo",
+    "destino_iata": "GRU",
+    "cabine": "Executiva",
+    "programa": "Qatar Privilege Club",
+    "data": "2026-12-18T10:12:12.887389Z",
+    "milhas": 22000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
     "id": "2361370250-7960",
     "origem": "Rio de Janeiro",
     "origem_iata": "GIG",
@@ -1105,19 +1118,6 @@
     "cabine": "Executiva",
     "programa": "Aeroplan",
     "data": "2026-12-13T05:18:51.704375Z",
-    "milhas": 35000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
-    "id": "seats-aeroplan-BOG-GRU-exe",
-    "origem": "Bogotá",
-    "origem_iata": "BOG",
-    "destino": "São Paulo",
-    "destino_iata": "GRU",
-    "cabine": "Executiva",
-    "programa": "Aeroplan",
-    "data": "2026-12-17T04:18:15.115220Z",
     "milhas": 35000,
     "nivel": "",
     "regiao": "outros"
