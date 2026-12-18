@@ -1,5 +1,51 @@
 [
  {
+  "id": "3964615418-2563",
+  "data": "2026-12-18T16:34:04Z",
+  "tipo": "promocao",
+  "titulo": "Livelo na XTREM com 10 pontos por real para assinantes do Clube",
+  "resumo": "Quem compra na XTREM pelo hotsite da Livelo ganha 10 pontos por real no Clube Livelo e 6 pontos por real para os demais clientes.",
+  "detalhes": [
+   "Clube Livelo: 10 pontos por real; demais clientes: 6 pontos por real",
+   "Uso obrigatório do cupom LIVELO no carrinho",
+   "Compra feita pelo hotsite da Livelo, com o carrinho vazio antes de entrar na loja",
+   "Pontos creditados até 30 dias corridos após a entrega do produto",
+   "Precisa ter conta na Livelo para receber os pontos"
+  ],
+  "parceiros": "Livelo",
+  "selo": "",
+  "validade": "21/12",
+  "ate": "2026-12-21T23:59:59-03:00",
+  "ultimo_dia": false,
+  "links": [
+   "https://www.livelo.com.br/"
+  ],
+  "ia": true
+ },
+ {
+  "id": "3964615418-2562",
+  "data": "2026-12-18T16:33:58Z",
+  "tipo": "promocao",
+  "titulo": "Camicado com até 8 pontos Livelo por real gasto",
+  "resumo": "Quem compra na Camicado pelo hotsite da Livelo ganha 8 pontos por real sendo assinante do Clube, ou 6 pontos por real nos demais casos.",
+  "detalhes": [
+   "Assinantes do Clube Livelo ganham 8 pontos por real.",
+   "Demais clientes ganham 6 pontos por real.",
+   "Vale só para produtos vendidos e entregues pela Camicado.",
+   "Compra deve ser feita pelo hotsite da Livelo, com o carrinho vazio antes de entrar.",
+   "Pontos creditados até 45 dias corridos após a entrega do produto."
+  ],
+  "parceiros": "Camicado",
+  "selo": "",
+  "validade": "20/12",
+  "ate": "2026-12-20T23:59:59-03:00",
+  "ultimo_dia": false,
+  "links": [
+   "https://www.livelo.com.br/"
+  ],
+  "ia": true
+ },
+ {
   "id": "3964615418-2558",
   "data": "2026-12-18T16:30:12Z",
   "origem": "São Paulo",
