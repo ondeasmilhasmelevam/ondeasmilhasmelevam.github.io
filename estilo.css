@@ -2281,6 +2281,14 @@ details.menu-grupo[open]>summary::after{transform:rotate(45deg)}
 #mapa-svg .mapa-rotulo.liga{fill:var(--ouro-lt);font-weight:800}
 #mapa-svg .mapa-rotulo.sel{fill:var(--verde);font-weight:800}
 .mapa-caixa.globo #mapa-svg .mapa-rotulo{stroke:#0f1a31}
+/* Tema claro: nomes e pontos mais suaves e nítidos (contorno claro em vez de escuro) — Felipe, 18/12/2026 */
+:root[data-theme="light"] #mapa-svg .mapa-rotulo,:root[data-theme="light"] .mapa-caixa.globo #mapa-svg .mapa-rotulo{fill:#3a4763;stroke:#fbf8f1;stroke-opacity:.92;stroke-width:3px;font-weight:700}
+:root[data-theme="light"] #mapa-svg .mapa-rotulo.hub{fill:#1f2d48;fill-opacity:1}
+:root[data-theme="light"] #mapa-svg .mapa-rotulo.liga{fill:#8a5a00}
+:root[data-theme="light"] #mapa-svg .mapa-aero{fill:#6a82a6;fill-opacity:.85;stroke:#fff;stroke-opacity:.9;stroke-width:1px}
+:root[data-theme="light"] #mapa-svg .mapa-aero.hub{fill:#2a3f63;fill-opacity:.9;stroke:#fff;stroke-opacity:.85;stroke-width:1.5px}
+:root[data-theme="light"] .mapa-leg i.lg-hub{background:#2a3f63;box-shadow:0 0 0 2px #fff}
+:root[data-theme="light"] .mapa-leg i.lg-aero{background:rgba(74,100,136,.55)}
 .mapa-leg i.lg-hub{width:8px;height:8px;border-radius:50%;background:var(--rice);box-shadow:0 0 0 3px color-mix(in srgb,var(--rice) 22%,transparent)}
 .mapa-leg i.lg-aero{width:5px;height:5px;border-radius:50%;background:color-mix(in srgb,var(--rice) 50%,transparent)}
 .mapa-leg i.lg-liga{width:8px;height:8px;border-radius:50%;background:var(--ouro)}
