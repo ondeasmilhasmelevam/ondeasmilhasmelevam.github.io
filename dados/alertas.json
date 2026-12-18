@@ -1,5 +1,25 @@
 [
  {
+  "id": "seats-smiles-GRU-MCO-exe",
+  "data": "2026-12-18T13:49:52.399813Z",
+  "fonte": "seats.aero",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Orlando",
+  "destino_iata": "MCO",
+  "companhia": "American / Avianca",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "203.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "3964615418-2544",
   "data": "2026-12-18T13:30:20Z",
   "origem": "Rio de Janeiro",
@@ -7767,7 +7787,7 @@
   "companhia": "American / Avianca",
   "cabine": "Executiva",
   "programa": "Smiles",
-  "ida": "253.000 milhas + taxas",
+  "ida": "261.000 milhas + taxas",
   "volta": "225.300 milhas + taxas",
   "link_nome": "Smiles",
   "so_volta": false,
@@ -7824,29 +7844,6 @@
   ]
  },
  {
-  "id": "seats-qatar-GRU-LIM-eco",
-  "data": "2026-12-07T02:56:19.092735Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Lima",
-  "destino_iata": "LIM",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "Qatar Privilege Club",
-  "ida": "13.000 Avios + taxas",
-  "volta": "",
-  "link_nome": "Qatar Privilege Club",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
   "id": "seats-qatar-GRU-BOG-eco",
   "data": "2026-12-07T02:56:19.092735Z",
   "fonte": "seats.aero",
@@ -7859,6 +7856,29 @@
   "programa": "Qatar Privilege Club",
   "ida": "13.000 Avios + taxas",
   "volta": "13.000 Avios + taxas",
+  "link_nome": "Qatar Privilege Club",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "seats-qatar-GRU-LIM-eco",
+  "data": "2026-12-07T02:56:19.092735Z",
+  "fonte": "seats.aero",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Lima",
+  "destino_iata": "LIM",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "Qatar Privilege Club",
+  "ida": "13.000 Avios + taxas",
+  "volta": "",
   "link_nome": "Qatar Privilege Club",
   "so_volta": false,
   "nivel": "bom",
