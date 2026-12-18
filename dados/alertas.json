@@ -1,5 +1,62 @@
 [
  {
+  "id": "3964615418-2579",
+  "data": "2026-12-18T19:30:55Z",
+  "origem": "Milão",
+  "origem_iata": "MXP",
+  "destino": "Nova York",
+  "destino_iata": "JFK",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "AAdvantage",
+  "ida": "71.500 pontos + R$ 269,25 taxas",
+  "volta": "",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "3964615418-2578",
+  "data": "2026-12-18T19:30:24Z",
+  "origem": "Nova York",
+  "origem_iata": "JFK",
+  "destino": "Milão",
+  "destino_iata": "MXP",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "153.100 pontos + R$ 231,79 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-08"
+  ]
+ },
+ {
+  "id": "3964615418-2577",
+  "data": "2026-12-18T19:30:23Z",
+  "origem": "Nova York",
+  "origem_iata": "JFK",
+  "destino": "Milão",
+  "destino_iata": "MXP",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "AAdvantage",
+  "ida": "71.500 pontos + R$ 32,06 taxas",
+  "volta": "",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-08"
+  ]
+ },
+ {
   "id": "3964615418-2574",
   "data": "2026-12-18T19:01:25Z",
   "origem": "Madri",
@@ -219,13 +276,13 @@
   "titulo": "Livelo na XTREM com 10 pontos por real para assinantes do Clube",
   "resumo": "Quem compra na XTREM pelo hotsite da Livelo ganha 10 pontos por real no Clube Livelo e 6 pontos por real para os demais clientes.",
   "detalhes": [
-   "Clube Livelo: 10 pontos por real; demais clientes: 6 pontos por real",
-   "Uso obrigatório do cupom LIVELO no carrinho",
-   "Compra feita pelo hotsite da Livelo, com o carrinho vazio antes de entrar na loja",
-   "Pontos creditados até 30 dias corridos após a entrega do produto",
-   "Precisa ter conta na Livelo para receber os pontos"
+   "Assinantes do Clube Livelo ganham 10 pontos por real; demais clientes, 6 pontos por real",
+   "Uso obrigatório do cupom LIVELO",
+   "Compra feita pelo hotsite da Livelo, com o carrinho vazio antes de acessar a loja",
+   "Evitar outras abas ou comparadores de preço durante a compra",
+   "Pontos creditados até 30 dias corridos após a entrega do produto"
   ],
-  "parceiros": "Livelo",
+  "parceiros": "XTREM",
   "selo": "",
   "validade": "21/12",
   "ate": "2026-12-21T23:59:59-03:00",
@@ -240,13 +297,13 @@
   "data": "2026-12-18T16:33:58Z",
   "tipo": "promocao",
   "titulo": "Camicado com até 8 pontos Livelo por real gasto",
-  "resumo": "Quem compra na Camicado pelo hotsite da Livelo ganha 8 pontos por real sendo assinante do Clube, ou 6 pontos por real nos demais casos.",
+  "resumo": "Quem compra na Camicado pelo hotsite da Livelo ganha 8 pontos por real sendo do Clube Livelo, ou 6 pontos por real nas demais contas.",
   "detalhes": [
-   "Assinantes do Clube Livelo ganham 8 pontos por real.",
-   "Demais clientes ganham 6 pontos por real.",
-   "Vale só para produtos vendidos e entregues pela Camicado.",
-   "Compra deve ser feita pelo hotsite da Livelo, com o carrinho vazio antes de entrar.",
-   "Pontos creditados até 45 dias corridos após a entrega do produto."
+   "Assinantes do Clube Livelo: 8 pontos por real",
+   "Demais clientes: 6 pontos por real",
+   "Vale só para produtos vendidos e entregues pela Camicado",
+   "Compra precisa ser feita pelo hotsite da Livelo, com o carrinho vazio antes de entrar",
+   "Pontos creditados até 45 dias corridos após a entrega do produto"
   ],
   "parceiros": "Camicado",
   "selo": "",
