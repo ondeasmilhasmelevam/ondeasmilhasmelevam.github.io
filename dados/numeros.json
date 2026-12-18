@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T15:40:53.779221Z",
+ "atualizado": "2026-12-18T15:46:59.627920Z",
  "dias": 30,
  "passagens": 6204,
  "promocoes": 293,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1730,
+  "passagens": 1729,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -837,19 +837,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11713",
-    "origem": "Recife",
-    "origem_iata": "REC",
-    "destino": "Aracaju",
-    "destino_iata": "AJU",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-11T15:41:29Z",
-    "milhas": 7000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "seats-azul-IOS-SSA-eco",
     "origem": "Ilhéus",
     "origem_iata": "IOS",
@@ -858,6 +845,19 @@
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
     "data": "2026-12-12T01:34:38.199145Z",
+    "milhas": 7000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "seats-azul-REC-AJU-eco",
+    "origem": "Recife",
+    "origem_iata": "REC",
+    "destino": "Aracaju",
+    "destino_iata": "AJU",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-12T01:43:22.749589Z",
     "milhas": 7000,
     "nivel": "",
     "regiao": "brasil"
