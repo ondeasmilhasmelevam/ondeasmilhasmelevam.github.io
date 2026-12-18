@@ -1,5 +1,41 @@
 [
  {
+  "id": "3964615418-2552",
+  "data": "2026-12-18T15:00:59Z",
+  "origem": "Buenos Aires",
+  "origem_iata": "EZE",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Turkish Airlines",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "73.000 pontos + R$ 668,57 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "3964615418-2551",
+  "data": "2026-12-18T15:00:18Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "Turkish Airlines",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "70.900 pontos + R$ 280,83 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
   "id": "3964615418-2550",
   "data": "2026-12-18T14:31:00Z",
   "origem": "Madri",
@@ -4230,26 +4266,6 @@
    "2027-09",
    "2027-10",
    "2027-11"
-  ]
- },
- {
-  "id": "3964615418-2343",
-  "data": "2026-12-15T15:00:28Z",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "Porto",
-  "destino_iata": "OPO",
-  "companhia": "Aeroplan",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "80.000 pontos + CAD 65,30 taxas",
-  "volta": "",
-  "link_nome": "Aeroplan",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-06"
   ]
  },
  {
