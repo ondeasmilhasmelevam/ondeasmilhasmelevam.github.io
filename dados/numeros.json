@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T16:43:26.386778Z",
+ "atualizado": "2026-12-18T16:49:33.211527Z",
  "dias": 30,
  "passagens": 6206,
  "promocoes": 295,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1717,
+  "passagens": 1714,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -655,19 +655,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11719",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "RIO",
-    "destino": "Campinas",
-    "destino_iata": "VCP",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-11T16:45:17Z",
-    "milhas": 6000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
     "id": "seats-azul-POA-GRU-eco",
     "origem": "Porto Alegre",
     "origem_iata": "POA",
@@ -820,6 +807,19 @@
     "programa": "LATAM Pass",
     "data": "2026-12-14T12:39:39Z",
     "milhas": 6768,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "seats-azul-CGR-VCP-eco",
+    "origem": "Campo Grande",
+    "origem_iata": "CGR",
+    "destino": "Campinas",
+    "destino_iata": "VCP",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-12T01:34:38.199145Z",
+    "milhas": 7000,
     "nivel": "",
     "regiao": "brasil"
    },
