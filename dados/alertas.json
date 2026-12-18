@@ -1,5 +1,23 @@
 [
  {
+  "id": "3964615418-2541",
+  "data": "2026-12-18T13:00:20Z",
+  "origem": "Santiago",
+  "origem_iata": "SCL",
+  "destino": "Montreal",
+  "destino_iata": "YUL",
+  "companhia": "Air Canada",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "255.500 pontos + R$ 183,00 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
   "id": "3964615418-2540",
   "data": "2026-12-18T12:45:53Z",
   "origem": "Miami",
@@ -891,6 +909,22 @@
   ]
  },
  {
+  "id": "fj-ate-amanha-cartao-azul-itau-reduz-meta-de-gastos-para-zerar-",
+  "data": "2026-12-17T21:40:10Z",
+  "tipo": "promocao",
+  "titulo": "Até amanhã! Cartão Azul Itaú reduz meta de gastos para zerar anuidade e oferece até 40 mil pontos em novas adesões",
+  "ultimo_dia": true,
+  "selo": "",
+  "resumo": "Cartões Azul Itaú Visa Infinite e Mastercard Skyline oferecem anuidade grátis por 1 ano, com meta de gastos reduzida.",
+  "detalhes": [],
+  "parceiros": "",
+  "validade": "18/12",
+  "ate": "2026-12-18T23:59:59-03:00",
+  "links": [
+   "https://www.voeazul.com.br/br/pt/programa-fidelidade"
+  ]
+ },
+ {
   "id": "3964615418-2510",
   "data": "2026-12-17T21:16:06Z",
   "origem": "Miami",
@@ -973,6 +1007,22 @@
    "2027-03",
    "2027-04",
    "2027-05"
+  ]
+ },
+ {
+  "id": "fj-termina-amanha-cartao-latam-pass-itau-oferece-anuidade-grati",
+  "data": "2026-12-17T20:45:12Z",
+  "tipo": "promocao",
+  "titulo": "Termina amanhã: Cartão LATAM Pass Itaú oferece anuidade grátis com meta de gastos reduzida e até 40 mil pontos bônus",
+  "ultimo_dia": true,
+  "selo": "",
+  "resumo": "Cartões LATAM Pass Itaú Black e Platinum oferecem até 40 mil milhas de bônus na adesão, meta de gastos reduzida para isenção da anuidade.",
+  "detalhes": [],
+  "parceiros": "",
+  "validade": "18/12",
+  "ate": "2026-12-18T23:59:59-03:00",
+  "links": [
+   "https://latampass.latam.com/pt_br/"
   ]
  },
  {
@@ -1513,6 +1563,22 @@
   "link_nome": "Privilege Club, Iberia Club",
   "meses": [
    "2027-08"
+  ]
+ },
+ {
+  "id": "fj-pontos-dinheiro-uau-caixa-smiles-17dez26",
+  "data": "2026-12-17T13:50:59Z",
+  "tipo": "promocao",
+  "titulo": "Milheiro Smiles a partir de R$ 15,55 enviando pontos UAU Caixa mais dinheiro com bônus",
+  "ultimo_dia": true,
+  "selo": "",
+  "resumo": "A Smiles está com uma promoção válida até amanhã, 18 de dezembro, que oferece até 80% de bônus na transferência de pontos do cartão de crédito, exceto Esfera (confira aqui). E uma forma de gerar pontos baratos é utilizando a estratégia de pontos mais dinheiro do programa UAU Caixa. Quem aproveitar a campanha e utilizar…",
+  "detalhes": [],
+  "parceiros": "",
+  "validade": "18/12",
+  "ate": "2026-12-18T23:59:59-03:00",
+  "links": [
+   "https://www.smiles.com.br/"
   ]
  },
  {
@@ -4216,23 +4282,6 @@
    "2027-02",
    "2027-03",
    "2027-04"
-  ]
- },
- {
-  "id": "3964615418-2338",
-  "data": "2026-12-15T13:00:45Z",
-  "origem": "Abu Dhabi",
-  "origem_iata": "AUH",
-  "destino": "Toronto",
-  "destino_iata": "YYZ",
-  "companhia": "Etihad Airways",
-  "cabine": "Primeira",
-  "programa": "AAdvantage",
-  "ida": "115.000 pontos + R$ 211,00 taxas",
-  "volta": "",
-  "link_nome": "AAdvantage",
-  "meses": [
-   "2026-12"
   ]
  },
  {
