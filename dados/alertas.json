@@ -4177,49 +4177,6 @@
   ]
  },
  {
-  "id": "3964615418-2347",
-  "data": "2026-12-15T15:26:33Z",
-  "origem": "Bogotá",
-  "origem_iata": "BOG",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "44.700 pontos + R$ 561,76 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
-  "id": "3964615418-2346",
-  "data": "2026-12-15T15:25:36Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Bogotá",
-  "destino_iata": "BOG",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "44.700 pontos + R$ 195,13 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08"
-  ]
- },
- {
   "id": "seats-azul-CNF-GYN-eco",
   "data": "2026-12-15T14:24:31.941796Z",
   "fonte": "seats.aero",
