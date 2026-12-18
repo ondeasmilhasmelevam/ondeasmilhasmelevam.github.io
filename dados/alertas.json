@@ -1,5 +1,22 @@
 [
  {
+  "id": "3964615418-2565",
+  "data": "2026-12-18T17:30:33Z",
+  "origem": "Paris",
+  "origem_iata": "CDG",
+  "destino": "Abu Dhabi",
+  "destino_iata": "AUH",
+  "companhia": "Etihad Airways",
+  "cabine": "Primeira",
+  "programa": "AAdvantage",
+  "ida": "62.500 pontos + R$ 881,22 taxas",
+  "volta": "",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "3964615418-2564",
   "data": "2026-12-18T17:00:22Z",
   "origem": "Orlando",
@@ -4266,7 +4283,7 @@
   "origem_iata": "VCP",
   "destino": "Orlando",
   "destino_iata": "MCO",
-  "companhia": "Azul",
+  "companhia": "Azul Fidelidade",
   "cabine": "Econômica",
   "programa": "Azul Fidelidade",
   "ida": "85.000 pontos + taxas",
