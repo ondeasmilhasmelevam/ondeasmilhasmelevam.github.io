@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T01:45:35.908764Z",
+ "atualizado": "2026-12-18T01:51:40.708111Z",
  "dias": 30,
  "passagens": 6324,
  "promocoes": 291,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1817,
+  "passagens": 1803,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -103,14 +103,14 @@
     "foto": "img/rotas/CWB-LDB.jpg"
    },
    {
-    "id": "seats-azul-POA-PET-eco",
+    "id": "2008590742-18103",
     "origem": "Porto Alegre",
     "origem_iata": "POA",
     "destino": "Pelotas",
     "destino_iata": "PET",
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
-    "data": "2026-12-11T01:46:18.482052Z",
+    "data": "2026-12-13T13:38:40Z",
     "milhas": 4000,
     "nivel": "",
     "grupo": "Nacional",
@@ -330,15 +330,15 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "seats-smiles-GRU-VVI-eco",
+    "id": "2008590742-17982",
     "origem": "São Paulo",
     "origem_iata": "GRU",
-    "destino": "Santa Cruz de La Sierra",
+    "destino": "Santa Cruz de la Sierra",
     "destino_iata": "VVI",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-12-11T01:46:18.482052Z",
-    "milhas": 27500,
+    "data": "2026-12-11T16:32:36Z",
+    "milhas": 28000,
     "nivel": "muito bom",
     "regiao": "america-do-sul"
    },
@@ -577,14 +577,14 @@
     "regiao": "brasil"
    },
    {
-    "id": "seats-azul-POA-PET-eco",
+    "id": "2008590742-18103",
     "origem": "Porto Alegre",
     "origem_iata": "POA",
     "destino": "Pelotas",
     "destino_iata": "PET",
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
-    "data": "2026-12-11T01:46:18.482052Z",
+    "data": "2026-12-13T13:38:40Z",
     "milhas": 4000,
     "nivel": "",
     "regiao": "brasil"
@@ -599,32 +599,6 @@
     "programa": "LATAM Pass",
     "data": "2026-12-13T17:57:03Z",
     "milhas": 4830,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "seats-azul-CWB-CGH-eco",
-    "origem": "Curitiba",
-    "origem_iata": "CWB",
-    "destino": "São Paulo",
-    "destino_iata": "CGH",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-11T01:46:18.482052Z",
-    "milhas": 5000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "seats-azul-CWB-POA-eco",
-    "origem": "Curitiba",
-    "origem_iata": "CWB",
-    "destino": "Porto Alegre",
-    "destino_iata": "POA",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-11T01:46:18.482052Z",
-    "milhas": 5000,
     "nivel": "",
     "regiao": "brasil"
    },
@@ -720,14 +694,14 @@
     "regiao": "brasil"
    },
    {
-    "id": "seats-smiles-POA-FLN-eco",
-    "origem": "Porto Alegre",
-    "origem_iata": "POA",
-    "destino": "Florianópolis",
-    "destino_iata": "FLN",
+    "id": "3761373661-11682",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Porto Alegre",
+    "destino_iata": "POA",
     "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-11T01:46:18.482052Z",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-11T12:29:05Z",
     "milhas": 6000,
     "nivel": "",
     "regiao": "brasil"
@@ -850,6 +824,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "seats-smiles-NVT-CGH-eco",
+    "origem": "Navegantes",
+    "origem_iata": "NVT",
+    "destino": "São Paulo",
+    "destino_iata": "CGH",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-12T01:34:38.199145Z",
+    "milhas": 6700,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "seats-smiles-CGH-NVT-eco",
     "origem": "São Paulo",
     "origem_iata": "CGH",
@@ -858,6 +845,19 @@
     "cabine": "Econômica",
     "programa": "Smiles",
     "data": "2026-12-12T20:19:35.788570Z",
+    "milhas": 6700,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3761373661-11902",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Florianópolis",
+    "destino_iata": "FLN",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-15T15:11:48Z",
     "milhas": 6700,
     "nivel": "",
     "regiao": "brasil"
@@ -1019,19 +1019,6 @@
     "regiao": "europa"
    },
    {
-    "id": "seats-aeroplan-MAO-BOG-exe",
-    "origem": "Manaus",
-    "origem_iata": "MAO",
-    "destino": "Bogotá",
-    "destino_iata": "BOG",
-    "cabine": "Executiva",
-    "programa": "Aeroplan",
-    "data": "2026-12-11T01:46:18.482052Z",
-    "milhas": 20000,
-    "nivel": "",
-    "regiao": "america-do-sul"
-   },
-   {
     "id": "seats-aeroplan-BOG-MAO-exe",
     "origem": "Bogotá",
     "origem_iata": "BOG",
@@ -1054,19 +1041,6 @@
     "programa": "Finnair AVIOS",
     "data": "2026-12-12T14:29:27Z",
     "milhas": 20000,
-    "nivel": "",
-    "regiao": "america-do-sul"
-   },
-   {
-    "id": "seats-qatar-GRU-SCL-exe",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Santiago",
-    "destino_iata": "SCL",
-    "cabine": "Executiva",
-    "programa": "Qatar Privilege Club",
-    "data": "2026-12-11T01:46:18.482052Z",
-    "milhas": 22000,
     "nivel": "",
     "regiao": "america-do-sul"
    },
@@ -1108,6 +1082,19 @@
     "milhas": 30000,
     "nivel": "",
     "regiao": "outros"
+   },
+   {
+    "id": "seats-aeroplan-GIG-BOG-exe",
+    "origem": "Rio de Janeiro",
+    "origem_iata": "GIG",
+    "destino": "Bogotá",
+    "destino_iata": "BOG",
+    "cabine": "Executiva",
+    "programa": "Aeroplan",
+    "data": "2026-12-12T01:34:38.199145Z",
+    "milhas": 35000,
+    "nivel": "",
+    "regiao": "america-do-sul"
    },
    {
     "id": "seats-aeroplan-BOG-GIG-exe",
@@ -1196,6 +1183,19 @@
     "cabine": "Executiva",
     "programa": "Iberia Plus",
     "data": "2026-12-11T16:00:54Z",
+    "milhas": 40500,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
+    "id": "3964615418-2224",
+    "origem": "Madri",
+    "origem_iata": "MAD",
+    "destino": "Fortaleza",
+    "destino_iata": "FOR",
+    "cabine": "Executiva",
+    "programa": "Iberia Club",
+    "data": "2026-12-12T20:01:06Z",
     "milhas": 40500,
     "nivel": "",
     "regiao": "outros"
