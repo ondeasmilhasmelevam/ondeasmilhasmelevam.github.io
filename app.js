@@ -1022,8 +1022,53 @@
 
   // Logos só das redes grandes (ícone do site de cada marca); o resto fica com o selo de iniciais.
   const LOGOS_REST = [[/heineken/i, 'heineken.com'], [/grand cru/i, 'grandcru.com.br'], [/paris 6/i, 'paris6.com.br'], [/seara/i, 'seara.com.br']];
+  // Detalhes (onde fica, horário, quanto vale) e restaurantes a mais: só assinante, vindos do servidor.
+  const IATA_REST = { 'Belém': 'BEL', 'Belo Horizonte': 'CNF', 'Brasília': 'BSB', 'Campinas': 'VCP', 'Florianópolis': 'FLN', 'Fortaleza': 'FOR',
+    'Foz do Iguaçu': 'IGU', 'Goiânia': 'GYN', 'Ilhéus': 'IOS', 'Maceió': 'MCZ', 'Porto Alegre': 'POA', 'Recife': 'REC', 'Salvador': 'SSA',
+    'São Luís': 'SLZ', 'Vitória': 'VIX', 'Curitiba': 'CWB' };
+  const iataRest = a => { const m = /·\s*([A-Z]{3})/.exec(a.sub || ''); return m ? m[1] : IATA_REST[a.cidade] || ''; };
+  let restDet = null;
+  async function restDoAssinante() {
+    if (restDet || !(window.oammlAssinatura && window.oammlAssinatura.ativo) || !window.oammlToken) return;
+    try {
+      const r = await fetch(`https://oamml-assinatura.ondeasmilhasmelevam.workers.dev/restaurantes`, { headers: { authorization: `Bearer ${await window.oammlToken()}` } });
+      if (!r.ok) return;
+      restDet = await r.json();
+      desenharRestaurantes();
+    } catch (e) { /* fica com a lista pública */ }
+  }
+  document.addEventListener('assinatura', restDoAssinante);
+  const restChave = n => norm(n).toLowerCase().replace(/[^a-z0-9]/g, '');
+  function restDetalhe(d) {
+    return `<div class="rest-det">${d.aviso ? `<em>${esc(d.aviso)}</em>` : ''}${d.onde ? `<p>📍 ${esc(d.onde)}</p>` : ''}${d.horario ? `<p>🕒 ${esc(d.horario)}</p>` : ''}${(d.vale || []).length ? `<p class="rest-vale">${d.vale.map(v => `<span>${esc(v)}</span>`).join('')}</p>` : ''}</div>`;
+  }
   function desenharRestaurantes() {
-    const R = window.RESTAURANTES_VIP;
+    const R0 = window.RESTAURANTES_VIP;
+    if (!R0) { erroFonte('#restaurantes'); return; }
+    // Assinante: junta os detalhes a cada nome e acrescenta os restaurantes e aeroportos que a lista pública não tem.
+    let R = R0;
+    const det = {};
+    if (restDet) {
+      // Para o assinante, a lista detalhada manda (é mais completa); nomes da lista pública que não aparecem nela ficam também.
+      const GEN = new Set(['living', 'restaurante', 'lounge', 'experience', 'gourmet', 'cucina', 'airport', 'steak', 'ouro', 'preto']);
+      const toks = n => norm(n).toLowerCase().replace(/[’'`]/g, '').split(/[^a-z0-9]+/).filter(w => w.length >= 4 && !GEN.has(w)).map(w => w.slice(0, 6));
+      const mesmo = (a, b) => { const ta = toks(a), tb = toks(b); const ka = restChave(a), kb = restChave(b); return ta.some(t => tb.includes(t)) || (ka.length >= 4 && kb.length >= 4 && (ka.startsWith(kb) || kb.startsWith(ka))); };
+      const aeros = R0.aeroportos.map(a => {
+        const iata = iataRest(a), lista = (restDet.aeroportos || {})[iata] || [];
+        if (!lista.length) return { ...a, _iata: iata };
+        lista.forEach(d => { (det[iata + '|' + d.nome] = det[iata + '|' + d.nome] || []).push(d); });
+        const publicos = (a.terminais || [{ lista: a.lista }]).flatMap(t => t.lista).filter(i => !lista.some(d => mesmo(i[0], d.nome)));
+        const vistos = new Set();
+        const L = [...lista.map(d => [d.nome, ...d.redes]), ...publicos].filter(i => !vistos.has(i[0]) && vistos.add(i[0]));
+        return { ...a, terminais: [{ nome: '', lista: L }], _iata: iata };
+      });
+      const tem = new Set(aeros.map(a => a._iata));
+      Object.entries(restDet.aeroportos || {}).filter(([i]) => !tem.has(i)).forEach(([i, lista]) => {
+        lista.forEach(d => { det[i + '|' + d.nome] = [d]; });
+        aeros.push({ cidade: (restDet.cidades || {})[i] || i, sub: i, _iata: i, terminais: [{ nome: '', lista: lista.map(d => [d.nome, ...d.redes]) }] });
+      });
+      R = { ...R0, aeroportos: aeros };
+    }
     if (!R) { erroFonte('#restaurantes'); return; }
     const PRATO = '<svg class="rest-prato" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 34h36" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M10 32a14 14 0 0 1 28 0z" fill="currentColor" opacity=".18" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><circle cx="24" cy="15" r="2.5" fill="currentColor"/><path d="M14 38h20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" opacity=".5"/></svg>';
     $('#rest-valores').innerHTML = R.valores.map(v => `<div class="rest-valor ${v.rede}">${PRATO}
@@ -1036,7 +1081,8 @@
       const marca = LOGOS_REST.find(([re]) => re.test(nome));
       if (marca) return `<img class="rest-logo" src="https://www.google.com/s2/favicons?domain=${marca[1]}&sz=64" alt="" width="30" height="30" loading="lazy">`;
       return `<i class="rest-mono" style="--h:${h}" aria-hidden="true">${esc(ini)}</i>`; };
-    const linha = item => `<li><span class="rest-nome">${mono(item[0])}${esc(item[0])}</span><span class="selos">${item.slice(1).map(selo).join('')}</span></li>`;
+    const linha = (item, iata) => { const ds = det[iata + '|' + item[0]] || [];
+      return `<li><span class="rest-nome">${mono(item[0])}${esc(item[0])}</span><span class="selos">${item.slice(1).map(selo).join('')}</span>${ds.map(restDetalhe).join('')}</li>`; };
     const cards = R.aeroportos.map(a => {
       const doLugar = norm(a.cidade + ' ' + (a.sub || ''));
       const bate = item => !busca || doLugar.includes(busca) || norm(item[0]).includes(busca);
@@ -1047,10 +1093,11 @@
       return `<article class="aero">
           <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg>${esc(a.cidade)}</h3>
           ${a.sub ? `<p class="aero-sub">${esc(a.sub)}</p>` : ''}
-          ${grupos.map(g => `${g.nome ? `<p class="terminal">${esc(g.nome)}</p>` : ''}<ul>${g.lista.map(linha).join('')}</ul>`).join('')}
+          ${grupos.map(g => `${g.nome ? `<p class="terminal">${esc(g.nome)}</p>` : ''}<ul>${g.lista.map(i => linha(i, a._iata || iataRest(a))).join('')}</ul>`).join('')}
         </article>`;
     }).filter(Boolean);
     $('#rest-grade').innerHTML = cards.length ? cards.join('') : '<p class="vazio">Nenhum restaurante encontrado com essa busca.</p>';
+    $('#rest-mais').innerHTML = restDet ? '' : `<div class="salas-convite"><p>Assinantes veem <b>onde fica cada restaurante, o horário e quanto vale a refeição</b> em cada programa, e mais restaurantes em Curitiba, Chapecó e Teresina.</p><a class="cta cta-a" href="#assinar">Assinar</a></div>`;
     document.querySelectorAll('#rest-rede button').forEach(b => b.setAttribute('aria-checked', String(b.dataset.v === redeRest)));
   }
   $('#rest-busca').addEventListener('input', desenharRestaurantes);
@@ -4554,6 +4601,7 @@
   async function iniciar() {
     sincronizarControles();
     desenharRestaurantes();
+    restDoAssinante();
     desenharPrecos();
     desenharNoticias();
     desenharPassagens();
