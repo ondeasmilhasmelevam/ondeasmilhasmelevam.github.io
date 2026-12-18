@@ -49,7 +49,7 @@
 .sem-entrada #entrada{display:none}
 @media (prefers-reduced-motion:reduce){#entrada{display:none}}
 </style>
-<link rel="stylesheet" href="estilo.css?v=220">
+<link rel="stylesheet" href="estilo.css?v=221">
 <link rel="stylesheet" href="perfil.css?v=3">
 <link rel="stylesheet" href="boasvindas.css?v=4">
 </head>
@@ -1709,7 +1709,6 @@
         <h2>Veja os alertas completos antes que esgotem</h2>
         <p class="sec-note">Quem assina vê todas as datas e o link de emissão de cada passagem na hora em que ela aparece, e usa as calculadoras para saber se vale a pena. O comparador de cartões continua aberto para todo mundo.</p>
       </div>
-      <div class="prova" data-prova hidden></div>
       <p class="ass-msg" id="ass-msg" role="status" hidden></p>
       <div class="ass-conta" id="ass-conta" hidden>
         <p id="ass-conta-txt"></p>
@@ -1728,8 +1727,20 @@
           </table>
         </div>
       </div>
-      <div class="depos" data-depoimentos hidden></div>
       <p class="ass-somar" id="ass-somar" hidden></p>
+      <div class="ass-inclui ass-benef">
+        <h3>O que você tem assinando</h3>
+        <p class="ass-benef-sub">Sem assinar você vê a rota e o preço de cada passagem. Assinando, libera tudo isto:</p>
+        <ul>
+          <li><i aria-hidden="true">📅</i><b>Todas as datas</b><span>As datas de ida e volta que encontramos em cada passagem. A disponibilidade muda rápido: confira no programa antes de emitir.</span></li>
+          <li><i aria-hidden="true">🔗</i><b>Link direto para emitir</b><span>Um toque e você cai na busca do programa, sem procurar de novo.</span></li>
+          <li><i aria-hidden="true">🔔</i><b>Rota Vigiada</b><span>Escolha suas rotas e receba e-mail quando aparecer passagem nelas.</span></li>
+          <li><i aria-hidden="true">📈</i><b>Histórico de preços</b><span>O menor preço já visto em cada rota e os meses com data aberta.</span></li>
+          <li><i aria-hidden="true">🧮</i><b>Calculadoras sem limite</b><span>As 5 calculadoras liberadas (sem assinar são 5 cálculos a cada 30 dias) e as campanhas no ar em um clique.</span></li>
+          <li><i aria-hidden="true">🎁</i><b>Indique e ganhe</b><span>7 dias a mais a cada amigo que assinar pelo seu link.</span></li>
+        </ul>
+        <p class="ass-benef-rodape">Sem renovação automática: avisamos por e-mail antes de vencer.</p>
+      </div>
       <div class="ass-planos">
         <article class="ass-plano">
           <h3>Mensal</h3>
@@ -1756,16 +1767,9 @@
         <input type="tel" id="ass-telefone" placeholder="(21) 99999-9999" autocomplete="tel" inputmode="tel" maxlength="20">
         <small>Só para falarmos com você se precisar, como para saber o que está achando. Nada de propaganda.</small>
       </label>
-      <ul class="ass-inclui">
-        <li>Todas as datas de ida e volta de cada passagem</li>
-        <li>Link direto para emitir no programa</li>
-        <li>As 5 calculadoras sem limite (sem assinatura são 5 cálculos grátis a cada 30 dias) e as campanhas no ar em um clique</li>
-        <li>Histórico de preços: o menor preço já visto em cada rota e os meses com data aberta</li>
-        <li>Sem renovação automática: avisamos por e-mail antes de vencer</li>
-        <li>Rota Vigiada: e-mail quando aparecer passagem na rota que você escolher</li>
-        <li>Indique um amigo: ganhe 7 dias a cada um que assinar</li>
-      </ul>
       <p class="ass-termos">Ao assinar, você concorda com os <a href="#termos">Termos de uso e a Política de privacidade</a>.</p>
+      <div class="prova" data-prova hidden></div>
+      <div class="depos" data-depoimentos hidden></div>
       <div class="ass-entrar" id="ass-entrar">
         <h3>Já assina ou ganhou cortesia? Entre</h3>
         <p>Use o mesmo e-mail do pagamento ou o endereço que recebeu o convite.</p>

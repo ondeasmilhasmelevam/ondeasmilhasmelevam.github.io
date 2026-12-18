@@ -1418,6 +1418,18 @@ footer .badge{width:84px;height:84px;margin-bottom:14px}
 .ass-campo input:focus,.ass-form-codigo input:focus{outline:none;border-color:var(--ouro)}
 .ass-inclui{list-style:none;margin:0 0 30px;padding:0;display:grid;gap:8px;color:var(--ash);font-size:14.5px}
 .ass-inclui li::before{content:'✓';margin-right:10px;color:var(--ouro);font-weight:800}
+/* Assinatura: "O que você tem assinando" em destaque, logo acima dos planos (Felipe, 18/12/2026) */
+.ass-benef{display:block;margin:0 0 26px;padding:22px 20px;border:1px solid color-mix(in srgb,var(--ouro) 45%,var(--line));border-radius:20px;background:linear-gradient(160deg,color-mix(in srgb,var(--ouro) 10%,var(--ink-2)),var(--ink-2))}
+.ass-benef h3{margin:0 0 4px;font-family:var(--display);font-size:22px;color:var(--rice)}
+.ass-benef-sub{margin:0 0 16px;color:var(--ash);font-size:14.5px}
+.ass-benef ul{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
+.ass-benef li{display:grid;grid-template-columns:auto 1fr;column-gap:12px;row-gap:2px;align-items:start;padding:14px;border-radius:14px;background:var(--ink-2);border:1px solid var(--line)}
+.ass-benef li::before{content:none}
+.ass-benef li i{grid-row:span 2;font-style:normal;font-size:22px;line-height:1}
+.ass-benef li b{color:var(--rice);font-size:15px}
+.ass-benef li span{color:var(--ash);font-size:13.5px;line-height:1.45}
+.ass-benef-rodape{margin:14px 0 0;color:var(--ash);font-size:13.5px}
+.ass-benef-rodape::before{content:'✓ ';color:var(--ouro);font-weight:800}
 .ass-entrar{padding:22px;border:1px solid var(--line);border-radius:20px;background:var(--ink-2);max-width:520px}
 .ass-entrar h3{margin:0 0 4px;font-size:18px}
 .ass-entrar>p{margin:0 0 14px;color:var(--ash);font-size:14px}
