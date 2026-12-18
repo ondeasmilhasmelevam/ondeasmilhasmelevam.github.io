@@ -1879,10 +1879,10 @@
     const nivel = nivelPassagem(p);
     // Cartão de embarque: a faixa do topo ganha a cor da nota do Termômetro.
     const FAIXA = { espetacular: ['nv-esp', '🔥 Espetacular'], 'muito bom': ['nv-top', 'Muito bom'], bom: ['nv-bom', 'Preço bom'], normal: ['nv-normal', 'Preço normal'], caro: ['nv-caro', 'Acima do normal'], 'péssimo': ['nv-caro', 'Acima do normal'] };
-    const [nvClasse, nvTexto] = FAIXA[nivel] || ['nv-sem', 'Novo alerta'];
+    const [nvClasse, nvTexto] = p.dinheiro ? ['nv-sem nv-dinheiro', '💵 Em dinheiro'] : FAIXA[nivel] || ['nv-sem', 'Novo alerta'];
     const urlTermo = esc(window.oammlNavegacao.url('termometro', { destino: p.so_volta ? p.origem_iata : p.destino_iata, cabine: ehExecutiva(p.cabine) ? 'exe' : 'eco' }));
     return `<li class="pass-bilhete ${nvClasse}${ehExecutiva(p.cabine) ? ' exe' : ''}">
-        <p class="pass-faixa"><span>✈ Cartão de embarque</span>${FAIXA[nivel] && window.oammlDono ? `<a data-viagem href="${urlTermo}" title="Nota pelo Termômetro de milhas">${esc(nvTexto)}</a>` : `<span>${esc(nvTexto)}</span>`}</p>
+        <p class="pass-faixa"><span>✈ Cartão de embarque</span>${!p.dinheiro && FAIXA[nivel] && window.oammlDono ? `<a data-viagem href="${urlTermo}" title="Nota pelo Termômetro de milhas">${esc(nvTexto)}</a>` : `<span>${esc(nvTexto)}</span>`}</p>
         <div class="pass-foto" aria-hidden="true">
           <span class="pf-origem" data-cidade="${esc(`${p.origem}|${p.origem_iata}`)}"></span>
           <span class="pf-destino" data-cidade="${esc(`${p.destino}|${p.destino_iata}`)}"></span>
@@ -1896,9 +1896,9 @@
         </h3>
         <p class="pass-cia">${logosCia(p.companhia)}${esc(p.companhia)}${p.programa ? ` · <b>${esc(p.programa)}</b>` : ''}</p>
         <dl class="pass-valores">
-          <div><dt>${p.sentido_volta ? 'Volta' : 'Ida'}</dt><dd><span class="pass-val" data-k="ida" data-base="${milhasTrecho(p.ida) || ''}">${esc(p.ida)}</span>${epocaTxt(p.temporada && p.temporada.ida)}</dd></div>
+          <div><dt>${p.dinheiro ? 'Preço' : p.sentido_volta ? 'Volta' : 'Ida'}</dt><dd><span class="pass-val" data-k="ida" data-base="${milhasTrecho(p.ida) || ''}">${esc(p.ida)}</span>${epocaTxt(p.temporada && p.temporada.ida)}</dd></div>
           ${p.volta ? `<div><dt>Volta</dt><dd><span class="pass-val" data-k="volta" data-base="${milhasTrecho(p.volta) || ''}">${esc(p.volta)}</span>${epocaTxt(p.temporada && p.temporada.volta)}</dd></div>` : ''}
-        </dl>${custoHtml(p)}${chaveDinheiro(p) ? `<p class="pass-dinheiro" data-k="${esc(chaveDinheiro(p))}" data-id="${esc(p.id || '')}"></p>` : ''}${milhasTrecho(p.ida) ? `<button type="button" class="pass-comparar" data-prog="${esc(p.programa || '')}" data-milhas="${milhasTrecho(p.ida)}" data-taxa="${taxaReais(p.ida) || ''}">🧮 Comparar com o preço em dinheiro</button>` : ''}
+        </dl>${p.dinheiro ? '' : custoHtml(p)}${!p.dinheiro && chaveDinheiro(p) ? `<p class="pass-dinheiro" data-k="${esc(chaveDinheiro(p))}" data-id="${esc(p.id || '')}"></p>` : ''}${milhasTrecho(p.ida) ? `<button type="button" class="pass-comparar" data-prog="${esc(p.programa || '')}" data-milhas="${milhasTrecho(p.ida)}" data-taxa="${taxaReais(p.ida) || ''}">🧮 Comparar com o preço em dinheiro</button>` : ''}
         <p class="pass-carteira" data-prog="${esc(p.programa || '')}" data-milhas="${(milhasTrecho(p.ida) || 0) + (p.volta ? milhasTrecho(p.volta) || 0 : 0)}" data-volta="${p.volta ? 1 : 0}" data-taxas="${Math.round(taxaReais(p.ida) + (p.volta ? taxaReais(p.volta) : 0)) || ''}" data-rota="${esc(`${p.origem_iata} ${p.origem} → ${p.destino_iata} ${p.destino}`)}" data-cabine="${esc(p.cabine || '')}" hidden></p>
         <a class="pass-hist" href="#rota/${esc(p.origem_iata)}-${esc(p.destino_iata)}-${slugCabine(p.cabine)}">📈 Histórico desta rota</a>
         ${p.destino_iata && !p.so_volta ? `<p class="pass-epoca" data-iata="${esc(p.destino_iata)}" data-meses="${esc(mesesDe(p).join(','))}"></p>` : ''}
@@ -2585,6 +2585,7 @@
   // Sempre diz o tipo do trecho (Felipe, 14/12/2026). "Só volta" só quando a pessoa pesquisou o sentido contrário
   // (sentido_volta); sem pesquisa vale a seta do cartão (16/12/2026). O so_volta dos dados segue para preço e época.
   function tipoViagem(p) {
+    if (p.dinheiro) return /ida e volta/i.test(p.ida) ? 'Ida e volta' : 'Só ida';
     return p.sentido_volta ? 'Só volta' : p.volta ? 'Ida e volta' : 'Só ida';
   }
 
