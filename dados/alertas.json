@@ -1,5 +1,22 @@
 [
  {
+  "id": "3964615418-2531",
+  "data": "2026-12-18T11:15:18Z",
+  "origem": "Campinas",
+  "origem_iata": "VCP",
+  "destino": "Fort Lauderdale",
+  "destino_iata": "FLL",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "87.300 pontos + R$ 299,32 taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "3964615418-2530",
   "data": "2026-12-18T11:00:49Z",
   "origem": "Joanesburgo",
@@ -4292,23 +4309,6 @@
   "nivel": "bom",
   "meses": [
    "2027-01"
-  ]
- },
- {
-  "id": "3964615418-2330",
-  "data": "2026-12-15T11:15:12Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Frankfurt",
-  "destino_iata": "FRA",
-  "companhia": "Lufthansa",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "80.000 pontos + CAD 57,60 taxas",
-  "volta": "",
-  "link_nome": "Aeroplan",
-  "meses": [
-   "2026-12"
   ]
  },
  {
