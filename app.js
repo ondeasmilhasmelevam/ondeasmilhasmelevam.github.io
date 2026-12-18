@@ -3272,24 +3272,54 @@
         <h3><b>${esc(a.iata)}</b>${esc(a.cidade)}<small>${a.salas.length} ${a.salas.length === 1 ? 'sala' : 'salas'}</small></h3>
         ${guiaDaSala(a.iata)}
         <ul class="salas-grade">${a.salas.map(s => `<li class="${s.fechada ? 'fechada' : ''}">
-          <p class="sala-term">${esc(s.terminal)}${s.fechada ? ' · fechada agora' : ''}</p>
+          <p class="sala-term">${esc(s.terminal)}${s.fechada ? ' · fechada agora' : s.aviso ? ` · ${esc(s.aviso)}` : ''}</p>
           <p class="sala-nome">${esc(s.nome)}</p>
           ${s.onde ? `<p class="sala-onde">${esc(s.onde)}</p>` : ''}
           ${s.horario ? `<p class="sala-hora">🕒 ${esc(s.horario)}</p>` : ''}
+          ${(s.itens || []).length ? `<p class="sala-itens">${s.itens.map(x => `<span>${esc(x)}</span>`).join('')}</p>` : ''}
+          ${s.preco ? `<p class="sala-preco">Avulso: ${esc(s.preco)}</p>` : ''}
           ${s.acessos.length ? `<p class="sala-acessos">${s.acessos.map(c => `<span class="ac-${esc(c)}">${esc(ACESSO_SALA[c] || c)}</span>`).join('')}</p>` : ''}
         </li>`).join('')}</ul>
       </section>`).join('');
-    $('#salas-vazio').hidden = !!aeros.length;
+    $('#salas-vazio').hidden = !!aeros.length || !!salasConvite(busca);
+    $('#salas-mais').innerHTML = salasConvite(busca);
+    if (aeros.length) $('#salas-vazio').hidden = true;
     $('#salas-aeroportos').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === filtroSala.aero)));
   }
+  // Visitante vê os aeroportos do Brasil; a lista completa (~180 aeroportos no mundo) vem do servidor só para assinante.
+  let salasPublicas = null, salasCompletas = false;
+  function salasConvite(busca) {
+    if (salasCompletas || !salasPublicas || !salasPublicas.totalAssinantes) return '';
+    const mais = Object.entries(salasPublicas.maisAssinantes || {});
+    const achou = busca ? mais.filter(([i, [c]]) => norm(i + ' ' + c).includes(busca)) : [];
+    const [na, ns] = salasPublicas.totalAssinantes;
+    const txt = achou.length
+      ? `${achou.slice(0, 3).map(([i, [c, n]]) => `<b>${esc(i)}</b> ${esc(c)}: ${n} ${n === 1 ? 'sala' : 'salas'}`).join(' · ')}${achou.length > 3 ? ` e mais ${achou.length - 3} aeroportos` : ''}. A lista completa é para assinantes.`
+      : `Assinantes veem <b>${ns.toLocaleString('pt-BR')} salas em ${na} aeroportos</b> pelo mundo, com horário, onde fica, como entrar e o que tem em cada uma.`;
+    return `<div class="salas-convite"><p>${txt}</p><a class="cta cta-a" href="#assinar">Assinar</a></div>`;
+  }
+  async function salasDoAssinante() {
+    if (salasCompletas || !(window.oammlAssinatura && window.oammlAssinatura.ativo) || !window.oammlToken) return;
+    try {
+      const r = await fetch(`${SERVIDOR_ASSINATURA}/salas`, { headers: { authorization: `Bearer ${await window.oammlToken()}` } });
+      if (!r.ok) return;
+      const d = await r.json();
+      if (!d.aeroportos || !d.aeroportos.length) return;
+      salasCompletas = true;
+      salas = { ...salasPublicas, aeroportos: d.aeroportos };
+      mostrarSalas();
+    } catch (e) { /* fica com a lista pública */ }
+  }
+  document.addEventListener('assinatura', salasDoAssinante);
   async function desenharSalas() {
     try {
-      salas = await (await fetch('dados/salas.json')).json();
+      salas = salasPublicas = await (await fetch('dados/salas.json')).json();
       $('#salas-aeroportos').innerHTML = `<button type="button" data-v="" aria-pressed="true">Todos</button>` +
         salas.aeroportos.map(a => `<button type="button" data-v="${esc(a.iata)}" aria-pressed="false" title="${esc(a.cidade)}">${esc(a.iata)}</button>`).join('');
       const [ano, mes, dia] = salas.conferido.split('-');
       $('#salas-conferido').textContent = `Conferido em ${dia}/${mes}/${ano}.`;
       mostrarSalas();
+      salasDoAssinante();
     } catch (e) { erroFonte('#salas'); }
   }
   $('#salas-busca').addEventListener('input', e => { filtroSala.busca = e.target.value; mostrarSalas(); });
