@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-18T14:40:05.901103Z",
+ "atualizado": "2026-12-18T14:46:10.241285Z",
  "dias": 30,
- "passagens": 6202,
+ "passagens": 6201,
  "promocoes": 294,
  "destinos": 181,
  "executiva": 1277,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1742,
+  "passagens": 1734,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -356,19 +356,6 @@
     "regiao": "europa"
    },
    {
-    "id": "2008590742-17964",
-    "origem": "Recife",
-    "origem_iata": "REC",
-    "destino": "Roma",
-    "destino_iata": "FCO",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-11T14:40:05Z",
-    "milhas": 63120,
-    "nivel": "muito bom",
-    "regiao": "europa"
-   },
-   {
     "id": "2008590742-18209",
     "origem": "Curitiba",
     "origem_iata": "CWB",
@@ -549,6 +536,19 @@
     "milhas": 89300,
     "nivel": "bom",
     "regiao": "america-do-norte"
+   },
+   {
+    "id": "2008590742-17996",
+    "origem": "Uberlândia",
+    "origem_iata": "UDI",
+    "destino": "Roma",
+    "destino_iata": "FCO",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-11T17:48:39Z",
+    "milhas": 90000,
+    "nivel": "bom",
+    "regiao": "europa"
    },
    {
     "id": "3761373661-11896",
