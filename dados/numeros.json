@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-18T13:56:42.157405Z",
+ "atualizado": "2026-12-18T14:02:51.845643Z",
  "dias": 30,
- "passagens": 6199,
+ "passagens": 6200,
  "promocoes": 296,
  "destinos": 181,
- "executiva": 1273,
+ "executiva": 1275,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1757,
+  "passagens": 1752,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -993,15 +993,15 @@
     "regiao": "europa"
    },
    {
-    "id": "2361370250-7795",
+    "id": "3964615418-2350",
     "origem": "São Paulo",
     "origem_iata": "GRU",
     "destino": "Washington",
     "destino_iata": "IAD",
     "cabine": "Executiva",
-    "programa": "Azul pelo Mundo",
-    "data": "2026-12-11T14:00:06Z",
-    "milhas": 202000,
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-15T16:10:10Z",
+    "milhas": 224500,
     "nivel": "bom",
     "regiao": "america-do-norte"
    },
