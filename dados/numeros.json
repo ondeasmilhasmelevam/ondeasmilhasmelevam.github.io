@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-18T16:17:43.909480Z",
+ "atualizado": "2026-12-18T16:24:32.101939Z",
  "dias": 30,
- "passagens": 6208,
+ "passagens": 6212,
  "promocoes": 293,
  "destinos": 181,
  "executiva": 1281,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1727,
+  "passagens": 1730,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -369,15 +369,15 @@
     "regiao": "europa"
    },
    {
-    "id": "2008590742-17976",
-    "origem": "Florianópolis",
-    "origem_iata": "FLN",
+    "id": "2008590742-18114",
+    "origem": "Recife",
+    "origem_iata": "REC",
     "destino": "Barcelona",
     "destino_iata": "BCN",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-12-11T16:20:03Z",
-    "milhas": 69000,
+    "data": "2026-12-13T15:08:59Z",
+    "milhas": 69720,
     "nivel": "muito bom",
     "regiao": "europa"
    },

@@ -1,5 +1,89 @@
 [
  {
+  "id": "seats-flyingblue-MAO-MIA-eco",
+  "data": "2026-12-18T16:24:33.231589Z",
+  "fonte": "seats.aero",
+  "origem": "Manaus",
+  "origem_iata": "MAO",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "Flying Blue",
+  "cabine": "Econômica",
+  "programa": "Flying Blue",
+  "ida": "23.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "so_volta": false,
+  "nivel": "muito bom",
+  "meses": [
+   "2027-01"
+  ]
+ },
+ {
+  "id": "seats-flyingblue-GRU-ATL-eco",
+  "data": "2026-12-18T16:24:33.231589Z",
+  "fonte": "seats.aero",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Atlanta",
+  "destino_iata": "ATL",
+  "companhia": "Flying Blue",
+  "cabine": "Econômica",
+  "programa": "Flying Blue",
+  "ida": "32.500 milhas + taxas",
+  "volta": "32.500 milhas + taxas",
+  "link_nome": "Flying Blue",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02"
+  ]
+ },
+ {
+  "id": "seats-flyingblue-GRU-JFK-eco",
+  "data": "2026-12-18T16:24:33.231589Z",
+  "fonte": "seats.aero",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Nova York",
+  "destino_iata": "JFK",
+  "companhia": "Flying Blue",
+  "cabine": "Econômica",
+  "programa": "Flying Blue",
+  "ida": "33.000 milhas + taxas",
+  "volta": "33.000 milhas + taxas",
+  "link_nome": "Flying Blue",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
+  "id": "seats-flyingblue-MIA-MAO-eco",
+  "data": "2026-12-18T16:24:33.231589Z",
+  "fonte": "seats.aero",
+  "origem": "Miami",
+  "origem_iata": "MIA",
+  "destino": "Manaus",
+  "destino_iata": "MAO",
+  "companhia": "Flying Blue",
+  "cabine": "Econômica",
+  "programa": "Flying Blue",
+  "ida": "23.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "so_volta": true,
+  "nivel": "muito bom",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "3964615418-2557",
   "data": "2026-12-18T16:16:11Z",
   "origem": "Atlanta",
