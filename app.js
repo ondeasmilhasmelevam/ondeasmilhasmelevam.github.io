@@ -431,6 +431,28 @@
     const C = window.CORRECOES;
     if (!C) return m;
     m.cartoes = m.cartoes.filter(k => !(C.fora || []).includes(norm(k.nome)));
+    // Cartões que não estão na planilha (correcoes.js → novos): copiam as fórmulas de um cartão parecido
+    // ("modelo", mesmo programa/transferência) numa linha nova e trocam os dados pelos do site oficial.
+    (C.novos || []).forEach((n, i) => {
+      const base = m.cartoes.find(k => norm(k.nome) === n.modelo);
+      if (!base || m.cartoes.some(k => norm(k.nome) === norm(n.nome))) return;
+      const lin = 1000 + i;
+      for (const [ref, c] of [...m.aba.celulas]) {
+        const p = Planilha.partes(ref);
+        if (p.r !== base.linha) continue;
+        const nova = { ...c, arvore: undefined };
+        if (c.f) nova.f = c.f.replace(/(\$?[A-Z]{1,3})(\$?)(\d+)/g, (t, cl, d, num) => !d && +num === base.linha ? cl + lin : t);
+        m.aba.celulas.set(Planilha.colTxt(p.c) + lin, nova);
+      }
+      const por = (chave, v) => { const l = m.col[chave], x = l && m.aba.celulas.get(l + lin); if (x) { x.f = null; x.v = v; x.arvore = undefined; } };
+      por('pontuacao', n.pontuacao);
+      por('mensal', n.mensal);
+      if (n.transferencia) por('transferencia', n.transferencia);
+      const nome = `${n.banco} ${n.produto}`;
+      m.cartoes.push({ ...base, linha: lin, id: 'n' + i, banco: n.banco, produto: n.produto, nome, fundo: n.fundo || base.fundo, corTexto: n.corTexto || '#FFFFFF',
+        programa: n.programa, bandeira: n.bandeira, tipo: n.tipo, acelerador: '-', renda: n.renda, requisito: classificarRenda(n.renda),
+        obs: n.obs, links: n.link ? [n.link] : [], chave: norm(nome + '|-'), vip: lerSalasVip(n.obs), daCasa: true });
+    });
     const celula = (col, k) => col && m.aba.celulas.get(col + k.linha);
     const ref = r => { const x = /^\$?([A-Z]+)\$?(\d+)$/.exec(r || ''); return x && { col: x[1], lin: x[2] }; };
     const dolar = ref(m.refDolar), gasto = ref(m.refGasto);

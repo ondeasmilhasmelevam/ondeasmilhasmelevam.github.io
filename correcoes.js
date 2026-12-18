@@ -50,6 +50,8 @@ window.CORRECOES = {
     'XP INVESTIMENTOS': {
       obsTroca: [['✔️ Isenção total de anuidade.', '✔️ Com o Turbo Benefícios, chega a 3 pontos por dólar ou 1,5% de Investback (site da XP). ✔️ Isenção total de anuidade.']]
     },
+    'SANTANDER ELITE': { mensal: [[2000, 27.5], [0, 55]] },
+    'PICPAY EPIC': { mensal: [[5000, 0], [0, 49.9]] },
     'SANTANDER UNIQUE': { pontuacao: 2.2, exterior: 3 },
     'SANTANDER UNLIMITED': { exterior: 3.6 },
     'XP INVESTIMENTOS PRIVILEGE': { pontuacao: 5, exterior: 7 },
@@ -71,6 +73,21 @@ window.CORRECOES = {
     // santander.com.br/cartao-de-credito/aadvantage/black (13/12/2026): 2 milhas por US$ e 1 extra em moeda estrangeira; 12x R$ 136.
     'SANTANDER AADVANTAGE': { exterior: 3 }
   },
+  // Cartões que não estão na planilha do colega, com dados do site oficial (Felipe, 18/12/2026).
+  // modelo = cartão da planilha com o mesmo programa/transferência; pontuacao e mensal valem para gasto abaixo das faixas
+  // (as faixas ficam em "cartoes" acima, pelo nome).
+  novos: [
+    // santander.com.br/cartao-de-credito/elite (18/12/2026): 1,5 ponto por US$ (até 2,25 com Santander Rewards); 12x R$ 55;
+    // 3 meses grátis; R$ 2.000 por fatura = 50%; correntista com pacote ativo + R$ 2.000 = 100%.
+    { modelo: 'SANTANDER UNIQUE', banco: 'Santander', produto: 'Elite', programa: 'Esfera', bandeira: 'Visa Signature ou Mastercard Platinum',
+      tipo: 'Platinum', renda: '?', pontuacao: 1.5, mensal: 55, fundo: '#EC0000', link: 'https://www.santander.com.br/cartao-de-credito/elite',
+      obs: '✔️ 1,5 ponto Esfera por dólar gasto; chega a 2,25 pontos com o Santander Rewards (até 50% a mais concentrando o relacionamento no Santander).\n✔️ Anuidade de 12x R$ 55, sem cobrança nos 3 primeiros meses. Gastando a partir de R$ 2.000 por fatura, 50% de desconto; correntista com pacote de serviços ativo (exceto Essencial e Free) que gasta R$ 2.000 fica isento.\n✔️ Existe também a versão Elite Cashback, com 0,8% de volta (até R$ 500 por fatura).\n✔️ Seguro viagem gratuito.' },
+    // picpay.com/epic-conta-alta-renda (18/12/2026): 1,3% de cashback no Brasil e 4% no exterior; R$ 49,90/mês, grátis com
+    // R$ 5 mil por mês no cartão ou R$ 50 mil investidos; Sala VIP Mastercard em GRU ilimitada e 2 LoungeKey por ano.
+    { modelo: 'BANCO PAN BUSCAPE', banco: 'PicPay', produto: 'Epic', programa: 'Cashback (Cofrinho do Cartão)', bandeira: 'Mastercard',
+      tipo: 'Black', renda: '?', pontuacao: 0.013, mensal: 49.9, fundo: '#11C76F', link: 'https://picpay.com/epic-conta-alta-renda',
+      obs: '✔️ 1,3% de cashback nas compras no Brasil e 4% no exterior; o cashback rende 102% do CDI no Cofrinho do Cartão.\n✔️ Mensalidade de R$ 49,90, grátis no mês em que gastar R$ 5 mil no cartão ou tiver R$ 50 mil investidos no PicPay.\n✔️ Acesso às salas VIP: Sala VIP Mastercard Black em Guarulhos ilimitada e 2 acessos LoungeKey por ano.\n✔️ Compras internacionais em até 3x sem juros.' }
+  ],
   // Cartões que saem da lista do site.
   fora: ['BANESE BANESE CARD'],
   // Anuidade zerada para quem tem pelo menos "valor" investido no banco (tirado das observações da planilha).
@@ -80,6 +97,7 @@ window.CORRECOES = {
     { cartao: 'BTG+ BLACK', valor: 40000 },
     { cartao: 'NUBANK ULTRAVIOLETA', valor: 50000 },
     { cartao: 'PICPAY CARD', valor: 50000 },
+    { cartao: 'PICPAY EPIC', valor: 50000 },
     { cartao: 'C6 BANK', trecho: 'investe a partir de R$ 50 mil', valor: 50000 },
     { cartao: 'SANTANDER UNIQUE', valor: 50000, gastoMin: 8000 },
     { cartao: 'BANESCARD', valor: 150000 },
