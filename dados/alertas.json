@@ -801,26 +801,6 @@
   ]
  },
  {
-  "id": "seats-azul-JPA-REC-eco",
-  "data": "2026-12-18T10:12:12.887389Z",
-  "fonte": "seats.aero",
-  "origem": "João Pessoa",
-  "origem_iata": "JPA",
-  "destino": "Recife",
-  "destino_iata": "REC",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "12.000 pontos + taxas",
-  "volta": "12.000 pontos + taxas",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-smiles-CGH-BPS-eco",
   "data": "2026-12-18T10:12:12.887389Z",
   "fonte": "seats.aero",
@@ -3316,27 +3296,6 @@
   ]
  },
  {
-  "id": "seats-azul-CNF-SSA-eco",
-  "data": "2026-12-16T11:23:07.108580Z",
-  "fonte": "seats.aero",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Salvador",
-  "destino_iata": "SSA",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "14.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02",
-   "2027-04"
-  ]
- },
- {
   "id": "seats-smiles-GIG-PTY-eco",
   "data": "2026-12-16T11:23:07.108580Z",
   "fonte": "seats.aero",
@@ -4124,98 +4083,6 @@
   ]
  },
  {
-  "id": "3964615418-2359",
-  "data": "2026-12-15T17:20:27Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Tampa",
-  "destino_iata": "TPA",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "65.000 pontos + taxas, ida e volta",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "3964615418-2358",
-  "data": "2026-12-15T17:20:19Z",
-  "origem": "Curaçao",
-  "origem_iata": "CUR",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "TudoAzul",
-  "cabine": "Econômica",
-  "programa": "TudoAzul",
-  "ida": "57.000 pontos + R$ 400,46 taxas",
-  "volta": "",
-  "link_nome": "TudoAzul",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "3964615418-2357",
-  "data": "2026-12-15T17:20:18Z",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Curaçao",
-  "destino_iata": "CUR",
-  "companhia": "TudoAzul",
-  "cabine": "Econômica",
-  "programa": "TudoAzul",
-  "ida": "98.000 pontos + R$ 189,44 taxas",
-  "volta": "",
-  "link_nome": "TudoAzul",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "3964615418-2356",
-  "data": "2026-12-15T17:18:22Z",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Recife",
-  "destino_iata": "REC",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "16.700 pontos, ida e volta",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
-  "id": "3964615418-2355",
-  "data": "2026-12-15T17:15:14Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Ibiza",
-  "destino_iata": "IBZ",
-  "companhia": "Iberia (conexão em Madri MAD)",
-  "cabine": "Econômica",
-  "programa": "Iberia Club",
-  "ida": "23.500 pontos + US$ 95,00 taxas",
-  "volta": "",
-  "link_nome": "Iberia Club",
-  "meses": [
-   "2027-04",
-   "2027-07",
-   "2027-08",
-   "2027-10",
-   "2027-11",
-   "2027-12"
-  ]
- },
- {
   "id": "seats-smiles-GRU-JNB-eco",
   "data": "2026-12-15T16:57:50.974532Z",
   "fonte": "seats.aero",
@@ -4591,27 +4458,6 @@
    "2027-02",
    "2027-04",
    "2027-05"
-  ]
- },
- {
-  "id": "seats-azul-CNF-FLN-eco",
-  "data": "2026-12-14T11:22:06.080187Z",
-  "fonte": "seats.aero",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Florianópolis",
-  "destino_iata": "FLN",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "15.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02",
-   "2027-04"
   ]
  },
  {
@@ -4998,70 +4844,6 @@
   ]
  },
  {
-  "id": "seats-azul-SDU-VCP-eco",
-  "data": "2026-12-12T23:18:18.693773Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "SDU",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "12.000 pontos + taxas",
-  "volta": "8.000 pontos + taxas",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "seats-azul-REC-JPA-eco",
-  "data": "2026-12-12T23:18:18.693773Z",
-  "fonte": "seats.aero",
-  "origem": "Recife",
-  "origem_iata": "REC",
-  "destino": "João Pessoa",
-  "destino_iata": "JPA",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "12.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
-  "id": "seats-azul-CGH-IGU-eco",
-  "data": "2026-12-12T23:18:18.693773Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Foz do Iguaçu",
-  "destino_iata": "IGU",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "14.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "seats-azul-VCP-BSB-eco",
   "data": "2026-12-12T23:18:18.693773Z",
   "fonte": "seats.aero",
@@ -5080,26 +4862,6 @@
   "meses": [
    "2027-02",
    "2027-05"
-  ]
- },
- {
-  "id": "seats-azul-CNF-SDU-eco",
-  "data": "2026-12-12T23:18:18.693773Z",
-  "fonte": "seats.aero",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "SDU",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "15.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02"
   ]
  },
  {
@@ -5350,27 +5112,6 @@
    "2027-04",
    "2027-08",
    "2027-09"
-  ]
- },
- {
-  "id": "seats-azul-CNF-GIG-eco",
-  "data": "2026-12-12T08:23:36.632867Z",
-  "fonte": "seats.aero",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "9.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02",
-   "2027-04"
   ]
  },
  {
@@ -5683,48 +5424,6 @@
   ]
  },
  {
-  "id": "seats-azul-GIG-POA-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Porto Alegre",
-  "destino_iata": "POA",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "9.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
-  "id": "seats-azul-CPV-REC-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Campina Grande",
-  "origem_iata": "CPV",
-  "destino": "Recife",
-  "destino_iata": "REC",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "10.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-smiles-BSB-FLN-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -5836,26 +5535,6 @@
   ]
  },
  {
-  "id": "seats-azul-POA-CWB-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Porto Alegre",
-  "origem_iata": "POA",
-  "destino": "Curitiba",
-  "destino_iata": "CWB",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "5.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-smiles-GRU-NVT-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -5896,26 +5575,6 @@
   "meses": [
    "2027-02",
    "2027-04"
-  ]
- },
- {
-  "id": "seats-azul-CNF-UDI-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Uberlândia",
-  "destino_iata": "UDI",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "9.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02"
   ]
  },
  {
@@ -6067,26 +5726,6 @@
    "2027-03",
    "2027-04",
    "2027-05"
-  ]
- },
- {
-  "id": "seats-azul-CNF-VIX-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Vitória",
-  "destino_iata": "VIX",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "14.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02"
   ]
  },
  {
@@ -6707,26 +6346,6 @@
   "meses": [
    "2027-08",
    "2027-09"
-  ]
- },
- {
-  "id": "seats-azul-MAD-REC-eco",
-  "data": "2026-12-12T00:30:04.690513Z",
-  "fonte": "seats.aero",
-  "origem": "Madrid",
-  "origem_iata": "MAD",
-  "destino": "Recife",
-  "destino_iata": "REC",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "105.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": true,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-11"
   ]
  },
  {
@@ -7495,14 +7114,13 @@
   "companhia": "Azul",
   "cabine": "Econômica",
   "programa": "Azul Fidelidade",
-  "ida": "105.000 pontos + taxas",
+  "ida": "115.000 pontos + taxas",
   "volta": "",
   "link_nome": "Azul Fidelidade",
   "so_volta": false,
   "nivel": "muito bom",
   "meses": [
-   "2027-06",
-   "2027-07"
+   "2027-06"
   ]
  },
  {
