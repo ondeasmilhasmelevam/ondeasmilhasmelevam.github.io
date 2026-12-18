@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-18T12:08:16.175909Z",
+ "atualizado": "2026-12-18T12:14:29.029129Z",
  "dias": 30,
- "passagens": 6233,
+ "passagens": 6232,
  "promocoes": 291,
  "destinos": 183,
  "executiva": 1272,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1793,
+  "passagens": 1788,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -486,19 +486,6 @@
     "regiao": "europa"
    },
    {
-    "id": "2008590742-17942",
-    "origem": "Goiânia",
-    "origem_iata": "GYN",
-    "destino": "Boston",
-    "destino_iata": "BOS",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-11T12:14:27Z",
-    "milhas": 61200,
-    "nivel": "bom",
-    "regiao": "america-do-norte"
-   },
-   {
     "id": "seats-smiles-GRU-JFK-eco",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -523,6 +510,19 @@
     "milhas": 67000,
     "nivel": "bom",
     "regiao": "caribe"
+   },
+   {
+    "id": "2008590742-18005",
+    "origem": "Sinop",
+    "origem_iata": "OPS",
+    "destino": "Boston",
+    "destino_iata": "BOS",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-11T18:14:19Z",
+    "milhas": 73000,
+    "nivel": "bom",
+    "regiao": "america-do-norte"
    },
    {
     "id": "2008590742-17954",

@@ -95,27 +95,6 @@
   ]
  },
  {
-  "id": "seats-azul-GRU-SDU-eco",
-  "data": "2026-12-18T10:12:12.887389Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "SDU",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "6.000 pontos + taxas",
-  "volta": "9.000 pontos + taxas",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "espetacular",
-  "meses": [
-   "2027-02",
-   "2027-04"
-  ]
- },
- {
   "id": "seats-smiles-GIG-VIX-eco",
   "data": "2026-12-18T10:12:12.887389Z",
   "fonte": "seats.aero",
@@ -2792,7 +2771,7 @@
   "companhia": "American / Avianca / Copa",
   "cabine": "Econômica",
   "programa": "Smiles",
-  "ida": "114.000 milhas + taxas",
+  "ida": "105.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
@@ -3029,11 +3008,12 @@
   "cabine": "Executiva",
   "programa": "Smiles",
   "ida": "223.000 milhas + taxas",
-  "volta": "243.000 milhas + taxas",
+  "volta": "223.000 milhas + taxas",
   "link_nome": "Smiles",
   "meses": [
    "2026-12",
-   "2027-01"
+   "2027-01",
+   "2027-06"
   ]
  },
  {
@@ -3111,6 +3091,27 @@
    "2027-09",
    "2027-10",
    "2027-11"
+  ]
+ },
+ {
+  "id": "seats-azul-SDU-GRU-eco",
+  "data": "2026-12-15T23:22:01.993871Z",
+  "fonte": "seats.aero",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "SDU",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "9.000 pontos + taxas",
+  "volta": "9.000 pontos + taxas",
+  "link_nome": "Azul Fidelidade",
+  "so_volta": false,
+  "nivel": "espetacular",
+  "meses": [
+   "2027-01",
+   "2027-02"
   ]
  },
  {
@@ -4906,6 +4907,27 @@
   ]
  },
  {
+  "id": "seats-azul-SDU-VCP-eco",
+  "data": "2026-12-12T23:18:18.693773Z",
+  "fonte": "seats.aero",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "SDU",
+  "destino": "Campinas",
+  "destino_iata": "VCP",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "12.000 pontos + taxas",
+  "volta": "8.000 pontos + taxas",
+  "link_nome": "Azul Fidelidade",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "seats-azul-REC-JPA-eco",
   "data": "2026-12-12T23:18:18.693773Z",
   "fonte": "seats.aero",
@@ -5329,7 +5351,7 @@
   "origem_iata": "GRU",
   "destino": "Nova York",
   "destino_iata": "JFK",
-  "companhia": "American / Avianca",
+  "companhia": "American",
   "cabine": "Executiva",
   "programa": "Smiles",
   "ida": "248.000 milhas + taxas",
@@ -5585,6 +5607,28 @@
    "2027-02",
    "2027-03",
    "2027-06"
+  ]
+ },
+ {
+  "id": "seats-azul-SDU-CGH-eco",
+  "data": "2026-12-12T01:34:38.199145Z",
+  "fonte": "seats.aero",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "SDU",
+  "destino": "São Paulo",
+  "destino_iata": "CGH",
+  "companhia": "Azul Fidelidade",
+  "cabine": "Econômica",
+  "programa": "Azul Fidelidade",
+  "ida": "11.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Azul Fidelidade",
+  "so_volta": false,
+  "nivel": "espetacular",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-04"
   ]
  },
  {
@@ -7150,7 +7194,7 @@
   "origem_iata": "GIG",
   "destino": "Paris",
   "destino_iata": "CDG",
-  "companhia": "Air Canada / Air France / Avianca",
+  "companhia": "American / Air Canada / Air France",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "116.300 milhas + taxas",
@@ -7211,7 +7255,7 @@
   "origem_iata": "MAO",
   "destino": "Miami",
   "destino_iata": "MIA",
-  "companhia": "Copa / GOL",
+  "companhia": "Avianca / Copa / GOL",
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "53.000 milhas + taxas",
@@ -7865,11 +7909,11 @@
   "companhia": "American / Avianca",
   "cabine": "Executiva",
   "programa": "Smiles",
-  "ida": "287.000 milhas + taxas",
+  "ida": "282.000 milhas + taxas",
   "volta": "183.600 milhas + taxas",
   "link_nome": "Smiles",
   "so_volta": false,
-  "nivel": "bom",
+  "nivel": "muito bom",
   "meses": [
    "2026-12"
   ]
