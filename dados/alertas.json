@@ -3782,6 +3782,26 @@
   ]
  },
  {
+  "id": "seats-smiles-FLN-PTY-eco",
+  "data": "2026-12-13T17:05:12.247617Z",
+  "fonte": "seats.aero",
+  "origem": "Florianópolis",
+  "origem_iata": "FLN",
+  "destino": "Cidade do Panamá",
+  "destino_iata": "PTY",
+  "companhia": "Avianca / Copa / GOL",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "70.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "espetacular",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "seats-smiles-GRU-MIA-exe",
   "data": "2026-12-13T14:18:00.880032Z",
   "fonte": "seats.aero",
