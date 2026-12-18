@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-18T18:09:55.343414Z",
+ "atualizado": "2026-12-18T18:16:03.151202Z",
  "dias": 30,
- "passagens": 6200,
+ "passagens": 6202,
  "promocoes": 293,
  "destinos": 181,
  "executiva": 1274,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1698,
+  "passagens": 1693,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -499,32 +499,6 @@
     "regiao": "caribe"
    },
    {
-    "id": "2008590742-18005",
-    "origem": "Sinop",
-    "origem_iata": "OPS",
-    "destino": "Boston",
-    "destino_iata": "BOS",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-11T18:14:19Z",
-    "milhas": 73000,
-    "nivel": "bom",
-    "regiao": "america-do-norte"
-   },
-   {
-    "id": "2008590742-18004",
-    "origem": "Sinop",
-    "origem_iata": "OPS",
-    "destino": "Zurique",
-    "destino_iata": "ZRH",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-11T18:14:14Z",
-    "milhas": 84000,
-    "nivel": "bom",
-    "regiao": "europa"
-   },
-   {
     "id": "seats-smiles-GRU-DFW-eco",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -681,6 +655,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "seats-azul-BSB-CGH-eco",
+    "origem": "Brasília",
+    "origem_iata": "BSB",
+    "destino": "São Paulo",
+    "destino_iata": "CGH",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-18T18:16:05.028288Z",
+    "milhas": 6000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "3761373661-11894",
     "origem": "Salvador",
     "origem_iata": "SSA",
@@ -742,19 +729,6 @@
     "programa": "LATAM Pass",
     "data": "2026-12-14T20:12:49Z",
     "milhas": 6668,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "seats-smiles-NVT-CGH-eco",
-    "origem": "Navegantes",
-    "origem_iata": "NVT",
-    "destino": "São Paulo",
-    "destino_iata": "CGH",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-12T01:34:38.199145Z",
-    "milhas": 6700,
     "nivel": "",
     "regiao": "brasil"
    },
@@ -937,6 +911,32 @@
     "programa": "Azul Fidelidade",
     "data": "2026-12-16T12:06:20Z",
     "milhas": 8000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "seats-azul-VCP-BPS-eco",
+    "origem": "Campinas",
+    "origem_iata": "VCP",
+    "destino": "Porto Seguro",
+    "destino_iata": "BPS",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-12T01:34:38.199145Z",
+    "milhas": 9000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "seats-smiles-CGH-GYN-eco",
+    "origem": "São Paulo",
+    "origem_iata": "CGH",
+    "destino": "Goiânia",
+    "destino_iata": "GYN",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-12T01:34:38.199145Z",
+    "milhas": 10000,
     "nivel": "",
     "regiao": "brasil"
    },
