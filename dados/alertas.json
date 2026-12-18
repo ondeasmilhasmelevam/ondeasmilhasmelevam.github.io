@@ -1,5 +1,23 @@
 [
  {
+  "id": "3964615418-2585",
+  "data": "2026-12-18T20:30:22Z",
+  "origem": "Lisboa",
+  "origem_iata": "LIS",
+  "destino": "Rio de Janeiro",
+  "destino_iata": "GIG",
+  "companhia": "GOL",
+  "cabine": "Executiva",
+  "programa": "Aeroplan",
+  "ida": "80.000 pontos + CAD 100,00 taxas",
+  "volta": "",
+  "link_nome": "Aeroplan",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
   "id": "3964615418-2584",
   "data": "2026-12-18T20:01:55Z",
   "origem": "Lisboa",
