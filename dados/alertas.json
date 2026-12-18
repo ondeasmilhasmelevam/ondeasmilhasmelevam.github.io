@@ -1,5 +1,40 @@
 [
  {
+  "id": "3964615418-2528",
+  "data": "2026-12-18T10:21:00Z",
+  "origem": "Miami",
+  "origem_iata": "MIA",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "Finnair Plus",
+  "ida": "55.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Finnair Plus",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
+  "id": "3964615418-2527",
+  "data": "2026-12-18T10:20:21Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "Finnair Plus",
+  "ida": "55.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Finnair Plus",
+  "meses": [
+   "2027-02"
+  ]
+ },
+ {
   "id": "seats-azul-GRU-SDU-eco",
   "data": "2026-12-18T10:12:12.887389Z",
   "fonte": "seats.aero",
