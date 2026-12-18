@@ -1,5 +1,22 @@
 [
  {
+  "id": "3964615418-2538",
+  "data": "2026-12-18T12:30:19Z",
+  "origem": "Santiago",
+  "origem_iata": "SCL",
+  "destino": "Toronto",
+  "destino_iata": "YYZ",
+  "companhia": "Smiles",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "250.900 pontos + R$ 183,14 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "seats-azul-CGH-POA-eco",
   "data": "2026-12-18T12:21:11.923871Z",
   "fonte": "seats.aero",
@@ -650,17 +667,17 @@
   ]
  },
  {
-  "id": "seats-smiles-FLN-EZE-eco",
+  "id": "seats-smiles-FLN-AEP-eco",
   "data": "2026-12-18T00:43:14.277885Z",
   "fonte": "seats.aero",
   "origem": "Florianópolis",
   "origem_iata": "FLN",
   "destino": "Buenos Aires",
-  "destino_iata": "EZE",
+  "destino_iata": "AEP",
   "companhia": "GOL",
   "cabine": "Econômica",
   "programa": "Smiles",
-  "ida": "33.000 milhas + taxas",
+  "ida": "38.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
@@ -670,13 +687,13 @@
   ]
  },
  {
-  "id": "seats-smiles-FLN-AEP-eco",
+  "id": "seats-smiles-FLN-EZE-eco",
   "data": "2026-12-18T00:43:14.277885Z",
   "fonte": "seats.aero",
   "origem": "Florianópolis",
   "origem_iata": "FLN",
   "destino": "Buenos Aires",
-  "destino_iata": "AEP",
+  "destino_iata": "EZE",
   "companhia": "GOL",
   "cabine": "Econômica",
   "programa": "Smiles",

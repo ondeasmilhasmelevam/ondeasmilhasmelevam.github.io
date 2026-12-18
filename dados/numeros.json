@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-18T12:27:43.678413Z",
+ "atualizado": "2026-12-18T12:33:54.469841Z",
  "dias": 30,
- "passagens": 6223,
+ "passagens": 6224,
  "promocoes": 295,
  "destinos": 183,
- "executiva": 1272,
+ "executiva": 1273,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1789,
+  "passagens": 1785,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -681,19 +681,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "3761373661-11682",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Porto Alegre",
-    "destino_iata": "POA",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-11T12:29:05Z",
-    "milhas": 6000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11719",
     "origem": "Rio de Janeiro",
     "origem_iata": "RIO",
@@ -715,6 +702,19 @@
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
     "data": "2026-12-12T01:34:38.199145Z",
+    "milhas": 6000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "seats-azul-GRU-POA-eco",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Porto Alegre",
+    "destino_iata": "POA",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-12T23:18:18.693773Z",
     "milhas": 6000,
     "nivel": "",
     "regiao": "brasil"
