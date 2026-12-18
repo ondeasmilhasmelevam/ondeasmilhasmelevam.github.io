@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T08:46:03.000726Z",
+ "atualizado": "2026-12-18T08:52:08.202356Z",
  "dias": 30,
  "passagens": 6323,
  "promocoes": 291,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1802,
+  "passagens": 1801,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -655,19 +655,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "seats-smiles-BEL-MCP-eco",
-    "origem": "Belém",
-    "origem_iata": "BEL",
-    "destino": "Macapá",
-    "destino_iata": "MCP",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-11T08:50:21.289054Z",
-    "milhas": 5800,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11718",
     "origem": "Rio de Janeiro",
     "origem_iata": "GIG",
@@ -937,6 +924,19 @@
     "programa": "Azul Fidelidade",
     "data": "2026-12-15T18:48:00Z",
     "milhas": 7000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "seats-smiles-CGH-JOI-eco",
+    "origem": "São Paulo",
+    "origem_iata": "CGH",
+    "destino": "Joinville",
+    "destino_iata": "JOI",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-13T20:24:07.465335Z",
+    "milhas": 7400,
     "nivel": "",
     "regiao": "brasil"
    },
