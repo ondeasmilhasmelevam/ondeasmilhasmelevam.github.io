@@ -1,5 +1,32 @@
 [
  {
+  "id": "robo-EZE-MAD-iberia-premium",
+  "data": "2026-12-18T03:03:13.079289Z",
+  "fonte": "robo-alertas",
+  "origem": "Buenos Aires",
+  "origem_iata": "EZE",
+  "destino": "Madrid",
+  "destino_iata": "MAD",
+  "companhia": "Iberia",
+  "cabine": "Premium Economy",
+  "programa": "Avios",
+  "ida": "44.000 Avios + taxas",
+  "volta": "44.000 Avios + taxas",
+  "link_nome": "Avios",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "3964615418-2526",
   "data": "2026-12-18T02:04:41Z",
   "origem": "Belo Horizonte – Confins",
