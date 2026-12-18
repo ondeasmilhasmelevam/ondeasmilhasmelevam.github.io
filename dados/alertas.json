@@ -1,5 +1,46 @@
 [
  {
+  "id": "3964615418-2574",
+  "data": "2026-12-18T19:01:25Z",
+  "origem": "Madri",
+  "origem_iata": "MAD",
+  "destino": "Fortaleza",
+  "destino_iata": "FOR",
+  "companhia": "Iberia",
+  "cabine": "Executiva",
+  "programa": "Iberia Club",
+  "ida": "40.500 pontos + US$ 114,20 taxas",
+  "volta": "",
+  "link_nome": "Iberia Club",
+  "meses": [
+   "2027-02",
+   "2027-08",
+   "2027-10",
+   "2027-11",
+   "2027-12"
+  ]
+ },
+ {
+  "id": "3964615418-2573",
+  "data": "2026-12-18T19:00:37Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Madri",
+  "destino_iata": "MAD",
+  "companhia": "Iberia",
+  "cabine": "Executiva",
+  "programa": "Iberia Club",
+  "ida": "40.500 pontos + US$ 106,20 taxas",
+  "volta": "",
+  "link_nome": "Iberia Club",
+  "meses": [
+   "2027-02",
+   "2027-07",
+   "2027-11",
+   "2027-12"
+  ]
+ },
+ {
   "id": "3964615418-2572",
   "data": "2026-12-18T18:30:56Z",
   "origem": "Nova York",
@@ -4058,42 +4099,6 @@
    "2027-06",
    "2027-08",
    "2027-09"
-  ]
- },
- {
-  "id": "3964615418-2368",
-  "data": "2026-12-15T19:01:29Z",
-  "origem": "Nadi",
-  "origem_iata": "NAN",
-  "destino": "Los Angeles",
-  "destino_iata": "LAX",
-  "companhia": "Fiji Airways",
-  "cabine": "Executiva",
-  "programa": "AAdvantage",
-  "ida": "80.000 pontos + R$ 659,63 taxas",
-  "volta": "",
-  "link_nome": "AAdvantage",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
-  "id": "3964615418-2367",
-  "data": "2026-12-15T19:00:50Z",
-  "origem": "Los Angeles",
-  "origem_iata": "LAX",
-  "destino": "Nadi",
-  "destino_iata": "NAN",
-  "companhia": "Fiji Airways",
-  "cabine": "Executiva",
-  "programa": "AAdvantage",
-  "ida": "80.000 pontos + R$ 32,30 taxas",
-  "volta": "",
-  "link_nome": "AAdvantage",
-  "meses": [
-   "2026-12",
-   "2027-01"
   ]
  },
  {
