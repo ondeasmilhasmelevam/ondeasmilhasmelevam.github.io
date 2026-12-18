@@ -1,11 +1,9 @@
 {
  "dia": "2026-12-18",
- "hoje": 2,
+ "hoje": 4,
  "token_renovado": "2026-12-17T21:55:33.817624+00:00",
  "token_vence": "2027-02-15T21:55:33.817624+00:00",
  "postados": [
-  "1290836068-7728",
-  "2008590742-15508",
   "1290836068-7738",
   "2008590742-15496",
   "1290836068-7737",
@@ -503,18 +501,24 @@
   "3964615418-2495",
   "3964615418-2509",
   "seats-azul-REC-OPO-eco",
-  "robo-GRU-MVD-smiles-economy"
+  "robo-GRU-MVD-smiles-economy",
+  "3964615418-2549",
+  "seats-smiles-GRU-SCL-eco"
  ],
- "ultimo_em": "2026-12-18T11:02:06.238530+00:00",
+ "ultimo_em": "2026-12-18T15:31:26.609912+00:00",
  "ultimo_tipo": "passagem",
  "lotes_stories": [
   "08:00",
   "12:30"
  ],
  "horarios_feed": [
-  "09:00"
+  "09:00",
+  "12:30"
  ],
- "feed_usados": [],
+ "feed_usados": [
+  "fj-ate-amanha-cartao-azul-itau-reduz-meta-de-gastos-para-zerar-",
+  "fj-termina-amanha-cartao-latam-pass-itau-oferece-anuidade-grati"
+ ],
  "reel_promo_dia": "2026-12-18",
  "metricas_em": "2026-12-18T13:11:43.700080+00:00",
  "campanha_mes": "2026-12",
