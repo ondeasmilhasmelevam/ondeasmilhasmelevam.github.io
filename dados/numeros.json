@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T21:05:21.710088Z",
+ "atualizado": "2026-12-18T21:11:43.851814Z",
  "dias": 30,
  "passagens": 6175,
  "promocoes": 291,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1685,
+  "passagens": 1682,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -330,14 +330,14 @@
     "regiao": "caribe"
    },
    {
-    "id": "2008590742-18015",
+    "id": "3964615418-2187",
     "origem": "Fortaleza",
     "origem_iata": "FOR",
     "destino": "Lisboa",
     "destino_iata": "LIS",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-12-11T21:10:11Z",
+    "data": "2026-12-11T22:15:43Z",
     "milhas": 59733,
     "nivel": "muito bom",
     "regiao": "europa"
