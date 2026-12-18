@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T13:49:51.495769Z",
+ "atualizado": "2026-12-18T13:56:42.157405Z",
  "dias": 30,
  "passagens": 6199,
  "promocoes": 296,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1761,
+  "passagens": 1757,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -525,19 +525,6 @@
     "regiao": "america-do-norte"
    },
    {
-    "id": "2008590742-17954",
-    "origem": "Vitória",
-    "origem_iata": "VIX",
-    "destino": "Washington",
-    "destino_iata": "IAD",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-11T13:53:50Z",
-    "milhas": 84000,
-    "nivel": "bom",
-    "regiao": "america-do-norte"
-   },
-   {
     "id": "2008590742-18004",
     "origem": "Sinop",
     "origem_iata": "OPS",
@@ -936,6 +923,19 @@
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
     "data": "2026-12-12T01:34:38.199145Z",
+    "milhas": 8000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "seats-azul-VCP-UDI-eco",
+    "origem": "Campinas",
+    "origem_iata": "VCP",
+    "destino": "Uberlândia",
+    "destino_iata": "UDI",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-12T01:43:22.749589Z",
     "milhas": 8000,
     "nivel": "",
     "regiao": "brasil"

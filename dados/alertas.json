@@ -1,25 +1,5 @@
 [
  {
-  "id": "seats-smiles-GRU-MCO-exe",
-  "data": "2026-12-18T13:49:52.399813Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Orlando",
-  "destino_iata": "MCO",
-  "companhia": "American / Avianca",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "203.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "3964615418-2544",
   "data": "2026-12-18T13:30:20Z",
   "origem": "Rio de Janeiro",
