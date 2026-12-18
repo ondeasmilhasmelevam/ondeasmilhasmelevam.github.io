@@ -1,5 +1,48 @@
 [
  {
+  "id": "3964615418-2530",
+  "data": "2026-12-18T11:00:49Z",
+  "origem": "Joanesburgo",
+  "origem_iata": "JNB",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "South African",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "90.200 pontos + R$ 229,04 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3964615418-2529",
+  "data": "2026-12-18T11:00:12Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Joanesburgo",
+  "destino_iata": "JNB",
+  "companhia": "South African",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "90.200 pontos + R$ 108,61 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "3964615418-2528",
   "data": "2026-12-18T10:21:00Z",
   "origem": "Miami",
@@ -4266,44 +4309,6 @@
   "link_nome": "Aeroplan",
   "meses": [
    "2026-12"
-  ]
- },
- {
-  "id": "3964615418-2329",
-  "data": "2026-12-15T11:00:54Z",
-  "origem": "Miami",
-  "origem_iata": "MIA",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Finnair Plus",
-  "cabine": "Econômica",
-  "programa": "Finnair Plus",
-  "ida": "23.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Finnair Plus",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-08",
-   "2027-09"
-  ]
- },
- {
-  "id": "3964615418-2328",
-  "data": "2026-12-15T11:00:15Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "American Airlines",
-  "cabine": "Econômica",
-  "programa": "Finnair Plus",
-  "ida": "23.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Finnair Plus",
-  "meses": [
-   "2027-02",
-   "2027-11"
   ]
  },
  {
