@@ -1,5 +1,47 @@
 [
  {
+  "id": "3964615418-2540",
+  "data": "2026-12-18T12:45:53Z",
+  "origem": "Miami",
+  "origem_iata": "MIA",
+  "destino": "Goiânia",
+  "destino_iata": "GYN",
+  "companhia": "American Airlines (conexão em São Paulo GRU)",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "78.900 pontos + R$ 241,78 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3964615418-2539",
+  "data": "2026-12-18T12:45:14Z",
+  "origem": "Goiânia",
+  "origem_iata": "GYN",
+  "destino": "Miami",
+  "destino_iata": "MIA",
+  "companhia": "American Airlines (conexão em São Paulo GRU)",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "74.300 pontos + R$ 399,42 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-05",
+   "2027-06",
+   "2027-09",
+   "2027-11"
+  ]
+ },
+ {
   "id": "3964615418-2538",
   "data": "2026-12-18T12:30:19Z",
   "origem": "Santiago",
