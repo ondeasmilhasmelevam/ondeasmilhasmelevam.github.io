@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-18T14:33:49.384145Z",
+ "atualizado": "2026-12-18T14:40:05.901103Z",
  "dias": 30,
- "passagens": 6203,
+ "passagens": 6202,
  "promocoes": 294,
  "destinos": 181,
  "executiva": 1277,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1744,
+  "passagens": 1742,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -369,19 +369,6 @@
     "regiao": "europa"
    },
    {
-    "id": "2008590742-17963",
-    "origem": "Recife",
-    "origem_iata": "REC",
-    "destino": "Paris",
-    "destino_iata": "CDG",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-11T14:39:51Z",
-    "milhas": 63120,
-    "nivel": "muito bom",
-    "regiao": "europa"
-   },
-   {
     "id": "2008590742-18209",
     "origem": "Curitiba",
     "origem_iata": "CWB",
@@ -417,6 +404,19 @@
     "programa": "LATAM Pass",
     "data": "2026-12-11T21:12:25Z",
     "milhas": 70890,
+    "nivel": "muito bom",
+    "regiao": "europa"
+   },
+   {
+    "id": "2008590742-18219",
+    "origem": "Curitiba",
+    "origem_iata": "CWB",
+    "destino": "Paris",
+    "destino_iata": "CDG",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-14T14:10:41Z",
+    "milhas": 72357,
     "nivel": "muito bom",
     "regiao": "europa"
    },
