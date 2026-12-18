@@ -2246,26 +2246,6 @@
   ]
  },
  {
-  "id": "seats-smiles-PTY-GIG-eco",
-  "data": "2026-12-16T11:23:07.108580Z",
-  "fonte": "seats.aero",
-  "origem": "Cidade do Panamá",
-  "origem_iata": "PTY",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "56.700 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": true,
-  "nivel": "espetacular",
-  "meses": [
-   "2027-05"
-  ]
- },
- {
   "id": "3964615418-2402",
   "data": "2026-12-16T11:16:21Z",
   "origem": "São Paulo",
@@ -2576,29 +2556,6 @@
    "2027-09",
    "2027-10",
    "2027-11"
-  ]
- },
- {
-  "id": "seats-azul-SDU-GRU-eco",
-  "data": "2026-12-15T23:22:01.993871Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "SDU",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "5.000 pontos + taxas",
-  "volta": "6.000 pontos + taxas",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": false,
-  "nivel": "espetacular",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-06"
   ]
  },
  {
@@ -3945,32 +3902,6 @@
   ]
  },
  {
-  "id": "seats-qatar-GRU-DOH-eco",
-  "data": "2026-12-14T04:09:41.182516Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Doha",
-  "destino_iata": "DOH",
-  "companhia": "Qatar Privilege Club",
-  "cabine": "Econômica",
-  "programa": "Qatar Privilege Club",
-  "ida": "35.000 Avios + taxas",
-  "volta": "",
-  "link_nome": "Qatar Privilege Club",
-  "so_volta": false,
-  "temporada": {
-   "ida": "baixa",
-   "volta": ""
-  },
-  "nivel": "muito bom",
-  "meses": [
-   "2027-02",
-   "2027-05",
-   "2027-06"
-  ]
- },
- {
   "id": "seats-smiles-MAO-MIA-exe",
   "data": "2026-12-14T00:35:01.156486Z",
   "fonte": "seats.aero",
@@ -4273,14 +4204,13 @@
   "cabine": "Econômica",
   "programa": "Azul Fidelidade",
   "ida": "7.000 pontos + taxas",
-  "volta": "7.000 pontos + taxas",
+  "volta": "",
   "link_nome": "Azul Fidelidade",
   "so_volta": false,
   "nivel": "bom",
   "meses": [
    "2027-02",
-   "2027-03",
-   "2027-04"
+   "2027-03"
   ]
  },
  {
@@ -4317,7 +4247,7 @@
   "cabine": "Econômica",
   "programa": "Azul Fidelidade",
   "ida": "14.000 pontos + taxas",
-  "volta": "14.000 pontos + taxas",
+  "volta": "",
   "link_nome": "Azul Fidelidade",
   "so_volta": false,
   "nivel": "bom",
@@ -4538,26 +4468,6 @@
   "meses": [
    "2027-08",
    "2027-09"
-  ]
- },
- {
-  "id": "seats-azul-MAD-REC-eco",
-  "data": "2026-12-12T00:30:04.690513Z",
-  "fonte": "seats.aero",
-  "origem": "Madrid",
-  "origem_iata": "MAD",
-  "destino": "Recife",
-  "destino_iata": "REC",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "105.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "so_volta": true,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-11"
   ]
  },
  {
@@ -4810,26 +4720,6 @@
   ]
  },
  {
-  "id": "seats-aeroplan-GRU-FRA-exe",
-  "data": "2026-12-11T23:49:35.014271Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Frankfurt",
-  "destino_iata": "FRA",
-  "companhia": "Aeroplan",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "80.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Aeroplan",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-aeroplan-REC-OPO-exe",
   "data": "2026-12-11T23:49:35.014271Z",
   "fonte": "seats.aero",
@@ -4923,7 +4813,7 @@
   "cabine": "Executiva",
   "programa": "Smiles",
   "ida": "413.000 milhas + taxas",
-  "volta": "413.000 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
