@@ -141,7 +141,9 @@
   function vista(v) {
     estado.vista = v;
     $('#malha-planejar').hidden = v !== 'planejar'; $('#mapa-historico').hidden = v !== 'historico';
+    if ($('#malha-diretos')) $('#malha-diretos').hidden = v !== 'diretos';
     document.querySelectorAll('[data-mapa-vista]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mapaVista === v)));
+    if (v === 'diretos') { document.dispatchEvent(new Event('voos-diretos')); return; }
     if (v === 'historico') document.dispatchEvent(new Event('mapa-historico'));
     else carregar().catch(() => {});
   }

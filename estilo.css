@@ -887,6 +887,15 @@ section{padding-block:56px 12px;scroll-margin-top:70px}
 .rest-det em{font-style:normal;font-weight:700;color:#ff9b8a}
 .rest-vale{display:flex;flex-wrap:wrap;gap:4px}
 .rest-vale span{padding:2px 8px;border-radius:999px;border:1px solid rgba(226,180,88,.45);color:var(--rice);font-size:11.5px;font-weight:700}
+.diretos-lista{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:14px}
+.diretos-aero h4{margin:0 0 8px;font-size:15px}
+.diretos-aero h4 span,.diretos-aero h4 small{font-weight:600;color:var(--ash);font-size:13px}
+.diretos-aero ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:6px}
+.diretos-aero ul li{display:grid;grid-template-columns:44px 1fr auto;gap:2px 8px;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:var(--ink-2);font-size:13.5px}
+.diretos-aero ul li b{grid-row:span 2;align-self:center;color:var(--rice)}
+.d-cid{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.d-cia{grid-column:2;color:var(--ash);font-size:12.5px}
+.d-dur{grid-column:3;grid-row:1 / span 2;align-self:center;font-weight:700}
 .salas-convite p{margin:0;flex:1 1 240px;font-size:14px;line-height:1.45}
 
 /* ---------- passagens com milhas ---------- */

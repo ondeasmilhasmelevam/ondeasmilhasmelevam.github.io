@@ -49,7 +49,7 @@
 .sem-entrada #entrada{display:none}
 @media (prefers-reduced-motion:reduce){#entrada{display:none}}
 </style>
-<link rel="stylesheet" href="estilo.css?v=215">
+<link rel="stylesheet" href="estilo.css?v=216">
 <link rel="stylesheet" href="perfil.css?v=3">
 <link rel="stylesheet" href="boasvindas.css?v=4">
 </head>
@@ -802,6 +802,18 @@
       <div class="malha-abas" role="group" aria-label="O que explorar no mapa">
         <button type="button" data-mapa-vista="planejar" aria-pressed="true">Rotas e conexões</button>
         <button type="button" data-mapa-vista="historico" aria-pressed="false">Alertas anteriores</button>
+        <button type="button" data-mapa-vista="diretos" aria-pressed="false">Voos diretos</button>
+      </div>
+      <div id="malha-diretos" hidden>
+        <div class="malha-intro"><p class="mp-kicker">Voos sem escala</p><h3>Quem voa direto de onde?</h3><p>Escolha um aeroporto ou cidade e veja para onde sai voo direto, com a companhia e o tempo de voo. Útil para montar a emissão em partes, pela conexão certa.</p></div>
+        <form id="diretos-form" class="malha-form">
+          <label>Aeroporto ou cidade<input id="diretos-aero" list="diretos-lista" autocomplete="off" placeholder="ex.: Lisboa, MIA ou Doha"><datalist id="diretos-lista"></datalist></label>
+          <label>Sentido<select id="diretos-sentido"><option value="sai">Saindo daqui</option><option value="chega">Chegando aqui</option></select></label>
+          <label>Companhia (opcional)<input id="diretos-cia" autocomplete="off" placeholder="ex.: TAP, Iberia"></label>
+        </form>
+        <p class="hist-info" id="diretos-info"></p>
+        <ul class="diretos-lista" id="diretos-res"></ul>
+        <p class="fine">Programação anunciada pelas companhias, sujeita a mudança; não indica assento disponível com milhas.</p>
       </div>
       <div id="malha-planejar">
         <div class="malha-intro"><p class="mp-kicker">Planeje o caminho</p><h3>De onde você sai e para onde quer ir?</h3><p>Pesquise origem e destino por país, cidade ou aeroporto, em qualquer região. Os caminhos operacionais mostram conexões e companhias quando esses dados estão disponíveis.</p><p>O mês já vem selecionado e pode ser alterado. Se deixar a origem vazia, o padrão é Brasil; você pode substituí-lo por qualquer localidade presente na base.</p></div>
@@ -1968,7 +1980,8 @@
 <script src="gestao.js?v=3" defer></script>
 <script type="module" src="assinatura.js?v=89"></script>
 <script src="mapa.js?v=14" defer></script>
-<script src="rotas-aereas.js?v=10" defer></script>
+<script src="rotas-aereas.js?v=11" defer></script>
+<script src="voos-diretos.js?v=1" defer></script>
 <script src="instalar.js?v=2" defer></script>
 <script src="roteiros.js?v=6" defer></script>
 </body>
