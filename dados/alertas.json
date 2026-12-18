@@ -1,5 +1,28 @@
 [
  {
+  "id": "3964615418-2589",
+  "data": "2026-12-18T21:26:52Z",
+  "tipo": "promocao",
+  "titulo": "Azul Fidelidade com até 20% de desconto em passagens nacionais com pontos",
+  "resumo": "Titulares de cartões Azul Itaú têm até 20% de desconto ao resgatar passagens nacionais com pontos para viagens entre fev e jul de 2027.",
+  "detalhes": [
+   "Classe promocional: Infinite/Skyline até 20%, Platinum até 15%, Gold até 10%, Internacional até 5%.",
+   "Demais classes: Infinite/Skyline até 10%, Platinum até 8%, Gold até 5%, Internacional até 3%.",
+   "Viagens de 01/02/2027 a 31/07/2027, exceto 01 a 15/02, 24 a 29/03 e 26 a 31/05.",
+   "Desconto automático, sem cupom, em uma única compra por cliente.",
+   "O titular da conta precisa estar entre os passageiros da reserva."
+  ],
+  "parceiros": "Azul Itaú",
+  "selo": "",
+  "validade": "20/12",
+  "ate": "2026-12-20T23:59:59-03:00",
+  "ultimo_dia": false,
+  "links": [
+   "https://www.voeazul.com.br/br/pt/programa-fidelidade"
+  ],
+  "ia": true
+ },
+ {
   "id": "3964615418-2588",
   "data": "2026-12-18T21:15:50Z",
   "origem": "Orlando",
