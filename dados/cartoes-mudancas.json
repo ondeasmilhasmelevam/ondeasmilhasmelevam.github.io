@@ -1,7 +1,7 @@
 [
   {
     "mes": "2026-12",
-    "conferido": "2026-12-13",
+    "conferido": "2026-12-18",
     "itens": [
       {
         "cartao": "Banco do Brasil Altus",
@@ -15,7 +15,7 @@
       },
       {
         "cartao": "BRB DUX",
-        "texto": "5 pontos por US$ no Brasil e 7 no exterior (5 normais + 2 de bônus em cada compra internacional). Anuidade de 12x R$ 400 (R$ 4.800), grátis nos 3 primeiros meses e com 50% a 100% de desconto conforme o valor da fatura.",
+        "texto": "5 pontos por US$ no Brasil e 7 no exterior (5 normais + 2 de bônus em cada compra internacional). Anuidade de 12x R$ 400 (R$ 4.800), grátis nos 3 primeiros meses e com 50% a 100% de desconto conforme o valor da fatura. Salas VIP (LoungeKey, Priority Pass, Visa Airport Companion e Sala BRB em Brasília) ilimitadas com até 3 convidados por visita, para quem fez R$ 5.000 em compras na última fatura (R$ 3.000 no adicional).",
         "link": "https://www.brbcard.com.br/cartoes-de-credito/dux/"
       },
       {
@@ -37,6 +37,16 @@
         "cartao": "Santander AAdvantage Black",
         "texto": "2 milhas AAdvantage por US$ e 1 milha extra em compras em moeda estrangeira. Anuidade de 12x R$ 136.",
         "link": "https://www.santander.com.br/cartao-de-credito/aadvantage/black"
+      },
+      {
+        "cartao": "Bradesco Aeternum",
+        "texto": "4 pontos Livelo por US$ no Brasil e 7 no exterior. Os pontos não expiram.",
+        "link": "https://banco.bradesco/cartoes/aeternum/"
+      },
+      {
+        "cartao": "XP Visa Infinite",
+        "texto": "Anuidade zero. Com o Turbo Benefícios, chega a 3 pontos por US$ ou 1,5% de Investback, e dá 4 acessos por ano a salas VIP.",
+        "link": "https://www.xpi.com.br/produtos/cartao-de-credito/"
       }
     ]
   }
