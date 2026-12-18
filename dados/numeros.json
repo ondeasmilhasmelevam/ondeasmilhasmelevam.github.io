@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-18T21:11:43.851814Z",
+ "atualizado": "2026-12-18T21:17:52.376355Z",
  "dias": 30,
- "passagens": 6175,
+ "passagens": 6176,
  "promocoes": 291,
  "destinos": 180,
  "executiva": 1276,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1682,
+  "passagens": 1679,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -365,19 +365,6 @@
     "programa": "LATAM Pass",
     "data": "2026-12-13T15:08:59Z",
     "milhas": 69720,
-    "nivel": "muito bom",
-    "regiao": "europa"
-   },
-   {
-    "id": "2008590742-18017",
-    "origem": "Florianópolis",
-    "origem_iata": "FLN",
-    "destino": "Milão",
-    "destino_iata": "MXP",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-11T21:12:25Z",
-    "milhas": 70890,
     "nivel": "muito bom",
     "regiao": "europa"
    },
@@ -935,6 +922,19 @@
     "destino_iata": "GYN",
     "cabine": "Econômica",
     "programa": "Smiles",
+    "data": "2026-12-12T01:34:38.199145Z",
+    "milhas": 10000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "seats-azul-REC-FOR-eco",
+    "origem": "Recife",
+    "origem_iata": "REC",
+    "destino": "Fortaleza",
+    "destino_iata": "FOR",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
     "data": "2026-12-12T01:34:38.199145Z",
     "milhas": 10000,
     "nivel": "",

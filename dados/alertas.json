@@ -1,5 +1,45 @@
 [
  {
+  "id": "3964615418-2588",
+  "data": "2026-12-18T21:15:50Z",
+  "origem": "Orlando",
+  "origem_iata": "MCO",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Avianca (conexão em Bogotá BOG)",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "72.900 pontos + R$ 234,62 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04"
+  ]
+ },
+ {
+  "id": "3964615418-2587",
+  "data": "2026-12-18T21:15:12Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Orlando",
+  "destino_iata": "MCO",
+  "companhia": "Smiles",
+  "cabine": "Econômica (conexão em Bogotá BOG)",
+  "programa": "Smiles",
+  "ida": "72.900 pontos + R$ 349,00 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06"
+  ]
+ },
+ {
   "id": "3964615418-2586",
   "data": "2026-12-18T21:00:17Z",
   "origem": "Tóquio",
@@ -3908,42 +3948,6 @@
   ]
  },
  {
-  "id": "3964615418-2380",
-  "data": "2026-12-15T21:15:51Z",
-  "origem": "Buenos Aires",
-  "origem_iata": "EZE",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Turkish Airlines",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "45.500 pontos + R$ 458,58 taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
-  "id": "3964615418-2379",
-  "data": "2026-12-15T21:15:12Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "Turkish Airlines",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "42.000 pontos + R$ 68,61 taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
   "id": "seats-smiles-MIA-GIG-exe",
   "data": "2026-12-15T20:27:36.898752Z",
   "fonte": "seats.aero",
@@ -4080,7 +4084,7 @@
   "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
-  "nivel": "bom",
+  "nivel": "muito bom",
   "meses": [
    "2027-01"
   ]
@@ -4407,26 +4411,6 @@
    "2027-04",
    "2027-05",
    "2027-06"
-  ]
- },
- {
-  "id": "seats-smiles-CGH-VIX-eco",
-  "data": "2026-12-13T20:24:07.465335Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "CGH",
-  "destino": "Vitória",
-  "destino_iata": "VIX",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "10.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-01"
   ]
  },
  {
