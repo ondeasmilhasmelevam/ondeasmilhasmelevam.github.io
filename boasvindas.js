@@ -41,7 +41,7 @@
     const precos = [['Smiles', n.smiles], ['LATAM Pass', n.latam], ['Azul', n.azul]].filter(([, v]) => v).map(([p, v]) => `${p} até <b>R$ ${v}</b>`).join(' · ');
     const passoCadastro = { ico: '📝', t: 'Abra conta nos programas antes de precisar', d: 'Muita promoção só vale para quem já é cadastrado, e alguns programas levam um tempo para liberar a conta. A passagem boa para o seu destino pode estar justamente no programa que você ainda não tem.', b: botao('Marcar meus cadastros', '#perfil') };
     const passoBonus = { ico: '🔁', t: 'Transfira só com bônus', d: bonusTxt, b: botao('Ver quando tem bônus', '#bonus') };
-    const passoPreco = { ico: '🌡️', t: 'Saiba o preço bom antes de comprar', d: `Cada programa tem um preço justo por mil milhas. Acima dele, não compensa.${precos ? ` Hoje: ${precos}.` : ''}`, conta: contaMilheiro, b: botao('Ver o preço bom', '#termometro') };
+    const passoPreco = { ico: '🌡️', t: 'Saiba o preço bom antes de comprar', d: `Cada programa tem um preço justo por mil milhas. Acima dele, não compensa.${precos ? ` Hoje: ${precos}.` : ''}`, conta: contaMilheiro, b: botao('Ver o preço bom', '#comprar') };
     const passoAlerta = { ico: '🔔', t: 'A passagem boa some em horas', d: 'Por isso a gente avisa. Receba as melhores toda semana no e-mail, de graça, ou vigie a rota da sua viagem.', b: botao('Receber o alerta grátis', '#gratis') };
     const passoFim = { ico: '✈', t: 'Pronto! Agora monte seu perfil', d: 'Conte onde tem cadastro, seus cartões e seus pontos. Leva 2 minutos, e o site passa a mostrar primeiro o que serve para você.', b: botao('Montar meu perfil', '#perfil'), fim: true };
     return {
@@ -58,7 +58,7 @@
       ],
       ja: [
         { ico: '🧭', t: 'Onde está cada coisa', mapa: [
-          ['✈ Passagens de hoje', '#passagens'], ['🏷️ Promoções de pontos', '#promocoes'], ['🌡️ Preço bom em milhas', '#termometro'],
+          ['✈ Passagens de hoje', '#passagens'], ['🏷️ Promoções de pontos', '#promocoes'], ['🌡️ Preço bom em milhas', '#quanto'],
           ['🔁 Transferências e bônus', '#transferencias'], ['🧮 Calculadoras', '#calculadoras'], ['📍 Rota Vigiada', '#radar'],
           ['💳 Comparador de cartões', '#simulador'], ['👤 Meu perfil', '#perfil']] },
         passoFim

@@ -49,7 +49,7 @@
 .sem-entrada #entrada{display:none}
 @media (prefers-reduced-motion:reduce){#entrada{display:none}}
 </style>
-<link rel="stylesheet" href="estilo.css?v=212">
+<link rel="stylesheet" href="estilo.css?v=213">
 <link rel="stylesheet" href="perfil.css?v=3">
 <link rel="stylesheet" href="boasvindas.css?v=4">
 </head>
@@ -95,7 +95,7 @@
           <a href="#mapa" title="Mapa de rotas"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="17" r="2"/><circle cx="19" cy="7" r="2"/><path d="M6.6 15.6C9 9 13 6.5 17.2 7.4"/><path d="M12 21a9 9 0 1 0-9-9"/></svg><span>Mapa de rotas</span></a>
           <a href="#abertura" title="Quando emitir"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M12 13v3.5l2.2 1.3"/></svg><span>Quando emitir</span></a>
           <a href="#guia" title="Como emitir"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v3.5a2.5 2.5 0 0 0 0 5V18H4v-3.5a2.5 2.5 0 0 0 0-5z"/><path d="M14 6v12" stroke-dasharray="2 2.5"/></svg><span>Como emitir</span></a>
-          <a href="#termometro" title="Preço bom em milhas"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 14.6V5a2 2 0 0 0-4 0v9.6a4 4 0 1 0 4 0z"/><path d="M12 11v6"/></svg><span>Preço bom em milhas</span></a>
+          <a href="#quanto" title="Preço bom em milhas"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 14.6V5a2 2 0 0 0-4 0v9.6a4 4 0 1 0 4 0z"/><path d="M12 11v6"/></svg><span>Preço bom em milhas</span></a>
           <a href="#historico" title="Histórico de preços"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg><span>Histórico de preços</span></a>
         </div>
       </details>
@@ -192,7 +192,7 @@
         <p class="sec-note">Passagem boa em milhas costuma esgotar em poucas horas.</p>
       </div>
       <ol class="ini-passos">
-        <li><b>O alerta aparece</b><span>A passagem entra no site com rota, programa e milhas, e o <a href="#termometro">Termômetro</a> diz se o preço está bom.</span></li>
+        <li><b>O alerta aparece</b><span>A passagem entra no site com rota, programa e milhas, e o site diz se o preço está bom.</span></li>
         <li><b>Você vê datas e link</b><span>Quem assina vê na hora todas as datas de ida e volta e o link direto no programa.</span></li>
         <li><b>Emite antes que esgote</b><span>É só abrir o link e emitir. Com a <a href="#radar">Rota Vigiada</a>, o aviso chega no seu e-mail.</span></li>
       </ol>
@@ -218,7 +218,7 @@
       <div class="hoje-destinos" id="hoje-destinos"></div>
     </div>
     <div class="hoje-bloco">
-      <h3>Mais baratas que o normal da rota <a href="#termometro">Como medimos →</a></h3>
+      <h3>Mais baratas que o normal da rota <a class="so-dono" href="#termometro">Como medimos →</a></h3>
       <ul class="passagens" id="hoje-abaixo"></ul>
       <p class="passagens-vazio" id="hoje-abaixo-vazio" hidden>Nenhuma passagem abaixo do preço normal agora. Volte mais tarde: os alertas chegam o dia todo.</p>
     </div>
@@ -268,7 +268,7 @@
     </div>
     <div class="inicio-ferr">
       <a href="#simulador"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h4"/></svg><b>Comparador de cartões</b><small>Qual cartão rende mais para o seu gasto, já tirando a anuidade.</small></a>
-      <a href="#termometro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14V5a2 2 0 1 1 4 0v9a4 4 0 1 1-4 0z"/><path d="M12 11v6"/></svg><b>Termômetro de milhas</b><small>Se o preço em milhas de uma passagem está bom ou caro.</small></a>
+      <a class="so-dono" href="#termometro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14V5a2 2 0 1 1 4 0v9a4 4 0 1 1-4 0z"/><path d="M12 11v6"/></svg><b>Termômetro de milhas</b><small>Se o preço em milhas de uma passagem está bom ou caro.</small></a>
       <a href="#quanto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><b>Tabela de preços</b><small>Quanto custa uma boa passagem, em reais e em milhas.</small></a>
       <a href="#transferencias"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg><b>Transferências</b><small>Os bônus de transferência de pontos que estão valendo.</small></a>
     </div>
@@ -504,7 +504,7 @@
       </div>
     </section>
 
-    <section id="termometro" data-pagina="termometro">
+    <section id="termometro" class="so-dono" data-pagina="termometro">
       <div class="aba-banner" style="background-image:url(img/banners/termometro.jpg)" role="img" aria-label="Termômetro de milhas"><div><p>Preço bom em milhas</p><b>Termômetro de milhas</b><small>Quanto vale pagar em milhas, por destino e programa.</small></div></div>
       <div class="sec-head">
         <p class="eyebrow">Preço bom em milhas</p>
@@ -522,6 +522,7 @@
     </section>
 
     <section id="quanto" data-pagina="termometro">
+      <div class="aba-banner nao-dono" style="background-image:url(img/banners/termometro.jpg)" role="img" aria-label="Tabela de preços"><div><p>Preço bom em milhas</p><b>Tabela de preços</b><small>Quanto custa uma boa passagem, em reais e em milhas.</small></div></div>
       <div class="sec-head">
         <p class="eyebrow">Tabela de preços</p>
         <h2>Tabela de preços por destino</h2>
@@ -1021,7 +1022,7 @@
         <article class="ab-espera"><b>Pode acompanhar</b><ul>
           <li>A sua data é flexível.</li>
           <li>O programa tem preço dinâmico (Smiles, LATAM Pass, Azul, TAP, Flying Blue): uma promoção pode bater o preço da abertura.</li>
-          <li>Emita quando a conta fechar. O <a href="#termometro">Termômetro</a> diz se o preço está bom.</li>
+          <li>Emita quando a conta fechar. Nos alertas, a faixa colorida diz se o preço está bom.</li>
         </ul></article>
       </div>
       <div class="ab-nota"><b>Avios tem alta e baixa temporada.</b> Iberia e British cobram dois preços pelo mesmo voo. Na executiva da Iberia, só ida, de São Paulo ou Rio para Madri, a baixa sai por 50.500 Avios e a alta por 74.000, às vezes com um dia de diferença. Na Iberia costuma ser alta a primeira semana de janeiro, a Semana Santa, de meados de junho a meados de setembro e os dias perto do Natal; fevereiro (bom para o Carnaval) e o dia 25 de dezembro costumam ser baixa. Na British, o pico é julho, agosto, Páscoa e fim de ano. Vale o calendário da companhia que opera o voo.</div>
@@ -1949,18 +1950,19 @@
 <script src="restaurantes.js?v=1"></script>
 <script src="milheiros.js?v=8"></script>
 <script src="precos.js?v=10"></script>
+<script src="dono.js?v=1"></script>
 <script src="correcoes.js?v=6"></script>
 <script src="extras.js?v=4"></script>
 <script src="avisos.js?v=1"></script>
 <script src="planilha.js?v=3"></script>
 <script src="navegacao.js?v=1"></script>
 <script src="programas-base.js?v=3"></script>
-<script src="app.js?v=182"></script>
+<script src="app.js?v=183"></script>
 <script src="interface.js?v=5"></script>
 <script src="funil.js?v=10"></script>
 <script src="conta.js?v=7" defer></script>
 <script src="perfil.js?v=4" defer></script>
-<script src="boasvindas.js?v=4" defer></script>
+<script src="boasvindas.js?v=5" defer></script>
 <script src="gestao.js?v=3" defer></script>
 <script type="module" src="assinatura.js?v=89"></script>
 <script src="mapa.js?v=14" defer></script>

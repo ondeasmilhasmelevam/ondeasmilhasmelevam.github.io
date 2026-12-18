@@ -3297,3 +3297,5 @@ body:has(.app-aviso.on){padding-bottom:calc(104px + env(safe-area-inset-bottom))
 .aba-fora{display:none!important}
 .sub-abas.abas a{border-color:var(--line);color:var(--rice);background:var(--ink-2)}
 .sub-abas.abas a[aria-current="page"]{border-color:var(--ouro);background:var(--ouro);color:var(--sobre-ouro)}
+html:not(.dono) .so-dono{display:none!important}
+html.dono .nao-dono{display:none!important}

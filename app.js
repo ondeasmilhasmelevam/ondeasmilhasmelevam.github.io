@@ -1669,7 +1669,7 @@
     const prog = `${p.programa} ${p.link_nome}`;
     const link = /\btap\b/i.test(prog) ? 'https://www.flytap.com/pt_br/passagens-milhas' : /aeroplan/i.test(prog) ? 'https://www.aircanada.com/aeroplan' : completo.link;
     return `<div class="pass-cal${compacto ? ' pass-cal-compacto' : ''}"${busca || compacto ? ` data-o="${esc(p.origem_iata)}" data-d="${esc(p.destino_iata)}" data-exe="${ehExecutiva(p.cabine) ? 1 : ''}" data-nome="${esc(nome)}" data-prog="${esc(`${p.link_nome || ''} ${p.programa || ''}`)}"${temVolta ? ' data-tem-volta="1"' : ''}${completo.precos_ida ? ` data-pi="${esc(JSON.stringify(completo.precos_ida))}"` : ''}${completo.precos_volta ? ` data-pv="${esc(JSON.stringify(completo.precos_volta))}"` : ''}` : ''}>
-        ${(!compacto && datasAbas(completo, !busca, p.so_volta)) || `${datas(p.so_volta ? 'Datas da volta' : 'Datas de ida', completo.datas_ida, 'ida', busca)}${datas('Datas de volta', completo.datas_volta, 'volta', busca)}`}
+        ${(!compacto && datasAbas(completo, !busca, p.sentido_volta)) || `${datas(p.sentido_volta ? 'Datas da volta' : 'Datas de ida', completo.datas_ida, 'ida', busca)}${datas('Datas de volta', completo.datas_volta, 'volta', busca)}`}
         ${!busca && !compacto && (completo.datas_ida || []).length ? `<p class="pass-dica">Datas para consulta: entre na sua conta${nome ? ` na ${esc(nome)}` : ' no programa'} e pesquise essas datas.</p>` : ''}
         ${busca && (completo.datas_ida || []).length ? `<p class="pass-dica">${/\btap\b/i.test(`${p.programa} ${p.link_nome}`) ? 'Escolha as datas. Na TAP, entre na conta e selecione Pagar com milhas.' : 'Toque numa data de ida para abrir a busca já preenchida'}</p>` : ''}
         ${httpOk(link) ? `<a class="cta cta-a pass-link" href="${esc(link)}" data-orig="${esc(link)}" target="_blank" rel="noopener">Pesquisar${nome ? ` na ${esc(nome)}` : ' no programa'} ↗</a>` : '<p class="pass-dica">Este alerta não trouxe um link de pesquisa válido.</p>'}${compacto ? '<button type="button" class="pass-copiar-datas" data-pass-copiar>Copiar rota e datas</button><p class="pass-copia-status" role="status"></p>' : ''}
@@ -1813,7 +1813,7 @@
     const [nvClasse, nvTexto] = FAIXA[nivel] || ['nv-sem', 'Novo alerta'];
     const urlTermo = esc(window.oammlNavegacao.url('termometro', { destino: p.so_volta ? p.origem_iata : p.destino_iata, cabine: ehExecutiva(p.cabine) ? 'exe' : 'eco' }));
     return `<li class="pass-bilhete ${nvClasse}${ehExecutiva(p.cabine) ? ' exe' : ''}">
-        <p class="pass-faixa"><span>✈ Cartão de embarque</span>${FAIXA[nivel] ? `<a data-viagem href="${urlTermo}" title="Nota pelo Termômetro de milhas">${esc(nvTexto)}</a>` : `<span>${esc(nvTexto)}</span>`}</p>
+        <p class="pass-faixa"><span>✈ Cartão de embarque</span>${FAIXA[nivel] && window.oammlDono ? `<a data-viagem href="${urlTermo}" title="Nota pelo Termômetro de milhas">${esc(nvTexto)}</a>` : `<span>${esc(nvTexto)}</span>`}</p>
         <div class="pass-foto" aria-hidden="true">
           <span class="pf-origem" data-cidade="${esc(`${p.origem}|${p.origem_iata}`)}"></span>
           <span class="pf-destino" data-cidade="${esc(`${p.destino}|${p.destino_iata}`)}"></span>
@@ -1827,7 +1827,7 @@
         </h3>
         <p class="pass-cia">${logosCia(p.companhia)}${esc(p.companhia)}${p.programa ? ` · <b>${esc(p.programa)}</b>` : ''}</p>
         <dl class="pass-valores">
-          <div><dt>${p.so_volta ? 'Volta' : 'Ida'}</dt><dd><span class="pass-val" data-k="ida" data-base="${milhasTrecho(p.ida) || ''}">${esc(p.ida)}</span>${epocaTxt(p.temporada && p.temporada.ida)}</dd></div>
+          <div><dt>${p.sentido_volta ? 'Volta' : 'Ida'}</dt><dd><span class="pass-val" data-k="ida" data-base="${milhasTrecho(p.ida) || ''}">${esc(p.ida)}</span>${epocaTxt(p.temporada && p.temporada.ida)}</dd></div>
           ${p.volta ? `<div><dt>Volta</dt><dd><span class="pass-val" data-k="volta" data-base="${milhasTrecho(p.volta) || ''}">${esc(p.volta)}</span>${epocaTxt(p.temporada && p.temporada.volta)}</dd></div>` : ''}
         </dl>${custoHtml(p)}${chaveDinheiro(p) ? `<p class="pass-dinheiro" data-k="${esc(chaveDinheiro(p))}" data-id="${esc(p.id || '')}"></p>` : ''}${milhasTrecho(p.ida) ? `<button type="button" class="pass-comparar" data-prog="${esc(p.programa || '')}" data-milhas="${milhasTrecho(p.ida)}" data-taxa="${taxaReais(p.ida) || ''}">🧮 Comparar com o preço em dinheiro</button>` : ''}
         <p class="pass-carteira" data-prog="${esc(p.programa || '')}" data-milhas="${(milhasTrecho(p.ida) || 0) + (p.volta ? milhasTrecho(p.volta) || 0 : 0)}" data-volta="${p.volta ? 1 : 0}" data-taxas="${Math.round(taxaReais(p.ida) + (p.volta ? taxaReais(p.volta) : 0)) || ''}" data-rota="${esc(`${p.origem_iata} ${p.origem} → ${p.destino_iata} ${p.destino}`)}" data-cabine="${esc(p.cabine || '')}" hidden></p>
@@ -2063,16 +2063,32 @@
     const vivas = passagens.filter(p => agora < venceEm(p));
     const doTipo = vivas.filter(p => ehPromocao(p) === promo);
     const destino = norm(f.destino);
-    const lista = doTipo.filter(p => promo
+    // Ida e volta pela direção que a pessoa pesquisou (Felipe, 16/12/2026): quem busca Madrid → Galeão
+    // vê como IDA os voos Madrid → Galeão (até a volta de um alerta Galeão → Madrid ida e volta, que vira
+    // ida Madrid → Galeão com volta Galeão → Madrid) e como VOLTA os voos Galeão → Madrid só de ida.
+    // Sem pesquisa, vale o sentido da seta: de fora para o Brasil é "Só ida".
+    const temO = !!(busca || f.cidade), temD = !!destino;
+    const casaO = (iata, nome) => (!busca || norm(`${nome} ${iata}`).includes(busca)) && (!f.cidade || iatasDaCidade(f.cidade).includes(iata));
+    const casaD = (iata, nome) => !destino || norm(`${nome} ${iata}`).includes(destino);
+    const troca = o => o && { ida: o.volta, volta: o.ida };
+    const virar = p => ({ ...p, origem: p.destino, origem_iata: p.destino_iata, destino: p.origem, destino_iata: p.origem_iata,
+      ida: p.volta, volta: p.ida, datas_ida: p.datas_volta || [], datas_volta: p.datas_ida || [],
+      precos_ida: p.precos_volta, precos_volta: p.precos_ida, temporada: troca(p.temporada), so_volta: false });
+    const orientar = p => {
+      if (promo) return p;
+      if (casaO(p.origem_iata, p.origem) && casaD(p.destino_iata, p.destino)) return p;
+      if (!casaO(p.destino_iata, p.destino) || !casaD(p.origem_iata, p.origem)) return null;
+      if (p.volta) return virar(p);
+      return temO && temD ? { ...p, sentido_volta: true } : null;   // só a volta da viagem pesquisada
+    };
+    const lista = doTipo.map(orientar).filter(p => p && (promo
       ? (!busca || norm([p.titulo, p.parceiros, p.resumo].join(' ')).includes(busca))
       : (!f.cabine || (f.cabine === 'exe') === ehExecutiva(p.cabine)) &&
         (!f.escopo || (f.escopo === 'nac') === ehNacional(p)) &&
-        (!busca || norm([p.origem, p.origem_iata].join(' ')).includes(busca)) &&
-        (!f.cidade || iatasDaCidade(f.cidade).includes(p.origem_iata)) &&
-        (!destino || norm([p.destino, p.destino_iata].join(' ')).includes(destino)) &&
         (!f.programa || programaPassagem(p) === f.programa) &&
-        (!f.mes || mesesDe(p).includes(f.mes)));
+        (!f.mes || mesesDe(p).includes(f.mes))));
     if (!promo && f.ordem === 'milhas') lista.sort((a, b) => milhasDe(a) - milhasDe(b));
+    if (!promo && temO && temD) lista.sort((a, b) => !!a.sentido_volta - !!b.sentido_volta);   // idas primeiro, voltas depois
     const mostrar = f.todas ? lista : lista.slice(0, POR_VEZ);
     $('#lista-passagens').innerHTML = mostrar.map(p => promo ? promocaoHtml(p, agora) : passagemHtml(p, agora)).join('');
     if (promo) $('#pass-credito').hidden = true;
@@ -2497,9 +2513,10 @@
       el.outerHTML = p ? taxaHtml(p) : '';
     });
   }
-  // Sempre diz o tipo do trecho (Felipe, 14/12/2026).
+  // Sempre diz o tipo do trecho (Felipe, 14/12/2026). "Só volta" só quando a pessoa pesquisou o sentido contrário
+  // (sentido_volta); sem pesquisa vale a seta do cartão (16/12/2026). O so_volta dos dados segue para preço e época.
   function tipoViagem(p) {
-    return p.so_volta ? 'Só volta' : p.volta ? 'Ida e volta' : 'Só ida';
+    return p.sentido_volta ? 'Só volta' : p.volta ? 'Ida e volta' : 'Só ida';
   }
 
   // Tabela fixa por época (Qatar/Doha, British/Londres): diz se as datas são de alta ou baixa temporada.
