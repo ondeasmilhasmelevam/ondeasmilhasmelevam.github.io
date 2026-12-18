@@ -4307,26 +4307,6 @@
   ]
  },
  {
-  "id": "3964615418-2327",
-  "data": "2026-12-15T10:31:20Z",
-  "origem": "Casablanca",
-  "origem_iata": "CMN",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Finnair Plus",
-  "cabine": "Executiva",
-  "programa": "Finnair Plus",
-  "ida": "50.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Finnair Plus",
-  "meses": [
-   "2027-03",
-   "2027-05",
-   "2027-08",
-   "2027-11"
-  ]
- },
- {
   "id": "seats-azul-VCP-OPO-eco",
   "data": "2026-12-15T09:22:29.734499Z",
   "fonte": "seats.aero",
