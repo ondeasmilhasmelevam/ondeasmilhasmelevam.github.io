@@ -4166,23 +4166,6 @@
   ]
  },
  {
-  "id": "3964615418-2350",
-  "data": "2026-12-15T16:10:10Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Washington",
-  "destino_iata": "IAD",
-  "companhia": "United Airlines",
-  "cabine": "Executiva",
-  "programa": "Azul Fidelidade",
-  "ida": "224.500 pontos + R$ 175,83 taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-azul-CNF-GYN-eco",
   "data": "2026-12-15T14:24:31.941796Z",
   "fonte": "seats.aero",
