@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-18T15:59:08.270793Z",
+ "atualizado": "2026-12-18T16:05:14.213794Z",
  "dias": 30,
- "passagens": 6204,
+ "passagens": 6206,
  "promocoes": 293,
  "destinos": 181,
- "executiva": 1279,
+ "executiva": 1281,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -980,14 +980,14 @@
     "regiao": "america-do-norte"
    },
    {
-    "id": "3964615418-2166",
-    "origem": "Recife",
-    "origem_iata": "REC",
+    "id": "3964615418-2223",
+    "origem": "Fortaleza",
+    "origem_iata": "FOR",
     "destino": "Madri",
     "destino_iata": "MAD",
     "cabine": "Executiva",
-    "programa": "Iberia Club",
-    "data": "2026-12-11T16:00:15Z",
+    "programa": "Iberia Plus",
+    "data": "2026-12-12T20:00:30Z",
     "milhas": 40500,
     "nivel": "muito bom",
     "regiao": "europa"
@@ -1175,19 +1175,6 @@
     "regiao": "outros"
    },
    {
-    "id": "3964615418-2167",
-    "origem": "Madri",
-    "origem_iata": "MAD",
-    "destino": "Recife",
-    "destino_iata": "REC",
-    "cabine": "Executiva",
-    "programa": "Iberia Plus",
-    "data": "2026-12-11T16:00:54Z",
-    "milhas": 40500,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
     "id": "3964615418-2224",
     "origem": "Madri",
     "origem_iata": "MAD",
@@ -1196,6 +1183,19 @@
     "cabine": "Executiva",
     "programa": "Iberia Club",
     "data": "2026-12-12T20:01:06Z",
+    "milhas": 40500,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
+    "id": "3964615418-2341",
+    "origem": "Madri",
+    "origem_iata": "MAD",
+    "destino": "Recife",
+    "destino_iata": "REC",
+    "cabine": "Executiva",
+    "programa": "Iberia Club",
+    "data": "2026-12-15T14:01:47Z",
     "milhas": 40500,
     "nivel": "",
     "regiao": "outros"

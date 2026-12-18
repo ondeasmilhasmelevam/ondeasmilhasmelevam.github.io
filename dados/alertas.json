@@ -1,5 +1,47 @@
 [
  {
+  "id": "3964615418-2555",
+  "data": "2026-12-18T16:00:59Z",
+  "origem": "Roma",
+  "origem_iata": "FCO",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Air France (conexão em Paris CDG)",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "63.750 pontos + US$ 404,90 taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
+  "id": "3964615418-2554",
+  "data": "2026-12-18T16:00:19Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Roma",
+  "destino_iata": "FCO",
+  "companhia": "Air France (conexão em Paris CDG)",
+  "cabine": "Executiva",
+  "programa": "Flying Blue",
+  "ida": "85.000 pontos + US$ 29,60 taxas",
+  "volta": "",
+  "link_nome": "Flying Blue",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03",
+   "2027-07",
+   "2027-08"
+  ]
+ },
+ {
   "id": "3964615418-2553",
   "data": "2026-12-18T15:15:22Z",
   "origem": "São Paulo",
@@ -4138,42 +4180,6 @@
   "link_nome": "Azul Fidelidade",
   "meses": [
    "2026-12"
-  ]
- },
- {
-  "id": "3964615418-2349",
-  "data": "2026-12-15T16:00:49Z",
-  "origem": "Bogotá",
-  "origem_iata": "BOG",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "avianca",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "182.800 pontos + R$ 556,80 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
-  "id": "3964615418-2348",
-  "data": "2026-12-15T16:00:13Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Bogotá",
-  "destino_iata": "BOG",
-  "companhia": "Avianca",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "182.800 pontos + R$ 195,13 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01"
   ]
  },
  {
