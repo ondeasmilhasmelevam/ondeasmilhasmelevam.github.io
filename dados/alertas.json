@@ -1,5 +1,22 @@
 [
  {
+  "id": "3964615418-2564",
+  "data": "2026-12-18T17:00:22Z",
+  "origem": "Orlando",
+  "origem_iata": "MCO",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "American Airlines (conexão em Miami MIA)",
+  "cabine": "Executiva",
+  "programa": "Smiles",
+  "ida": "172.900 pontos + R$ 257,55 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "3964615418-2563",
   "data": "2026-12-18T16:34:04Z",
   "tipo": "promocao",
@@ -4196,28 +4213,6 @@
    "2027-10",
    "2027-11",
    "2027-12"
-  ]
- },
- {
-  "id": "3964615418-2354",
-  "data": "2026-12-15T17:00:12Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "Air France",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "535.800 pontos + R$ 103,59 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-07",
-   "2027-08",
-   "2027-10"
   ]
  },
  {
