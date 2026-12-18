@@ -3982,47 +3982,6 @@
   ]
  },
  {
-  "id": "3964615418-2376",
-  "data": "2026-12-15T20:15:55Z",
-  "origem": "Miami",
-  "origem_iata": "MIA",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "American Airlines",
-  "cabine": "Premium Economy",
-  "programa": "Smiles",
-  "ida": "119.500 pontos + R$ 233,23 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02"
-  ]
- },
- {
-  "id": "3964615418-2375",
-  "data": "2026-12-15T20:15:14Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "Smiles",
-  "cabine": "Premium Economy",
-  "programa": "Smiles",
-  "ida": "116.700 pontos + R$ 350,81 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-05",
-   "2027-06",
-   "2027-08"
-  ]
- },
- {
   "id": "seats-smiles-GRU-JNB-eco",
   "data": "2026-12-15T16:57:50.974532Z",
   "fonte": "seats.aero",
@@ -5011,7 +4970,7 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "10.600 milhas + taxas",
-  "volta": "10.600 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
