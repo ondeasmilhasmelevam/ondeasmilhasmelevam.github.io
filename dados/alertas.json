@@ -1,5 +1,25 @@
 [
  {
+  "id": "3964615418-2595",
+  "data": "2026-12-18T22:15:17Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Aspen",
+  "destino_iata": "ASE",
+  "companhia": "AAdvantage",
+  "cabine": "Econômica (conexão em Dallas DFW)",
+  "programa": "AAdvantage",
+  "ida": "27.500 pontos + R$ 207,09 taxas",
+  "volta": "",
+  "link_nome": "AAdvantage",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "3964615418-2594",
   "data": "2026-12-18T22:00:22Z",
   "origem": "Montreal",
