@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T22:51:07.237564Z",
+ "atualizado": "2026-12-18T22:57:13.187683Z",
  "dias": 30,
  "passagens": 6191,
  "promocoes": 292,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1675,
+  "passagens": 1648,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -681,19 +681,6 @@
     "regiao": "outros"
    },
    {
-    "id": "3761373661-11741",
-    "origem": "Fortaleza",
-    "origem_iata": "FOR",
-    "destino": "Belém",
-    "destino_iata": "BEL",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-11T22:53:10Z",
-    "milhas": 6620,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "3761373661-11980",
     "origem": "Salvador",
     "origem_iata": "SSA",
@@ -832,6 +819,19 @@
     "cabine": "Econômica",
     "programa": "Azul Fidelidade",
     "data": "2026-12-15T18:48:00Z",
+    "milhas": 7000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "2008590742-18341",
+    "origem": "Macapá",
+    "origem_iata": "MCP",
+    "destino": "Belém",
+    "destino_iata": "BEL",
+    "cabine": "Econômica",
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-16T14:54:08Z",
     "milhas": 7000,
     "nivel": "",
     "regiao": "brasil"
