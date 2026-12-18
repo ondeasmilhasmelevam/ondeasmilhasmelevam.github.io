@@ -4137,32 +4137,6 @@
   ]
  },
  {
-  "id": "robo-GIG-JFK-smiles-economy",
-  "data": "2026-12-15T12:07:39.185900Z",
-  "fonte": "robo-alertas",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Nova York",
-  "destino_iata": "JFK",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "79.000 milhas + taxas",
-  "volta": "84.000 milhas + taxas",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
   "id": "seats-smiles-CGH-CGR-eco",
   "data": "2026-12-15T11:24:10.001469Z",
   "fonte": "seats.aero",

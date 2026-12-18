@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T12:01:58.415448Z",
+ "atualizado": "2026-12-18T12:08:16.175909Z",
  "dias": 30,
  "passagens": 6233,
  "promocoes": 291,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1800,
+  "passagens": 1793,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -343,19 +343,6 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "2008590742-17941",
-    "origem": "Belo Horizonte",
-    "origem_iata": "CNF",
-    "destino": "Punta Cana",
-    "destino_iata": "PUJ",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-11T12:04:12Z",
-    "milhas": 58700,
-    "nivel": "muito bom",
-    "regiao": "caribe"
-   },
-   {
     "id": "2008590742-18015",
     "origem": "Fortaleza",
     "origem_iata": "FOR",
@@ -432,6 +419,19 @@
     "milhas": 70890,
     "nivel": "muito bom",
     "regiao": "europa"
+   },
+   {
+    "id": "seats-smiles-GRU-PUJ-eco",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Punta Cana",
+    "destino_iata": "PUJ",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-12T06:39:58.527682Z",
+    "milhas": 97000,
+    "nivel": "muito bom",
+    "regiao": "caribe"
    },
    {
     "id": "2008590742-18207",
