@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T23:46:57.817081Z",
+ "atualizado": "2026-12-18T23:53:05.876837Z",
  "dias": 30,
  "passagens": 6190,
  "promocoes": 292,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1629,
+  "passagens": 1603,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -460,15 +460,15 @@
     "regiao": "europa"
    },
    {
-    "id": "seats-smiles-GRU-JFK-eco",
+    "id": "2008590742-18354",
     "origem": "São Paulo",
     "origem_iata": "GRU",
     "destino": "Nova York",
     "destino_iata": "JFK",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-12-11T23:49:35.014271Z",
-    "milhas": 63500,
+    "data": "2026-12-16T19:38:12Z",
+    "milhas": 64200,
     "nivel": "bom",
     "regiao": "america-do-norte"
    },
@@ -486,15 +486,15 @@
     "regiao": "caribe"
    },
    {
-    "id": "seats-smiles-GRU-DFW-eco",
+    "id": "2008590742-18355",
     "origem": "São Paulo",
     "origem_iata": "GRU",
     "destino": "Dallas",
     "destino_iata": "DFW",
     "cabine": "Econômica",
     "programa": "Smiles",
-    "data": "2026-12-11T23:49:35.014271Z",
-    "milhas": 89300,
+    "data": "2026-12-16T19:38:15Z",
+    "milhas": 94200,
     "nivel": "bom",
     "regiao": "america-do-norte"
    },
@@ -967,19 +967,6 @@
     "regiao": "america-do-norte"
    },
    {
-    "id": "seats-smiles-GIG-DFW-exe",
-    "origem": "Rio de Janeiro",
-    "origem_iata": "GIG",
-    "destino": "Dallas",
-    "destino_iata": "DFW",
-    "cabine": "Executiva",
-    "programa": "Smiles",
-    "data": "2026-12-11T23:49:35.014271Z",
-    "milhas": 213300,
-    "nivel": "espetacular",
-    "regiao": "america-do-norte"
-   },
-   {
     "id": "3964615418-2223",
     "origem": "Fortaleza",
     "origem_iata": "FOR",
@@ -991,6 +978,19 @@
     "milhas": 40500,
     "nivel": "muito bom",
     "regiao": "europa"
+   },
+   {
+    "id": "2361370250-7859",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Dallas",
+    "destino_iata": "DFW",
+    "cabine": "Executiva",
+    "programa": "GOL Smiles",
+    "data": "2026-12-12T11:50:53Z",
+    "milhas": 274700,
+    "nivel": "muito bom",
+    "regiao": "america-do-norte"
    },
    {
     "id": "3964615418-2350",
@@ -1006,14 +1006,14 @@
     "regiao": "america-do-norte"
    },
    {
-    "id": "seats-smiles-FOR-CDG-exe",
+    "id": "3964615418-2331",
     "origem": "Fortaleza",
     "origem_iata": "FOR",
     "destino": "Paris",
     "destino_iata": "CDG",
     "cabine": "Executiva",
     "programa": "Smiles",
-    "data": "2026-12-11T23:49:35.014271Z",
+    "data": "2026-12-15T11:30:16Z",
     "milhas": 413000,
     "nivel": "bom",
     "regiao": "europa"
