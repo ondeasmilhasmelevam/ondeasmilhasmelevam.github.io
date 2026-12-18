@@ -4327,26 +4327,6 @@
   ]
  },
  {
-  "id": "3964615418-2326",
-  "data": "2026-12-15T10:30:36Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Casablanca",
-  "destino_iata": "CMN",
-  "companhia": "Royal Air Maroc",
-  "cabine": "Executiva",
-  "programa": "Finnair Plus",
-  "ida": "50.000 pontos + taxas",
-  "volta": "",
-  "link_nome": "Finnair Plus",
-  "meses": [
-   "2027-03",
-   "2027-06",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
   "id": "seats-azul-VCP-OPO-eco",
   "data": "2026-12-15T09:22:29.734499Z",
   "fonte": "seats.aero",
