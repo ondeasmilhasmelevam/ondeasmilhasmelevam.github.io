@@ -7178,51 +7178,6 @@
   ]
  },
  {
-  "id": "3964615418-2410",
-  "data": "2026-12-16T12:30:51Z",
-  "origem": "Joanesburgo",
-  "origem_iata": "JNB",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "South African",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "220.300 pontos + R$ 231,00 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
-  "id": "3964615418-2409",
-  "data": "2026-12-16T12:30:15Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Joanesburgo",
-  "destino_iata": "JNB",
-  "companhia": "South African",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "220.300 pontos + R$ 109,00 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-02",
-   "2027-03",
-   "2027-11"
-  ]
- },
- {
   "id": "seats-smiles-MAO-PTY-eco",
   "data": "2026-12-16T11:23:07.108580Z",
   "fonte": "seats.aero",
