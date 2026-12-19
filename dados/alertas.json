@@ -1,5 +1,23 @@
 [
  {
+  "id": "3964615418-2621",
+  "data": "2026-12-19T10:31:05Z",
+  "origem": "Miami",
+  "origem_iata": "MIA",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "American Airlines",
+  "cabine": "Executiva",
+  "programa": "Finnair Plus",
+  "ida": "55.000 pontos + taxas",
+  "volta": "",
+  "link_nome": "Finnair Plus",
+  "meses": [
+   "2026-12",
+   "2027-01"
+  ]
+ },
+ {
   "id": "3964615418-2620",
   "data": "2026-12-19T00:47:05Z",
   "origem": "Panamá",
@@ -7286,23 +7304,6 @@
   "ida": "80.000 pontos + CAD 57,70 taxas",
   "volta": "",
   "link_nome": "Aeroplan",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "3964615418-2397",
-  "data": "2026-12-16T10:30:58Z",
-  "origem": "Buenos Aires",
-  "origem_iata": "EZE",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "Turkish Airlines",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "73.000 pontos + R$ 668,57 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
   "meses": [
    "2026-12"
   ]
