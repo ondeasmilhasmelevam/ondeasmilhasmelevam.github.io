@@ -7584,44 +7584,6 @@
   ]
  },
  {
-  "id": "latam-LIM-GRU-2027-05-29",
-  "data": "2026-12-16T13:40:28Z",
-  "fonte": "olheiro-latam",
-  "origem": "Lima",
-  "origem_iata": "LIM",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "29.536 milhas + R$ 328,10",
-  "volta": "",
-  "link_nome": "LATAM Pass",
-  "so_volta": true,
-  "meses": [
-   "2027-05"
-  ]
- },
- {
-  "id": "latam-GRU-LIM-2027-05-16",
-  "data": "2026-12-16T13:39:10Z",
-  "fonte": "olheiro-latam",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Lima",
-  "destino_iata": "LIM",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "42.195 milhas + R$ 155,41",
-  "volta": "",
-  "link_nome": "LATAM Pass",
-  "so_volta": false,
-  "meses": [
-   "2027-05"
-  ]
- },
- {
   "id": "seats-smiles-MAO-PTY-eco",
   "data": "2026-12-16T11:23:07.108580Z",
   "fonte": "seats.aero",
