@@ -7275,40 +7275,6 @@
   ]
  },
  {
-  "id": "3964615418-2399",
-  "data": "2026-12-16T10:45:23Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Munique",
-  "destino_iata": "MUC",
-  "companhia": "TAP Miles&Go",
-  "cabine": "Executiva",
-  "programa": "TAP Miles&Go",
-  "ida": "130.000 pontos + R$ 292,25 taxas",
-  "volta": "",
-  "link_nome": "TAP Miles&Go",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
-  "id": "3964615418-2398",
-  "data": "2026-12-16T10:45:23Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Munique",
-  "destino_iata": "MUC",
-  "companhia": "Aeroplan",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "80.000 pontos + CAD 57,70 taxas",
-  "volta": "",
-  "link_nome": "Aeroplan",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-smiles-GRU-PTY-eco",
   "data": "2026-12-16T02:28:16.559099Z",
   "fonte": "seats.aero",
