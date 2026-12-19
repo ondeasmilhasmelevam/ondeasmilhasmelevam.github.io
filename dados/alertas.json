@@ -3824,26 +3824,6 @@
   ]
  },
  {
-  "id": "seats-smiles-GIG-VIX-eco",
-  "data": "2026-12-18T10:12:12.887389Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Vitória",
-  "destino_iata": "VIX",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "7.500 milhas + taxas",
-  "volta": "7.500 milhas + taxas",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-smiles-GIG-VCP-eco",
   "data": "2026-12-18T10:12:12.887389Z",
   "fonte": "seats.aero",
@@ -3860,8 +3840,6 @@
   "so_volta": false,
   "nivel": "muito bom",
   "meses": [
-   "2027-02",
-   "2027-03",
    "2027-04",
    "2027-05"
   ]
@@ -3908,27 +3886,6 @@
   "meses": [
    "2027-01",
    "2027-06"
-  ]
- },
- {
-  "id": "seats-smiles-GIG-ROS-eco",
-  "data": "2026-12-18T10:12:12.887389Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Rosario",
-  "destino_iata": "ROS",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "27.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2026-12",
-   "2027-01"
   ]
  },
  {
@@ -7926,6 +7883,26 @@
   ]
  },
  {
+  "id": "seats-smiles-CGH-JOI-eco",
+  "data": "2026-12-13T20:24:07.465335Z",
+  "fonte": "seats.aero",
+  "origem": "São Paulo",
+  "origem_iata": "CGH",
+  "destino": "Joinville",
+  "destino_iata": "JOI",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "8.100 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2027-03"
+  ]
+ },
+ {
   "id": "seats-smiles-GRU-CGB-eco",
   "data": "2026-12-13T17:19:42.851754Z",
   "fonte": "seats.aero",
@@ -8158,6 +8135,26 @@
   ]
  },
  {
+  "id": "seats-smiles-PUJ-GRU-eco",
+  "data": "2026-12-12T12:29:41.516084Z",
+  "fonte": "seats.aero",
+  "origem": "Punta Cana",
+  "origem_iata": "PUJ",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "66.500 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": true,
+  "nivel": "espetacular",
+  "meses": [
+   "2026-12"
+  ]
+ },
+ {
   "id": "seats-smiles-GIG-SSA-eco",
   "data": "2026-12-12T11:23:43.064910Z",
   "fonte": "seats.aero",
@@ -8203,26 +8200,6 @@
   ]
  },
  {
-  "id": "seats-smiles-GRU-PUJ-eco",
-  "data": "2026-12-12T06:39:58.527682Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Punta Cana",
-  "destino_iata": "PUJ",
-  "companhia": "American / Avianca / GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "97.000 milhas + taxas",
-  "volta": "66.500 milhas + taxas",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-smiles-JFK-GRU-eco",
   "data": "2026-12-12T02:22:29.261322Z",
   "fonte": "seats.aero",
@@ -8255,12 +8232,11 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "8.100 milhas + taxas",
-  "volta": "8.100 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "muito bom",
   "meses": [
-   "2027-02",
    "2027-03"
   ]
  },
@@ -8396,28 +8372,6 @@
   "meses": [
    "2027-01",
    "2027-02"
-  ]
- },
- {
-  "id": "seats-smiles-SDU-BSB-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "SDU",
-  "destino": "Brasília",
-  "destino_iata": "BSB",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "10.600 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-04",
-   "2027-05",
-   "2027-08"
   ]
  },
  {
@@ -9690,6 +9644,29 @@
   ]
  },
  {
+  "id": "seats-qatar-GIG-LIM-eco",
+  "data": "2026-12-07T02:56:19.092735Z",
+  "fonte": "seats.aero",
+  "origem": "Rio de Janeiro",
+  "origem_iata": "GIG",
+  "destino": "Lima",
+  "destino_iata": "LIM",
+  "companhia": "LATAM",
+  "cabine": "Econômica",
+  "programa": "Qatar Privilege Club",
+  "ida": "13.000 Avios + taxas",
+  "volta": "",
+  "link_nome": "Qatar Privilege Club",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "seats-qatar-GRU-BOG-eco",
   "data": "2026-12-07T02:56:19.092735Z",
   "fonte": "seats.aero",
@@ -9718,29 +9695,6 @@
   "fonte": "seats.aero",
   "origem": "São Paulo",
   "origem_iata": "GRU",
-  "destino": "Lima",
-  "destino_iata": "LIM",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "Qatar Privilege Club",
-  "ida": "13.000 Avios + taxas",
-  "volta": "",
-  "link_nome": "Qatar Privilege Club",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03"
-  ]
- },
- {
-  "id": "seats-qatar-GIG-LIM-eco",
-  "data": "2026-12-07T02:56:19.092735Z",
-  "fonte": "seats.aero",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
   "destino": "Lima",
   "destino_iata": "LIM",
   "companhia": "LATAM",
