@@ -7660,31 +7660,6 @@
   ]
  },
  {
-  "id": "3964615418-2415",
-  "data": "2026-12-16T13:16:10Z",
-  "origem": "Dallas",
-  "origem_iata": "DFW",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "American Airlines",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "73.300 pontos + R$ 233,85 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
   "id": "seats-smiles-MAO-PTY-eco",
   "data": "2026-12-16T11:23:07.108580Z",
   "fonte": "seats.aero",
