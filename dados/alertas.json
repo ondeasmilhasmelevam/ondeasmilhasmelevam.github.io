@@ -7641,25 +7641,6 @@
   ]
  },
  {
-  "id": "latam-BCN-REC-2027-04-27",
-  "data": "2026-12-16T13:22:04Z",
-  "fonte": "olheiro-latam",
-  "origem": "Barcelona",
-  "origem_iata": "BCN",
-  "destino": "Recife",
-  "destino_iata": "REC",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "82.770 milhas + R$ 169,39",
-  "volta": "",
-  "link_nome": "LATAM Pass",
-  "so_volta": true,
-  "meses": [
-   "2027-04"
-  ]
- },
- {
   "id": "seats-smiles-MAO-PTY-eco",
   "data": "2026-12-16T11:23:07.108580Z",
   "fonte": "seats.aero",
