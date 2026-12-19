@@ -662,13 +662,13 @@
   "data": "2026-12-18T21:26:52Z",
   "tipo": "promocao",
   "titulo": "Azul Fidelidade com até 20% de desconto em passagens nacionais com pontos",
-  "resumo": "Titulares de cartões Azul Itaú têm até 20% de desconto ao resgatar passagens nacionais com pontos Azul Fidelidade.",
+  "resumo": "Titulares de cartões Azul Itaú têm até 20% de desconto ao resgatar passagens nacionais com pontos para viagens de fevereiro a julho de 2027.",
   "detalhes": [
    "Classe promocional: Infinite/Skyline até 20%, Platinum até 15%, Gold até 10%, Internacional até 5%.",
    "Demais classes: Infinite/Skyline até 10%, Platinum até 8%, Gold até 5%, Internacional até 3%.",
    "Viagens de 01/02/2027 a 31/07/2027, exceto 01 a 15/02, 24 a 29/03 e 26 a 31/05.",
    "Desconto automático, sem cupom, limitado a uma compra por cliente.",
-   "O titular da conta deve estar entre os passageiros e a quantidade de passageiros não pode mudar após o resgate."
+   "O titular da conta Azul precisa estar entre os passageiros da reserva."
   ],
   "parceiros": "Azul Itaú",
   "selo": "",
@@ -2588,11 +2588,11 @@
   "detalhes": [
    "Assinantes do Clube Livelo ganham 10 pontos por real; demais clientes ganham 6 pontos por real.",
    "Uso obrigatório do cupom LIVELO no carrinho.",
-   "Compra deve ser feita pelo hotsite da Livelo, com o carrinho vazio antes de entrar na loja.",
-   "Evite outras abas e comparadores de preços durante a compra.",
+   "Compra deve ser feita pelo hotsite da Livelo, com o carrinho vazio antes de acessar a loja.",
+   "Evite outras abas ou comparadores de preços durante a compra.",
    "Pontos creditados até 30 dias corridos após a entrega do produto."
   ],
-  "parceiros": "XTREM",
+  "parceiros": "Livelo, XTREM",
   "selo": "",
   "validade": "21/12",
   "ate": "2026-12-21T23:59:59-03:00",
@@ -2607,13 +2607,13 @@
   "data": "2026-12-18T16:33:58Z",
   "tipo": "promocao",
   "titulo": "Camicado com até 8 pontos Livelo por real gasto",
-  "resumo": "Quem compra na Camicado pelo hotsite da Livelo ganha 8 pontos por real sendo assinante do Clube, ou 6 pontos por real para os demais.",
+  "resumo": "Quem compra na Camicado pelo hotsite da Livelo ganha 8 pontos por real sendo do Clube Livelo, ou 6 pontos por real sendo cliente comum.",
   "detalhes": [
-   "Clube Livelo: 8 pontos por real",
-   "Demais clientes: 6 pontos por real",
+   "Assinantes do Clube Livelo ganham 8 pontos por real",
+   "Demais clientes ganham 6 pontos por real",
    "Vale só para produtos vendidos e entregues pela Camicado",
-   "Compra feita pelo hotsite da Livelo, com o carrinho vazio antes de entrar",
-   "Pontos creditados até 45 dias corridos após a entrega"
+   "Compra precisa ser feita pelo hotsite da Livelo, com o carrinho vazio antes de entrar",
+   "Pontos creditados até 45 dias corridos após a entrega do produto"
   ],
   "parceiros": "Camicado",
   "selo": "",
@@ -7157,27 +7157,6 @@
   ]
  },
  {
-  "id": "3964615418-2411",
-  "data": "2026-12-16T12:45:20Z",
-  "origem": "Fortaleza",
-  "origem_iata": "FOR",
-  "destino": "Paris",
-  "destino_iata": "CDG",
-  "companhia": "Air France",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "89.700 pontos + R$ 152,00 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-04",
-   "2027-05",
-   "2027-07",
-   "2027-10"
-  ]
- },
- {
   "id": "seats-smiles-MAO-PTY-eco",
   "data": "2026-12-16T11:23:07.108580Z",
   "fonte": "seats.aero",
@@ -9522,6 +9501,7 @@
   "so_volta": false,
   "nivel": "bom",
   "meses": [
+   "2026-12",
    "2027-01",
    "2027-02"
   ]
