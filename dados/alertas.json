@@ -7726,6 +7726,28 @@
   ]
  },
  {
+  "id": "seats-smiles-ASU-GRU-eco",
+  "data": "2026-12-14T20:24:43.747257Z",
+  "fonte": "seats.aero",
+  "origem": "Assunção",
+  "origem_iata": "ASU",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "36.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": true,
+  "nivel": "bom",
+  "meses": [
+   "2026-12",
+   "2027-02",
+   "2027-03"
+  ]
+ },
+ {
   "id": "seats-american-JFK-GRU-exe",
   "data": "2026-12-14T20:24:43.747257Z",
   "fonte": "seats.aero",
@@ -8817,26 +8839,6 @@
   "meses": [
    "2026-12",
    "2027-01"
-  ]
- },
- {
-  "id": "seats-smiles-GRU-ASU-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Assunção",
-  "destino_iata": "ASU",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "38.000 milhas + taxas",
-  "volta": "36.000 milhas + taxas",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2027-02"
   ]
  },
  {
