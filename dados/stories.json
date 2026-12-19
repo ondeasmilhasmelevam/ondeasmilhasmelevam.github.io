@@ -510,8 +510,14 @@
  "lotes_stories": [
   "08:00"
  ],
- "horarios_feed": [],
- "feed_usados": [],
+ "horarios_feed": [
+  "09:00"
+ ],
+ "feed_usados": [
+  "3964615418-2589",
+  "3964615418-2563",
+  "3964615418-2562"
+ ],
  "reel_promo_dia": "2026-12-18",
  "metricas_em": "2026-12-19T10:49:27.935378+00:00",
  "campanha_mes": "2026-12",
