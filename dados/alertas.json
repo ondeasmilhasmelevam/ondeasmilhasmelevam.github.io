@@ -7244,23 +7244,6 @@
   ]
  },
  {
-  "id": "3964615418-2402",
-  "data": "2026-12-16T11:16:21Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Zurique",
-  "destino_iata": "ZRH",
-  "companhia": "SWISS",
-  "cabine": "Executiva",
-  "programa": "Aeroplan",
-  "ida": "80.000 pontos + CAD 56,20 taxas",
-  "volta": "",
-  "link_nome": "Aeroplan",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-smiles-GRU-PTY-eco",
   "data": "2026-12-16T02:28:16.559099Z",
   "fonte": "seats.aero",
