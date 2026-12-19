@@ -8527,31 +8527,6 @@
   ]
  },
  {
-  "id": "seats-smiles-CNF-EZE-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "Belo Horizonte",
-  "origem_iata": "CNF",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "37.000 milhas + taxas",
-  "volta": "37.000 milhas + taxas",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05"
-  ]
- },
- {
   "id": "seats-smiles-GIG-ASU-eco",
   "data": "2026-12-12T01:34:38.199145Z",
   "fonte": "seats.aero",
@@ -8569,6 +8544,31 @@
   "nivel": "bom",
   "meses": [
    "2026-12"
+  ]
+ },
+ {
+  "id": "seats-smiles-CNF-EZE-eco",
+  "data": "2026-12-12T01:34:38.199145Z",
+  "fonte": "seats.aero",
+  "origem": "Belo Horizonte",
+  "origem_iata": "CNF",
+  "destino": "Buenos Aires",
+  "destino_iata": "EZE",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "37.000 milhas + taxas",
+  "volta": "37.000 milhas + taxas",
+  "link_nome": "Smiles",
+  "so_volta": false,
+  "nivel": "bom",
+  "meses": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
   ]
  },
  {
