@@ -7447,40 +7447,6 @@
   ]
  },
  {
-  "id": "3964615418-2424",
-  "data": "2026-12-16T14:45:54Z",
-  "origem": "Buenos Aires",
-  "origem_iata": "AEP",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "24.000 pontos + R$ 476,96 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04"
-  ]
- },
- {
-  "id": "3964615418-2423",
-  "data": "2026-12-16T14:45:16Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Buenos Aires",
-  "destino_iata": "AEP",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "24.500 pontos + R$ 63,59 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04"
-  ]
- },
- {
   "id": "seats-smiles-MAO-PTY-eco",
   "data": "2026-12-16T11:23:07.108580Z",
   "fonte": "seats.aero",
