@@ -7622,25 +7622,6 @@
   ]
  },
  {
-  "id": "latam-GIG-BOG-2027-02-14",
-  "data": "2026-12-16T13:29:03Z",
-  "fonte": "olheiro-latam",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Bogotá",
-  "destino_iata": "BOG",
-  "companhia": "LATAM",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "39.985 milhas + R$ 191,32",
-  "volta": "",
-  "link_nome": "LATAM Pass",
-  "so_volta": false,
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-smiles-MAO-PTY-eco",
   "data": "2026-12-16T11:23:07.108580Z",
   "fonte": "seats.aero",
