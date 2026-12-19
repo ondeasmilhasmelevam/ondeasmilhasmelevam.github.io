@@ -1,5 +1,51 @@
 [
  {
+  "id": "3964615418-2623",
+  "data": "2026-12-19T11:01:00Z",
+  "origem": "Orlando",
+  "origem_iata": "MCO",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "American Airlines (conexão em Miami MIA)",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "65.400 pontos + R$ 257,89 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
+  "id": "3964615418-2622",
+  "data": "2026-12-19T11:00:19Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Orlando",
+  "destino_iata": "MCO",
+  "companhia": "American Airlines (conexão em Miami MIA)",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "76.900 pontos + R$ 404,00 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-06",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11"
+  ]
+ },
+ {
   "id": "3964615418-2621",
   "data": "2026-12-19T10:31:05Z",
   "origem": "Miami",
@@ -4137,26 +4183,6 @@
   ]
  },
  {
-  "id": "seats-smiles-FLN-EZE-eco",
-  "data": "2026-12-18T00:43:14.277885Z",
-  "fonte": "seats.aero",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "Avianca / GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "33.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
-   "2026-12"
-  ]
- },
- {
   "id": "seats-smiles-FLN-AEP-eco",
   "data": "2026-12-18T00:43:14.277885Z",
   "fonte": "seats.aero",
@@ -4164,10 +4190,10 @@
   "origem_iata": "FLN",
   "destino": "Buenos Aires",
   "destino_iata": "AEP",
-  "companhia": "Avianca / GOL",
+  "companhia": "GOL",
   "cabine": "Econômica",
   "programa": "Smiles",
-  "ida": "38.000 milhas + taxas",
+  "ida": "42.000 milhas + taxas",
   "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
@@ -7235,46 +7261,6 @@
   ]
  },
  {
-  "id": "3964615418-2401",
-  "data": "2026-12-16T11:01:02Z",
-  "origem": "Nova York",
-  "origem_iata": "JFK",
-  "destino": "Rio de Janeiro",
-  "destino_iata": "GIG",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "101.000 pontos + R$ 187,30 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-04",
-   "2027-05",
-   "2027-08"
-  ]
- },
- {
-  "id": "3964615418-2400",
-  "data": "2026-12-16T11:00:19Z",
-  "origem": "Rio de Janeiro",
-  "origem_iata": "GIG",
-  "destino": "Nova York",
-  "destino_iata": "JFK",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "101.000 pontos + R$ 306,56 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-05",
-   "2027-06",
-   "2027-08",
-   "2027-09",
-   "2027-10"
-  ]
- },
- {
   "id": "seats-smiles-GRU-PTY-eco",
   "data": "2026-12-16T02:28:16.559099Z",
   "fonte": "seats.aero",
@@ -7852,26 +7838,6 @@
   "nivel": "bom",
   "meses": [
    "2027-08"
-  ]
- },
- {
-  "id": "seats-smiles-FLN-PTY-eco",
-  "data": "2026-12-13T17:05:12.247617Z",
-  "fonte": "seats.aero",
-  "origem": "Florianópolis",
-  "origem_iata": "FLN",
-  "destino": "Cidade do Panamá",
-  "destino_iata": "PTY",
-  "companhia": "Avianca / Copa / GOL",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "70.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "espetacular",
-  "meses": [
-   "2026-12"
   ]
  },
  {
