@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-19T12:59:08.952277Z",
+ "atualizado": "2026-12-19T13:05:18.920477Z",
  "dias": 30,
- "passagens": 6158,
+ "passagens": 6176,
  "promocoes": 292,
  "destinos": 181,
- "executiva": 1281,
+ "executiva": 1288,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1300,
+  "passagens": 1315,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -408,6 +408,19 @@
     "regiao": "america-do-sul"
    },
    {
+    "id": "seats-british-GRU-LHR-eco",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Londres",
+    "destino_iata": "LHR",
+    "cabine": "Econômica",
+    "programa": "British Airways Club",
+    "data": "2026-12-19T13:05:20.562039Z",
+    "milhas": 26500,
+    "nivel": "bom",
+    "regiao": "europa"
+   },
+   {
     "id": "2008590742-18366",
     "origem": "Rio de Janeiro",
     "origem_iata": "GIG",
@@ -432,19 +445,6 @@
     "milhas": 35481,
     "nivel": "bom",
     "regiao": "america-do-sul"
-   },
-   {
-    "id": "seats-qatar-GRU-LHR-eco",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Londres",
-    "destino_iata": "LHR",
-    "cabine": "Econômica",
-    "programa": "Qatar Privilege Club",
-    "data": "2026-12-14T16:08:50.307808Z",
-    "milhas": 38500,
-    "nivel": "bom",
-    "regiao": "europa"
    },
    {
     "id": "2008590742-18354",
@@ -863,6 +863,19 @@
     "regiao": "brasil"
    },
    {
+    "id": "seats-smiles-GRU-XAP-eco",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Chapecó",
+    "destino_iata": "XAP",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-19T13:05:20.562039Z",
+    "milhas": 9300,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
     "id": "azul-BPS-SSA",
     "origem": "Porto Seguro",
     "origem_iata": "BPS",
@@ -924,19 +937,6 @@
     "programa": "Azul Fidelidade",
     "data": "2026-12-15T17:41:11Z",
     "milhas": 10000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
-    "id": "3964615418-2616",
-    "origem": "São Paulo",
-    "origem_iata": "VCP",
-    "destino": "João Pessoa",
-    "destino_iata": "JPA",
-    "cabine": "Econômica",
-    "programa": "LATAM Pass",
-    "data": "2026-12-19T00:46:12Z",
-    "milhas": 10239,
     "nivel": "",
     "regiao": "brasil"
    },
