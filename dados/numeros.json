@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-19T14:50:12.535389Z",
+ "atualizado": "2026-12-19T14:56:22.257967Z",
  "dias": 30,
- "passagens": 6160,
+ "passagens": 6157,
  "promocoes": 278,
  "destinos": 181,
- "executiva": 1286,
+ "executiva": 1285,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1291,
+  "passagens": 1282,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -889,19 +889,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "azul-CWB-SAO",
-    "origem": "Curitiba",
-    "origem_iata": "CWB",
-    "destino": "São Paulo",
-    "destino_iata": "SAO",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-12T14:55:32.458000Z",
-    "milhas": 10000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
     "id": "seats-azul-BEL-FOR-eco",
     "origem": "Belém",
     "origem_iata": "BEL",
@@ -937,6 +924,19 @@
     "programa": "Azul Fidelidade",
     "data": "2026-12-15T17:41:11Z",
     "milhas": 10000,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "3964615418-2616",
+    "origem": "São Paulo",
+    "origem_iata": "VCP",
+    "destino": "João Pessoa",
+    "destino_iata": "JPA",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-19T00:46:12Z",
+    "milhas": 10239,
     "nivel": "",
     "regiao": "brasil"
    },
