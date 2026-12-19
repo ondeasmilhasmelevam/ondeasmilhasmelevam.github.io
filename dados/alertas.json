@@ -7308,24 +7308,6 @@
   ]
  },
  {
-  "id": "3964615418-2396",
-  "data": "2026-12-16T10:30:20Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Buenos Aires",
-  "destino_iata": "EZE",
-  "companhia": "Turkish Airlines",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "70.900 pontos + R$ 280,83 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01"
-  ]
- },
- {
   "id": "seats-smiles-GRU-PTY-eco",
   "data": "2026-12-16T02:28:16.559099Z",
   "fonte": "seats.aero",
