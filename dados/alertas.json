@@ -521,13 +521,13 @@
   "data": "2026-12-18T21:26:52Z",
   "tipo": "promocao",
   "titulo": "Azul Fidelidade com até 20% de desconto em passagens nacionais com pontos",
-  "resumo": "Titulares de cartões Azul Itaú têm até 20% de desconto ao resgatar passagens nacionais com pontos para viagens de fevereiro a julho de 2027.",
+  "resumo": "Titulares de cartões Azul Itaú têm até 20% de desconto ao resgatar passagens nacionais com pontos Azul Fidelidade.",
   "detalhes": [
-   "Classe promocional: Infinite/Skyline até 20%, Platinum até 15%, Gold até 10%, Internacional até 5%",
-   "Demais classes: Infinite/Skyline até 10%, Platinum até 8%, Gold até 5%, Internacional até 3%",
-   "Viagens de 01/02/2027 a 31/07/2027, exceto 01 a 15/02, 24 a 29/03 e 26 a 31/05",
-   "Desconto automático, sem cupom, em uma única compra por cliente",
-   "O titular da conta Azul precisa estar entre os passageiros da reserva"
+   "Classe promocional: Infinite/Skyline até 20%, Platinum até 15%, Gold até 10%, Internacional até 5%.",
+   "Demais classes: Infinite/Skyline até 10%, Platinum até 8%, Gold até 5%, Internacional até 3%.",
+   "Viagens de 01/02/2027 a 31/07/2027, exceto 01 a 15/02, 24 a 29/03 e 26 a 31/05.",
+   "Desconto automático, sem cupom, limitado a uma compra por cliente.",
+   "O titular da conta deve estar entre os passageiros e a quantidade de passageiros não pode mudar após o resgate."
   ],
   "parceiros": "Azul Itaú",
   "selo": "",
@@ -2442,16 +2442,16 @@
   "id": "3964615418-2563",
   "data": "2026-12-18T16:34:04Z",
   "tipo": "promocao",
-  "titulo": "Xtrem na Livelo com até 10 pontos por real",
-  "resumo": "Quem compra na Xtrem pelo hotsite da Livelo ganha 10 pontos por real no Clube Livelo e 6 pontos por real para os demais clientes.",
+  "titulo": "Livelo na XTREM com 10 pontos por real para assinantes do Clube",
+  "resumo": "Quem compra na XTREM pelo hotsite da Livelo ganha 10 pontos por real no Clube Livelo e 6 pontos por real para os demais clientes.",
   "detalhes": [
-   "Assinantes do Clube Livelo ganham 10 pontos por real.",
-   "Demais clientes ganham 6 pontos por real.",
-   "É obrigatório usar o cupom LIVELO no carrinho.",
-   "Esvazie o carrinho e entre na loja pelo link da Livelo antes de adicionar os produtos.",
-   "Os pontos são creditados até 30 dias corridos após a entrega do produto."
+   "Assinantes do Clube Livelo ganham 10 pontos por real; demais clientes ganham 6 pontos por real.",
+   "Uso obrigatório do cupom LIVELO no carrinho.",
+   "Compra deve ser feita pelo hotsite da Livelo, com o carrinho vazio antes de entrar na loja.",
+   "Evite outras abas e comparadores de preços durante a compra.",
+   "Pontos creditados até 30 dias corridos após a entrega do produto."
   ],
-  "parceiros": "Xtrem",
+  "parceiros": "XTREM",
   "selo": "",
   "validade": "21/12",
   "ate": "2026-12-21T23:59:59-03:00",
@@ -2466,13 +2466,13 @@
   "data": "2026-12-18T16:33:58Z",
   "tipo": "promocao",
   "titulo": "Camicado com até 8 pontos Livelo por real gasto",
-  "resumo": "Quem compra na Camicado pelo hotsite da Livelo ganha 8 pontos por real sendo do Clube Livelo, ou 6 pontos por real sem o clube.",
+  "resumo": "Quem compra na Camicado pelo hotsite da Livelo ganha 8 pontos por real sendo assinante do Clube, ou 6 pontos por real para os demais.",
   "detalhes": [
-   "Assinantes do Clube Livelo ganham 8 pontos por real.",
-   "Demais clientes ganham 6 pontos por real.",
-   "Vale só para produtos vendidos e entregues pela Camicado.",
-   "Compra deve ser feita pelo hotsite da Livelo, com o carrinho vazio antes de entrar na loja.",
-   "Pontos creditados até 45 dias corridos após a entrega do produto."
+   "Clube Livelo: 8 pontos por real",
+   "Demais clientes: 6 pontos por real",
+   "Vale só para produtos vendidos e entregues pela Camicado",
+   "Compra feita pelo hotsite da Livelo, com o carrinho vazio antes de entrar",
+   "Pontos creditados até 45 dias corridos após a entrega"
   ],
   "parceiros": "Camicado",
   "selo": "",
@@ -7838,26 +7838,6 @@
    "2027-03",
    "2027-04",
    "2027-05"
-  ]
- },
- {
-  "id": "seats-smiles-MAO-MIA-exe",
-  "data": "2026-12-14T00:35:01.156486Z",
-  "fonte": "seats.aero",
-  "origem": "Manaus",
-  "origem_iata": "MAO",
-  "destino": "Miami",
-  "destino_iata": "MIA",
-  "companhia": "Copa",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "142.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "espetacular",
-  "meses": [
-   "2026-12"
   ]
  },
  {
