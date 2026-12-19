@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-19T00:24:13.407029Z",
+ "atualizado": "2026-12-19T00:30:35.286218Z",
  "dias": 30,
  "passagens": 6190,
  "promocoes": 292,
  "destinos": 181,
- "executiva": 1279,
+ "executiva": 1280,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1604,
+  "passagens": 1577,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -1019,19 +1019,6 @@
     "regiao": "europa"
    },
    {
-    "id": "seats-aeroplan-BOG-MAO-exe",
-    "origem": "Bogotá",
-    "origem_iata": "BOG",
-    "destino": "Manaus",
-    "destino_iata": "MAO",
-    "cabine": "Executiva",
-    "programa": "Aeroplan",
-    "data": "2026-12-12T00:30:04.690513Z",
-    "milhas": 20000,
-    "nivel": "",
-    "regiao": "outros"
-   },
-   {
     "id": "2361370250-7875",
     "origem": "São Paulo",
     "origem_iata": "GRU",
@@ -1197,6 +1184,19 @@
     "programa": "Iberia Club",
     "data": "2026-12-15T14:01:47Z",
     "milhas": 40500,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
+    "id": "3964615418-2221",
+    "origem": "São Paulo",
+    "origem_iata": "GRU",
+    "destino": "Casablanca",
+    "destino_iata": "CMN",
+    "cabine": "Executiva",
+    "programa": "Finnair Plus",
+    "data": "2026-12-12T18:00:24Z",
+    "milhas": 50000,
     "nivel": "",
     "regiao": "outros"
    }
