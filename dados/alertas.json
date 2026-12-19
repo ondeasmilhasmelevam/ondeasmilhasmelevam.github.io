@@ -7481,29 +7481,6 @@
   ]
  },
  {
-  "id": "3964615418-2422",
-  "data": "2026-12-16T14:30:11Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Madri",
-  "destino_iata": "MAD",
-  "companhia": "Iberia Plus",
-  "cabine": "Econômica",
-  "programa": "Iberia Plus",
-  "ida": "20.000 pontos + US$ 76.50 taxas",
-  "volta": "",
-  "link_nome": "Iberia Plus",
-  "meses": [
-   "2027-03",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11",
-   "2027-12"
-  ]
- },
- {
   "id": "seats-smiles-MAO-PTY-eco",
   "data": "2026-12-16T11:23:07.108580Z",
   "fonte": "seats.aero",

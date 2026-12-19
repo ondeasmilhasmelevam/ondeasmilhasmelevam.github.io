@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-19T14:25:48.001585Z",
+ "atualizado": "2026-12-19T14:31:52.702139Z",
  "dias": 30,
- "passagens": 6162,
+ "passagens": 6161,
  "promocoes": 278,
  "destinos": 181,
  "executiva": 1286,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1299,
+  "passagens": 1296,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -1019,19 +1019,6 @@
     "regiao": "europa"
    },
    {
-    "id": "2361370250-7875",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Lima",
-    "destino_iata": "LIM",
-    "cabine": "Executiva",
-    "programa": "Finnair AVIOS",
-    "data": "2026-12-12T14:29:27Z",
-    "milhas": 20000,
-    "nivel": "",
-    "regiao": "america-do-sul"
-   },
-   {
     "id": "seats-qatar-SCL-GRU-exe",
     "origem": "Santiago",
     "origem_iata": "SCL",
@@ -1196,6 +1183,19 @@
     "cabine": "Executiva",
     "programa": "Aeroplan",
     "data": "2026-12-13T15:03:50Z",
+    "milhas": 50000,
+    "nivel": "",
+    "regiao": "outros"
+   },
+   {
+    "id": "2361370250-7989",
+    "origem": "Brasília",
+    "origem_iata": "BSB",
+    "destino": "Orlando",
+    "destino_iata": "MCO",
+    "cabine": "Executiva",
+    "programa": "Aeroplan",
+    "data": "2026-12-16T01:36:01Z",
     "milhas": 50000,
     "nivel": "",
     "regiao": "outros"
