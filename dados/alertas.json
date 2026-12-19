@@ -4036,7 +4036,6 @@
   "so_volta": true,
   "nivel": "muito bom",
   "meses": [
-   "2027-03",
    "2027-04"
   ]
  },
@@ -8176,26 +8175,6 @@
   ]
  },
  {
-  "id": "seats-smiles-GRU-CGR-eco",
-  "data": "2026-12-12T23:18:18.693773Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Campo Grande",
-  "destino_iata": "CGR",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "14.500 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "muito bom",
-  "meses": [
-   "2027-01"
-  ]
- },
- {
   "id": "seats-smiles-CGH-NVT-eco",
   "data": "2026-12-12T20:19:35.788570Z",
   "fonte": "seats.aero",
@@ -8558,26 +8537,6 @@
   "nivel": "bom",
   "meses": [
    "2027-01",
-   "2027-02"
-  ]
- },
- {
-  "id": "seats-smiles-GRU-VIX-eco",
-  "data": "2026-12-12T01:34:38.199145Z",
-  "fonte": "seats.aero",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Vitória",
-  "destino_iata": "VIX",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "10.500 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": false,
-  "nivel": "bom",
-  "meses": [
    "2027-02"
   ]
  },
