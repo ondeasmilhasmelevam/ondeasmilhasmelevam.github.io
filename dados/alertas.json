@@ -7504,44 +7504,6 @@
   ]
  },
  {
-  "id": "3964615418-2421",
-  "data": "2026-12-16T14:16:13Z",
-  "origem": "Lisboa",
-  "origem_iata": "LIS",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "LATAM Pass",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "74.344 pontos + R$ 240,74 taxas",
-  "volta": "",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
-  "id": "3964615418-2420",
-  "data": "2026-12-16T14:15:26Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Lisboa",
-  "destino_iata": "LIS",
-  "companhia": "LATAM Pass",
-  "cabine": "Econômica",
-  "programa": "LATAM Pass",
-  "ida": "74.344 pontos + R$ 68,61 taxas",
-  "volta": "",
-  "link_nome": "LATAM Pass",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-04"
-  ]
- },
- {
   "id": "seats-smiles-MAO-PTY-eco",
   "data": "2026-12-16T11:23:07.108580Z",
   "fonte": "seats.aero",
