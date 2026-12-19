@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T01:02:11.642633Z",
+ "atualizado": "2026-12-19T01:08:18.205758Z",
  "dias": 30,
  "passagens": 6199,
  "promocoes": 292,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1578,
+  "passagens": 1574,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -131,15 +131,15 @@
     "foto": "img/rotas/POA-PDP.jpg"
    },
    {
-    "id": "3964615418-2208",
+    "id": "2008590742-18122",
     "origem": "Porto Alegre",
     "origem_iata": "POA",
-    "destino": "Montevideo",
+    "destino": "Montevidéu",
     "destino_iata": "MVD",
     "cabine": "Econômica",
-    "programa": "TudoAzul",
-    "data": "2026-12-12T01:06:43Z",
-    "milhas": 7440,
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-13T17:57:19Z",
+    "milhas": 8000,
     "nivel": "espetacular",
     "grupo": "Internacional",
     "foto": "img/rotas/POA-MVD.jpg"
@@ -174,15 +174,15 @@
     "regiao": "america-do-sul"
    },
    {
-    "id": "3964615418-2208",
+    "id": "2008590742-18122",
     "origem": "Porto Alegre",
     "origem_iata": "POA",
-    "destino": "Montevideo",
+    "destino": "Montevidéu",
     "destino_iata": "MVD",
     "cabine": "Econômica",
-    "programa": "TudoAzul",
-    "data": "2026-12-12T01:06:43Z",
-    "milhas": 7440,
+    "programa": "Azul Fidelidade",
+    "data": "2026-12-13T17:57:19Z",
+    "milhas": 8000,
     "nivel": "espetacular",
     "regiao": "america-do-sul"
    },
@@ -408,15 +408,15 @@
     "regiao": "europa"
    },
    {
-    "id": "latam-CWB-SCL-2027-05-15",
-    "origem": "Curitiba",
-    "origem_iata": "CWB",
+    "id": "2008590742-18347",
+    "origem": "Florianópolis",
+    "origem_iata": "FLN",
     "destino": "Santiago",
     "destino_iata": "SCL",
     "cabine": "Econômica",
     "programa": "LATAM Pass",
-    "data": "2026-12-12T01:05:48Z",
-    "milhas": 23893,
+    "data": "2026-12-16T18:03:18Z",
+    "milhas": 24111,
     "nivel": "bom",
     "regiao": "america-do-sul"
    },
