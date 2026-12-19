@@ -7146,41 +7146,6 @@
   ]
  },
  {
-  "id": "3964615418-2404",
-  "data": "2026-12-16T11:45:53Z",
-  "origem": "Fort Lauderdale",
-  "origem_iata": "FLL",
-  "destino": "Campinas",
-  "destino_iata": "VCP",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "87.300 pontos + R$ 323,20 taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02",
-   "2027-04"
-  ]
- },
- {
-  "id": "3964615418-2403",
-  "data": "2026-12-16T11:45:09Z",
-  "origem": "Campinas",
-  "origem_iata": "VCP",
-  "destino": "Fort Lauderdale",
-  "destino_iata": "FLL",
-  "companhia": "Azul Fidelidade",
-  "cabine": "Econômica",
-  "programa": "Azul Fidelidade",
-  "ida": "87.300 pontos + R$ 299,32 taxas",
-  "volta": "",
-  "link_nome": "Azul Fidelidade",
-  "meses": [
-   "2027-02"
-  ]
- },
- {
   "id": "seats-smiles-MAO-PTY-eco",
   "data": "2026-12-16T11:23:07.108580Z",
   "fonte": "seats.aero",
