@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T06:34:50.530903Z",
+ "atualizado": "2026-12-19T06:40:55.312441Z",
  "dias": 30,
  "passagens": 6197,
  "promocoes": 292,
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1409,
+  "passagens": 1408,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -382,19 +382,6 @@
     "regiao": "europa"
    },
    {
-    "id": "seats-smiles-GRU-PUJ-eco",
-    "origem": "São Paulo",
-    "origem_iata": "GRU",
-    "destino": "Punta Cana",
-    "destino_iata": "PUJ",
-    "cabine": "Econômica",
-    "programa": "Smiles",
-    "data": "2026-12-12T06:39:58.527682Z",
-    "milhas": 97000,
-    "nivel": "muito bom",
-    "regiao": "caribe"
-   },
-   {
     "id": "2008590742-18207",
     "origem": "Recife",
     "origem_iata": "REC",
@@ -482,6 +469,19 @@
     "programa": "Azul Fidelidade",
     "data": "2026-12-14T14:30:19Z",
     "milhas": 67000,
+    "nivel": "bom",
+    "regiao": "caribe"
+   },
+   {
+    "id": "2008590742-18225",
+    "origem": "Sinop",
+    "origem_iata": "OPS",
+    "destino": "Punta Cana",
+    "destino_iata": "PUJ",
+    "cabine": "Econômica",
+    "programa": "LATAM Pass",
+    "data": "2026-12-14T14:46:12Z",
+    "milhas": 67100,
     "nivel": "bom",
     "regiao": "caribe"
    },
