@@ -7389,32 +7389,6 @@
   ]
  },
  {
-  "id": "robo-LIM-MAD-iberia-premium",
-  "data": "2026-12-16T03:01:42.896136Z",
-  "fonte": "robo-alertas",
-  "origem": "Lima",
-  "origem_iata": "LIM",
-  "destino": "Madrid",
-  "destino_iata": "MAD",
-  "companhia": "Iberia",
-  "cabine": "Premium Economy",
-  "programa": "Avios",
-  "ida": "36.750 Avios + taxas",
-  "volta": "36.750 Avios + taxas",
-  "link_nome": "Avios",
-  "meses": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
   "id": "seats-smiles-GRU-PTY-eco",
   "data": "2026-12-16T02:28:16.559099Z",
   "fonte": "seats.aero",
