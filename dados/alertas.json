@@ -1,5 +1,42 @@
 [
  {
+  "id": "3964615418-2629",
+  "data": "2026-12-19T12:15:54Z",
+  "origem": "Perth",
+  "origem_iata": "PER",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "South African (conexão em Joanesburgo JNB)",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "190.900 pontos + R$ 518,91 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-05",
+   "2027-08"
+  ]
+ },
+ {
+  "id": "3964615418-2628",
+  "data": "2026-12-19T12:15:18Z",
+  "origem": "São Paulo",
+  "origem_iata": "GRU",
+  "destino": "Perth",
+  "destino_iata": "PER",
+  "companhia": "South African (conexão em Joanesburgo JNB)",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "190.900 pontos + R$ 383,50 taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "meses": [
+   "2027-04",
+   "2027-08",
+   "2027-09"
+  ]
+ },
+ {
   "id": "3964615418-2625",
   "data": "2026-12-19T12:00:53Z",
   "origem": "Madri",
@@ -7809,26 +7846,6 @@
   ]
  },
  {
-  "id": "seats-smiles-EZE-CNF-eco",
-  "data": "2026-12-13T17:19:42.851754Z",
-  "fonte": "seats.aero",
-  "origem": "Buenos Aires",
-  "origem_iata": "EZE",
-  "destino": "Belo Horizonte",
-  "destino_iata": "CNF",
-  "companhia": "Smiles",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "37.000 milhas + taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "so_volta": true,
-  "nivel": "bom",
-  "meses": [
-   "2027-08"
-  ]
- },
- {
   "id": "seats-smiles-GRU-MIA-exe",
   "data": "2026-12-13T14:18:00.880032Z",
   "fonte": "seats.aero",
@@ -8029,7 +8046,7 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "16.900 milhas + taxas",
-  "volta": "16.900 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
