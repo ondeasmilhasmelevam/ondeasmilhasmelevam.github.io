@@ -1,5 +1,25 @@
 [
  {
+  "id": "3964615418-2632",
+  "data": "2026-12-19T14:00:28Z",
+  "origem": "Fortaleza",
+  "origem_iata": "FOR",
+  "destino": "Lisboa",
+  "destino_iata": "LIS",
+  "companhia": "LATAM Pass",
+  "cabine": "Econômica",
+  "programa": "LATAM Pass",
+  "ida": "59.568 pontos + R$ 111,74 taxas",
+  "volta": "",
+  "link_nome": "LATAM Pass",
+  "meses": [
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05"
+  ]
+ },
+ {
   "id": "seats-smiles-GRU-PTY-eco",
   "data": "2026-12-19T13:05:20.562039Z",
   "fonte": "seats.aero",
@@ -77,13 +97,12 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "23.500 milhas + taxas",
-  "volta": "21.500 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "muito bom",
   "meses": [
-   "2027-05",
-   "2027-06"
+   "2027-05"
   ]
  },
  {
@@ -7502,45 +7521,6 @@
   ]
  },
  {
-  "id": "3964615418-2419",
-  "data": "2026-12-16T14:00:54Z",
-  "origem": "Cidade do Cabo",
-  "origem_iata": "CPT",
-  "destino": "São Paulo",
-  "destino_iata": "GRU",
-  "companhia": "South African",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "188.100 pontos + R$ 231,00 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-02",
-   "2027-03",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11"
-  ]
- },
- {
-  "id": "3964615418-2418",
-  "data": "2026-12-16T14:00:20Z",
-  "origem": "São Paulo",
-  "origem_iata": "GRU",
-  "destino": "Cidade do Cabo",
-  "destino_iata": "CPT",
-  "companhia": "South African",
-  "cabine": "Executiva",
-  "programa": "Smiles",
-  "ida": "188.100 pontos + R$ 109,00 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2027-11"
-  ]
- },
- {
   "id": "seats-smiles-MAO-PTY-eco",
   "data": "2026-12-16T11:23:07.108580Z",
   "fonte": "seats.aero",
@@ -7559,7 +7539,6 @@
   "meses": [
    "2026-12",
    "2027-01",
-   "2027-04",
    "2027-09"
   ]
  },
@@ -7832,6 +7811,26 @@
    "2026-12",
    "2027-02",
    "2027-03"
+  ]
+ },
+ {
+  "id": "seats-smiles-VVI-GRU-eco",
+  "data": "2026-12-14T16:17:03.866672Z",
+  "fonte": "seats.aero",
+  "origem": "Santa Cruz de la Sierra",
+  "origem_iata": "VVI",
+  "destino": "São Paulo",
+  "destino_iata": "GRU",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "21.500 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": true,
+  "nivel": "muito bom",
+  "meses": [
+   "2027-09"
   ]
  },
  {
@@ -8514,9 +8513,7 @@
   "so_volta": true,
   "nivel": "muito bom",
   "meses": [
-   "2027-04",
-   "2027-08",
-   "2027-09"
+   "2027-04"
   ]
  },
  {
