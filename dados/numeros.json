@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-19T14:56:22.257967Z",
+ "atualizado": "2026-12-19T15:02:27.287158Z",
  "dias": 30,
- "passagens": 6157,
+ "passagens": 6159,
  "promocoes": 278,
  "destinos": 181,
- "executiva": 1285,
+ "executiva": 1287,
  "destaques": [
   {
    "id": "3964615418-2219",
@@ -86,7 +86,7 @@
   }
  ],
  "semana": {
-  "passagens": 1282,
+  "passagens": 1281,
   "destaques": [
    {
     "id": "3761373661-11896",
@@ -876,19 +876,6 @@
     "regiao": "brasil"
    },
    {
-    "id": "azul-BPS-SSA",
-    "origem": "Porto Seguro",
-    "origem_iata": "BPS",
-    "destino": "Salvador",
-    "destino_iata": "SSA",
-    "cabine": "Econômica",
-    "programa": "Azul Fidelidade",
-    "data": "2026-12-12T14:59:32.458000Z",
-    "milhas": 10000,
-    "nivel": "",
-    "regiao": "brasil"
-   },
-   {
     "id": "seats-azul-BEL-FOR-eco",
     "origem": "Belém",
     "origem_iata": "BEL",
@@ -937,6 +924,19 @@
     "programa": "LATAM Pass",
     "data": "2026-12-19T00:46:12Z",
     "milhas": 10239,
+    "nivel": "",
+    "regiao": "brasil"
+   },
+   {
+    "id": "seats-smiles-GIG-BPS-eco",
+    "origem": "Rio de Janeiro",
+    "origem_iata": "GIG",
+    "destino": "Porto Seguro",
+    "destino_iata": "BPS",
+    "cabine": "Econômica",
+    "programa": "Smiles",
+    "data": "2026-12-15T11:24:10.001469Z",
+    "milhas": 10700,
     "nivel": "",
     "regiao": "brasil"
    },
