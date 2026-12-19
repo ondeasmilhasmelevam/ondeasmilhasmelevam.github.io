@@ -7133,30 +7133,6 @@
   ]
  },
  {
-  "id": "3964615418-2412",
-  "data": "2026-12-16T12:46:08Z",
-  "origem": "Paris",
-  "origem_iata": "CDG",
-  "destino": "Fortaleza",
-  "destino_iata": "FOR",
-  "companhia": "Air France",
-  "cabine": "Econômica",
-  "programa": "Smiles",
-  "ida": "90.800 pontos + R$ 734,00 taxas",
-  "volta": "",
-  "link_nome": "Smiles",
-  "meses": [
-   "2026-12",
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-08",
-   "2027-09"
-  ]
- },
- {
   "id": "seats-smiles-MAO-PTY-eco",
   "data": "2026-12-16T11:23:07.108580Z",
   "fonte": "seats.aero",
@@ -9411,8 +9387,7 @@
   "meses": [
    "2026-12",
    "2027-01",
-   "2027-02",
-   "2027-03"
+   "2027-02"
   ]
  },
  {
