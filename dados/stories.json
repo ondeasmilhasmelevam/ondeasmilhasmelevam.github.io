@@ -1,6 +1,6 @@
 {
- "dia": "2026-12-18",
- "hoje": 7,
+ "dia": "2026-12-19",
+ "hoje": 0,
  "token_renovado": "2026-12-17T21:55:33.817624+00:00",
  "token_vence": "2027-02-15T21:55:33.817624+00:00",
  "postados": [
@@ -507,23 +507,9 @@
  ],
  "ultimo_em": "2026-12-18T22:35:29.270791+00:00",
  "ultimo_tipo": "passagem",
- "lotes_stories": [
-  "08:00",
-  "12:30",
-  "19:30"
- ],
- "horarios_feed": [
-  "09:00",
-  "12:30",
-  "20:00"
- ],
- "feed_usados": [
-  "fj-ate-amanha-cartao-azul-itau-reduz-meta-de-gastos-para-zerar-",
-  "fj-termina-amanha-cartao-latam-pass-itau-oferece-anuidade-grati",
-  "3964615418-2589",
-  "3964615418-2563",
-  "3964615418-2562"
- ],
+ "lotes_stories": [],
+ "horarios_feed": [],
+ "feed_usados": [],
  "reel_promo_dia": "2026-12-18",
  "metricas_em": "2026-12-19T01:34:48.319320+00:00",
  "campanha_mes": "2026-12",
