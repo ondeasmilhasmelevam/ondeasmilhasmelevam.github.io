@@ -7906,6 +7906,26 @@
   ]
  },
  {
+  "id": "seats-smiles-EZE-CNF-eco",
+  "data": "2026-12-13T17:19:42.851754Z",
+  "fonte": "seats.aero",
+  "origem": "Buenos Aires",
+  "origem_iata": "EZE",
+  "destino": "Belo Horizonte",
+  "destino_iata": "CNF",
+  "companhia": "Smiles",
+  "cabine": "Econômica",
+  "programa": "Smiles",
+  "ida": "37.000 milhas + taxas",
+  "volta": "",
+  "link_nome": "Smiles",
+  "so_volta": true,
+  "nivel": "bom",
+  "meses": [
+   "2027-08"
+  ]
+ },
+ {
   "id": "seats-smiles-FLN-PTY-eco",
   "data": "2026-12-13T17:05:12.247617Z",
   "fonte": "seats.aero",
@@ -8558,14 +8578,13 @@
   "cabine": "Econômica",
   "programa": "Smiles",
   "ida": "37.000 milhas + taxas",
-  "volta": "37.000 milhas + taxas",
+  "volta": "",
   "link_nome": "Smiles",
   "so_volta": false,
   "nivel": "bom",
   "meses": [
    "2026-12",
    "2027-01",
-   "2027-02",
    "2027-03",
    "2027-04",
    "2027-05"
