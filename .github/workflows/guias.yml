@@ -1,0 +1,50 @@
+name: Guias
+
+on:
+  schedule:
+    - cron: '40 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: guias
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ondeasmilhasmelevam/oamml-privado
+          token: ${{ secrets.PRIVADO_TOKEN }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q 'anthropic>=1,<2' > /dev/null
+      - name: Guias
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          mkdir -p logs
+          python ferramentas/guias.py > logs/guias.txt 2>&1 && echo ok
+      - name: Guias de salas e programas
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python ferramentas/guias_milhas.py > logs/guias-milhas.txt 2>&1 && echo ok
+      - name: Páginas
+        continue-on-error: true
+        run: python ferramentas/paginas.py > logs/paginas.txt 2>&1 && echo ok
+      - name: Salvar e publicar
+        if: success() || failure()
+        run: |
+          git config user.name "Onde as Milhas Me Levam"
+          git config user.email "ondeasmilhasmelevam@users.noreply.github.com"
+          git add -A dados/guias.json dados/guias-milhas.json dados/fotos-destinos.json destinos roteiros sitemap.xml robots.txt logs 2>/dev/null || true
+          if ! git diff --cached --quiet; then git commit -q -m "Guias atualizados" && git pull -q --rebase --autostash && git push -q || true; fi
+          python ferramentas/publicar.py dados/guias.json dados/guias-milhas.json dados/fotos-destinos.json destinos roteiros sitemap.xml robots.txt > /dev/null 2>&1 && echo publicado || echo "publicação ficou para a próxima"

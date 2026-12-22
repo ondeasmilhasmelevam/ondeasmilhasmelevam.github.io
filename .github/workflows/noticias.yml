@@ -1,0 +1,42 @@
+name: Noticias
+
+on:
+  schedule:
+    - cron: '17 9,13,17,21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: noticias
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ondeasmilhasmelevam/oamml-privado
+          token: ${{ secrets.PRIVADO_TOKEN }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q 'anthropic>=1,<2' > /dev/null
+      - name: Noticias
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          mkdir -p logs
+          python ferramentas/noticias.py > logs/noticias.txt 2>&1 && echo ok
+      - name: Salvar e publicar
+        if: success() || failure()
+        run: |
+          git config user.name "Onde as Milhas Me Levam"
+          git config user.email "ondeasmilhasmelevam@users.noreply.github.com"
+          git add -A dados/noticias.json logs 2>/dev/null || true
+          if ! git diff --cached --quiet; then git commit -q -m "Noticias atualizadas" && git pull -q --rebase --autostash && git push -q || true; fi
+          python ferramentas/publicar.py dados/noticias.json > /dev/null 2>&1 && echo publicado || echo "publicação ficou para a próxima"

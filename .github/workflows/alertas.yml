@@ -1,0 +1,72 @@
+name: Alertas
+
+on:
+  schedule:
+    - cron: '7 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+  id-token: write
+
+concurrency:
+  group: alertas
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ondeasmilhasmelevam/oamml-privado
+          token: ${{ secrets.PRIVADO_TOKEN }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q telethon==1.44.0 pillow==12.2.0 requests==2.32.5 'anthropic>=1,<2' > /dev/null
+      - run: command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg) > /dev/null
+      - name: Plantão
+        env:
+          TELEGRAM_API_ID: ${{ secrets.TELEGRAM_API_ID }}
+          TELEGRAM_API_HASH: ${{ secrets.TELEGRAM_API_HASH }}
+          TELEGRAM_SESSAO: ${{ secrets.TELEGRAM_SESSAO }}
+          TELEGRAM_GRUPO: ${{ secrets.TELEGRAM_GRUPO }}
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          YOUTUBE_CREDENCIAL: ${{ secrets.YOUTUBE_CREDENCIAL }}
+          INSTAGRAM_ID: ${{ secrets.INSTAGRAM_ID }}
+          GH_SEGREDOS: ${{ secrets.GH_SEGREDOS }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          git config user.name "Onde as Milhas Me Levam"
+          git config user.email "ondeasmilhasmelevam@users.noreply.github.com"
+          mkdir -p logs
+          fim=$(( $(date +%s) + 340*60 ))
+          falhas=0
+          while [ "$(date +%s)" -lt "$fim" ]; do
+            git pull -q --rebase --autostash || true
+            if python ferramentas/alertas.py > logs/plantao.txt 2>&1; then
+              falhas=0
+              python ferramentas/instagram.py > logs/instagram.txt 2>&1 || true
+              for f in historico seats-vistos stories-metricas stories alertas numeros normais promos-historico compre-pontue; do [ -f "dados/$f.json" ] && git add "dados/$f.json"; done
+              git add -A img/rotas r stories logs 2>/dev/null || true
+              if ! git diff --cached --quiet; then
+                git commit -q -m "Alertas atualizados"
+                git pull -q --rebase --autostash && git push -q || true
+              fi
+              echo "volta ok $(date +%H:%M)"
+            else
+              falhas=$((falhas + 1))
+              echo "volta com falha ($falhas)"
+              git add logs && git commit -q -m "Registro do plantão" && git pull -q --rebase --autostash && git push -q || true
+              [ "$falhas" -ge 3 ] && exit 1
+            fi
+            sleep 360
+          done
+      - name: Próximo plantão
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run alertas.yml --ref main --repo "$GITHUB_REPOSITORY"

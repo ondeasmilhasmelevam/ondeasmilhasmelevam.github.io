@@ -1,0 +1,45 @@
+name: Malha
+
+on:
+  schedule:
+    - cron: '13,43 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: malha-aerea
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ondeasmilhasmelevam/oamml-privado
+          token: ${{ secrets.PRIVADO_TOKEN }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: echo "BUCKET_MALHA=$(( $(date +%s) / 21600 ))" >> "$GITHUB_ENV"
+      - uses: actions/cache@v4
+        with:
+          path: .cache-malha
+          key: malha-publica-v1-${{ env.BUCKET_MALHA }}
+          restore-keys: malha-publica-v1-
+      - name: Malha
+        run: |
+          mkdir -p logs
+          { python ferramentas/aeroportos_mundiais.py && python ferramentas/malha_aerea.py; } > logs/malha.txt 2>&1 && echo ok
+      - name: Salvar e publicar
+        if: success() || failure()
+        run: |
+          git config user.name "Onde as Milhas Me Levam"
+          git config user.email "ondeasmilhasmelevam@users.noreply.github.com"
+          git add -A dados/malha-aerea.json dados/aeroportos-mundiais.json dados/rotas-revisao.json logs 2>/dev/null || true
+          if ! git diff --cached --quiet; then git commit -q -m "Malha atualizada" && git pull -q --rebase --autostash && git push -q || true; fi
+          python ferramentas/publicar.py dados/malha-aerea.json dados/aeroportos-mundiais.json > /dev/null 2>&1 && echo publicado || echo "publicação ficou para a próxima"

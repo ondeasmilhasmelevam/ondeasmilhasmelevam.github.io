@@ -1,0 +1,30 @@
+name: Rede
+
+on:
+  schedule:
+    - cron: '25 14 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: rede-mundial
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ondeasmilhasmelevam/oamml-privado
+          token: ${{ secrets.PRIVADO_TOKEN }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q requests==2.32.5 > /dev/null
+      - name: Rede
+        run: python ferramentas/grafo.py > /dev/null 2>&1 && echo ok
